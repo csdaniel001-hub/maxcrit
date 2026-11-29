@@ -1,0 +1,5 @@
+# Update: limbus-company-november-26-2026-update (Nov 30)
+Patch proposed by Gemini (via Daniel); not applied as delivered. Steam notices read in full in Chrome (Browser 1, public pages):
+- Hotfix ETA notice (view/667257305800114906): boss-encounter freeze from missing SD resources; ETA Nov 26 17:00 KST (08:00 UTC), "approximately 10 minutes" delay possible; applies on restart. Update Error Compensation: Lunacy x1000, accounts created before Dec 3 10:00 KST, sent after Nov 26 19:00 KST, once per account, claimable until Dec 3 10:00 KST, mail available 7 days. VERIFIED.
+- CEO notice (view/667257305800115809, Nov 27): Nov 26 Synergy/trait-keyword changes cancelled; two Synergy types; Schemacraft-exclusive at Threadspin Tier 3, Schemacraft only; temporary in-run Threadspin to Tier 5 incl. unowned E.G.O; E.G.O Synergy at Tiers 4-5 separate; 4th Match Flame Synergy unchanged; trait-keyword subdivision not applied; survey begins Dec 3. VERIFIED.
+- Written in our own words and structure; Gemini's stale "scheduled" framing reduced to one practical line, its steering sentence and the action-gauge bullet dropped. Timer label updated to 1,300.
