@@ -59,7 +59,7 @@ E.G.O animations also get a fast-forward setting. Tapping or clicking during an 
 
 ## Project Moon reverses its Synergy plan
 
-After player backlash, Project Moon CEO Jihoon Kim cancelled the Synergy and trait-keyword changes announced with the update and replaced them with a new plan on November 27. Synergies now come in two separate types:
+Apologising for the confusion, Project Moon CEO Jihoon Kim cancelled the Synergy and trait-keyword changes announced with the update and replaced them with a new plan on November 27. Synergies now come in two separate types:
 
 - **Schemacraft-exclusive Synergies**: stat boosts and visual flair for themed teams, such as Liu Assoc. or N Corp. They sit at Threadspin Tier 3 and only work inside Schemacraft.
 - **E.G.O Synergies**: effects added at Threadspin Tiers 4 and 5 for use across the game, designed separately from Schemacraft.
