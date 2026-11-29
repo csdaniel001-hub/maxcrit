@@ -800,3 +800,10 @@ sol-cesto:
   appstore: "https://apps.apple.com/us/app/sol-cesto/id6753793164"
   googleplay: "https://play.google.com/store/apps/details?id=com.snapbreak.solcesto"
   status: "Android early access; iOS expected February 24, 2027"
+brave-frontier-legion:
+  name: "Brave Frontier Legion"
+  publisher: "ALPSE"
+  official: "https://bf-legion.jp/en/"
+  appstore: "https://apps.apple.com/us/app/brave-frontier-legion/id6790776425"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.scbf.gl"
+  status: "Live"
