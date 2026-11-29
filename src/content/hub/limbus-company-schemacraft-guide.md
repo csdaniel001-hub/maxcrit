@@ -6,6 +6,7 @@ keyword: "Limbus Company Schemacraft"
 published_at: 2026-11-25T23:50:00Z
 hub_type: guides
 tier: 2
+updated_at: 2026-11-29T23:55:00Z
 review_by: 2026-12-03
 genres: [rpg]
 topics: [gacha]
@@ -20,6 +21,7 @@ tldr:
 sources:
   - { title: "Project Moon: New Content - Schemacraft Beta (Steam, November 24, 2026)", url: "https://store.steampowered.com/news/app/1973530/view/667256672057558433", primary: true }
   - { title: "Project Moon: 2026, Nov. 26th Scheduled Update Notice (Steam)", url: "https://store.steampowered.com/news/app/1973530/view/667256672057558019" }
+  - { title: "Project Moon: Regarding Schemacraft and E.G.O Synergies Going Forward (Steam, November 27, 2026)", url: "https://store.steampowered.com/news/app/1973530/view/667257305800115809" }
 image: "/assets/img/limbus-company-schemacraft-guide.jpg"
 image_source: "https://apps.apple.com/us/app/limbus-company/id6444112366"
 image_credit: "Project Moon"
@@ -100,7 +102,7 @@ A duplicate Identity raises its Uptie by 1 or to the reward's tier, whichever is
 | Elite Reward | Replace Identity, Recruit Identity, or Upgrade (3 Slivers) |
 | Boss reward | 1 of 2 options (Reshuffles, Uptie increases or Universal Slivers), each with an added Sinner Pack or Random Pack; options vary by Schema |
 | Temptation Representation | Specific Identities and E.G.O for 0 to 2 of your remaining dice rolls; without enough rolls, Deformation applies instead |
-| Event Representation | Benefits paired with drawbacks that strengthen enemies |
+| Event Representation | Benefits paired with drawbacks that strengthen enemies; clearing the Schema 5 boss once unlocks extra Event Representations with special choices |
 | Respite Representation | 1 of 3: Reshuffles +, Uptie Tier + for 1 Identity, or Bonus Rolls + (carry over to the next Schema) |
 
 Respite and Universal Sliver upgrades stop at Uptie III in Schemas 1 to 3 and allow Uptie IV in Schemas 4 and 5. Uptie Tier + can still lift an Identity to Uptie III early on, but the step to Uptie IV for owned Identities waits for Schemas 4 and 5. Temptation picks cost the rolls that keep you clear of Deformation, so take one when it fills a real gap in the team.
@@ -110,6 +112,12 @@ Respite and Universal Sliver upgrades stop at Uptie III in Schemas 1 to 3 and al
 Pass EXP is capped at 1,000 per week, resetting every Thursday at 06:00 KST (Wednesday 21:00 UTC). Higher zones and harder Encounters give more EXP, Randomized Teams add 40%, and EXP stops once you reach the highest Pass level unlocked so far.
 
 Pass Level 10 gives the Nominable Announcer Ticket [Yisang Exchange] (Schemacraft Beta). It picks one Announcer from those in Yisang Exchange on the Extraction menu that were released up to the end of Season 8. Walpurgis Night Announcers are excluded.
+
+## Synergy changes announced on November 27
+
+Project Moon has changed its plans for Synergies since launch. Schemacraft-exclusive Synergies will give themed teams stat boosts and visual effects, sit at E.G.O Threadspin Tier 3 and only work inside Schemacraft. E.G.O Synergies at Tiers 4 and 5 are a separate system for the rest of the game.
+
+E.G.O will also be Threadspinnable up to Tier 5 during a run, including E.G.O you don't own, so you won't need to Threadspin on your account to use the Schemacraft Synergies once they arrive. The 4th Match Flame Synergy stays as released. A Schemacraft survey starts December 3, and Project Moon will share its improvement plans after that, so it's sensible to hold your Threadspin materials for now.
 
 ## First-run checklist
 
