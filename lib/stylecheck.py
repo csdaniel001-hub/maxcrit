@@ -210,7 +210,7 @@ def check_file(path):
         need = {"kit overview": r"how .* (plays|works|deals|fights|supports|heals|turns|changes)|kit|playstyle|what .* (does|adds|needs)", "stats": r"stat|energy regen|mastery|proficiency|hp investment|crit|speed tuning|spd",
                 "weapons": r"weapon|light cone|w-engine|rectifier|bow|claymore|catalyst|sword|polearm", "sets": r"artifact|relic|echo|drive disc|disc 5|ornament",
                 "teams": r"team", "rotation": r"rotation|how to play|gameplay|turn order", "skill priority": r"talent|trace|forte|skill|upgrade",
-                "duplicates": r"constellation|eidolon|sequence|resonance chain|mindscape", "materials": r"material|ascension|farm"}
+                "duplicates": r"constellation|eidolon|sequence|resonance chain|mindscape|duplicate", "materials": r"material|ascension|farm"}
         omit = [str(x).lower() for x in (fm.get("spec_omit") or [])]
         miss = [k for k, rx in need.items() if not re.search(rx, heads) and k not in omit]
         if miss:
