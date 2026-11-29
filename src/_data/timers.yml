@@ -22,3 +22,4 @@
 - { label: "Gilberta RE-Factor banner and Season of Scattering (Asia server)", game: arknights-endfield, ends: "2026-12-16T03:59:00Z", url: "/hub/events/arknights-endfield-events.html", kind: banner }
 - { label: "Monumental Revelation: Tyranny (Asia server)", game: arknights-endfield, ends: "2026-12-22T20:00:00Z", url: "/hub/events/arknights-endfield-events.html", kind: event }
 - { label: "Kay Chartered banner and sign-in permits (Asia server)", game: arknights-endfield, ends: "2026-12-23T03:59:00Z", url: "/hub/events/arknights-endfield-events.html", kind: banner }
+- { label: "Anniversary livestream gift (30 Draw Tickets, 2,000 Free Dia)", game: brown-dust-2, ends: "2026-12-04T14:59:00Z", url: "/news/brown-dust-2-3-5-anniversary-rewards-livestream.html", kind: event }
