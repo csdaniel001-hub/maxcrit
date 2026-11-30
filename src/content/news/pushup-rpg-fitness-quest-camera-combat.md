@@ -29,8 +29,6 @@ sources:
   url: https://play.google.com/store/apps/details?id=com.pushuprpg&hl=en-US
 - title: Apple App Store listing
   url: https://apps.apple.com/us/app/pushup-rpg-fitness-quest/id6782316565
-- title: Developer press release
-  url: https://www.gamespress.com/en-US/PUSHUP-RPG-TURNS-REAL-PUSH-UPS-INTO-RPG-ATTACKS-ON-IOS-AND-ANDROID
 tier: 2
 review_by: '2026-12-30'
 tldr:
