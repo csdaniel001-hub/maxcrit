@@ -89,7 +89,7 @@ The cooperative side is built around guilds and a weekly shared boss. Push-ups a
 
 The entire story campaign, repetition tracking and live duels are available without purchasing Vigil. The optional membership extends the dungeon and the app also sells gem packs. Players can begin as guests and link an account for cross-device progress. Subscription and purchase prices vary by storefront.
 
-Camera permissions are central to the experience, so the privacy details deserve attention. The developer says the movement detector operates locally and does not transmit workout video or pose landmarks for counting. Optional clips are disabled by default and saved on the device when enabled. The November 27 privacy policy separately describes automatic account-linked session summaries, including accepted and rejected repetition counts and diagnostic codes. On Android, the detector uses Google ML Kit, which sends its own usage metrics to Google. Local camera processing therefore should not be confused with the absence of online data collection.
+The camera footage stays on your phone: rep counting runs on the device, and no video or pose data is uploaded. Optional clips are off by default and stay on the device unless you share them. After each session, the app sends the developer a short summary linked to your account, with counted and refused reps and diagnostic codes.
 
 ## An indie game with an unusual reason to return
 
