@@ -45,7 +45,7 @@ Pick the wrong route onto an Apple Silicon Mac and you can end up with a game th
 
 The publisher's desktop client or a compatible App Store release comes first. Without one, Android environments such as BlueStacks Air and MuMuPlayer for Mac can fill the gap. None of these routes guarantees that every mobile game runs, or that a publisher allows it in competitive play.
 
-This guide compares the documented options as of November 25, 2026. MaxCrit has not benchmarked these applications on a Mac, so the performance section is a test plan for your own machine.
+This guide compares the documented options as of November 25, 2026. Performance depends on your Mac and the game, so treat the performance section as a test plan for your own machine.
 
 ## Choose the right way to run the game
 

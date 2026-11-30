@@ -31,7 +31,7 @@ image_status: "candidate"
 
 Store promotions can unlock emotes and banner cosmetics without requiring a new deck or a purchase.
 
-Code trackers reported this batch, and our list is dated November 24, 2026. MaxCrit has not entered any of them in the Supercell Store. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
+Code trackers reported this batch, and our list is dated November 24, 2026. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
 
 ## Latest Clash Royale reward codes
 

@@ -33,7 +33,7 @@ image_status: "candidate"
 
 If you missed the latest special program, do not waste time trying its expired codes. There is still a standing gift code worth claiming if you have not used it already.
 
-Trackers are the source here, and the list was put together on November 24, 2026. MaxCrit has not redeemed WUTHERINGGIFT itself, and like any code it may be deactivated, or end up region-locked or used up. Type it in capitals, as shown.
+Trackers are the source here, and the list was put together on November 24, 2026. Like any code, WUTHERINGGIFT may be deactivated, or end up region-locked or used up. Type it in capitals, as shown.
 
 ## Latest Wuthering Waves codes
 

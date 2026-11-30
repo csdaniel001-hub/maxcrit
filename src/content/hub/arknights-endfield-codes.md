@@ -34,7 +34,7 @@ image_status: "candidate"
 
 Claim some extra T-Creds and Operator development materials before heading back into Talos-II. The Steam celebration code is especially time-sensitive.
 
-Our tracker sweep for this list ran on November 24, 2026, and none of the codes went through a MaxCrit account first. Each may be deactivated by now, used up by a claim cap or region-locked outside your server. Type them into Exchange Code with the same capitals shown here.
+Our tracker sweep for this list ran on November 24, 2026. Each may be deactivated by now, used up by a claim cap or region-locked outside your server. Type them into Exchange Code with the same capitals shown here.
 
 ## Latest Arknights: Endfield codes
 

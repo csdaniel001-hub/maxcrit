@@ -31,7 +31,7 @@ image_status: "candidate"
 
 A few extra Gems, Energy or chest keys can make the next run easier, especially when building a new loadout.
 
-Public trackers reported both codes, and this list is dated November 24, 2026. Neither has been redeemed by MaxCrit. Either may be deactivated already. A claim pool that is used up, or a region-locked offer, would also stop it. Both strings mix capitals and lowercase, so type them exactly.
+Public trackers reported both codes, and this list is dated November 24, 2026. Either may be deactivated already. A claim pool that is used up, or a region-locked offer, would also stop it. Both strings mix capitals and lowercase, so type them exactly.
 
 ## Latest Survivor.io reward codes
 

@@ -34,7 +34,7 @@ image_status: "candidate"
 
 AFK Arena now runs two editions, Classic and Companions, and each one gets its own gift codes. The six codes below are the leftovers of three autumn events: National Day, Mid-Autumn Festival and Halloween. Each event produced one code per edition, and all six close before the end of November.
 
-All six were pulled from a public tracker that flags them as officially listed, and this list dates from November 24, 2026. Nobody at MaxCrit has entered them on a live UID, so a few could fail: a string may be deactivated early, hit its claim cap and count as used up, or turn out region-locked to a server you don't play on. The Lilith portal treats lowercase letters as different characters, so paste each string as it appears in the table.
+All six were pulled from a public tracker that flags them as officially listed, and this list dates from November 24, 2026. A few could fail: a string may be deactivated early, hit its claim cap and count as used up, or turn out region-locked to a server you don't play on. The Lilith portal treats lowercase letters as different characters, so paste each string as it appears in the table.
 
 ## Latest AFK Arena gift codes
 

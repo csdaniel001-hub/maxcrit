@@ -45,7 +45,7 @@ image_alt: "Official App Store screenshot of RAID: Shadow Legends"
 image_status: "candidate"
 ---
 
-RAID: Shadow Legends offers new accounts a choice of free Champions through Plarium's starter promo codes. The official November 2026 list includes 13 offers, with published deadlines stretching into 2027. You can claim only one new-player code, so choose a Champion that fills a useful role in your early roster before redeeming anything else. MaxCrit has not redeemed any of them, and an offer may be deactivated, some are region-locked, and others are used up, so if one is refused, pick another Champion's code.
+RAID: Shadow Legends offers new accounts a choice of free Champions through Plarium's starter promo codes. The official November 2026 list includes 13 offers, with published deadlines stretching into 2027. You can claim only one new-player code, so choose a Champion that fills a useful role in your early roster before redeeming anything else. An offer may be deactivated, region-locked or used up, so if one is refused, pick another Champion's code.
 
 ## Official RAID new-player promo codes
 

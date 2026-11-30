@@ -33,7 +33,7 @@ image_status: "candidate"
 
 Miraland’s anniversary celebrations have brought new coupon strings, alongside a few longer-running gifts for outfit collectors. Claim them before the next wardrobe upgrade or banner.
 
-Our roundup is dated November 24, 2026 and built from public tracker lists. No one at MaxCrit has entered these in a Pear-Pal of their own. Coupons can be used up fast, and some may be deactivated or region-locked as well, so move down the table when one fails. Capitals matter, so paste the string as listed.
+Our roundup is dated November 24, 2026 and built from public tracker lists. Coupons can be used up fast, and some may be deactivated or region-locked as well, so move down the table when one fails. Capitals matter, so paste the string as listed.
 
 ## Latest Infinity Nikki codes
 

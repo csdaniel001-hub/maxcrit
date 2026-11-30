@@ -80,6 +80,13 @@ EXCUSE = [
     r"\b(page|source|site|link|notice|announcement)s? (was|were|is|are) (inaccessible|unavailable|blocked|not accessible)\b",
     r"\bno (official )?(documentation|source|confirmation) (was|could be|has been) found\b",
     r"\b(our|we) (searched|search(es)? (did|turned)|could ?n.t find|did ?n.t find)\b",
+    # Variants found 2026-11-30: "MaxCrit has not redeemed", "no MaxCrit account", "redeemed by MaxCrit", "untested on".
+    r"\bMaxCrit (has|have|did|does)( not|n.t| never) \w+",
+    r"\b(no|nobody at|no one at) MaxCrit\b",
+    r"\b(redeemed|tested|entered|tried|benchmarked|played) by MaxCrit\b",
+    r"\bMaxCrit's own (account|phone|device)\b",
+    r"\b(has|have) not (redeemed|entered|tried|benchmarked)\b",
+    r"\buntested on\b",
 ]
 
 # "X, not Y" as a habit. Each hit is listed; 3+ in one article is flagged as a habit.

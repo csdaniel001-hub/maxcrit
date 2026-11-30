@@ -38,7 +38,7 @@ image_status: "candidate"
 
 The latest Hunter update brings another batch of reported coupon codes. Start with the three November releases, then check the anniversary rewards to strengthen your roster without spending Essence Stones.
 
-Trackers provided the coupons for this November 24, 2026 list, and no MaxCrit account has redeemed the coupons. Coupons may be deactivated at short notice, region-locked per server or used up once the claim cap fills, so if one is refused, carry on with the next. Enter them with the exact capitals in Redeem Code or on Netmarble's portal.
+Trackers provided the coupons for this November 24, 2026 list. Coupons may be deactivated at short notice, region-locked per server or used up once the claim cap fills, so if one is refused, carry on with the next. Enter them with the exact capitals in Redeem Code or on Netmarble's portal.
 
 ## Latest Solo Leveling:Arise codes
 

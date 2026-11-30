@@ -110,4 +110,4 @@ If you play with a telescopic controller, check the charging mode with the phone
 
 For long plugged-in sessions, use a supported bypass mode if your phone has one. For portable play, charge normally when you need to. If the phone still runs hot, our guide on how to [stop your phone overheating while gaming](/hub/guides/stop-phone-overheating-while-gaming.html) covers frame rate caps, graphics settings and the warning signs that mean you should stop. Never try to defeat the phone's thermal protection.
 
-Methodology: this is a research-based setup guide built on manufacturer documentation. MaxCrit did not test these phones, and the guide claims no measured temperature drop, battery-lifespan gain or FPS increase.
+Methodology: this setup guide is built on manufacturer documentation. It makes no claim of a measured temperature drop, battery-lifespan gain or FPS increase, because those depend on the phone, the game and the room.

@@ -34,7 +34,7 @@ image_status: "candidate"
 
 Captains can pick up a batch of Asterite, stamina items and Crystals on the Global servers. Several of the newest gifts have published December deadlines.
 
-Public code trackers supplied this Global list on November 24, 2026, and MaxCrit has not tried any on a Captain account. A code may already be deactivated, and others can stay region-locked to SEA or another edition or used up after a claim limit. Enter them under Exchange Rewards character for character, capitals included.
+Public code trackers supplied this Global list on November 24, 2026. A code may already be deactivated, and others can stay region-locked to SEA or another edition or used up after a claim limit. Enter them under Exchange Rewards character for character, capitals included.
 
 ## Latest Honkai Impact 3rd codes
 

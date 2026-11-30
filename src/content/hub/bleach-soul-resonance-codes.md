@@ -16,7 +16,7 @@ hub_type: codes
 tldr:
 - <b>27JANRYUJINJAKKA</b> is reported to grant a Monthly Pass.
 - Unlock Treasure Redeem after the early story tutorial.
-- All listed rewards are reports; MaxCrit has not redeemed them.
+- All listed rewards come from tracker reports.
 sources:
 - title: Official regional BLEACH Soul Resonance site
   url: https://www.bleach-soulresonance.com/zh-TW?af_xp=custom&c=KOL-TW-spalive&pid=KOL-TW-spalive&shortlink=wlxynryk&source_caller=ui

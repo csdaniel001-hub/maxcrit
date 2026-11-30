@@ -64,7 +64,7 @@ A phone that keeps getting very hot during light use or charging needs troublesh
 | Open-world RPG | 30 FPS or a supported intermediate cap | Raise it only if the phone stays comfortable and smooth. |
 | Turn-based RPG or simulation | 30 FPS | Raise it only when the visual gain is worth the extra load. |
 
-These are suggested starting points from MaxCrit, untested on specific phones. A phone that holds 120 FPS in a shooter may not hold it in an open-world game, and the display's refresh rate is a different number from the game's frame rate.
+These are starting points, not per-device benchmarks: results vary by phone and by game. A phone that holds 120 FPS in a shooter may not hold it in an open-world game, and the display's refresh rate is a different number from the game's frame rate.
 
 At 60 FPS a game aims to draw twice as many frames per second as at 30 FPS. Power use will not necessarily double, because the rest of the workload and the phone's power management also play a part. Android's guidance for game developers says that when a phone runs short of thermal headroom, a game can reduce its frame rate or lower fidelity.
 
@@ -96,4 +96,4 @@ Start with the phone cool and working normally, pick a familiar game area and no
 
 Stop immediately if a temperature warning appears or the phone gets uncomfortable to hold. If you still see warnings with a lighter workload, normal room temperature and no charging, contact the manufacturer. No game session is worth overriding built-in safety controls.
 
-Methodology: MaxCrit's suggested settings are a practical framework drawn from platform and manufacturer documentation. They are not device benchmarks, and MaxCrit did not test them on phones.
+Methodology: the suggested settings are a practical framework drawn from platform and manufacturer documentation, not device benchmarks.

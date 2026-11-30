@@ -42,7 +42,7 @@ image_status: "candidate"
 
 Gift codes are the free way to top up Whiteout Survival's Gems, speedups and building resources, and most of them only stay live for a short window.
 
-This roundup is from November 25, 2026. One code comes straight from the game's official X account; the rest are listed as active by several independent code trackers. None has been through MaxCrit's own account, and any of them may be deactivated, region-locked to certain states or used up, so if the Gift Code Center refuses one, move on. Capitals count, so enter each string as shown.
+This roundup is from November 25, 2026. One code comes straight from the game's official X account; the rest are listed as active by several independent code trackers. Any of them may be deactivated, region-locked to certain states or used up, so if the Gift Code Center refuses one, move on. Capitals count, so enter each string as shown.
 
 ## Latest Whiteout Survival gift codes
 

@@ -30,7 +30,7 @@ image_status: "candidate"
 
 Global Commandants have two recently reported codes to try. The Taiwan edition has separate promotions, so check the server before copying anything.
 
-Our list comes from public code trackers and is dated November 24, 2026; no MaxCrit account has redeemed either code. Either may already be deactivated, and either could be region-locked to an edition other than Global or used up. Type the capitals exactly.
+Our list comes from public code trackers and is dated November 24, 2026. Either may already be deactivated, and either could be region-locked to an edition other than Global or used up. Type the capitals exactly.
 
 ## Latest Punishing: Gray Raven codes
 
