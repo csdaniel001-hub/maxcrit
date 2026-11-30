@@ -824,3 +824,10 @@ ember-outpost:
   official: "https://rocketsauce-studios.com/games/ember-outpost/"
   appstore: "https://apps.apple.com/us/app/ember-outpost-colony-sim/id6825995553"
   status: "Live"
+pokemon-tcg-pocket:
+  name: "Pokémon TCG Pocket"
+  publisher: "The Pokémon Company"
+  official: "https://www.pokemontcgpocket.com/"
+  appstore: "https://apps.apple.com/us/app/pokemon-tcg-pocket/id6479970832"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.pokemon.pokemontcgp"
+  status: "Live"

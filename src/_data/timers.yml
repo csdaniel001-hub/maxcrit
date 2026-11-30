@@ -24,3 +24,7 @@
 - { label: "Kay Chartered banner and sign-in permits (Asia server)", game: arknights-endfield, ends: "2026-12-23T03:59:00Z", url: "/hub/events/arknights-endfield-events.html", kind: banner }
 - { label: "Anniversary livestream gift (30 Draw Tickets, 2,000 Free Dia)", game: brown-dust-2, ends: "2026-12-04T14:59:00Z", url: "/news/brown-dust-2-3-5-anniversary-rewards-livestream.html", kind: event }
 - { label: "HSR Myriad Symphony (Affinitive Eidolon route)", game: honkai-star-rail, ends: "2026-12-22T19:59:00Z", url: "/hub/builds/honkai-star-rail-acheron-build.html", kind: event }
+- { label: "Promo Pack C Series Vol. 1 event and Dual Fusion limited battle", game: pokemon-tcg-pocket, ends: "2026-12-02T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
+- { label: "Ranked Match Season C1 and 2nd anniversary ticket campaign", game: pokemon-tcg-pocket, ends: "2026-12-15T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
+- { label: "Community Week trade and share rewards", game: pokemon-tcg-pocket, ends: "2026-12-13T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
+- { label: "Themed Promo Card Events", game: pokemon-tcg-pocket, ends: "2026-12-26T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
