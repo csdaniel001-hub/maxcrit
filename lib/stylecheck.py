@@ -44,7 +44,7 @@ ATTR_VERB = re.compile(r"\b(?:says|said|states|stated|lists|listed|confirms|conf
 ATTR_ACC = re.compile(r"\baccording to\b", re.I)
 
 # Stiff, report-like register (warnings, Daniel 2026-11-30). These make a piece read like a research memo.
-# Rewrite in the way a player would say it; see "Voice in practice" in docs/voice-guide.md.
+# Rewrite in the way a player would say it; see section 3 of docs/maxcrit-editorial-standard.md.
 STIFF = ["peculiar", "particularly", "in principle", "it is an attempt", "occupies an interesting",
          "may appeal to", "serves as a", "it is worth noting", "a variety of", "offers players",
          "provides players", "players can experience", "an accessible way", "notably", "in terms of"]
@@ -212,23 +212,22 @@ def check_file(path):
     words = prose_words(body, fm.get("hub_type"))
     # News under 500 words: TL;DR and subheads optional (Daniel, 2026-11-25)
     brief = short or (not is_hub and words < 500)
-    if not brief:
-        if h2 < 2:
-            add("ERROR", f"needs at least 2 H2 subheadings (has {h2})")
-        if not 2 <= len(tldr) <= 5:
-            add("ERROR", f"tldr needs 2-5 points (has {len(tldr)})")
+    feature = fm.get("type") == "feature"
+    tldr_optional = brief or feature or (is_hub and fm.get("hub_type") not in ("builds", "guides"))  # Editorial Standard 2026-11-30
+    if not brief and h2 < 2:
+        add("ERROR", f"needs at least 2 H2 subheadings (has {h2})")
+    if not tldr_optional and not 2 <= len(tldr) <= 5:
+        add("ERROR", f"tldr needs 2-5 points (has {len(tldr)})")
     elif tldr and not 2 <= len(tldr) <= 5:
         add("ERROR", f"tldr needs 2-5 points when used (has {len(tldr)})")
+    # Editorial Standard 2026-11-30: no word floor for news (substance decides); other lengths are guidance
     if is_hub:
         floor = 200 if fm.get("hub_type") in ("patch-trackers", "events", "banners") else 250
-    else:
-        floor = 150 if short else 300
-    if words < floor:
-        add("ERROR", f"{words} words of prose, minimum {floor} (tables do not count)")
-    feature = fm.get("type") == "feature"  # indie spotlights and long-form features (Daniel, 2026-11-30)
+        if words < floor:
+            add("WARN", f"{words} words of prose (guidance: around {floor}+ for this hub type; tables do not count)")
     cap = 2500 if feature else 1100
     if not is_hub and not short and words > cap:
-        add("ERROR", f"{words} words of prose, {'feature' if feature else 'news'} maximum is {cap}")
+        add("WARN", f"{words} words of prose (guidance: around {cap} at most for {'a feature' if feature else 'news'})")
     if fm.get("hub_type") == "builds":
         # Build completeness spec (docs/build-page-spec.md): same rule as lib/check.js
         heads = "\n".join(re.findall(r"^###? .*$", body, re.M)).lower()
