@@ -831,3 +831,10 @@ pokemon-tcg-pocket:
   appstore: "https://apps.apple.com/us/app/pokemon-tcg-pocket/id6479970832"
   googleplay: "https://play.google.com/store/apps/details?id=jp.pokemon.pokemontcgp"
   status: "Live"
+pushup-rpg-fitness-quest:
+  name: "Pushup RPG: Fitness Quest"
+  publisher: "ReLife Studio"
+  official: "https://pushup.quest/"
+  appstore: "https://apps.apple.com/us/app/pushup-rpg-fitness-quest/id6782316565"
+  googleplay: "https://play.google.com/store/apps/details?id=com.pushuprpg"
+  status: "Live"
