@@ -29,8 +29,6 @@ sources:
   url: https://play.google.com/store/apps/details?id=com.pushuprpg&hl=en-US
 - title: Apple App Store listing
   url: https://apps.apple.com/us/app/pushup-rpg-fitness-quest/id6782316565
-- title: Developer privacy policy
-  url: https://pushup.quest/privacy
 - title: Developer press release
   url: https://www.gamespress.com/en-US/PUSHUP-RPG-TURNS-REAL-PUSH-UPS-INTO-RPG-ATTACKS-ON-IOS-AND-ANDROID
 tier: 2
@@ -85,11 +83,9 @@ Friends can challenge one another using an eight-character code, or players can 
 
 The cooperative side is built around guilds and a weekly shared boss. Push-ups and squats have separate worldwide leaderboards, daily and weekly, plus a friends leaderboard. A competitive timer may appeal to players who enjoy a measurable target, although nobody needs to chase a leaderboard position at the expense of recovery or safe movement.
 
-## What is free, and what does the camera share?
+## What is free and what Vigil adds
 
 The entire story campaign, repetition tracking and live duels are available without purchasing Vigil. The optional membership extends the dungeon and the app also sells gem packs. Players can begin as guests and link an account for cross-device progress. Subscription and purchase prices vary by storefront.
-
-The camera footage stays on your phone: rep counting runs on the device, and no video or pose data is uploaded. Optional clips are off by default and stay on the device unless you share them. After each session, the app sends the developer a short summary linked to your account, with counted and refused reps and diagnostic codes.
 
 ## An indie game with an unusual reason to return
 
