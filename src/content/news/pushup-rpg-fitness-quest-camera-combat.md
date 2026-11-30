@@ -51,7 +51,7 @@ image_status: "candidate"
 
 Mobile RPGs can be demanding in peculiar ways. They ask players to remember daily resets, clear weekly bosses and maintain a growing collection of equipment. Pushup RPG: Fitness Quest asks for something rather different: a patch of floor and a phone propped up where it can see you. The work required to defeat a monster takes place outside the screen.
 
-Released on June 25, 2026, the game comes from independent developer Yerasyl Amanbek and Kazakhstan-based ReLife Studio. It is available on Android and iPhone as a free download. Amanbek contacted MaxCrit to introduce the project, which caught our attention because physical movement is part of the combat system itself.
+Released on June 25, 2026, the game comes from independent developer Yerasyl Amanbek and Kazakhstan-based ReLife Studio. It is available on Android and iPhone as a free download.
 
 ## When a push-up becomes an attack
 
