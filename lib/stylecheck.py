@@ -43,6 +43,11 @@ ATTR_SRC = re.compile(r"\b(?:the|its|their|this|that|[A-Z][\w']+'s)\s+(?:officia
 ATTR_VERB = re.compile(r"\b(?:says|said|states|stated|lists|listed|confirms|confirmed|describes|described|outlines|puts|explains|introduces|credits|warns|announces|announced|documents|mentions|specifies)\b", re.I)
 ATTR_ACC = re.compile(r"\baccording to\b", re.I)
 
+# Stiff, report-like register (warnings, Daniel 2026-11-30). These make a piece read like a research memo.
+# Rewrite in the way a player would say it; see "Voice in practice" in docs/voice-guide.md.
+STIFF = ["peculiar", "particularly", "in principle", "it is an attempt", "occupies an interesting",
+         "may appeal to", "serves as a", "it is worth noting", "a variety of", "offers players",
+         "provides players", "players can experience", "an accessible way", "notably", "in terms of"]
 # Extra reader-steering frames (warnings).
 STEERING = ["worth acting on", "the sensible", "here is why", "what this means for you",
             "the takeaway", "key takeaway", "the short version"]
@@ -274,6 +279,9 @@ def check_file(path):
         for ph in STOCK:
             if ph in low and ph not in allow:
                 add("ERROR", f'stock phrase: "{ph}"', ln)
+        for ph in STIFF:
+            if ph in low:
+                add("WARN", f'stiff register: "{ph}" (say it the way a player would)', ln)
         for ph in STEERING:
             if ph in low:
                 add("WARN", f'reader-steering frame: "{ph}"', ln)
@@ -318,6 +326,9 @@ def check_file(path):
         add("ERROR", f"{len(colon_heads)} colon-built subheadings (maximum 1), lines {', '.join(map(str, colon_heads))}")
     if contrast_hits >= 3:
         add("WARN", f'{contrast_hits} contrast frames in one article: "X, not Y" has become a habit here, rewrite most as plain statements')
+    n_int = len(re.findall(r"\binteresting\b", body, re.I))
+    if n_int > 2:
+        add("WARN", f'"interesting" used {n_int} times: show what makes it interesting instead of saying so')
     return issues
 
 

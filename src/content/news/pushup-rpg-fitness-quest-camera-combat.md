@@ -1,8 +1,7 @@
 ---
-title: 'Pushup RPG: Fitness Quest turns your workout into an indie RPG'
-seo_title: 'Pushup RPG: Fitness Quest Indie Game Spotlight'
-summary: 'Discover Pushup RPG: Fitness Quest, a free mobile indie RPG with camera-controlled combat, 48
-  foes, loot, guilds, live duels and optional membership.'
+title: 'Pushup RPG: Fitness Quest makes every push-up an attack'
+seo_title: 'Pushup RPG: Fitness Quest, the RPG You Play With Push-Ups'
+summary: 'Pushup RPG: Fitness Quest turns camera-counted push-ups and squats into attacks, with 48 monsters, Mythic loot, guilds and 40-second live duels.'
 keyword: Pushup RPG Fitness Quest
 genres:
 - rpg
@@ -32,9 +31,9 @@ sources:
 tier: 2
 review_by: '2026-12-30'
 tldr:
-- Push-ups and squats power combat through on-device camera recognition.
-- The free campaign spans eight biomes; four additional exercises are tracked in solo training.
-- Live duels, guilds and gear progression add reasons to return. Vigil extends dungeon access.
+- Every push-up or squat the camera counts is an attack; win and you collect XP, gold and loot.
+- The full campaign, duels and guilds are free; Vigil opens the Endless Descent past floor 10.
+- Wall push-ups, steep inclines and half reps don't count, and knee mode is strict on depth.
 type: feature
 published_at: '2026-11-30T14:20:00Z'
 image: "/assets/img/pushup-rpg-fitness-quest-camera-combat.jpg"
@@ -45,51 +44,52 @@ image_alt: "Pushup RPG key art of the caped hero doing a push-up that sends a fi
 image_status: "candidate"
 ---
 
-Mobile RPGs can be demanding in peculiar ways. They ask players to remember daily resets, clear weekly bosses and maintain a growing collection of equipment. Pushup RPG: Fitness Quest asks for something rather different: a patch of floor and a phone propped up where it can see you. The work required to defeat a monster takes place outside the screen.
+Most RPGs make you grind. Pushup RPG: Fitness Quest makes you do it for real. Prop your phone against something, get down on the floor, and every push-up the front camera counts lands as a hit on whatever you're fighting. Twenty reps, twenty attacks. Run out of steam and the health bar stays put.
 
-Released on June 25, 2026, the game comes from independent developer Yerasyl Amanbek and Kazakhstan-based ReLife Studio. It is available on Android and iPhone as a free download.
+It comes from Yerasyl Amanbek and his Kazakhstan-based ReLife Studio, it has been out on iPhone and Android since June 25, and it's free. Past the gimmick there's a surprisingly full RPG: 48 monsters across eight biomes, loot up to Mythic, a skill tree, guilds, and 40-second live duels where you and a friend (or a stranger) race each other rep for rep.
 
-## When a push-up becomes an attack
+## Your arms are the attack button
 
-A typical encounter begins with selecting an opponent and positioning the phone so the front-facing camera has a clear view of your movement. The app uses body-pose recognition to register completed repetitions and translate them into damage. A successful encounter produces the rewards familiar to RPG players: experience, currency and equipment. A squat can serve the same purpose, so players can progress through the adventure using either combat exercise.
+The loop is as simple as it sounds. Pick a fight, set up the phone so it can see you, start a set. The counting happens on the device: the app reads your elbow angle to decide whether you went deep enough, and your body position to decide if what it sees is a push-up at all. Clear both and the rep counts. Empty the monster's health bar and you collect XP, gold and loot like in any other RPG.
 
-What makes that design interesting is the change in the relationship between player and character. In most RPGs, the hero's stamina is a number to manage. Here, the person holding the account has to manage their own effort as well. A difficult encounter can mean actual fatigue, and a short session may be a more sensible choice than another round of combat.
+Squats do the same job for the same rewards, so leg-day players get a full game too. They even have their own leaderboard, and push-up and squat records never get pooled.
 
-The developer describes a system that checks movement depth and body position, with a cadence bonus for tempo. There is a dedicated mode for knee push-ups, which changes the posture requirements but has a stricter depth check. Diamond and wide push-ups are treated as ordinary repetitions. Wall push-ups, high-incline variations and lowering-only repetitions fall outside the documented detection rules. Lighting and camera placement can also affect recognition. That matters for beginners: the easiest exercise variation for a particular player may not be one the game can register.
+What this really changes is your stamina bar. In a normal RPG it's a number on screen. Here it's you, and it runs out. A tough boss can mean sore arms, and knowing when to stop for the day becomes part of playing well.
 
-## A fantasy campaign built around equipment and progression
+## The counter has rules, and beginners should know them
 
-The adventure follows a route through eight biomes, with 48 enemies and bosses. It begins in the Sunlit Meadow and eventually reaches the Astral Gate. Players encounter different enemy behaviors, including foes that recover health during pauses and others that react to the rhythm or depth of an attack, according to the Android store description.
+Speed is fine: a fast rep still counts, and tempo only changes the bonus attached to it. Diamond, wide and decline push-ups all register, but as ordinary reps, since the camera doesn't track where your hands are.
 
-The progression systems go beyond a single experience bar. Characters have four attributes, selectable classes and a skill tree with three paths. Equipment can be replaced as better drops arrive, improved at the Forge, reforged or broken down. The developer's current website describes loot extending to Mythic rarity.
+Knee push-ups get their own mode. It's more forgiving about posture and stricter about depth, so a shallow knee rep is more likely to be rejected than a shallow full one. Wall push-ups and steep inclines don't count at all, because the detector needs to see something close to a plank. Lowering yourself without pushing back up is only half a rep.
 
-These systems introduce an interesting design tension. Stronger equipment increases the damage associated with a repetition, but the campaign's required repetition quota remains unchanged, according to the press kit. It is an attempt to retain meaningful character upgrades while preserving a physical component of the challenge.
+Setup matters too. A dark room or a phone angled at the ceiling will cost you reps. And if the easiest push-up you can manage is against a wall, that's the catch: the version you can do might be the one the game won't accept.
 
-After the campaign, the Endless Descent offers a continuing dungeon progression mode. The first ten floors are accessible without a subscription, while further descent requires Vigil membership. Daily quests, weekly activities and a streak system provide shorter-term objectives between major encounters. The inclusion of streak protection and guided rest days is welcome in principle, given that physical recovery matters in a way it rarely does in conventional mobile RPGs.
+## Eight biomes, 48 monsters and a lot of loot
 
-## Six exercises, but only two power combat
+The campaign runs through eight illustrated realms, from the Sunlit Meadow to the Astral Gate, each ending in a boss. You start on timid slimes and work up to Aurelion, the Astral Eye. Enemies don't all fight the same way either. Some heal when you rest, some crack on a rhythm, and some only go down to deep reps, so the lazy set you were hoping to get away with can backfire.
 
-The current version of Pushup RPG supports more than the exercise in its name. Players can also use squats in battle. Sit-ups, pull-ups, dips and timed planks belong to a separate solo-training system. Those four activities can maintain a streak, but do not grant experience, gold or loot for the exercise itself. They also sit outside the competitive leaderboards.
+Your hero levels up Strength, Endurance, Agility and Willpower, spends points across a three-path skill tree and collects gear from Common to Mythic, which you can upgrade, reforge or salvage at the Forge. The clever part is how that gear works. Better equipment raises what each rep is worth, so a stronger hero clears the same foe sooner, but no upgrade ever lowers the number of reps a campaign foe demands. You can't upgrade your way out of the workout.
 
-That distinction makes Pushup RPG a particularly focused hybrid. Someone looking for an exercise log covering every gym movement will find its scope limited. For someone interested in a fantasy-themed reason to perform a short bodyweight session, the smaller set of supported movements is part of the concept. Pull-ups and dips need a bar or another safe setup.
+Finish the campaign and the Endless Descent opens up: a roguelike dungeon with no bottom, where you push deeper for richer loot or bank your run. The first 10 floors are free, and anything below is a Vigil perk. Daily quests, a weekly trial chest and streaks fill the days in between, and the streak system comes with freezes and a guided rest day. In a game where the grind is your own muscles, that rest day is a smart touch.
 
-## Multiplayer turns exercise into a shared challenge
+## Push-ups and squats fight, the rest just train
 
-A competitive match lasts 40 seconds. Rather than controlling avatars through a series of skill buttons, both players perform the same selected exercise, with their respective phones keeping score. A tug-of-war rope on the screen moves with every counted rep. Higher counts win; matching counts result in a draw.
+Sit-ups, pull-ups, dips and a timed plank are in there too, in a separate solo-training mode. They keep your daily streak alive, but they don't pay out XP, gold or loot, and they don't appear on any leaderboard. (Pull-ups and dips also need a bar or a safe setup.) If you want to log every gym movement, a dedicated workout tracker is the better tool. If you want a fantasy excuse to knock out a quick bodyweight set, the short list is the point.
 
-Friends can challenge one another using an eight-character code, or players can enter the Arena. Matchmaking initially searches within four repetitions of the player's average from the previous five duels, widening the range over time. The system matches players doing the same exercise. Opponents see each other's live count and public profile details. No video crosses between phones, and there is no chat in a duel.
+## Duels last 40 seconds and every rep counts
 
-The cooperative side is built around guilds and a weekly shared boss. Push-ups and squats have separate worldwide leaderboards, daily and weekly, plus a friends leaderboard. A competitive timer may appeal to players who enjoy a measurable target, although nobody needs to chase a leaderboard position at the expense of recovery or safe movement.
+A duel is a straight race. Both phones count their own player, a tug-of-war rope moves with every rep either of you lands, and whoever counts more when the timer runs out wins. Equal counts are a draw.
 
-## What is free and what Vigil adds
+You can challenge a friend with their permanent eight-character code, or jump into the Arena, which looks for someone at your level: it checks your average over your last five duels, starts searching within 4 reps of it and widens the range the longer you wait. You only ever meet people doing the same movement. Your opponent sees your name, your flag if you picked one, your class, level and portrait, plus your live count. Your video never leaves your phone, there's no chat, and you can report or block someone from the result card.
 
-The entire story campaign, repetition tracking and live duels are available without purchasing Vigil. The optional membership extends the dungeon and the app also sells gem packs. Players can begin as guests and link an account for cross-device progress. Subscription and purchase prices vary by storefront.
+Guilds add a co-op layer, with everyone chipping away at a shared weekly boss, and squats count toward it too. Push-ups and squats each have worldwide daily and weekly leaderboards, and a friends board shows who has delved deepest into the Endless Descent.
 
-## An indie game with an unusual reason to return
+## What's free and what Vigil adds
 
-Pushup RPG occupies an interesting space between a fitness tracker and a fantasy RPG. Its appeal rests on whether combat, equipment and short progression goals are engaging enough to make returning feel worthwhile. Its camera system also needs to work reliably enough that a completed exercise is rewarded, rather than becoming another source of frustration.
+Almost everything that matters is free: the whole story campaign, rep tracking, duels, friends, leaderboards and joining a guild. Vigil, the optional membership, opens the Endless Descent past floor 10, lets you found your own guild and puts a gold name and a crown on your leaderboard row. The app also sells gem packs, with prices set by your country's storefront. You can play as a guest; signing in with Apple, Google or email backs up your progress and unlocks the friends leaderboard.
 
-Still, the idea is worth highlighting. Mobile games are often designed to fit into the time between other activities. Pushup RPG tries to make the activity itself the game, using a familiar fantasy progression structure to give physical effort an immediate consequence. For players curious about that approach, the free campaign offers an accessible way to explore it at their own pace.
+## Worth a set or two
 
-Pushup RPG: Fitness Quest is available on [iPhone](https://apps.apple.com/app/id6782316565) (iOS 17 or later) and [Android](https://play.google.com/store/apps/details?id=com.pushuprpg). Find more information on the [official website](https://pushup.quest/).
+Pushup RPG lives or dies on two things: whether the RPG side keeps you coming back, and whether the camera counts the reps you actually do. It gets the big design call right, though. Gear makes you stronger without making the exercise optional, and the game builds in rest days instead of guilting you into burnout. With the whole campaign free, finding out whether it works for you costs nothing but a patch of floor.
 
+Pushup RPG: Fitness Quest is out now on [iPhone](https://apps.apple.com/app/id6782316565) (iOS 17 or later) and [Android](https://play.google.com/store/apps/details?id=com.pushuprpg). More at the [official website](https://pushup.quest/).

@@ -50,5 +50,33 @@ Hands-on claims without real play, invented numbers, redundant hedging and resea
 - Tables in news only for schedules, server times, numbers and codes.
 - Basis: Google's guidance says AI Overviews and AI Mode need no special optimization and that chunking or AI-specific rewriting is not needed; they use the same index and ranking as Search.
 
+## Voice in practice (Daniel, 2026-11-30)
+The rules above can all pass and a piece can still read like a research memo. Daniel's verdict on the first Pushup RPG draft was "very robotic", and he was right. The rewrite kept every fact and changed only the voice. These are the moves that fixed it, each with a before and after from that piece.
+
+1. Lead with the hook, said plainly. Find the one fact that makes the story fun and put it in the first three sentences.
+   - Before: "Mobile RPGs can be demanding in peculiar ways. They ask players to remember daily resets, clear weekly bosses and maintain a growing collection of equipment."
+   - After: "Most RPGs make you grind. Pushup RPG: Fitness Quest makes you do it for real. [...] Twenty reps, twenty attacks."
+2. Say what it is, then what it means. Don't announce that something is interesting; show the consequence.
+   - Before: "These systems introduce an interesting design tension."
+   - After: "Better equipment raises what each rep is worth [...] but no upgrade ever lowers the number of reps a campaign foe demands. You can't upgrade your way out of the workout."
+3. Talk to the player. "You" and concrete actions beat "players can" and abstract nouns.
+   - Before: "A typical encounter begins with selecting an opponent and positioning the phone so the front-facing camera has a clear view of your movement."
+   - After: "Pick a fight, set up the phone so it can see you, start a set."
+4. Vary the rhythm. A long explaining sentence, then a short one that lands the point. Fragments are allowed when they hit.
+   - After: "In a normal RPG it's a number on screen. Here it's you, and it runs out."
+5. Commit to the opinion the facts earn, and say it once. No arm's-length hedging ("may appeal to players who...", "welcome in principle").
+   - Before: "The inclusion of streak protection and guided rest days is welcome in principle, given that physical recovery matters..."
+   - After: "In a game where the grind is your own muscles, that rest day is a smart touch."
+6. Subheads that say something. A subhead should be a small headline, not a filing label.
+   - Before: "Multiplayer turns exercise into a shared challenge"
+   - After: "Duels last 40 seconds and every rep counts"
+7. End with a real verdict on the evidence, then the practical line.
+   - Before: "For players curious about that approach, the free campaign offers an accessible way to explore it at their own pace."
+   - After: "With the whole campaign free, finding out whether it works for you costs nothing but a patch of floor."
+
+Words that signal memo voice (stylecheck warns on these): peculiar, particularly, in principle, it is an attempt, occupies an interesting space, may appeal to, serves as a, it is worth noting, a variety of, offers players, provides players, players can experience, an accessible way, notably, in terms of, and "interesting" more than twice.
+
+Voice never overrides accuracy: lively wording still has to be true to the source. "A tough boss can mean sore arms" is fine; "we were sore for days" is a hands-on claim and banned.
+
 ## Review question
 After "Is every claim sourced?" comes "Would a person who plays this game write it like this?" A no on either one sends the piece back.
