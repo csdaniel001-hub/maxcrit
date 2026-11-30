@@ -6,6 +6,7 @@ summary: Build Acheron around debuff frequency, CRIT and Slashed Dream. Compare 
 keyword: Honkai Star Rail Acheron build
 hub_type: builds
 tier: 3
+updated_at: '2026-11-30T07:40:00Z'
 review_by: '2026-12-02'
 published_at: '2026-11-25T13:11:00Z'
 genres:
@@ -64,7 +65,7 @@ Acheron doesn't build ordinary Energy. Her Ultimate charges from enemy debuffs, 
 | Planar sphere | ATK% or Lightning DMG |
 | Link rope | ATK% |
 
-Pioneer rewards debuffed targets with direct damage and CRIT bonuses. Eagle of Twilight Line advances Acheron's action by 25% after each Ultimate, creating more opportunities to generate stacks and, with her Affinitive Eidolon, reset the follow-up trigger. StarGuide recommends Eagle for turn cycling, and a current indexed Icy Veins excerpt explains the same advantage. An older Prydwen snapshot favors Pioneer. If the extra turns would add little in your team, keep a strong Pioneer set you already own. Izumo adds 12% CRIT Rate when another Nihility ally is present; E1 adds 18% against debuffed targets.
+Pioneer rewards debuffed targets with direct damage and CRIT bonuses. Eagle of Twilight Line advances Acheron's action by 25% after each Ultimate, creating more opportunities to generate stacks and, with her Affinitive Eidolon, reset the follow-up trigger. StarGuide recommends Eagle for turn cycling, and a current indexed Icy Veins excerpt explains the same advantage. An older Prydwen snapshot favors Pioneer. If the extra turns would add little in your team, keep a strong Pioneer set you already own. Izumo adds 12% CRIT Rate when another Nihility ally is present; E1 adds 18% against debuffed targets. If you do run Eagle, its 2-piece Wind DMG bonus is wasted on her, so don't replace a well-rolled Pioneer set with weak Eagle pieces, and remember SPD boots cost you ATK boots.
 
 For a character with 65% CRIT Rate before conditional bonuses, Izumo alone gives 77%, or 95% with E1. This example excludes Pioneer entirely. Its four-piece bonus supplies 4% CRIT Rate, increasing to 8% for one turn after the wearer inflicts a debuff. Account for any amount already shown on the stat screen before adding the set's bonus. Aim to avoid exceeding 100% during the Ultimate window.
 
@@ -87,7 +88,7 @@ The Abyss multiplies Acheron's Basic, Skill and Ultimate damage to 115% with one
 |---|---|
 | Acheron / Mortenax Blade / Cipher / Hyacine | E0 double-Nihility premium core; Hyacine's signature adds debuff access |
 | Acheron / Jiaoqiu / Silver Wolf (Nihility: Quantum) / Dan Heng • Permansor Terrae | E0 double-Nihility core with frequent debuffs and sustain |
-| Acheron / Jiaoqiu / Pela / Aventurine | Alternative E0 debuff core; two Nihility partners preserve the full Trace |
+| Acheron / Jiaoqiu / Pela / Aventurine | Alternative E0 debuff core; two Nihility partners preserve the full Trace; Gallagher can replace Aventurine as a sustain who also debuffs |
 | Acheron / Pela / Guinaifen / Gallagher | Lower-cost E0 lineup with two Nihility slots |
 | Acheron E2 / Jiaoqiu / Sunday / Gallagher | Harmony action advance while preserving the full Trace at E2 |
 | Acheron / Mortenax Blade / Ashveil / Hyacine | Dual-carry alternative; at E0 The Abyss is only 115%, traded for Ashveil's damage and DEF reduction |
@@ -104,8 +105,10 @@ Ultimate first, then Skill and Talent. Unlock The Abyss and Thunder Core.
 
 ## Version 4.7 Affinitive Eidolon
 
-A Glance Through Rime to Bone grants a follow-up when a teammate attacks a Crimson Knot target. The attack counts as Ultimate damage, benefits from The Abyss and grants one Slashed Dream. The trigger is limited to once until Acheron's next turn resets it. This gives extra turns and frequent teammate attacks more value. It does not change The Abyss's Nihility requirement; only E2 lowers it.
+A Glance Through Rime to Bone grants a follow-up when a teammate attacks a Crimson Knot target. The attack counts as Ultimate damage, benefits from The Abyss and grants one Slashed Dream. The trigger is limited to once until Acheron's next turn resets it. This gives extra turns and frequent teammate attacks more value. It does not change The Abyss's Nihility requirement; only E2 lowers it. When a teammate is about to attack, make sure an enemy has Crimson Knot, and direct attacks into a marked target against groups. Once the follow-up has fired, more ally turns won't refresh it, but advancing Acheron's own turn will, which is why action advance now matters alongside CRIT and ATK.
 
-During Grab Your Opening Gifts, Acheron is one of three choices in both Magic Invitation (character acquisition) and Affinitive Starveil (Affinitive Eidolon). The latter is a free event choice independent of her normal Eidolon level, so let your roster decide. Myriad Symphony is a second route to an Affinitive Eidolon, earned by spending Star Rail Special Passes or Fashion Invites during the event.
+Before spending Special Passes on Acheron, open Grab Your Opening Gifts. It offers two separate free selections, Magic Invitation (a limited 5-star character, with materials to reach level 60) and Affinitive Starveil (an Affinitive Eidolon), and Acheron, Dan Heng • Imbibitor Lunae and Jing Yuan are the choices in both. You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. The Affinitive Eidolon works at any regular Eidolon level, as long as you own Acheron.
+
+Myriad Symphony is a second route to an Affinitive Eidolon, earned by spending Star Rail Special Passes or Fashion Invites, and HoYoverse plans a future Undying Starlight exchange. Grab Your Opening Gifts runs during Version 4.7, which ends December 22 at 22:00 UTC; Myriad Symphony closes earlier, at 19:59 UTC on December 22.
 
 Hold on to your existing relics until you know which teammate upgrades matter most, and keep an eye on the [current HSR banner schedule](/hub/banners/honkai-star-rail-banners.html) for availability.

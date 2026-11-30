@@ -11,3 +11,6 @@ For individual claim classifications, source locators and all issue IDs, use [th
 Review by 2026-12-02 and after relevant releases. Independent final review pending.
 
 - Independent r2 review: verification/reviews/honkai-star-rail-acheron-build-r2.md. Prydwen and Icy Veins profile entries removed from sources where the text no longer relies on them.
+
+## Update 2026-11-30 (Mira build sprint, Tier 3 review r3)
+Merged only the verified parts (see verification/reviews/honkai-star-rail-acheron-build-r3.md): Grab Your Opening Gifts selections (TL4+, three choices, Lv. 60 materials, picks needn't match, works at any regular Eidolon level), Myriad Symphony and the future Undying Starlight exchange, deadline framing (version ends Dec 22 22:00 UTC; Myriad Symphony closes 19:59 UTC), Crimson Knot timing guidance (interpretation), Eagle/Pioneer/SPD notes, Gallagher as an alternative sustain (StarGuide). Cut: unverifiable damage figures, the pre-release Knot clause, the Welt paragraph, duplicate rows. Originality: 0 flags vs StarGuide (Icy Veins behind a Cloudflare challenge, not scanned; merged text written by Claude). Timer: Myriad Symphony 2026-12-22T19:59Z. Push approved by Daniel, 2026-11-30.
