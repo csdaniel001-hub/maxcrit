@@ -1,7 +1,7 @@
 ---
 title: 'Genshin Impact codes (November 2026): every reported code and reward'
 seo_title: 'Genshin Impact codes: November 2026 rewards'
-summary: 6 reported Genshin Impact codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+summary: 5 reported Genshin Impact codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Genshin Impact codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,6 +13,7 @@ platforms:
 - pc
 titles:
 - genshin-impact
+updated_at: '2026-11-30T21:45:00Z'
 sources:
 - title: dailyrespawn.com
   url: https://dailyrespawn.com/games/genshin-impact/codes
@@ -21,8 +22,8 @@ sources:
 - title: hoyolab.com
   url: https://www.hoyolab.com/article/47478244?reply=1
 tldr:
-- <b>6 codes</b> were reported as active on November 24, 2026.
-- 'ARCHONSANSWERS has a listed deadline: Nov 28, 16:00 UTC.'
+- <b>5 codes</b> were reported as active on November 30, 2026.
+- The newest, AZHGG7H2ZQZS, gives Mora, materials and food, not Primogems.
 - Redeem through the official page (HoYoverse's redemption page) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/genshin-impact-codes.jpg"
@@ -35,28 +36,27 @@ image_status: "candidate"
 
 Saving for your next five-star character? Claim these Primogems and upgrade materials before spending any of your resin or currency. The current list includes several version 7.2 rewards.
 
-Trackers supplied this list on November 24, 2026. Any of them may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
+Trackers supplied this list, last compared against them on November 30, 2026. Any of them may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
 
 ## Latest Genshin Impact codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `AZHGG7H2ZQZS` | 10,000 Mora; 10 Adventurer’s Experience; 5 Fine Enhancement Ore; 5 Jueyun Chili Chicken; 5 Stir-Fried Fish Noodles | No end date given |
 | `POYMANSXF877` | 20 Primogems; 160 Geode of Replication | No end date given |
-| `ARCHONSANSWERS` | 40 Primogems; 30,000 Mora; 3 Hero’s Wit | Nov 28, 16:00 UTC |
 | `QYJWFB784MFL` | 60 Primogems; 5 Adventurer’s Experience | No end date given |
 | `CDOF4X83H7X2` | 10,000 Mora; 10 Adventurer’s Experience; 5 Fine Enhancement Ore; 5 Stir-Fried Fish Noodles; 5 Jueyun Chili Chicken | No end date given |
-| `MIJIQ23V2437` | 10,000 Mora; 10 Adventurer’s Experience; 5 Fine Enhancement Ore; 5 Stir-Fried Fish Noodles; 5 Jueyun Chili Chicken | No end date given |
 | `PJ2KEBRAYSRM` | 60 Primogems; 5 Adventurer’s Experience | No end date given |
 
-Prioritize ARCHONSANSWERS, which has a published cutoff. Livestream codes generally have particularly short claim windows.
+None of the five has a published end date. Start with the Primogem codes if you are saving for a banner; AZHGG7H2ZQZS is the newest, added on November 25.
 
 ## How to use this list
 
-After the dated code, the other five can go in any order. Each one pays out a single time per account; a character on another server can't claim it again. Rewards arrive in Mail, where they wait until you collect them.
+The codes can go in any order. Each one pays out a single time per account; a character on another server can't claim it again. Rewards arrive in Mail, where they wait until you collect them.
 
 ## Expired or retired codes
 
-`PHOTOTIME`, `EXPERTMITYA`, `HOUROFRUIN`, `KEEPUPWITHMITYA`.
+`ARCHONSANSWERS` (Nov 28, 16:00 UTC), `MIJIQ23V2437`, `PHOTOTIME`, `EXPERTMITYA`, `HOUROFRUIN`, `KEEPUPWITHMITYA`.
 
 ## How to redeem Genshin Impact codes
 

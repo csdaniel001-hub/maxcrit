@@ -1,7 +1,7 @@
 ---
 title: 'Call of Dragons codes (November 2026): every reported gift code'
 seo_title: 'Call of Dragons codes: November 2026 gift codes'
-summary: Four reported Call of Dragons gift codes for November 2026, including the new ROWL2026F2, with dates added, expiry and how to redeem them in game.
+summary: Five reported Call of Dragons gift codes for November 2026, including the new FEASTOFCOD, with dates added, expiry and how to redeem them in game.
 keyword: Call of Dragons codes
 hub_type: codes
 published_at: '2026-11-24T19:40:00Z'
@@ -13,14 +13,17 @@ platforms:
 - pc
 titles:
 - call-of-dragons
+updated_at: '2026-11-30T21:45:00Z'
 sources:
+- title: Pocket Gamer Call of Dragons codes
+  url: https://www.pocketgamer.com/call-of-dragons/redeem-codes/
 - title: genzgamecode.com
   url: https://genzgamecode.com/games/call-of-dragons/
 - title: codwiki.net gift codes
   url: https://codwiki.net/wiki/Gift_Codes
 tldr:
-- <b>4 codes</b> were reported as active on November 24, 2026.
-- ROWL2026F2 is the newest, added on November 22.
+- <b>5 codes</b> were reported as active on November 30, 2026.
+- FEASTOFCOD is the newest, reported from November 26.
 - 'League2026 has a listed deadline: December 6, 2026.'
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/call-of-dragons-codes.jpg"
@@ -31,14 +34,15 @@ image_alt: "Official App Store screenshot of Call of Dragons"
 image_status: "candidate"
 ---
 
-Farlight Games hands out Call of Dragons gift codes with events and leagues, usually as one-month offers. Four codes were still listed as active on November 24, two of them added in the last ten days.
+Farlight Games hands out Call of Dragons gift codes with events and leagues, usually as one-month offers. Five codes were listed as active on November 30, three of them added in the last fortnight.
 
-All four were taken from public trackers; nobody at MaxCrit has tried them on a lord. Farlight can retire a code early, a claim cap can leave one used up, and some may not work outside a given region or server. Capitals count, which matters most for League2026 with its mix of upper and lower case.
+All five come from public trackers. Farlight can retire a code early, a claim cap can leave one used up, and some may not work outside a given region or server. Capitals count, which matters most for League2026 with its mix of upper and lower case.
 
 ## Latest Call of Dragons gift codes
 
 | Code | Added | Expiry |
 | --- | --- | --- |
+| `FEASTOFCOD` | Nov 26, 2026 | No end date listed |
 | `ROWL2026F2` | Nov 22, 2026 | No end date listed |
 | `ROWL2026F1` | Nov 15, 2026 | No end date listed |
 | `CODHHLW888` | Oct 30, 2026 | No end date listed |

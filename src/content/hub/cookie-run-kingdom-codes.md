@@ -1,7 +1,7 @@
 ---
 title: 'CookieRun: Kingdom codes (November 2026): every reported code and reward'
 seo_title: 'CookieRun: Kingdom codes: November 2026 rewards'
-summary: '5 reported CookieRun: Kingdom codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+summary: '6 reported CookieRun: Kingdom codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
 keyword: 'CookieRun: Kingdom codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,7 +12,10 @@ platforms:
 - android
 titles:
 - cookierun-kingdom
+updated_at: '2026-11-30T21:45:00Z'
 sources:
+- title: "GamesRadar CookieRun: Kingdom codes"
+  url: https://www.gamesradar.com/games/rpg/cookie-run-kingdom-codes-crk/
 - title: gacha.gg
   url: https://www.gacha.gg/cookie-run-kingdom/codes
 - title: codes.andxo.com
@@ -22,7 +25,7 @@ sources:
 - title: cs-cookierunkingdom.devsisters.com
   url: https://cs-cookierunkingdom.devsisters.com/hc/en-us/articles/57896844683545-How-do-I-register-a-coupon-code-on-the-website
 tldr:
-- <b>5 codes</b> were reported as active on November 24, 2026.
+- <b>6 codes</b> were reported as active on November 30, 2026.
 - Redeem through the official page (official DevPlay coupon form) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/cookie-run-kingdom-codes.jpg"
@@ -35,12 +38,13 @@ image_status: "candidate"
 
 Need Crystals for Cookie pulls or Rainbow Cubes for a costume? These community-reported coupons can help you build a small stockpile, with some also offering rarer progression items.
 
-Our November 24, 2026 roundup is based on tracker reports. Some may be deactivated already, others capped and used up, and a few region-locked, so a single failure tells you nothing about the rest. The form treats capitals as different characters.
+This roundup is based on tracker reports, last compared on November 30, 2026. Some may be deactivated already, others capped and used up, and a few region-locked, so a single failure tells you nothing about the rest. The form treats capitals as different characters.
 
 ## Latest CookieRun: Kingdom codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `CRLOYLOYKRATHONG` | 1,000 Crystals | No end date given |
 | `KDHXCRK2026` | 3,000 Crystals; 1,500 Rainbow Cubes; Cookie Cutters; 50 Radiant Beascuit Dough; 1 Butter Amber | No end date given |
 | `BACK2BASICS2026` | 3,000 Crystals; 1,500 Rainbow Cubes; 1,000 Choco Chalk | No end date given |
 | `TODEARESTFROMIHWAN` | 3 Soulstone of Fate Choice Chests; 200 Juicy Stamina Jellies; 3 Butter Amber; 10 Fateful Cookie Cutters; 200 Radiant Beascuit Dough | No end date given |
@@ -50,7 +54,7 @@ Our November 24, 2026 roundup is based on tracker reports. Some may be deactivat
 
 ## How to use this list
 
-None of the five has a listed expiry, so 2MSUBSCRIBERSCRK, with the most Crystals, is the one to start with. One redemption per DevPlay account is the norm, and other characters on it don't get a second go. After claiming, open Mail, restarting the game if the gift hasn't arrived.
+None of the six has a listed expiry, so 2MSUBSCRIBERSCRK, with the most Crystals, is the one to start with. CRLOYLOYKRATHONG is the newest, reported from November 26. One redemption per DevPlay account is the norm, and other characters on it don't get a second go. After claiming, open Mail, restarting the game if the gift hasn't arrived.
 
 ## How to redeem CookieRun: Kingdom codes
 

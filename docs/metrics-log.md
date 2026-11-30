@@ -12,3 +12,4 @@ Started 2026-11-30 (Editorial Standard adoption). One row per delivered piece. F
 | 2026-11-30 | Dispatch mobile release | Mira | news / T2 | No (minor) | 1 | 0 | "drama" vs source "comedy"; labelled feature but is release news. |
 | 2026-11-30 | solitaire(ish) Apple Arcade | Mira | news / T2 | No | 1 | 0 | Affiliate tracking in store URLs; unsupported "no board clearing" claim; two genres; thin, rewritten for voice. |
 | 2026-11-30 | Dungeon Clawler spotlight | Mira | feature / T2 | No (minor) | 1 | 0 | Two genres; missed Play Pass route, Ateo port and awards. Facts held. |
+| 2026-11-30 | Codes maintenance handoff (7 hubs + DBL hub) | Mira | Codes / maintenance | Yes (research) | 1 | 0 | Handoff accurate and well-hedged; BD2 notice id stale (resolved via official API); SAUL1130 hold resolved by fresh check; GOBBLE expired before ingestion. Claude also cleaned stale Kingshot/Genshin entries. |
