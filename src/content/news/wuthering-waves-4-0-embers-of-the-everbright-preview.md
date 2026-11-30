@@ -62,6 +62,6 @@ In combat, Anna and Lucielle each bring their own abilities and ultimate attacks
 
 ## What to do before December 22
 
-Chapter IV Act V, A Bouquet for Tomorrow, is the main quest added in Version 3.8, and it introduces a man from the New Federation. Finishing it sets up the story, though Kuro hasn't announced what unlocks the new region.
+Chapter IV Act V, A Bouquet for Tomorrow, is the main quest added in Version 3.8, and it introduces a man from the New Federation. Finishing it sets up the story.
 
 If you're saving Astrite for Anna or Lucielle, their full kits and Convene details aren't out yet, and Kuro hasn't said in which 4.x update the other five arrive. Version 3.8 compensation of 600 Astrite, for accounts set up before the 3.8 update, stays claimable in your mail until the 4.0 maintenance, so collect it before December 22. Our [Wuthering Waves banner tracker](/hub/banners/wuthering-waves-banners.html) covers the current rotation, and the [events page](/hub/events/wuthering-waves-events.html) lists what's left in 3.8.

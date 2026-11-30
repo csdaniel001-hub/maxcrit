@@ -34,7 +34,7 @@ image_status: "candidate"
 
 If you are exploring Hethereau, check the most recent gift before you head back into the city. Community trackers disagree about the older strings, so count them as a bonus if they work.
 
-We gathered these from public trackers on November 24, 2026 and have not redeemed them on our own account. Some may be used up or region-locked, and others may have been deactivated already. Enter each one in Redeem Code with the capitals unchanged.
+We gathered these from public trackers on November 24, 2026. Some may be used up or region-locked, and others may have been deactivated already. Enter each one in Redeem Code with the capitals unchanged.
 
 ## Latest Neverness to Everness codes
 

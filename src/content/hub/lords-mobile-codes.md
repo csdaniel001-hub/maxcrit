@@ -35,7 +35,7 @@ image_status: "candidate"
 
 Lords Mobile is running its Transformers collaboration, and IGG has put out codes for it alongside the usual seasonal ones. The list below combines the dated PUMPKIN2026 code with the other codes a public tracker still listed as active on November 22.
 
-Every code here was taken from public trackers, and none has been redeemed on a MaxCrit account. IGG codes may be deactivated early, run out of claims and be used up, or stay locked to certain regions' servers, so if the Exchange Center refuses one, try another. Several codes use lowercase letters, so match the case exactly.
+Every code here comes from public trackers. IGG codes may be deactivated early, run out of claims and be used up, or stay locked to certain regions' servers, so if the Exchange Center refuses one, try another. Several codes use lowercase letters, so match the case exactly.
 
 ## Latest Lords Mobile gift codes
 

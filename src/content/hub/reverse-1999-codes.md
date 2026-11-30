@@ -32,7 +32,7 @@ image_status: "candidate"
 
 Build up your supply of Clear Drops and character-development resources before your next summons. Several older gifts are still reported on community lists, although their actual availability can change without notice.
 
-Public trackers gave us these codes on November 24, 2026, and we have not tested any code in a real save. Clear Drop gifts may be deactivated without warning, and a few can be region-locked or used up. Paste each one exactly, since mixed-case strings such as GhostAlert must match letter for letter.
+These codes come from public trackers as of November 24, 2026. Clear Drop gifts may be deactivated without warning, and a few can be region-locked or used up. Paste each one exactly, since mixed-case strings such as GhostAlert must match letter for letter.
 
 ## Latest Reverse: 1999 codes
 

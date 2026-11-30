@@ -32,7 +32,7 @@ image_status: "candidate"
 
 November’s monthly coupon is a good way to pick up three extra Draw Tickets before the next costume banner. There are also radio and community gifts worth checking separately.
 
-Trackers supplied every BrownDust2 code here, and the roundup is dated November 24, 2026. We haven't registered any of them in our own game. Some coupons may be deactivated sooner than expected, others used up, and the radio ones in particular may be region-locked. Enter them capital for capital, either in Register Coupon or on the coupon form.
+Trackers supplied every BrownDust2 code here, and the roundup is dated November 24, 2026. Some coupons may be deactivated sooner than expected, others used up, and the radio ones in particular may be region-locked. Enter them capital for capital, either in Register Coupon or on the coupon form.
 
 ## Latest Brown Dust 2 codes
 

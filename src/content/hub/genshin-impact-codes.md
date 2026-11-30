@@ -35,7 +35,7 @@ image_status: "candidate"
 
 Saving for your next five-star character? Claim these Primogems and upgrade materials before spending any of your resin or currency. The current list includes several version 7.2 rewards.
 
-Trackers supplied this list on November 24, 2026. We have not redeemed any of the codes on our end, so treat each as a maybe: it may have been deactivated or used up, or it may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
+Trackers supplied this list on November 24, 2026. Any of them may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
 
 ## Latest Genshin Impact codes
 

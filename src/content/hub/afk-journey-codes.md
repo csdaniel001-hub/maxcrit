@@ -32,7 +32,7 @@ image_status: "candidate"
 
 A few extra Invite Letters can make a difference when building your Esperia roster. These three gifts are supported by multiple recent community trackers.
 
-We gathered them on November 24, 2026 and haven't claimed any ourselves. Expect the odd dud: a gift may be deactivated without warning, used up once it hits its claim ceiling, or region-locked elsewhere. The Promo Code box is case-sensitive, so paste each one unchanged.
+We gathered them on November 24, 2026. Expect the odd dud: a gift may be deactivated without warning, used up once it hits its claim ceiling, or region-locked elsewhere. The Promo Code box is case-sensitive, so paste each one unchanged.
 
 ## Latest AFK Journey codes
 

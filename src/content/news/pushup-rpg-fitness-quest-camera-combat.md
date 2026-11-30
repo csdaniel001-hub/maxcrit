@@ -67,7 +67,7 @@ The adventure follows a route through eight biomes, with 48 enemies and bosses. 
 
 The progression systems go beyond a single experience bar. Characters have four attributes, selectable classes and a skill tree with three paths. Equipment can be replaced as better drops arrive, improved at the Forge, reforged or broken down. The developer's current website describes loot extending to Mythic rarity.
 
-These systems introduce an interesting design tension. Stronger equipment increases the damage associated with a repetition, but the campaign's required repetition quota remains unchanged, according to the press kit. It is an attempt to retain meaningful character upgrades while preserving a physical component of the challenge. The actual balance between those systems is something we would need to evaluate in a playtest.
+These systems introduce an interesting design tension. Stronger equipment increases the damage associated with a repetition, but the campaign's required repetition quota remains unchanged, according to the press kit. It is an attempt to retain meaningful character upgrades while preserving a physical component of the challenge.
 
 After the campaign, the Endless Descent offers a continuing dungeon progression mode. The first ten floors are accessible without a subscription, while further descent requires Vigil membership. Daily quests, weekly activities and a streak system provide shorter-term objectives between major encounters. The inclusion of streak protection and guided rest days is welcome in principle, given that physical recovery matters in a way it rarely does in conventional mobile RPGs.
 
@@ -93,10 +93,9 @@ Camera permissions are central to the experience, so the privacy details deserve
 
 ## An indie game with an unusual reason to return
 
-Pushup RPG occupies an interesting space between a fitness tracker and a fantasy RPG. Its appeal rests on whether combat, equipment and short progression goals are engaging enough to make returning feel worthwhile. Its camera system also needs to work reliably enough that a completed exercise is rewarded, rather than becoming another source of frustration. Neither question can be answered from promotional material alone.
+Pushup RPG occupies an interesting space between a fitness tracker and a fantasy RPG. Its appeal rests on whether combat, equipment and short progression goals are engaging enough to make returning feel worthwhile. Its camera system also needs to work reliably enough that a completed exercise is rewarded, rather than becoming another source of frustration.
 
 Still, the idea is worth highlighting. Mobile games are often designed to fit into the time between other activities. Pushup RPG tries to make the activity itself the game, using a familiar fantasy progression structure to give physical effort an immediate consequence. For players curious about that approach, the free campaign offers an accessible way to explore it at their own pace.
 
 Pushup RPG: Fitness Quest is available on [iPhone](https://apps.apple.com/app/id6782316565) (iOS 17 or later) and [Android](https://play.google.com/store/apps/details?id=com.pushuprpg). Find more information on the [official website](https://pushup.quest/).
 
-*Editor's note: This independent indie game spotlight follows developer outreach and is based on official documentation and store listings. MaxCrit has not played the game or independently assessed camera accuracy.*

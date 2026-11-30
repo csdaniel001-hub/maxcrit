@@ -55,4 +55,4 @@ The redemption interface may be unavailable while a new account is still followi
 
 There is no listed end date for ETHERIASS6, but an absent deadline is different from confirmation of permanent availability. The campaign may already have closed, or an account may have claimed it during the original promotion. If you receive an error, verify the capitalization and remove any accidental spaces at the beginning or end of the string.
 
-The trackers also list older launch and community promotions, but they do not agree sufficiently on their continued availability. We have not added those strings merely to make the table longer. Revisit this page when a new publisher promotion or reliably corroborated code becomes available.
+Older launch and community codes are left out because trackers disagree on whether they still work.

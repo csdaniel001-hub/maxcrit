@@ -36,7 +36,7 @@ image_status: "candidate"
 
 The second anniversary brings seven reported gift codes for Commanders. The same December deadline is listed for all seven, although compatibility can depend on your publisher and server.
 
-We rounded these up from public trackers on November 24, 2026 and haven't redeemed them on our own account. Expect gaps: any one of them may be deactivated ahead of the December 30 date, used up once its claims run out, or region-locked to one publisher's edition. Paste each string with its capitals intact.
+We rounded these up from public trackers on November 24, 2026. Expect gaps: any one of them may be deactivated ahead of the December 30 date, used up once its claims run out, or region-locked to one publisher's edition. Paste each string with its capitals intact.
 
 ## Latest Girls' Frontline 2: Exilium codes
 

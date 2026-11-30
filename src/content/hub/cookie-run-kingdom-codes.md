@@ -35,7 +35,7 @@ image_status: "candidate"
 
 Need Crystals for Cookie pulls or Rainbow Cubes for a costume? These community-reported coupons can help you build a small stockpile, with some also offering rarer progression items.
 
-Our November 24, 2026 roundup is based on tracker reports, and none of these coupons have gone through the DevPlay form on a MaxCrit account. Some may be deactivated already, others capped and used up, and a few region-locked, so a single failure tells you nothing about the rest. The form treats capitals as different characters.
+Our November 24, 2026 roundup is based on tracker reports. Some may be deactivated already, others capped and used up, and a few region-locked, so a single failure tells you nothing about the rest. The form treats capitals as different characters.
 
 ## Latest CookieRun: Kingdom codes
 
@@ -47,7 +47,6 @@ Our November 24, 2026 roundup is based on tracker reports, and none of these cou
 | `2MSUBSCRIBERSCRK` | 10,000 Crystals; 7,000 Rainbow Cubes; 3,000 Choco Chalk | No end date given |
 | `DEVNOW2026THANKU` | 3,000 Crystals; 150 Rainbow Cubes | No end date given |
 
-Some older coupons are still listed by multiple trackers but their latest redemption has not been independently tested.
 
 ## How to use this list
 

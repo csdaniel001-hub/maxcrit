@@ -43,6 +43,6 @@ Lumi Master is changing the pace of its monster collection with Season 2, Dark &
 
 These rewards come from separate activities and progression milestones. In particular, the Lumi-dex total requires collection progress.
 
-All players who log in during the launch promotion can receive an S2 Shiny Lumi Egg. Inferallion provides another collection target, but Bilibili has not specified its acquisition cost or odds in this announcement.
+All players who log in during the launch promotion can receive an S2 Shiny Lumi Egg. Inferallion is another collection target.
 
 Energy funds random exploration encounters, including creature encounters and resource gathering. The expanded rewards therefore matter most to players whose collection progress has been limited by their exploration budget. Completing collection milestones and checking the new activity rewards are sensible early-season priorities before spending resources elsewhere.

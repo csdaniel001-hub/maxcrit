@@ -36,7 +36,7 @@ image_status: "candidate"
 
 Stock up on Polychrome for your next Signal Search and pick up a few extra Denny and upgrade materials while you are at it.
 
-We built this list from what public code trackers reported on November 24, 2026 and have not put the codes through our own account. Several may be deactivated, others used up, and a few region-locked by server. Paste them into Redemption Code, matching every capital.
+We built this list from what public code trackers reported on November 24, 2026. Several may be deactivated, others used up, and a few region-locked by server. Paste them into Redemption Code, matching every capital.
 
 ## Latest Zenless Zone Zero codes
 

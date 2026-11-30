@@ -36,7 +36,7 @@ image_status: "candidate"
 
 Every extra Stellar Jade counts when you are saving for a Warp. These codes offer currency, Fuel and other Trailblazing supplies.
 
-This list was compiled from code trackers' public lists on November 24, 2026. We have not used the codes ourselves, and any could end up used up or region-locked, or may be deactivated by the time you try it. Copy the capitals exactly into Redemption Code or the HoYoverse gift page.
+This list was compiled from code trackers' public lists on November 24, 2026. Any code may be deactivated, used up or region-locked by the time you try it. Copy the capitals exactly into Redemption Code or the HoYoverse gift page.
 
 ## Latest Honkai: Star Rail codes
 

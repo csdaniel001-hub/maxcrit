@@ -59,6 +59,21 @@ FILLER = [
     r"\bwe (do not|don't) (yet )?know\b",
 ]
 
+# Research disclaimers in the article ("we haven't tested", editor's notes about what we couldn't check).
+# Banned by Daniel, 2026-11-30: they read as excuses. Gaps go in the verification record; a player-relevant
+# limit is stated in terms of the player ("codes may be region-locked"), never in terms of our own checking.
+EXCUSE = [
+    r"\bwe ha(ve|ven't|ve not) (not )?(yet )?(redeemed|tested|played|used|registered|verified|checked|put|tried)\b",
+    r"\beditor'?s note\b",
+    r"\b(not been|wasn't|was not|weren't|were not) independently (tested|verified|checked|confirmed|assessed)\b",
+    r"\bhas not (played|tested|verified|independently)\b",
+    r"\b(could not|couldn't|were unable to|was unable to) (verify|confirm|check|test)\b",
+    r"\bwould need to (evaluate|test|check|verify)\b",
+    r"\bfrom promotional material\b",
+    r"\bon a MaxCrit account\b",
+    r"\b(our own (account|save|game)|ourselves|on our end)\b",
+]
+
 # "X, not Y" as a habit. Each hit is listed; 3+ in one article is flagged as a habit.
 CONTRAST = [
     (r", not (a|an|the|just|only|every|all|as|by|to|for|in|on|at|from|with|because|what|whether|how|why|\w+ing\b)", '", not ..." contrast'),
@@ -273,6 +288,10 @@ def check_file(path):
                 add("WARN", 'numbered "Step N:" subhead: use a plain sentence heading', ln)
         if line.startswith("#"):
             continue
+        for rx in EXCUSE:
+            m = re.search(rx, line, re.I)
+            if m:
+                add("ERROR", f'research disclaimer in the article: "{m.group(0)}" (state the player-relevant limit plainly, put our own checking gaps in the verification record)', ln)
         for rx in FILLER:
             m = re.search(rx, line, re.I)
             if m:

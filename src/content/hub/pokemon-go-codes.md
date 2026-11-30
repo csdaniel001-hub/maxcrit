@@ -42,7 +42,7 @@ image_alt: "Official Pokémon GO artwork for the Pokémon x Crocs avatar items"
 image_status: "candidate"
 ---
 
-Pokémon GO has two publisher-confirmed public offer codes for avatar footwear as of November 25, 2026. Both are redeemable online and have published end dates. The Gengar and Jigglypuff Crocs clogs are separate offers that come with a matching Crocs purchase. We haven't redeemed either public code ourselves, and an offer may be deactivated before its end date, and some are region-locked or simply used up, so a failed code is no reason to skip the other one.
+Pokémon GO has two publisher-confirmed public offer codes for avatar footwear as of November 25, 2026. Both are redeemable online and have published end dates. The Gengar and Jigglypuff Crocs clogs are separate offers that come with a matching Crocs purchase. An offer may be deactivated before its end date, region-locked or used up, so a failed code is no reason to skip the other one.
 
 ## Current Pokémon GO offer codes
 
