@@ -1,0 +1,27 @@
+---
+layout: base.njk
+permalink: /features.html
+activeNav: news
+bodyClass: "gz-home lr-page"
+title: Features and indie spotlights
+summary: Long-form MaxCrit features on mobile games, from indie spotlights to launch deep dives, newest first. The pieces worth more than a quick scroll.
+---
+{% from "macros.njk" import allrow, arr, kick, listrail with context %}
+{% set all = collections.news | features %}
+<header class="gz-phead lr-head">
+{%- set hk = "castle" -%}{%- set hp = {"castle":"50% 30%","trio":"55% 25%","ice":"62% 30%","fire":"45% 30%"} -%}<span class="ph-art" aria-hidden="true"><img src="{{ ('/assets/img/kit/hdr-' + hk + '.webp') | rel }}" alt="" width="1400" height="784" style="object-position:{{ hp[hk] }}" decoding="async"></span>
+<p class="gz-crumbs mono"><a href="{{ '/index.html' | rel }}">Home</a> / <a href="{{ '/news.html' | rel }}">News</a> / Features</p>
+<h1>Features &amp; spotlights</h1>
+<p class="gz-phead-d">Indie spotlights and longer reads on mobile games: what a game does differently, how it plays and who it is for. Newest first.</p>
+</header>
+<div class="lr-grid">
+<div class="lr-main">
+{% if all.length %}{% set f = all[0] %}<a class="cc-f cc-fg nf gp-lead" href="{{ f.url | rel }}"><span class="nf-in"><img class="cc-fbg" src="{{ f.data.image | wsrc(960) | rel }}" srcset="{{ f.data.image | srcset }}" sizes="(max-width: 700px) 100vw, 900px" alt="" width="960" height="540" fetchpriority="high" decoding="async"><span class="cc-tab">Feature</span><b>{{ f.data.title }}</b><i class="cc-go">{{ arr() }}</i></span></a>
+{% endif %}
+<section class="hz-all lr-list" aria-label="All features">
+<ol id="gzAll">{% for n in all %}{% if not loop.first %}{{ allrow(n, pre) }}{% endif %}{% endfor %}</ol>
+</section>
+</div>
+{{ listrail() }}
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"{{ site.url }}/features.html","name":"Features and indie spotlights","mainEntity":{"@type":"ItemList","itemListElement":[{% for n in all | limit(30) %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ n.url }}"}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

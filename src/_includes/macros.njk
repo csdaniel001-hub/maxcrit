@@ -5,7 +5,7 @@
 
 {# Kicker: hub pages show their hub type, news shows its main genre #}
 {% macro kick(n) -%}
-{%- if n.data.hub_type %}{{ (hubTypes | find('slug', n.data.hub_type)).one }}{% elif n.data.genres and n.data.genres.length %}{{ (genreNav | find('slug', n.data.genres[0])).name }}{% else %}News{% endif -%}
+{%- if n.data.type == 'feature' %}Feature{% elif n.data.hub_type %}{{ (hubTypes | find('slug', n.data.hub_type)).one }}{% elif n.data.genres and n.data.genres.length %}{{ (genreNav | find('slug', n.data.genres[0])).name }}{% else %}News{% endif -%}
 {%- endmacro %}
 {% macro chip(n) %}<i class="hz-chip">{{ kick(n) }}</i>{% if n.data.topics and 'gacha' in n.data.topics %} <i class="hz-chip hz-gacha">Gacha</i>{% endif %}{% endmacro %}
 {% macro when(n) %}{{ n.data.updated_at or n.data.published_at }}{% endmacro %}

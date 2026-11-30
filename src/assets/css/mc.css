@@ -539,3 +539,9 @@ section[aria-labelledby="h-hub"] .hz-in{background:linear-gradient(135deg,#142a6
 .mc-gintro p:last-child{margin-bottom:0}
 /* Left menu: sticky with its own scroll; fades at the bottom edge so a partly hidden item reads as "scroll for more" */
 @media (min-width:1181px){.gz-side{overscroll-behavior:contain;padding-bottom:48px!important;-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(180deg,#000 calc(100% - 40px),transparent)}}
+
+/* Features & spotlights block (2026-11-30) */
+.mc-feat .hz-card-tx{gap:6px;padding:12px 14px 14px}
+.mc-feat .hz-card-tx b{font-size:18px;line-height:1.25}
+.mc-feat .hz-card-tx small{font:400 14px/1.45 var(--cnd);color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:900px){.mc-feat .hz-cards.mc-n3{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}.mc-feat .hz-card{scroll-snap-align:start}}

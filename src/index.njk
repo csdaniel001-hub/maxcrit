@@ -35,6 +35,13 @@ bodyClass: hz-home
 {% set pt = collections.hub | byHubType('patch-trackers') %}{% if pt.length %}<div class="cc-f nf"><div class="nf-in"><header class="cc-h"><h2 class="s">Patch tracker</h2></header>{% for n in pt | limit(2) %}<a class="cc-li" href="{{ n.url | rel }}">{{ n.data.title }}</a>{% endfor %}<a class="cc-btn" href="{{ '/hub/patch-trackers.html' | rel }}">All patch trackers {{ arr() }}</a></div></div>{% endif %}
 </div></div><aside class="cc-news nf" aria-labelledby="h-cn"><div class="nf-in"><header class="cc-h"><h2 id="h-cn">Latest news</h2><a class="hz-link" href="{{ '/news.html' | rel }}">All news {{ arr() }}</a></header>{% for n in news | notGenre('hardware') | notIn(hero) | limit(6) %}<a class="cc-nr" href="{{ n.url | rel }}"><span class="cc-nt">{{ pic(n.data.image, 480) }}</span><span class="cc-nx"><i class="cc-tab">{{ kick(n) }}</i><b>{{ n.data.title }}</b><time datetime="{{ (n.data.updated_at or n.data.published_at) | isoDate }}">{{ (n.data.updated_at or n.data.published_at) | shortDate | capitalize }}</time></span>{{ arr() }}</a>{% endfor %}</div></aside></div>
 
+{# Features: long-form spotlights and analysis, kept visible instead of scrolling away with the news feed #}
+{% set feats = news | features | limit(3) %}
+{% if feats.length %}<section class="mc-sec mc-feat" aria-labelledby="h-feat">
+<header class="hz-sh"><img class="nx-ic" src="{{ ui('el-p05.webp') }}" alt="" width="28" height="28"><h2 id="h-feat">Features &amp; spotlights</h2><i aria-hidden="true">//</i><a class="hz-link" href="{{ '/features.html' | rel }}">All features {{ arr() }}</a></header>
+<div class="hz-cards mc-n3">{% for n in feats %}<a class="hz-card" href="{{ n.url | rel }}"><span class="hz-card-in"><span class="hz-card-pic">{{ pic(n.data.image, 640, '', true, n.data.image_pos or '50% 50%') }}<i class="hz-chip">Feature</i></span><span class="hz-card-tx"><b>{{ n.data.title }}</b><small>{{ n.data.summary }}</small></span></span></a>{% endfor %}</div>
+</section>{% endif %}
+
 {# Popular games: the most-covered games #}
 {% include "timers.njk" %}
 <section class="mc-sec" aria-labelledby="h-pop">
