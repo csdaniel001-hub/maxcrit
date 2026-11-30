@@ -28,3 +28,4 @@
 - { label: "Ranked Match Season C1 and 2nd anniversary ticket campaign", game: pokemon-tcg-pocket, ends: "2026-12-15T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
 - { label: "Community Week trade and share rewards", game: pokemon-tcg-pocket, ends: "2026-12-13T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
 - { label: "Themed Promo Card Events", game: pokemon-tcg-pocket, ends: "2026-12-26T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
+- { label: "Banners of Asgard open beta closes", game: banners-of-asgard, ends: "2026-12-07T11:00:00Z", url: "/news/banners-of-asgard-mobile-beta-launch.html", kind: event }

@@ -8,3 +8,7 @@ Started 2026-11-30 (Editorial Standard adoption). One row per delivered piece. F
 | 2026-11-30 | Arknights: Endfield Kay build | Mira | Build / T3 | No | 2 | 0 | Published before originality scan (Daniel approved); scan pending |
 | 2026-11-30 | Pushup RPG spotlight | Mira | Feature / T2 | No | 4 | 1 | Voice rewrites; Claude's earlier edit wrongly removed country leaderboards (corrected) |
 | 2026-11-30 | Source repairs (7 pages) | Claude | Maintenance | n/a | 1 | n/a | GamesPress replacements |
+| 2026-11-30 | Banners of Asgard beta/launch | Mira | feature / T2 | No (minor) | 1 | 0 | Two genres; memo phrasing; paid-progression line vague. Facts all held. |
+| 2026-11-30 | Dispatch mobile release | Mira | news / T2 | No (minor) | 1 | 0 | "drama" vs source "comedy"; labelled feature but is release news. |
+| 2026-11-30 | solitaire(ish) Apple Arcade | Mira | news / T2 | No | 1 | 0 | Affiliate tracking in store URLs; unsupported "no board clearing" claim; two genres; thin, rewritten for voice. |
+| 2026-11-30 | Dungeon Clawler spotlight | Mira | feature / T2 | No (minor) | 1 | 0 | Two genres; missed Play Pass route, Ateo port and awards. Facts held. |
