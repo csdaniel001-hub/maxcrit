@@ -51,32 +51,34 @@ Hands-on claims without real play, invented numbers, redundant hedging and resea
 - Basis: Google's guidance says AI Overviews and AI Mode need no special optimization and that chunking or AI-specific rewriting is not needed; they use the same index and ranking as Search.
 
 ## Voice in practice (Daniel, 2026-11-30)
-The rules above can all pass and a piece can still read like a research memo. Daniel's verdict on the first Pushup RPG draft was "very robotic", and he was right. The rewrite kept every fact and changed only the voice. These are the moves that fixed it, each with a before and after from that piece.
+The rules above can all pass and a piece can still read like a research memo. Daniel's verdict on the first Pushup RPG draft was "very robotic". A first rewrite went too far the other way: more human, but chatty, bloggy and missing journalistic quality. The published version sits between the two, and that middle register is the target: a magazine like Eurogamer or Polygon, lively but authoritative.
 
-1. Lead with the hook, said plainly. Find the one fact that makes the story fun and put it in the first three sentences.
-   - Before: "Mobile RPGs can be demanding in peculiar ways. They ask players to remember daily resets, clear weekly bosses and maintain a growing collection of equipment."
-   - After: "Most RPGs make you grind. Pushup RPG: Fitness Quest makes you do it for real. [...] Twenty reps, twenty attacks."
-2. Say what it is, then what it means. Don't announce that something is interesting; show the consequence.
-   - Before: "These systems introduce an interesting design tension."
-   - After: "Better equipment raises what each rep is worth [...] but no upgrade ever lowers the number of reps a campaign foe demands. You can't upgrade your way out of the workout."
-3. Talk to the player. "You" and concrete actions beat "players can" and abstract nouns.
-   - Before: "A typical encounter begins with selecting an opponent and positioning the phone so the front-facing camera has a clear view of your movement."
-   - After: "Pick a fight, set up the phone so it can see you, start a set."
-4. Vary the rhythm. A long explaining sentence, then a short one that lands the point. Fragments are allowed when they hit.
-   - After: "In a normal RPG it's a number on screen. Here it's you, and it runs out."
-5. Commit to the opinion the facts earn, and say it once. No arm's-length hedging ("may appeal to players who...", "welcome in principle").
-   - Before: "The inclusion of streak protection and guided rest days is welcome in principle, given that physical recovery matters..."
-   - After: "In a game where the grind is your own muscles, that rest day is a smart touch."
-6. Subheads that say something. A subhead should be a small headline, not a filing label.
-   - Before: "Multiplayer turns exercise into a shared challenge"
-   - After: "Duels last 40 seconds and every rep counts"
-7. End with a real verdict on the evidence, then the practical line.
-   - Before: "For players curious about that approach, the free campaign offers an accessible way to explore it at their own pace."
-   - After: "With the whole campaign free, finding out whether it works for you costs nothing but a patch of floor."
+What the target register does:
+1. Lead with the hook, reported with confidence. The one fact that makes the story fun goes in the first two sentences, stated plainly.
+   - Memo: "Mobile RPGs can be demanding in peculiar ways. They ask players to remember daily resets..."
+   - Target: "Pushup RPG: Fitness Quest has one rule: to hit the monster, you have to hit the floor. [...] Twenty push-ups, twenty hits."
+2. Mostly third person. "You" is fine where it helps a player picture an action, not in every sentence.
+   - Too chatty: "Pick a fight, set up the phone so it can see you, start a set."
+   - Target: "A fight starts with propping the phone up where the camera can see the player."
+3. Attribute where trust matters. Developer claims nobody has independently tested (camera accuracy, matchmaking, privacy) get a light attribution once; routine facts stand plainly.
+   - Target: "The developer is unusually specific about what its counter accepts." Then the rules follow.
+4. Show the consequence instead of calling something interesting.
+   - Memo: "These systems introduce an interesting design tension."
+   - Target: "Better equipment raises what each rep is worth [...] but no upgrade lowers the number of reps a campaign foe demands. Progress makes the hero stronger without making the workout shorter."
+5. Commit to the opinion the facts earn, in a sentence a critic would write.
+   - Memo: "...welcome in principle, given that physical recovery matters..."
+   - Too chatty: "...that rest day is a smart touch."
+   - Target: "For a game whose grind is physical, building rest into the reward loop is the right call."
+6. Subheads are small headlines with content.
+   - Memo: "Multiplayer turns exercise into a shared challenge"
+   - Target: "Duels are 40-second rep races"
+7. Vary rhythm without leaning on fragments. One punchy line or aside per piece is a flourish; several make it a blog post ("leg-day players get a full game too", "the lazy set can backfire").
+8. End on an evidence-based verdict, then the practical line.
+   - Target: "Its core design choices are sound. [...] With the whole campaign free, the cost of trying it is a patch of floor."
 
 Words that signal memo voice (stylecheck warns on these): peculiar, particularly, in principle, it is an attempt, occupies an interesting space, may appeal to, serves as a, it is worth noting, a variety of, offers players, provides players, players can experience, an accessible way, notably, in terms of, and "interesting" more than twice.
 
-Voice never overrides accuracy: lively wording still has to be true to the source. "A tough boss can mean sore arms" is fine; "we were sore for days" is a hands-on claim and banned.
+Voice never overrides accuracy: lively wording still has to be true to the source. "A long boss fight costs real effort" is fine; "we were sore for days" is a hands-on claim and banned. A punchy summary line must stay exactly true (the casual draft's "the free tier covers everything except the deepest floors" was wrong, because guild founding is also paid).
 
 ## Review question
 After "Is every claim sourced?" comes "Would a person who plays this game write it like this?" A no on either one sends the piece back.
