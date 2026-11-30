@@ -9,7 +9,7 @@ topics: [gacha]
 platforms: [ios, android, pc]
 titles: [honkai-nexus-anima]
 sources:
-  - { title: "HoYoverse press release: Honkai: Nexus Anima \"Final Closed Beta\" Recruitment Now Open (November 5, 2026)", url: "https://www.gamespress.com/Honkai-Nexus-Anima-Final-Closed-Beta-Recruitment-Now-Open", primary: true }
+  - { title: "Honkai: Nexus Anima official site (Final Closed Beta recruitment)", url: "https://hna.hoyoverse.com/en-us", primary: true }
   - { title: "Honkai: Nexus Anima on the App Store (pre-order listing)", url: "https://apps.apple.com/us/app/honkai-nexus-anima/id6745814650" }
 tldr:
   - "The Final Closed Beta of Honkai: Nexus Anima begins on <b>November 25, 2026</b> on PC, Android and iOS."

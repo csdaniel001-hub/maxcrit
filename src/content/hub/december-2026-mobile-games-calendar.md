@@ -10,7 +10,7 @@ genres: []
 platforms: [ios, android, pc]
 titles: [zenless-zone-zero, teamfight-tactics, petit-planet, pokemon-go, chasing-kaleidorider, asphalt-legends]
 sources:
-  - { title: "HoYoverse press release: Zenless Zone Zero Version 3.4 Launches December 2 (November 20, 2026)", url: "https://www.gamespress.com/en-US/Zenless-Zone-Zero-Version-34-The-Finality-of-the-Day-Launches-December", primary: true }
+  - { title: "Zenless Zone Zero: official Version 3.4 announcement", url: "https://zenless.hoyoverse.com/en-us/news/167400", primary: true }
   - { title: "Teamfight Tactics: TFT Set 19 Prismatic Tour Overview (November 17, 2026)", url: "https://teamfighttactics.leagueoflegends.com/en-us/news/media/tft-set-19-prismatic-tour-overview", primary: true }
   - { title: "HoYoverse press release: Petit Planet Announces December 4 Launch (November 1, 2026)", url: "https://www.sakuraindex.jp/press-releases/petit-planet-announces-december-4-launch-and-nintendo-switch-2-release-in-2027/", primary: true }
   - { title: "Pokémon GO: Save the dates for next Season's Community Days!", url: "https://pokemongo.com/news/save-the-date-s25", primary: true }
@@ -19,7 +19,7 @@ sources:
   - { title: "Level Infinite press release: Chasing Kaleidorider Doki Test Confirmed for December 17 (November 20, 2026)", url: "https://press.levelinfinite.com/en/Chasing-Kaleidorider-Doki-Test-Confirmed-for-December-17-Limited-Globa", primary: true }
   - { title: "Asphalt Legends: Ferrari Season - Patch Notes (November 10, 2026)", url: "https://asphaltlegends.com/news/ferrari-season", primary: true }
   - { title: "PUBG MOBILE press release: Final Preparations Underway as 2026 PMGC Gears Up (November 23, 2026)", url: "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/final-preparations-underway-as-2026-pubg-mobile-global-championship-gears-up-for-the-gauntlet-and-group-stage-3481549", primary: true }
-  - { title: "King press release: Candy Crush Saga Kicks Off Game On Season (November 12, 2026)", url: "https://www.gamespress.com/Candy-Crush-Saga-Kicks-Off-Game-On-Season-Bringing-XBOXs-25th-Annivers", primary: true }
+  - { title: "Candy Crush: Game On Season page", url: "https://candycrush.com/season/game-on", primary: true }
   - { title: "Blue Archive on the App Store: November 10, 2026 release notes", url: "https://apps.apple.com/us/app/blue-archive/id1571873795", primary: true }
   - { title: "Boom Beach blog: This November on Boom Beach (October 31, 2026)", url: "https://supercell.com/en/games/boombeach/blog/blog/this-november-on-boom-beach-3/", primary: true }
   - { title: "UNO! on the App Store: release notes (November 20, 2026)", url: "https://apps.apple.com/us/app/uno/id1344700142", primary: true }

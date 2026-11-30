@@ -9,7 +9,7 @@ topics: [gacha]
 platforms: [ios, android, pc]
 titles: [zenless-zone-zero]
 sources:
-  - { title: "HoYoverse press release: Zenless Zone Zero Version 3.4 \"The Finality of the Day\" Launches December 2 (November 20, 2026)", url: "https://www.gamespress.com/en-US/Zenless-Zone-Zero-Version-34-The-Finality-of-the-Day-Launches-December", primary: true }
+  - { title: "Zenless Zone Zero: official Version 3.4 announcement", url: "https://zenless.hoyoverse.com/en-us/news/167400", primary: true }
 tldr:
   - "Version 3.4 <b>\"The Finality of the Day\"</b> launches on December 2, 2026."
   - "New S-Rank Agent <b>Sunbringer</b> and the Robin channel open on day one; Kafka arrives in the second half, alongside an Alice rerun."

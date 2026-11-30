@@ -9,8 +9,8 @@ topics: [gacha]
 platforms: [ios, android, pc]
 titles: [genshin-impact]
 sources:
-  - { title: "HoYoverse press release: Genshin Impact Version 7.2 Arrives on November 4 as Teyvat's Seven Nations Unite Against Looming Annihilation (October 23, 2026)", url: "https://www.gamespress.com/Genshin-Impact-Version-72-Arrives-on-November-4-as-Teyvats-Seven-Natio", primary: true }
-  - { title: "Genshin Impact Version 7.2 trailer (official YouTube)", url: "https://youtu.be/6gFCnMLSw-Y" }
+  - { title: "Gematsu: Genshin Impact Version 7.2 Hour of Ruin overview (via miHoYo)", url: "https://gematsu.com/2026/10/genshin-impact-version-version-7-2-update-hour-of-ruin-launches-november-4" }
+  - { title: "Genshin Impact Version 7.2 trailer (official YouTube)", url: "https://youtu.be/6gFCnMLSw-Y", primary: true }
 image: "/assets/img/genshin-impact-7-2-hour-of-ruin-mitya-valeriy.jpg"
 image_url: "https://i.ytimg.com/vi/6gFCnMLSw-Y/maxresdefault.jpg"
 image_source: "https://youtu.be/6gFCnMLSw-Y"

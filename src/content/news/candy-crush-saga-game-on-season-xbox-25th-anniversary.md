@@ -9,8 +9,7 @@ genres: [puzzle]
 platforms: [ios, android, pc]
 titles: [candy-crush-saga]
 sources:
-  - { title: "King press release: Candy Crush Saga Kicks Off Game On Season, Bringing XBOX's 25th Anniversary to Millions of Candy Crush Fans (November 12, 2026)", url: "https://www.gamespress.com/Candy-Crush-Saga-Kicks-Off-Game-On-Season-Bringing-XBOXs-25th-Annivers", primary: true }
-  - { title: "Candy Crush: Game On Season page", url: "https://candycrush.com/season/game-on" }
+  - { title: "Candy Crush: Game On Season page", url: "https://candycrush.com/season/game-on", primary: true }
   - { title: "Candy Crush Saga on Google Play", url: "https://play.google.com/store/apps/details?id=com.king.candycrushsaga" }
 tldr:
   - "Game On Season runs in Candy Crush Saga until <b>December 6, 2026</b>."

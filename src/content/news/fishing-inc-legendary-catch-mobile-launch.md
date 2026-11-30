@@ -13,11 +13,9 @@ platforms:
 titles:
 - fishing-inc
 sources:
-- title: Publisher launch release
-  url: https://www.gamespress.com/Fishing-Inc-Officially-Launches-on-iOS-and-Android-Available-Now
-  primary: true
 - title: App Store listing
   url: https://apps.apple.com/us/app/fishing-inc-legendary-catch/id6770534658
+  primary: true
 - title: Google Play listing
   url: https://play.google.com/store/apps/details?id=com.snapbreak.fishinginc
 image: "/assets/img/fishing-inc-legendary-catch-mobile-launch.jpg"

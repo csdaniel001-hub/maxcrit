@@ -13,11 +13,9 @@ platforms:
 - ios
 titles: []
 sources:
-- title: abxylute November 25 press release
-  url: https://www.gamespress.com/en-US/Abxylutes-Groundbreaking-M6-and-M5-Mobile-Controllers-Smash-Kickstarte
-  primary: true
 - title: Manufacturer M5 listing
   url: https://abxylute.com/products/m6-magnetic-mobile-controller?variant=68007549370520
+  primary: true
 - title: Manufacturer M6 listing
   url: https://abxylute.com/products/m6-magnetic-mobile-controller?variant=68007549403288
 - title: abxylute Kickstarter creator FAQ

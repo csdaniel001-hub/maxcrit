@@ -9,7 +9,8 @@ topics: [gacha]
 platforms: [ios, android, pc]
 titles: [wuthering-waves]
 sources:
-  - { title: "Kuro Games press release: Wuthering Waves Version 3.8 \"Lilies in a Dying Dream\" Introduces Lily (November 6, 2026)", url: "https://www.gamespress.com/Wuthering-Waves-Version-38-Lilies-in-a-Dying-Dream-Introduces-Lily-a-N", primary: true }
+  - { title: "Wuthering Waves on the App Store: Version 3.8 release notes", url: "https://apps.apple.com/app/id6475033368", primary: true }
+  - { title: "Inven Global: Kuro Games details Version 3.8 (from the press release)", url: "https://www.invenglobal.com/articles/28284/kuro-games-details-wuthering-waves-version-38-for-november-12th" }
 image: "/assets/img/wuthering-waves-3-8-lilies-in-a-dying-dream-lily.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/04/ee/72/04ee7258-27cd-2bac-836c-3df50345c708/_U82f1_U6587.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/wuthering-waves/id6475033368"

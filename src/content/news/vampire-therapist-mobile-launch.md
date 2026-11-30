@@ -13,13 +13,9 @@ platforms:
 titles:
 - vampire-therapist
 sources:
-- title: Little Bat Games launch announcement via Games Press
-  url: https://www.gamespress.com/Vampire-Therapist-is-Out-Now-on-iOS-and-Android
-  primary: true
-- title: Little Bat Games mobile release date announcement via Games Press
-  url: https://www.gamespress.com/Dark-Comedy-Visual-Novel-Vampire-Therapist-Launches-on-Mobile-Next-Mon
 - title: Vampire Therapist on the App Store
   url: https://apps.apple.com/us/app/vampire-therapist/id6742189122
+  primary: true
 image: "/assets/img/vampire-therapist-mobile-launch.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/ce/82/c4ce828d-e982-bc18-2a7b-35261c97929e/IMG_0011.png/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/vampire-therapist/id6742189122"

@@ -11,7 +11,7 @@ titles: [azur-promilia]
 sources:
   - { title: "Azur Promilia Japan: official service launch FAQ (November 24, 2026)", url: "https://azurpromilia.jp/news/5190", primary: true }
   - { title: "Azur Promilia Japan: official news list (service launch, November 26, 2026)", url: "https://azurpromilia.jp/news/list" }
-  - { title: "Manjuu press release: 20 million pre-registrations and summer 2027 English open beta (Games Press)", url: "https://www.gamespress.com/en-US/Azur-Promilia-Marks-20-Million-Global-Pre-Registration-Milestone-With-" }
+  - { title: "Gematsu: Azur Promilia English open beta test set for summer 2027", url: "https://www.gematsu.com/2026/10/azur-promilia-english-open-beta-test-set-for-summer-2027" }
   - { title: "Gematsu: Azur Promilia launches November 26 in Japan, South Korea, Taiwan and China", url: "https://www.gematsu.com/2026/10/azur-promilia-launches-november-26-in-japan-south-korea-taiwan-and-china" }
 image: "/assets/img/azur-promilia-asia-launch-english-beta.jpg"
 image_source: "https://apps.apple.com/jp/app/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%97%E3%83%AD%E3%83%9F%E3%83%AA%E3%82%A2/id6787982572"

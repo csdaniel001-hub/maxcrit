@@ -12,11 +12,11 @@ topics: [gacha]
 platforms: [ios, android, pc]
 titles: [genshin-impact, honkai-star-rail, wuthering-waves, zenless-zone-zero, reverse-1999, blue-archive]
 sources:
-  - { title: "HoYoverse press release: Genshin Impact Version 7.2 Arrives on November 4 (October 23, 2026)", url: "https://www.gamespress.com/Genshin-Impact-Version-72-Arrives-on-November-4-as-Teyvats-Seven-Natio", primary: true }
-  - { title: "Genshin Impact Version 7.2 trailer (official YouTube)", url: "https://youtu.be/6gFCnMLSw-Y" }
+  - { title: "Gematsu: Genshin Impact Version 7.2 Hour of Ruin overview (via miHoYo)", url: "https://gematsu.com/2026/10/genshin-impact-version-version-7-2-update-hour-of-ruin-launches-november-4" }
+  - { title: "Genshin Impact Version 7.2 trailer (official YouTube)", url: "https://youtu.be/6gFCnMLSw-Y", primary: true }
   - { title: "Honkai: Star Rail on the App Store: version 4.7.0 release notes (November 10, 2026)", url: "https://apps.apple.com/us/app/honkai-star-rail/id1599719154", primary: true }
-  - { title: "Kuro Games press release: Wuthering Waves Version 3.8 Introduces Lily (November 6, 2026)", url: "https://www.gamespress.com/Wuthering-Waves-Version-38-Lilies-in-a-Dying-Dream-Introduces-Lily-a-N", primary: true }
-  - { title: "HoYoverse press release: Zenless Zone Zero Version 3.4 Launches December 2 (November 20, 2026)", url: "https://www.gamespress.com/en-US/Zenless-Zone-Zero-Version-34-The-Finality-of-the-Day-Launches-December", primary: true }
+  - { title: "Wuthering Waves on the App Store: Version 3.8 release notes", url: "https://apps.apple.com/app/id6475033368", primary: true }
+  - { title: "Zenless Zone Zero: official Version 3.4 announcement", url: "https://zenless.hoyoverse.com/en-us/news/167400", primary: true }
   - { title: "Reverse: 1999 on the App Store: version 3.9 release notes (November 5, 2026)", url: "https://apps.apple.com/us/app/reverse-1999/id1672933190", primary: true }
   - { title: "Blue Archive on the App Store: November 10, 2026 release notes", url: "https://apps.apple.com/us/app/blue-archive/id1571873795", primary: true }
 tldr:

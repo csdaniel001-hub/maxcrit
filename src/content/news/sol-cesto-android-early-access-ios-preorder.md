@@ -13,11 +13,9 @@ platforms:
 titles:
 - sol-cesto
 sources:
-- title: Snapbreak Games official press release, November 26, 2026
-  url: https://www.gamespress.com/Sol-Cesto-Comes-to-Mobile---Now-in-Early-Access-on-Android-and-Availab
-  primary: true
 - title: Sol Cesto on Google Play
   url: https://play.google.com/store/apps/details?id=com.snapbreak.solcesto
+  primary: true
 - title: Sol Cesto on the App Store
   url: https://apps.apple.com/us/app/sol-cesto/id6753793164
 published_at: '2026-11-27T12:25:00Z'

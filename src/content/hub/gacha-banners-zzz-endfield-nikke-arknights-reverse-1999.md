@@ -33,8 +33,6 @@ sources:
 - title: 'Zenless Zone Zero: Official 3.4 announcement'
   url: https://zenless.hoyoverse.com/en-us/news/167400?catchSpider=1&page=world
   primary: true
-- title: 'Zenless Zone Zero: Publisher press release'
-  url: https://www.gamespress.com/en-US/Zenless-Zone-Zero-Version-34-The-Finality-of-the-Day-Launches-December
 - title: 'Arknights: Endfield: Official Argent Flow notice'
   url: https://endfield.gryphline.com/en-us/news/7012
   primary: true

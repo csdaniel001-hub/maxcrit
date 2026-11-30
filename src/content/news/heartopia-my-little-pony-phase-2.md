@@ -13,8 +13,8 @@ platforms:
 titles:
 - heartopia
 sources:
-- title: 'XD Games: Phase 2 collaboration announcement'
-  url: https://www.gamespress.com/Heartopia-x-My-Little-Pony-Collaboration-Phase-2-Launches-Today-Bringi
+- title: Heartopia on the App Store
+  url: https://apps.apple.com/us/app/heartopia/id6746151928
   primary: true
 published_at: '2026-11-27T12:30:00Z'
 tier: 1

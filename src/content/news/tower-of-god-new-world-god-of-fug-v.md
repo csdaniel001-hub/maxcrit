@@ -13,13 +13,11 @@ platforms:
 titles:
 - tower-of-god-new-world
 sources:
-- title: Netmarble press release via Games Press
-  url: https://www.gamespress.com/en-US/TOWER-OF-GOD-NEW-WORLD-UNVEILS-NEW-FUG-GRADE-TEAMMATE-GOD-OF-FUG-V
-  primary: true
 - title: Netmarble press release copy (Gamevu)
   url: https://www.gamevu.co.kr/news/articleView.html?idxno=62571
 - title: Official Tower of God New World forum
   url: https://forum.netmarble.com/towerofgod_en
+  primary: true
 image: "/assets/img/tower-of-god-new-world-god-of-fug-v.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/63/b9/f763b99e-0439-a20b-9420-e7e29023e634/97504c45-3706-467d-9b0a-72a5d3495144_1_EN.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/tower-of-god-new-world/id1599435437"

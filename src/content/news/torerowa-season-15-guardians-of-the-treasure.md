@@ -14,11 +14,9 @@ platforms:
 titles:
 - torerowa
 sources:
-- title: 'ASOBIMO: Season 15 publisher announcement'
-  url: https://www.gamespress.com/en-US/TOREROWA-Season-15-Guardians-of-the-Treasure---free-extraction-dungeon
-  primary: true
 - title: TOREROWA official game overview
   url: https://en.torerowa.com/
+  primary: true
 published_at: '2026-11-27T12:20:00Z'
 tier: 1
 image: "/assets/img/torerowa-season-15-guardians-of-the-treasure.jpg"

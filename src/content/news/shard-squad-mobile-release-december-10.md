@@ -13,11 +13,9 @@ platforms:
 titles:
 - shard-squad
 sources:
-- title: Nuntius Games and The Root Studios press release
-  url: https://www.gamespress.com/Shard-Squad-Opens-Pre-Registration-on-Android-Devices
-  primary: true
 - title: Android store listing
   url: https://play.google.com/store/apps/details?id=com.nuntiusgames.shardsquad
+  primary: true
 image: "/assets/img/shard-squad-mobile-release-december-10.jpg"
 image_url: "https://play-lh.googleusercontent.com/WUtfRXI9UmnfjQJIkOD1yNrptwtNObHmfGHpswiNroVP8hchymCSfTU0hNx-DJAUR0tYaHSuO-lC6FabLXfn_Tg=w1920"
 image_source: "https://play.google.com/store/apps/details?id=com.nuntiusgames.shardsquad"

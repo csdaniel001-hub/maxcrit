@@ -16,8 +16,6 @@ sources:
 - title: Official PUBG Mobile announcement
   url: https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en
   primary: true
-- title: Publisher press release via Games Press
-  url: https://www.gamespress.com/en-US/PUBG-MOBILE-BRINGS-MYTHICAL-CREATURES-AND-FROZEN-ADVENTURES-TO-VERSION
 - title: Full announcement mirror
   url: https://event.bittopup.com/news/v4-7-update-announcement-535d6858
 tldr:

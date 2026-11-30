@@ -13,11 +13,9 @@ platforms:
 titles:
 - lumi-master
 sources:
-- title: Bilibili official press release, November 26, 2026
-  url: https://www.gamespress.com/Lumi-Master-Season-2-Dark-Fairy-to-Launch-November-27-with-More-Free-E
-  primary: true
 - title: Lumi Master on Google Play
   url: https://play.google.com/store/apps/details?id=com.bilibili.lumi
+  primary: true
 - title: Lumi Master on the App Store
   url: https://apps.apple.com/us/app/lumi-master/id6754979232
 published_at: '2026-11-27T12:20:00Z'

@@ -13,8 +13,8 @@ platforms:
 titles:
 - pubg-mobile
 sources:
-- title: gamespress.com (official)
-  url: https://www.gamespress.com/PUBG-MOBILE-BRINGS-MYTHICAL-CREATURES-AND-FROZEN-ADVENTURES-TO-VERSION
+- title: Official PUBG Mobile Version 4.7 announcement
+  url: https://www.pubgmobile.com/en-US/news-detail.shtml?from=news&gid=ibm7leu80voymsuz6tgsiv9u&pid=ibm7leu80voymsuz6tgsiv9u_en
   primary: true
 - title: event.bittopup.com
   url: https://event.bittopup.com/news/v4-7-update-announcement-535d6858

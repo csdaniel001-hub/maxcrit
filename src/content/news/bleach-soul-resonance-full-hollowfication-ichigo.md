@@ -19,8 +19,6 @@ sources:
   primary: true
 - title: BLEACH Soul Resonance on the App Store
   url: https://apps.apple.com/us/app/bleach-soul-resonance/id6751220183
-- title: Anniversary press release via Games Press
-  url: https://www.gamespress.com/en-US/BLEACH-Soul-Resonance-Celebrates-Its-First-Anniversary
 image: "/assets/img/bleach-soul-resonance-full-hollowfication-ichigo.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/78/5f/cf785f54-a448-de3e-9e38-52bbeafc482b/2732-2048.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/bleach-soul-resonance/id6751220183"

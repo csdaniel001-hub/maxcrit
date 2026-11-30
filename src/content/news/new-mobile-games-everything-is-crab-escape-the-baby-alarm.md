@@ -9,9 +9,7 @@ roundup: true
 genres: []
 platforms: [ios, android, pc]
 sources:
-  - { title: "Secret Mode: Everything is Crab out now on mobile platforms (Games Press)", url: "https://www.gamespress.com/EVERYTHING-IS-CRAB-OUT-NOW-ON-MOBILE-PLATFORMS", primary: true }
   - { title: "Everything is Crab on the App Store", url: "https://apps.apple.com/us/app/everything-is-crab/id6786320627", primary: true }
-  - { title: "Escape the Baby Alarm developer press release (Games Press)", url: "https://www.gamespress.com/Hand-Drawn-Puzzle-Adventure-Escape-the-Baby-Alarm-Is-Out-Now-on-PC-and", primary: true }
   - { title: "Escape the Baby Alarm on the App Store", url: "https://apps.apple.com/fr/app/escape-the-baby-alarm/id6805971714", primary: true }
 image: "/assets/img/new-mobile-games-everything-is-crab-escape-the-baby-alarm.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1d/d7/0e/1dd70e58-0a33-27b7-f0d3-5d815e6879f7/iPhone_2556_X_1179_-_Evolve_your_build-1.png/2600x2600bb.jpg"
