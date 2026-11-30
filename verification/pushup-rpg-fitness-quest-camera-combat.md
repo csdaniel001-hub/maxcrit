@@ -18,3 +18,8 @@ Rewritten in a middle register and every claim re-checked against the official p
 - The Play listing names different attributes (Power, Stamina, Precision, Fortune), rarities (Common to Legendary) and skill paths than the official site (Strength, Endurance, Agility, Willpower; Common to Mythic). The site is the developer's current page and wins; skill-path names are left out.
 - Fixed an inaccurate verdict line from the casual draft ("free tier covers everything except the deepest floors": guild founding and cosmetics are also Vigil).
 - "A real RPG, not a rep counter" is quoted from the official site.
+
+## Mira's review of the live version (2026-11-30, 21:25)
+- Gear mechanic: the official pages say both that gear "raises what a rep is worth, so a stronger hero clears the same foe sooner" (home) and that "in the campaign no upgrade changes a foe's rep quota" (press, home); the Play listing says the skill tree "boosts rewards, never your reps". The article now states only the unambiguous part: upgrades raise rewards, and in the campaign no upgrade changes a foe's rep quota. The "clears sooner" claim is dropped as internally unclear in the developer's own wording.
+- Lighting line kept specific (dark room, phone angled at the ceiling, from the camera page) with smoother attribution; Mira's generic "adequate lighting" wording was not used because it loses the concrete detail.
+- "Loudest part of the package" replaced; closing "patch of floor" line removed as forced.

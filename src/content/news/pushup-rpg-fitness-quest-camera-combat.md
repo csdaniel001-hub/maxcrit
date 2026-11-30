@@ -62,13 +62,13 @@ The developer is unusually specific about what its counter accepts. Speed is not
 
 Knee push-ups have their own mode, which relaxes the posture check but asks for slightly more travel than a full push-up before a rep counts. Wall push-ups and high inclines are not counted at all, because the detector reads them as too upright to be a plank. Lowering into a rep without pushing back up is half a rep, and the count waits for the other half.
 
-Setup matters as well. It also warns that a dark room or a phone angled at the ceiling will cost reps. For complete beginners there is a real catch here: a wall push-up, often the easiest starting point, is exactly the variation the game turns down.
+The developer also notes that a dark room or a phone angled at the ceiling will cost reps, so lighting and phone placement matter. For complete beginners there is a real catch here: a wall push-up, often the easiest starting point, is exactly the variation the game turns down.
 
 ## Eight biomes and loot that never shortens a fight
 
 The campaign runs through eight illustrated realms, from the Sunlit Meadow to the Astral Gate, each ending in a boss, with a cast that starts at timid slimes and builds up to Aurelion, the Astral Eye. Some enemies heal when the player rests, some crack on a rhythm and some only fall to deep reps, so a sloppy set can cost a fight.
 
-Heroes grow Strength, Endurance, Agility and Willpower, spend points across the skill tree and pick from character classes. Gear can be equipped, upgraded, reforged or salvaged. The design choice that stands out is how that gear behaves: better equipment raises what each rep is worth, so a stronger hero clears the same foe sooner, but no upgrade lowers the number of reps a campaign foe demands. Progress makes the hero stronger without making the workout shorter.
+Heroes grow Strength, Endurance, Agility and Willpower, spend points across the skill tree and pick from character classes. Gear can be equipped, upgraded, reforged or salvaged. The design choice that stands out is where that progression stops: upgrades raise the rewards a set earns, but in the campaign no upgrade changes how many reps a foe demands. A stronger hero still has to do the same workout.
 
 After the campaign comes the Endless Descent, a roguelike dungeon with no bottom where players either push deeper for richer loot or bank their run. It is free down to floor 10. Between bigger fights, daily quests, a weekly trial chest and streaks give shorter goals, and the streak system includes freezes and a guided rest day so a recovery day doesn't wipe out progress. For a game whose grind is physical, building rest into the reward loop is the right call.
 
@@ -78,7 +78,7 @@ Sit-ups, pull-ups, dips and a timed plank are also camera-tracked, but in a sepa
 
 ## Duels are 40-second rep races
 
-Live duels are the loudest part of the package. Each phone counts its own player, a tug-of-war rope between the two scores moves with every counted rep, and the higher count wins when the 40 seconds are up. Equal counts are a draw. A duel uses the challenger's chosen movement, push-ups or squats.
+Live duels turn the counter into a head-to-head race. Each phone counts its own player, a tug-of-war rope between the two scores moves with every counted rep, and the higher count wins when the 40 seconds are up. Equal counts are a draw. A duel uses the challenger's chosen movement, push-ups or squats.
 
 Friends can challenge each other with a permanent eight-character code. The Arena handles strangers, matching players by their average over their last five duels: the search starts within 4 reps of that average and widens the longer it runs, and it only pairs people doing the same movement. Opponents see a name, an optional flag, class, level, portrait and live count. Video never leaves either phone, there is no chat, and players can be reported or blocked from the result card.
 
@@ -90,6 +90,6 @@ Most of the game is free: the full campaign, rep tracking, duels, friends, leade
 
 ## A fitness game with a real RPG behind it
 
-Pushup RPG will live or die on two things: whether the RPG layer keeps players coming back, and whether the camera reliably counts the reps they actually do. Its core design choices are sound. Gear makes the hero stronger without making the exercise optional, the free tier includes the full campaign, duels and leaderboards, and a rest day counts as part of progress instead of breaking a streak. With the whole campaign free, the cost of trying it is a patch of floor.
+Pushup RPG will live or die on two things: whether the RPG layer keeps players coming back, and whether the camera reliably counts the reps they actually do. Its core design choices are sound. Upgrades reward progress without reducing the exercise, the free tier includes the full campaign, duels and leaderboards, and a rest day counts as part of progress instead of breaking a streak.
 
 Pushup RPG: Fitness Quest is available now on [iPhone](https://apps.apple.com/app/id6782316565) (iOS 17 or later) and [Android](https://play.google.com/store/apps/details?id=com.pushuprpg). More details are on the [official website](https://pushup.quest/).
