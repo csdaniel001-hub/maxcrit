@@ -864,3 +864,10 @@ dungeon-clawler:
   appstore: "https://apps.apple.com/us/app/dungeon-clawler/id6508165149"
   googleplay: "https://play.google.com/store/apps/details?id=com.strayfawnstudio.dungeonclawlermobile"
   status: "Live"
+tokyo-revengers-unlimited:
+  name: "Tokyo Revengers UNLIMITED"
+  publisher: "Good Smile Company"
+  official: "https://tokyo-revengers-unlimited.com/"
+  appstore: "https://apps.apple.com/us/app/tokyo-revengers-unlimited/id6698853161"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.goodsmile.revenge"
+  status: "Live"
