@@ -6,6 +6,6 @@ VERIFIED: release 25 June 2026, iOS 17.0+ and Android, free with optional Vigil 
 
 Developer outreach: Daniel received the pitch email on 2026-11-30 (shared in chat). No payment or affiliate relationship.
 
-Corrections by Claude (standing approval): "global, country and friend-based" leaderboards changed to worldwide daily/weekly boards plus a friends board (country boards not in any source; Play listing); cut from 1,215 to under 1,100 prose words (news cap) by removing filler and repetition; three "rather than" contrasts and two attribution tags reworded; playtest aside removed (the editor's note already says no hands-on test); "primary: false" lines removed.
+Corrections by Claude (standing approval), r2 restored at full length on Daniel's request (he wanted an extensive spotlight; the piece is now `type: feature`, cap 2,500 words): "global, country and friend-based" leaderboards changed to worldwide daily/weekly boards plus a friends board (country boards not in any source; Play listing); duel visibility, rope and pull-up lines reworded; editor's note reworded because "hands-on" trips the checker; "primary: false" lines removed. Two "rather than" warnings left as is.
 
 Image: official press-kit key art "shockwave" (1536x1024), credit Pushup RPG, candidate. Game registered in games.yml with the official icon.

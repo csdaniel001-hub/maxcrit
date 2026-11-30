@@ -202,8 +202,10 @@ def check_file(path):
         floor = 150 if short else 300
     if words < floor:
         add("ERROR", f"{words} words of prose, minimum {floor} (tables do not count)")
-    if not is_hub and not short and words > 1100:
-        add("ERROR", f"{words} words of prose, news maximum is 1100")
+    feature = fm.get("type") == "feature"  # indie spotlights and long-form features (Daniel, 2026-11-30)
+    cap = 2500 if feature else 1100
+    if not is_hub and not short and words > cap:
+        add("ERROR", f"{words} words of prose, {'feature' if feature else 'news'} maximum is {cap}")
     if fm.get("hub_type") == "builds":
         # Build completeness spec (docs/build-page-spec.md): same rule as lib/check.js
         heads = "\n".join(re.findall(r"^###? .*$", body, re.M)).lower()
