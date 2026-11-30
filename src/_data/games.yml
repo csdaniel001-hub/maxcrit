@@ -807,3 +807,20 @@ brave-frontier-legion:
   appstore: "https://apps.apple.com/us/app/brave-frontier-legion/id6790776425"
   googleplay: "https://play.google.com/store/apps/details?id=jp.scbf.gl"
   status: "Live"
+squad-busters:
+  name: "Squad Busters"
+  publisher: "Supercell"
+  official: "https://supercell.com/en/news/squad-busters-faq/"
+  status: "Removed from stores December 1, 2026; servers close December 14, 2026"
+dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle:
+  name: "DRAGON QUEST RPG The Cursed Tree and the Chosen Isle"
+  publisher: "Square Enix"
+  official: "https://dqrpg.dragonquest.com/en/"
+  status: "Closed beta December 8-15, 2026"
+  noicon: true
+ember-outpost:
+  name: "Ember Outpost: Colony Sim"
+  publisher: "Rocketsauce Studios"
+  official: "https://rocketsauce-studios.com/games/ember-outpost/"
+  appstore: "https://apps.apple.com/us/app/ember-outpost-colony-sim/id6825995553"
+  status: "Live"
