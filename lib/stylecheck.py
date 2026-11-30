@@ -59,9 +59,9 @@ FILLER = [
     r"\bwe (do not|don't) (yet )?know\b",
 ]
 
-# Research disclaimers in the article ("we haven't tested", editor's notes about what we couldn't check).
-# Banned by Daniel, 2026-11-30: they read as excuses. Gaps go in the verification record; a player-relevant
-# limit is stated in terms of the player ("codes may be region-locked"), never in terms of our own checking.
+# Research commentary in the article ("we haven't tested", editor's notes, inaccessible sources, failed searches).
+# Editorial voice rule (Daniel and Mira, 2026-11-30): the research process is invisible to the reader. Gaps go in
+# the verification record; a player-relevant limit is stated in terms of the player ("codes may be region-locked").
 EXCUSE = [
     r"\bwe ha(ve|ven't|ve not) (not )?(yet )?(redeemed|tested|played|used|registered|verified|checked|put|tried)\b",
     r"\beditor'?s note\b",
@@ -72,6 +72,9 @@ EXCUSE = [
     r"\bfrom promotional material\b",
     r"\bon a MaxCrit account\b",
     r"\b(our own (account|save|game)|ourselves|on our end)\b",
+    r"\b(page|source|site|link|notice|announcement)s? (was|were|is|are) (inaccessible|unavailable|blocked|not accessible)\b",
+    r"\bno (official )?(documentation|source|confirmation) (was|could be|has been) found\b",
+    r"\b(our|we) (searched|search(es)? (did|turned)|could ?n.t find|did ?n.t find)\b",
 ]
 
 # "X, not Y" as a habit. Each hit is listed; 3+ in one article is flagged as a habit.
