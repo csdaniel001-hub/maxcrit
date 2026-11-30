@@ -15,7 +15,11 @@ titles:
 sources:
 - title: Android store listing
   url: https://play.google.com/store/apps/details?id=com.nuntiusgames.shardsquad
+- title: "Nuntius Games: Shard Squad announcements (Android pre-registration, November 24)"
+  url: https://nuntiusgames.com/en/shard-squad/
   primary: true
+- title: "Happy Gamer: Shard Squad mobile release date"
+  url: https://happygamer.com/shard-squad-mobile-release-date-android-ios-188213/
 image: "/assets/img/shard-squad-mobile-release-december-10.jpg"
 image_url: "https://play-lh.googleusercontent.com/WUtfRXI9UmnfjQJIkOD1yNrptwtNObHmfGHpswiNroVP8hchymCSfTU0hNx-DJAUR0tYaHSuO-lC6FabLXfn_Tg=w1920"
 image_source: "https://play.google.com/store/apps/details?id=com.nuntiusgames.shardsquad"

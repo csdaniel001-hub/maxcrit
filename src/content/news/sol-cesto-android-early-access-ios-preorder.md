@@ -18,6 +18,10 @@ sources:
   primary: true
 - title: Sol Cesto on the App Store
   url: https://apps.apple.com/us/app/sol-cesto/id6753793164
+- title: "Droid Gamers: Sol Cesto enters Android early access"
+  url: https://www.droidgamers.com/news/sol-cesto/
+- title: "GamingonPhone: Sol Cesto mobile pre-registration"
+  url: https://gamingonphone.com/news/sol-cesto-is-heading-to-mobile-with-its-award-winning-tactical-roguelite-pre-registration-is-now-live/
 published_at: '2026-11-27T12:25:00Z'
 tier: 1
 image: "/assets/img/sol-cesto-android-early-access-ios-preorder.jpg"

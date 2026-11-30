@@ -17,6 +17,10 @@ sources:
 - title: TOREROWA official game overview
   url: https://en.torerowa.com/
   primary: true
+- title: "TOREROWA on Google Play: Season 15 update notes"
+  url: https://play.google.com/store/apps/details?id=com.asobimo.torerowa
+- title: "Gamenite: Season 15 launch and end date"
+  url: https://gamenite.de/torerowa-saison-15-dungeon-ebene-35/
 published_at: '2026-11-27T12:20:00Z'
 tier: 1
 image: "/assets/img/torerowa-season-15-guardians-of-the-treasure.jpg"

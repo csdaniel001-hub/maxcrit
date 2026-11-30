@@ -15,7 +15,11 @@ titles:
 sources:
 - title: Heartopia on the App Store
   url: https://apps.apple.com/us/app/heartopia/id6746151928
+- title: "Official Heartopia X post: Phase 2 dates and contents"
+  url: https://x.com/MyHeartopia/status/2121528573941195110
   primary: true
+- title: "Back2Gaming: Phase 2 activities and server event"
+  url: https://www.back2gaming.com/games/heartopias-my-little-pony-collab-returns-with-celestia-and-luna-outfits-through-december-27/
 published_at: '2026-11-27T12:30:00Z'
 tier: 1
 image: "/assets/img/heartopia-my-little-pony-phase-2.jpg"

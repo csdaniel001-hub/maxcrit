@@ -16,6 +16,12 @@ sources:
 - title: Vampire Therapist on the App Store
   url: https://apps.apple.com/us/app/vampire-therapist/id6742189122
   primary: true
+- title: "Pocket Gamer: Vampire Therapist on iOS and Android, November 24"
+  url: https://www.pocketgamer.com/vampire-therapist/coming-to-mobile/
+- title: "gamebiz: console release dates (BAFTA-nominated, Ultimate Games)"
+  url: https://gamebiz.jp/news/420436
+- title: Vampire Therapist on Steam
+  url: https://store.steampowered.com/app/2481020/Vampire_Therapist/
 image: "/assets/img/vampire-therapist-mobile-launch.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c4/ce/82/c4ce828d-e982-bc18-2a7b-35261c97929e/IMG_0011.png/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/vampire-therapist/id6742189122"

@@ -18,6 +18,10 @@ sources:
   primary: true
 - title: Lumi Master on the App Store
   url: https://apps.apple.com/us/app/lumi-master/id6754979232
+- title: "Inven Global: Bilibili's Season 2 announcement"
+  url: https://www.invenglobal.com/articles/29209/lumi-master-launches-season-2-darkness-and-spirits-on-november-27
+- title: "COGconnected: Season 2 launch details"
+  url: https://cogconnected.com/2026/11/lumi-master-season-2-launches-today-with-better-rewards-and-a-new-royal-lumi/
 published_at: '2026-11-27T12:20:00Z'
 tier: 1
 image: "/assets/img/lumi-master-season-2-dark-fairy-energy-inferallion.jpg"
