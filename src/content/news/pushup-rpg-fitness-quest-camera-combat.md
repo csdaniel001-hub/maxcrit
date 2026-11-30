@@ -44,9 +44,9 @@ image_alt: "Pushup RPG key art of the caped hero doing a push-up that sends a fi
 image_status: "candidate"
 ---
 
-Pushup RPG: Fitness Quest has one rule: to hit the monster, you have to hit the floor. The free iPhone and Android game from Kazakhstan-based ReLife Studio uses the front camera to count push-ups and squats, and every counted rep lands as an attack. Twenty push-ups, twenty hits.
+An illustrated fantasy world, character classes, equipment upgrades and live multiplayer are familiar territory for mobile RPGs. For independent developer Yerasyl Amanbek, they are also the foundations of a fitness game. Pushup RPG: Fitness Quest, from his Kazakhstan-based ReLife Studio, uses the front camera to count push-ups and squats, and every counted rep lands as an attack. Twenty push-ups, twenty hits.
 
-The studio, founded by Yerasyl Amanbek, calls it "a real RPG, not a rep counter", and the feature list backs that up: 48 monsters across eight biomes, loot from Common to Mythic, a three-path skill tree, guilds and 40-second live duels. The game has been out since June 25.
+The studio calls it "a real RPG, not a rep counter", and the feature list backs that up: 48 monsters across eight biomes, loot from Common to Mythic, a three-path skill tree, guilds and 40-second live duels. The game has been free on iPhone and Android since June 25.
 
 ## How a push-up becomes an attack
 
