@@ -1,7 +1,7 @@
 ---
-title: 'Wuthering Waves codes (November 2026): every reported code and reward'
-seo_title: 'Wuthering Waves codes: November 2026 rewards'
-summary: 1 reported Wuthering Waves code for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Wuthering Waves codes (December 2026): every reported code and reward'
+seo_title: 'Wuthering Waves codes: December 2026 rewards'
+summary: 1 reported Wuthering Waves code for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Wuthering Waves codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,6 +13,7 @@ platforms:
 - pc
 titles:
 - wuthering-waves
+updated_at: '2026-12-01T21:55:00Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/wuwa/codes/
@@ -21,7 +22,7 @@ sources:
 - title: keygold.gg
   url: https://keygold.gg/blog/detail/wuthering-waves-redeem-codes
 tldr:
-- <b>1 code</b> was reported as active on November 24, 2026.
+- <b>1 code</b> was reported as active on December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/wuthering-waves-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4c/e3/1d/4ce31d02-f4ee-6adb-0cf4-14577cdabda2/2.jpg/2600x2600bb.jpg"
@@ -33,7 +34,7 @@ image_status: "candidate"
 
 If you missed the latest special program, do not waste time trying its expired codes. There is still a standing gift code worth claiming if you have not used it already.
 
-Trackers are the source here, and the list was put together on November 24, 2026. Like any code, WUTHERINGGIFT may be deactivated, or end up region-locked or used up. Type it in capitals, as shown.
+Trackers are the source here, and the list was put together on December 1, 2026. Like any code, WUTHERINGGIFT may be deactivated, or end up region-locked or used up. Type it in capitals, as shown.
 
 ## Latest Wuthering Waves codes
 

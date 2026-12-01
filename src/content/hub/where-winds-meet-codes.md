@@ -1,6 +1,6 @@
 ---
-title: Where Winds Meet codes (November 2026)
-seo_title: Where Winds Meet codes (November 2026)
+title: Where Winds Meet codes (December 2026)
+seo_title: Where Winds Meet codes (December 2026)
 summary: Find current reported Where Winds Meet exchange codes, their Echo Jade and Resonating Melody rewards, and how to claim them on your character.
 keyword: where winds meet codes
 published_at: '2026-11-26T22:36:00Z'
@@ -14,8 +14,9 @@ platforms:
 titles:
 - where-winds-meet
 tldr:
-- 2 codes listed, checked November 26, 2026.
+- 2 codes listed, checked December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T21:55:00Z'
 sources:
 - title: Pocket Gamer code tracker
   url: https://www.pocketgamer.com/where-winds-meet/codes/
@@ -32,7 +33,7 @@ image_alt: "Official Where Winds Meet App Store gameplay screenshot"
 image_status: "candidate"
 ---
 
-Two substantial exchange codes are still reported as available for Where Winds Meet on November 26. Both have been identified by community trackers as originating from official promotions; the original promotional posts were not independently accessible. The pair is a better starting point than the long lists of small, random-looking strings circulating online. Some codes may already be deactivated, used up or region-locked.
+Two substantial exchange codes are still reported as available for Where Winds Meet as of December 1. Both have been identified by community trackers as originating from official promotions; the original promotional posts were not independently accessible. The pair is a better starting point than the long lists of small, random-looking strings circulating online. Some codes may already be deactivated, used up or region-locked.
 
 ## Current Where Winds Meet codes
 

@@ -1,6 +1,6 @@
 ---
-title: 'RAID: Shadow Legends codes for November 2026'
-seo_title: 'RAID: Shadow Legends codes (November 2026)'
+title: 'RAID: Shadow Legends codes for December 2026'
+seo_title: 'RAID: Shadow Legends codes (December 2026)'
 summary: 'Find official RAID: Shadow Legends starter codes, choose the right free Champion, and redeem rewards on
   mobile or PC without wasting your 72-hour window.'
 keyword: raid shadow legends codes
@@ -19,6 +19,7 @@ tldr:
 - Choose a single new-player code within 72 hours of registration.
 - A successful redemption starts a 24-hour cooldown.
 - Use the official web portal for mobile redemption.
+updated_at: '2026-12-01T21:55:00Z'
 sources:
 - title: Official new-player promo code table
   url: https://raidshadowlegends.com/promo-codes-new-players/
@@ -65,7 +66,7 @@ RAID: Shadow Legends offers new accounts a choice of free Champions through Plar
 | `GETMADAME` | Madame Serris | Sep 30, 2027 |
 | `GETUUGO` | Uugo | Sep 30, 2027 |
 
-Source: [Plarium's official November new-player table](https://raidshadowlegends.com/promo-codes-new-players/), checked November 25, 2026. All 13 are publisher-listed offers. The campaign expiry is separate from your personal 72-hour eligibility window. BORN2BURN, BURNITUP, POISONPOWER and STRIKEFAST are unavailable in Belarus and Russia under the published terms.
+Source: [Plarium's official November new-player table](https://raidshadowlegends.com/promo-codes-new-players/), checked December 1, 2026. All 13 are publisher-listed offers. The campaign expiry is separate from your personal 72-hour eligibility window. BORN2BURN, BURNITUP, POISONPOWER and STRIKEFAST are unavailable in Belarus and Russia under the published terms.
 
 ## Which starter code should you choose?
 

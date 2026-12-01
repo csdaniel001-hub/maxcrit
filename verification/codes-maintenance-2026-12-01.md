@@ -43,3 +43,11 @@ Remaining codes hubs still say November; they follow in the next batches.
 - girls-frontline-2-exilium: GachaFeed (checked Dec 1 16:01 UTC) lists all 7 codes active; month refresh.
 - etheria-restart, aniimo: month refresh, no code changes.
 - afk-arena: deferred to batch 6. All six hub codes ended Nov 29/30; Pocket Gamer (updated Nov 21) is stale (still lists 8VTSEWMEYJ as active) and not usable as a source.
+
+## Batch 6 (2026-12-01, ~21:55 UTC)
+
+- afk-arena: all six hub codes passed their listed end times (Nov 29 16:00 and Nov 30 15:59 UTC). Both hub sources unreachable from here; Pocket Gamer (updated Nov 21) is stale and not used. Page rewritten as no-active-codes with the six in an expired table.
+- arknights-endfield: ENDFIELDSTEAM removed (GachaFeed: expired 6 days ago). AKEGACHAGAMING removed (in no reachable source). ZAU2SYXHWX5L4ZH, ENDFIELD4PC, ENDFIELDGIFT kept on game.guide (checked Dec 1, two marked permanent); GachaFeed does not list them and shows 0 working, noted on page. Expired list added from game.guide.
+- neverness-to-everness: CALLELYMS retired (GachaFeed and gachage.win: ended Nov 30). COMEBACK mentioned as disputed (GachaFeed working; gachage.win notes Pocket Tactics marks it expired). Page is now no-confirmed-code.
+- sword-of-convallaria: MOONCAKE2026EN is the only code both trackers list as working. Eight others marked Disputed in the table rather than removed (Pocket Gamer, updated Dec 1, lists them active; GachaFeed: "marked expired by a source"); all nine share an Oct 5 issue date with no end dates, so the reader gets both views.
+- wuthering-waves (WUTHERINGGIFT in all three sources), raid-shadow-legends (official Plarium table), monster-hunter-now (Pocket Gamer Nov 22 + etims), where-winds-meet (respawndex Nov 29): month refresh, no code changes.

@@ -1,10 +1,11 @@
 ---
-title: 'Neverness to Everness codes (November 2026): every reported code and reward'
-seo_title: 'Neverness to Everness codes: November 2026 rewards'
-summary: 1 reported Neverness to Everness code for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Neverness to Everness codes (December 2026): active and expired codes'
+seo_title: 'Neverness to Everness codes: December 2026 rewards'
+summary: 'Neverness to Everness codes for December 2026: CALLELYMS has ended, one disputed code remains, plus how to redeem the next one.'
 keyword: Neverness to Everness codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
+updated_at: '2026-12-01T21:55:00Z'
 genres:
 - rpg
 platforms:
@@ -21,8 +22,9 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/nte/codes/
 tldr:
-- <b>1 code</b> was reported as active on November 24, 2026.
-- 'CALLELYMS has a listed deadline: Nov 30.'
+- No code is confirmed by more than one tracker as of December 1, 2026.
+- CALLELYMS ended on November 30.
+- COMEBACK (1 Fabricated Dice) is disputed between trackers.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/neverness-to-everness-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/cc/48/9fcc48a5-13f0-eba0-15d2-3cbd61a02f5d/2208x1242-04.jpg/2600x2600bb.jpg"
@@ -32,25 +34,21 @@ image_alt: "Official App Store screenshot of NTE: Neverness to Everness"
 image_status: "candidate"
 ---
 
-If you are exploring Hethereau, check the most recent gift before you head back into the city. Community trackers disagree about the older strings, so count them as a bonus if they work.
+CALLELYMS, the last dated gift for Hethereau, ended on November 30. As of December 1, 2026, no Neverness to Everness code is confirmed by more than one tracker, so this page keeps the redemption steps ready for the next one.
 
-We gathered these from public trackers on November 24, 2026. Some may be used up or region-locked, and others may have been deactivated already. Enter each one in Redeem Code with the capitals unchanged.
+New codes may be deactivated early, used up or region-locked: China-server and Global codes are not interchangeable. Enter each one in Redeem Code with the capitals unchanged.
 
 ## Latest Neverness to Everness codes
 
-| Code | Reward | Expiry |
-| --- | --- | --- |
-| `CALLELYMS` | Not listed | Nov 30 |
-
-CALLELYMS is attributed to the official Discord by a November 24 tracker; Prydwen’s older list has no active entries.
+No confirmed codes right now. One is worth a quick try: `COMEBACK` (1 Fabricated Dice, no end date) is listed as working by GachaFeed on December 1, while gachage.win notes that another tracker marks it expired.
 
 ## How to use this list
 
-CALLELYMS runs until November 30, so claim it before anything else. Each code should pay out one time on an account, whatever server you switch to. Rewards go to the mailbox once the prologue has unlocked it.
+Each code should pay out one time on an account, whatever server you switch to. Rewards go to the mailbox once the prologue has unlocked it.
 
 ## Expired or retired codes
 
-`EXENORESPONSE`, `HIOLDFRIEND`, `INVALIDNUMBER`.
+`CALLELYMS` (Nov 30), `NTENIGHT1021` (Nov 11), `BLACKBIRDHERE`, `BLACKBIRDINNTE`, `WONDERLOGGIFT`, `NTEGIFT`, `EXENORESPONSE`, `HIOLDFRIEND`, `INVALIDNUMBER`.
 
 ## How to redeem Neverness to Everness codes
 

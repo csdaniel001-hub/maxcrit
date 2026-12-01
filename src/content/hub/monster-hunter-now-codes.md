@@ -1,6 +1,6 @@
 ---
-title: Monster Hunter Now codes (November 2026)
-seo_title: Monster Hunter Now codes (November 2026)
+title: Monster Hunter Now codes (December 2026)
+seo_title: Monster Hunter Now codes (December 2026)
 summary: Find five reported Monster Hunter Now offer codes for Paintballs, refining parts, Tracker Scopes and more, plus web redemption instructions.
 keyword: monster hunter now codes
 published_at: '2026-11-26T22:36:00Z'
@@ -13,8 +13,9 @@ platforms:
 titles:
 - monster-hunter-now
 tldr:
-- 5 codes listed, checked November 26, 2026.
+- 5 codes listed, checked December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T21:55:00Z'
 sources:
 - title: Pocket Gamer promo code tracker
   url: https://www.pocketgamer.com/monster-hunter-now/promo-codes/

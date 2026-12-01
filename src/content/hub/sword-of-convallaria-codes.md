@@ -1,9 +1,10 @@
 ---
-title: Sword of Convallaria codes (November 2026)
-seo_title: Sword of Convallaria codes (November 2026)
-summary: Find nine reported Sword of Convallaria gift codes, including Hope Luxite rewards, with redemption instructions for the global mobile version.
+title: Sword of Convallaria codes (December 2026)
+seo_title: Sword of Convallaria codes (December 2026)
+summary: 'Sword of Convallaria codes for December 2026: one code both trackers agree on, eight that are disputed, and how to redeem them on Global.'
 keyword: sword of convallaria codes
 published_at: '2026-11-26T22:36:00Z'
+updated_at: '2026-12-01T21:55:00Z'
 hub_type: codes
 genres:
 - rpg
@@ -15,7 +16,8 @@ platforms:
 titles:
 - sword-of-convallaria
 tldr:
-- 9 codes listed, checked November 26, 2026.
+- 1 code is listed as working by both trackers on December 1, 2026.
+- 8 older codes are disputed and may have ended.
 - Some codes may already be deactivated, used up or region-locked.
 sources:
 - title: Pocket Gamer Sword of Convallaria codes
@@ -31,23 +33,23 @@ image_alt: "Official Sword of Convallaria Sagas of Ice and Blood artwork"
 image_status: "candidate"
 ---
 
-Nine Sword of Convallaria codes appear on both of the code trackers consulted for this update. Six have a specific Hope Luxite quantity reported, while the other three do not have a reliably established amount in our sources. The listings cover the global version. Some codes may already be deactivated, used up or region-locked.
+Only one Sword of Convallaria code, MOONCAKE2026EN, is listed as working by both trackers on December 1, 2026. The other eight are disputed: Pocket Gamer still lists them as active, while GachaFeed marks them expired. The listings cover the global version. Some codes may already be deactivated, used up or region-locked.
 
 ## Current Sword of Convallaria codes
 
 | Code | Reward | Availability |
 | --- | --- | --- |
 | `MOONCAKE2026EN` | 300 Hope Luxites | Reported available |
-| `2YEARSWITHEN` | Free rewards; amount unconfirmed | Reported available |
-| `EN2NDANNIV` | Free rewards; amount unconfirmed | Reported available |
-| `THANKYOU2EN` | Free rewards; amount unconfirmed | Reported available |
-| `elamanEN2026` | 300 Hope Luxites | Reported available |
-| `1NHALFHBDEN` | 200 Hope Luxites | Reported available |
-| `ENFUTURE` | 200 Hope Luxites | Reported available |
-| `PEACE26EN` | 200 Hope Luxites | Reported available |
-| `SOCWITCHER3EN` | 200 Hope Luxites | Reported available |
+| `2YEARSWITHEN` | Free rewards; amount unconfirmed | Disputed |
+| `EN2NDANNIV` | Free rewards; amount unconfirmed | Disputed |
+| `THANKYOU2EN` | Free rewards; amount unconfirmed | Disputed |
+| `elamanEN2026` | 300 Hope Luxites | Disputed |
+| `1NHALFHBDEN` | 200 Hope Luxites | Disputed |
+| `ENFUTURE` | 200 Hope Luxites | Disputed |
+| `PEACE26EN` | 200 Hope Luxites | Disputed |
+| `SOCWITCHER3EN` | 200 Hope Luxites | Disputed |
 
-The six specified currency rewards total 1,400 Hope Luxites if all six codes work. The three remaining offers are not included in that calculation. No specific future expiry date is established for the shortlist, so the combined amount is conditional on successful redemption.
+Redeem MOONCAKE2026EN first. The disputed codes cost nothing to try, and the five with a listed amount would add 1,100 Hope Luxites if they still work.
 
 ## How to redeem Sword of Convallaria codes
 
