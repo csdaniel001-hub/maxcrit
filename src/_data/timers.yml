@@ -31,3 +31,4 @@
 - { label: "Themed Promo Card Events", game: pokemon-tcg-pocket, ends: "2026-12-26T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
 - { label: "Banners of Asgard open beta closes", game: banners-of-asgard, ends: "2026-12-07T11:00:00Z", url: "/news/banners-of-asgard-mobile-beta-launch.html", kind: event }
 - { label: "BrownDust2 December coupon 2026BD2DEC", game: brown-dust-2, ends: "2026-12-31T14:59:00Z", url: "/hub/codes/brown-dust-2-codes.html", kind: event }
+- { label: "Clash Royale Naughty or Nice gifts: last chance to claim", game: clash-royale, ends: "2026-12-27T09:00:00Z", url: "/news/clash-royale-barbarian-king-archer-queen-evolution.html", kind: event }

@@ -1,9 +1,10 @@
 ---
 title: "How to fix FPS drops and stuttering in mobile games"
-seo_title: "How to Fix FPS Drops in Android and iPhone Games"
-summary: "Work out why a mobile game stutters, why a 120Hz phone can still run games at 60 FPS, and which settings to change first on Android and iPhone."
+seo_title: "Fix Mobile Game FPS Drops & Stutter on Android and iPhone"
+summary: "Fix mobile game stutter by checking heat, battery saver, refresh-rate caps and graphics settings, and tell FPS drops apart from network lag."
 keyword: "fix FPS drops mobile games"
 published_at: 2026-11-26T19:59:00Z
+updated_at: '2026-12-01T22:00:00Z'
 hub_type: guides
 tier: 2
 review_by: 2027-02-26

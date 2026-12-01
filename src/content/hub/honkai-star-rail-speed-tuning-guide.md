@@ -1,9 +1,10 @@
 ---
 title: 'Honkai: Star Rail Speed tuning guide: Action Value, breakpoints and Elation'
-seo_title: 'Honkai Star Rail Speed Tuning and SPD Breakpoints'
-summary: 'Calculate Action Value, choose 134 or 161 SPD, tune Sunday and Himeko • Nova, and see why Elation characters gain from even higher Speed.'
-keyword: honkai star rail speed tuning guide
+seo_title: 'Honkai Star Rail SPD Breakpoints: 134, 161 and Tuning'
+summary: 'Find your Honkai: Star Rail Speed breakpoint: 134, 143, 161 or 201 SPD by turn count, plus Action Value maths, Sunday tuning and Elation scaling.'
+keyword: Honkai Star Rail SPD breakpoints
 published_at: '2026-11-25T18:22:00Z'
+updated_at: '2026-12-01T22:00:00Z'
 genres:
 - rpg
 platforms:
@@ -73,6 +74,8 @@ SPD and AV describe different things. SPD is a stat; AV is the remaining distanc
 ## Speed breakpoints for Memory of Chaos
 
 In Memory of Chaos, the first cycle lasts 150 AV and every later cycle lasts 100 AV. Icy Veins adds that clearing a wave inside that first cycle starts the next wave back at 150 AV. The table below models one uninterrupted wave with no SPD changes, action advance, delays or extra turns.
+
+134 SPD gives two actions in the first 150 AV, 121 gives three within 250 AV, 161 gives four within 250 AV, 143 gives five within 350 AV, and 201 gives three in the first 150 AV.
 
 | SPD | Natural turn interval | Turns before 150 AV | Turns before 250 AV | Turns before 350 AV |
 |---:|---:|---:|---:|---:|

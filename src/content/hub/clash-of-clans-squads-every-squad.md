@@ -1,10 +1,11 @@
 ---
 title: "Clash of Clans Squads: every Squad, its Town Hall, troops and ability"
-seo_title: "Clash of Clans Squads: full list with abilities"
-summary: "All 12 Clash of Clans Squads from the Clash of Titans update: when each unlocks, which troops it holds, its housing space and what its ability does."
-keyword: "Clash of Clans Squads list"
+seo_title: "Clash of Clans Squads: All 12 Squads, Unlocks & Abilities"
+summary: "Compare all 12 Clash of Clans Squads by Town Hall, troops and housing space, and see which abilities and upgrades only unlock at Town Hall 19."
+keyword: "Clash of Clans Squads"
 hub_type: guides
 published_at: 2026-11-23T17:10:00Z
+updated_at: '2026-12-01T22:00:00Z'
 genres: [strategy]
 platforms: [ios, android]
 titles: [clash-of-clans]
@@ -66,6 +67,8 @@ For Splash Resistance, a lower number is better: it caps how many members of one
 
 If you're below Town Hall 19, you get the Squads up to your Town Hall at Squad Level 1, which means no ability yet, since abilities start at Squad Level 2. You still get the core benefits: one-tap deployment, the preset formation and the housing space saving.
 
-At Town Hall 19, Squad upgrades unlock the abilities and, on the level 3 values in the table, stronger versions of them. The P.E.K.K.A Titan and Baby Dragon Squads also get cheaper in housing space at level 3.
+At Town Hall 19, Squad upgrades unlock the abilities and, on the level 3 values in the table, stronger versions of them. The P.E.K.K.A Titan and Baby Dragon Squads also get cheaper in housing space at level 3. Since every ability arrives at level 2, taking the Squads you use most to level 2 first gets you the most for the fewest upgrades.
+
+Below Town Hall 19, pick a Squad by its troops and housing cost alone. The Dragon Squad takes 85 housing space, which makes it the core of an army, while the Wall Breaker Squad at 8 is a small add-on.
 
 We'll update this page when Supercell adds new Squads or changes the values.
