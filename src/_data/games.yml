@@ -871,3 +871,9 @@ tokyo-revengers-unlimited:
   appstore: "https://apps.apple.com/us/app/tokyo-revengers-unlimited/id6698853161"
   googleplay: "https://play.google.com/store/apps/details?id=jp.goodsmile.revenge"
   status: "Live"
+gudnak:
+  name: "Gudnak Digital"
+  publisher: "Chaotic Great"
+  official: "https://gudnak.com/digital"
+  googleplay: "https://play.google.com/store/apps/details?id=com.alphagudnak.game"
+  status: "Android Early Access; iOS test build on TestFlight"
