@@ -121,17 +121,21 @@ banner_tracker:
 
 ## Next Genshin Impact banners
 
-Version 7.3 is projected for 16 December 2026, with its banner lineup pending the official reveal. Zibai and Linnea headline the current Version 7.2 wishes through 15 December, alongside Epitome Invocation and the Natlan Chronicled Wish.
+The next Genshin Impact banners arrive with Version 7.3, which we expect on 16 December. Until then, Zibai and Linnea are the ones to pull for, and the page below tracks every banner since Luna IV so you can see who is overdue a rerun.
 
 {% include "genshin-wish-v3.njk" %}
 
 ## Boosted 4-stars and shared pity
 
-Both limited character banners feature the same boosted 4-stars: Illuga (Geo), Aino (Hydro) and Ningguang (Geo). The two character wishes share a guarantee counter. Pulls towards Zibai and Linnea therefore contribute to the same character-event pity, whereas spending on Epitome Invocation or the Chronicled Wish does not advance it.
+Both character banners boost the same three 4-stars: Illuga (Geo), Aino (Hydro) and Ningguang (Geo). Zibai's and Linnea's banners also share one pity counter, so every pull on either one counts towards your next guarantee. Pulls on Epitome Invocation or the Chronicled Wish don't.
 
 ## Anastasya and Danica
 
-HoYoverse has introduced Anastasya, the Tsaritsa of All Snezhnaya, and Danica, the head maid of the Zapolyarny Palace Court. Anastasya’s official profile lists a Cryo Gnosis; Danica’s lists an Electro Stellar Linchpin. Character introductions are separate from Event Wish announcements, so treat their banner placement, rarity and release dates as pending. If either is your target, keep your reserved Fates until the lineup is revealed. The projected 7.3 date follows the 42-day interval between the 23 September and 4 November maintenance schedules; it is a planning estimate rather than a confirmed launch time.
+HoYoverse has introduced Anastasya, the Tsaritsa of All Snezhnaya, and Danica, the head maid of the Zapolyarny Palace Court. Anastasya's official profile lists a Cryo Gnosis and Danica's an Electro Stellar Linchpin.
+
+An introduction isn't a banner announcement, though. Neither character has a rarity, a banner or a release date yet, so if you want one of them, hold your Fates until the 7.3 lineup is out.
+
+The 16 December date is our estimate, not HoYoverse's. Versions 7.1 and 7.2 arrived 42 days apart (23 September and 4 November), and 7.3 would follow the same rhythm.
 
 ## Version 7.2 weapon and Chronicled Wish pools
 
@@ -147,6 +151,6 @@ The Natlan pool's 4-star characters are Ifa, Iansan, Ororon and Kachina. Its lim
 
 ## Planning your next pulls
 
-Count your available Intertwined Fates by the deadline for your account server, rather than your physical location. The Phase II notices specify the same server-local end time for all four pools; Asia and TW, HK, MO reach that deadline 13 hours before America. The countdowns use UTC and stop at the published closing minute. A projected patch date never receives a live countdown.
+The deadline that matters is your account server's, not your own time zone. All four banners end at the same server time, which means Asia and TW, HK, MO lose them 13 hours before America. Pick your server in the tracker above to see your own countdown.
 
-If your next priority is a character from Version 7.3, reserve Fates for the character-event pool. Wishes spent in the independent weapon and Chronicled Wish pools do not advance that guarantee. For cost planning, use our [Genshin Impact pity and guarantee guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html). The [event calendar](/hub/events/genshin-impact-events.html) and [redeem codes tracker](/hub/codes/genshin-impact-codes.html) help you identify additional rewards before the current phase ends.
+Saving for someone in 7.3? Keep your Fates for the character banner, because weapon and Chronicled Wish pulls don't move that pity. For cost planning, use our [Genshin Impact pity and guarantee guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html). The [event calendar](/hub/events/genshin-impact-events.html) and [redeem codes tracker](/hub/codes/genshin-impact-codes.html) list the extra Primogems you can still collect before this phase ends.
