@@ -123,7 +123,7 @@ banner_tracker:
 
 Version 7.3 is projected for 16 December 2026, with its banner lineup pending the official reveal. Zibai and Linnea headline the current Version 7.2 wishes through 15 December, alongside Epitome Invocation and the Natlan Chronicled Wish.
 
-{% include "genshin-wish-db.njk" %}
+{% include "genshin-wish-v3.njk" %}
 
 ## Boosted 4-stars and shared pity
 

@@ -31,3 +31,12 @@ Checked by Claude, 2026-12-01 ~20:00 UTC. Every official source was opened in fu
 - Art: official portraits, weapon icons, element icons and rarity data from HoYoverse's HoYoLAB wiki API, credited "© HoYoverse" on the page. Wish-type glyphs drawn by MaxCrit.
 - Browser test (Playwright, 1440 and 390 px): server switch updates countdown and rerun days, search/element highlight, sort, mobile clip, no horizontal overflow, no script errors.
 - Daniel approved the redesign direction and asked for the remaining steps on 2026-12-01 (21:41 Budapest).
+
+## r3 (2026-12-01, visual redesign v3, Daniel's feedback "still looks very AI")
+
+- Replaced the v2 include (genshin-wish-db.*) with genshin-wish-v3.njk/.css/.js. Same data model (genshinWish.js) and same verified archive; no factual changes.
+- Removed: monospaced capital labels, LIVE pill, digital countdown, slash/glyph headings, gradient bars, run pips, cyan/magenta decoration.
+- Colours: MaxCrit navy and pink. Element colour kept only where it belongs to a character (thin edge under hero cards, official element icons), per Daniel.
+- Copy: end date and next-version date now rendered from data (no hardcoded dates). "Pick one" replaced with "Choose one of these five as your target", names under portraits.
+- Function kept: server select (remembered per browser) recomputes countdown, rerun days and live status; rerun table sorts by wait/runs/A–Z; history search and element highlight; history newest first with links to each official notice.
+- Checked: desktop 1280 and mobile 390 screenshots, no horizontal overflow, no JS errors; check.js 0 errors.
