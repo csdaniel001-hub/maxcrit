@@ -1,10 +1,11 @@
 ---
-title: 'Reverse: 1999 codes (November 2026): every reported code and reward'
-seo_title: 'Reverse: 1999 codes: November 2026 rewards'
-summary: '7 reported Reverse: 1999 codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+title: 'Reverse: 1999 codes (December 2026): every reported code and reward'
+seo_title: 'Reverse: 1999 codes: December 2026 rewards'
+summary: '6 reported Reverse: 1999 codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
 keyword: 'Reverse: 1999 codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
+updated_at: '2026-12-01T21:10:00Z'
 genres:
 - rpg
 platforms:
@@ -20,7 +21,7 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/re1999/codes/
 tldr:
-- <b>7 codes</b> were reported as active on November 24, 2026.
+- <b>6 codes</b> were reported as active on December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/reverse-1999-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/ba/2e/e9ba2ec8-5e11-e5cf-4207-a1539d196642/5.2732x2048.jpg/2600x2600bb.jpg"
@@ -32,13 +33,12 @@ image_status: "candidate"
 
 Build up your supply of Clear Drops and character-development resources before your next summons. Several older gifts are still reported on community lists, although their actual availability can change without notice.
 
-These codes come from public trackers as of November 24, 2026. Clear Drop gifts may be deactivated without warning, and a few can be region-locked or used up. Paste each one exactly, since mixed-case strings such as GhostAlert must match letter for letter.
+These codes come from public trackers as of December 1, 2026. Clear Drop gifts may be deactivated without warning, and a few can be region-locked or used up. Paste each one exactly, since mixed-case strings such as DaisyinRuins must match letter for letter.
 
 ## Latest Reverse: 1999 codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `GhostAlert` | 30 Clear Drops; 3 Enlighten III; 20,000 Dust; 20,000 Sharpodonty | No end date given |
 | `EndlessHorn` | 30 Clear Drops; 1 Delicate Insight Casket; 3 Moment of Dissonance; Dust (amount disputed) | No end date given |
 | `DaisyinRuins` | 30 Clear Drops; 20,000 Dust; 20,000 Sharpodonty; 1 Jar of Picrasma Candy | No end date given |
 | `EchoStone` | 30 Clear Drops; 3 Enlighten III; 20,000 Sharpodonty; 2 Fine Insight Packages | No end date given |
@@ -46,7 +46,7 @@ These codes come from public trackers as of November 24, 2026. Clear Drop gifts 
 | `5YRBRF9` | 19,999 Dust; 19,999 Sharpodonty; 3 Fine Insight Packages | No end date given |
 | `Gachagaming1999` | 15,000 Dust; 3 Enlighten II; 1 Jar of Picrasma Candy; 1 Delicate Insight Casket | No end date given |
 
-These seven codes were corroborated by a dated secondary roundup; the newest November 24 tracker counts differ.
+These six codes were corroborated by a dated secondary roundup. GhostAlert has been dropped: game.guide lists it as expired on November 30, while gachage.win still shows it working, so try it only as a long shot.
 
 ## How to use this list
 

@@ -1,7 +1,7 @@
 ---
-title: 'Girls'' Frontline 2: Exilium codes (November 2026): every reported code and reward'
-seo_title: 'Girls'' Frontline 2: Exilium codes: November 2026 rewards'
-summary: '7 reported Girls'' Frontline 2: Exilium codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+title: 'Girls'' Frontline 2: Exilium codes (December 2026): every reported code and reward'
+seo_title: 'Girls'' Frontline 2: Exilium codes: December 2026 rewards'
+summary: '7 reported Girls'' Frontline 2: Exilium codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
 keyword: 'Girls'' Frontline 2: Exilium codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,6 +13,7 @@ platforms:
 - pc
 titles:
 - girls-frontline-2-exilium
+updated_at: '2026-12-01T21:10:00Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/gfl2/codes/
@@ -23,7 +24,7 @@ sources:
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/gfl2-exilium/codes/
 tldr:
-- <b>7 codes</b> were reported as active on November 24, 2026.
+- <b>7 codes</b> were reported as active on December 1, 2026.
 - 'BKBJ7WXMD7 has a listed deadline: Dec 30.'
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/girls-frontline-2-exilium-codes.jpg"
@@ -36,7 +37,7 @@ image_status: "candidate"
 
 The second anniversary brings seven reported gift codes for Commanders. The same December deadline is listed for all seven, although compatibility can depend on your publisher and server.
 
-We rounded these up from public trackers on November 24, 2026. Expect gaps: any one of them may be deactivated ahead of the December 30 date, used up once its claims run out, or region-locked to one publisher's edition. Paste each string with its capitals intact.
+We rounded these up from public trackers on December 1, 2026. Expect gaps: any one of them may be deactivated ahead of the December 30 date, used up once its claims run out, or region-locked to one publisher's edition. Paste each string with its capitals intact.
 
 ## Latest Girls' Frontline 2: Exilium codes
 

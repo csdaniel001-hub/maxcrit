@@ -32,3 +32,14 @@ Remaining codes hubs still say November; they follow in the next batches.
 - Searched for new codes for NIKKE, Black Desert Mobile and Diablo Immortal (web search; Pocket Gamer, kupon.kr, GachaFeed, KeyGold, mobi.gg, Blizzard news). None found: Pocket Gamer's BDM list (Nov 21) carries only old codes, with ATUMACH*/BANQUETFORTHANKS in its expired section; kupon.kr lists CRIMSONXBDM ended Nov 30 and DEVCOMMENTARY26 ended Oct 26; mobi.gg reports no valid Diablo Immortal codes; EASTGATE dates from Blizzard's Feb 11, 2026 post with no current status.
 - Black Desert Mobile and Diablo Immortal rewritten like NIKKE: "no active codes right now" near the top, recently expired codes listed, redemption steps kept. Diablo Immortal's research-narration line ("could not be independently retrieved") removed.
 - Editorial standard, codes row: "no new page for a game with no active code"; existing pages stay up and say so plainly.
+
+## Batch 5 (2026-12-01, ~21:10 UTC)
+
+- solo-leveling-arise, zenless-zone-zero: month refresh, no code changes. 3BRINGER1202 (ZZZ) appears on GachaFeed only; not added.
+- reverse-1999: GhostAlert removed (game.guide: expired Nov 30; gachage.win Dec 2: active; disputed). Six codes remain.
+- chaos-zero-nightmare: CZNNEWPDGIFT1ST/2ND/3RD retired (ended Nov 30 14:59 UTC per kupon.kr and GachaFeed). No Global code confirmed by two trackers. CZNNOVEMBERGIFT2 listed with kupon.kr's Korean-version-only note (GachaFeed lists it without region). THANKYOUCZN mentioned as GachaFeed-only (credits official forum, ends Dec 2). CZNNOVEMBERGIFT end Nov 17 (GachaFeed "expired 14 days ago"). Removed the old "Nobody here has run them" line.
+- afk-journey: HQC0ZFSC6QYTX removed (Pocket Gamer: expired; newgamescout: working; disputed).
+- honkai-star-rail: GachaFeed (Dec 1) lists all 10 codes active; month refresh.
+- girls-frontline-2-exilium: GachaFeed (checked Dec 1 16:01 UTC) lists all 7 codes active; month refresh.
+- etheria-restart, aniimo: month refresh, no code changes.
+- afk-arena: deferred to batch 6. All six hub codes ended Nov 29/30; Pocket Gamer (updated Nov 21) is stale (still lists 8VTSEWMEYJ as active) and not usable as a source.

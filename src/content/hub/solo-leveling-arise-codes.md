@@ -1,7 +1,7 @@
 ---
-title: 'Solo Leveling:Arise codes (November 2026): every reported code and reward'
-seo_title: 'Solo Leveling:Arise codes: November 2026 rewards'
-summary: 8 reported Solo Leveling:Arise codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Solo Leveling:Arise codes (December 2026): every reported code and reward'
+seo_title: 'Solo Leveling:Arise codes: December 2026 rewards'
+summary: 8 reported Solo Leveling:Arise codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Solo Leveling:Arise codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,6 +12,7 @@ platforms:
 - android
 titles:
 - solo-leveling-arise
+updated_at: '2026-12-01T21:00:00Z'
 sources:
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/solo-leveling-arise/codes/
@@ -24,7 +25,7 @@ sources:
 - title: coupon.netmarble.com
   url: https://coupon.netmarble.com/sololv
 tldr:
-- <b>8 codes</b> were reported as active on November 24, 2026.
+- <b>8 codes</b> were reported as active on December 1, 2026.
 - '25THANNIV has a listed deadline: Dec 16.'
 - Redeem through the official page (Netmarble's coupon portal) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
@@ -38,7 +39,7 @@ image_status: "candidate"
 
 The latest Hunter update brings another batch of reported coupon codes. Start with the three November releases, then check the anniversary rewards to strengthen your roster without spending Essence Stones.
 
-Trackers provided the coupons for this November 24, 2026 list. Coupons may be deactivated at short notice, region-locked per server or used up once the claim cap fills, so if one is refused, carry on with the next. Enter them with the exact capitals in Redeem Code or on Netmarble's portal.
+Trackers provided the coupons for this December 1, 2026 list. Coupons may be deactivated at short notice, region-locked per server or used up once the claim cap fills, so if one is refused, carry on with the next. Enter them with the exact capitals in Redeem Code or on Netmarble's portal.
 
 ## Latest Solo Leveling:Arise codes
 

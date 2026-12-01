@@ -1,7 +1,7 @@
 ---
-title: 'Honkai: Star Rail codes (November 2026): every reported code and reward'
-seo_title: 'Honkai: Star Rail codes: November 2026 rewards'
-summary: '10 reported Honkai: Star Rail codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+title: 'Honkai: Star Rail codes (December 2026): every reported code and reward'
+seo_title: 'Honkai: Star Rail codes: December 2026 rewards'
+summary: '10 reported Honkai: Star Rail codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
 keyword: 'Honkai: Star Rail codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,6 +13,7 @@ platforms:
 - pc
 titles:
 - honkai-star-rail
+updated_at: '2026-12-01T21:10:00Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/hsr/codes/
@@ -23,7 +24,7 @@ sources:
 - title: pcgamer.com
   url: https://www.pcgamer.com/honkai-star-rail-codes/
 tldr:
-- <b>10 codes</b> were reported as active on November 24, 2026.
+- <b>10 codes</b> were reported as active on December 1, 2026.
 - Redeem through the official page (the official Star Rail redemption page) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/honkai-star-rail-codes.jpg"
@@ -36,7 +37,7 @@ image_status: "candidate"
 
 Every extra Stellar Jade counts when you are saving for a Warp. These codes offer currency, Fuel and other Trailblazing supplies.
 
-This list was compiled from code trackers' public lists on November 24, 2026. Any code may be deactivated, used up or region-locked by the time you try it. Copy the capitals exactly into Redemption Code or the HoYoverse gift page.
+This list was compiled from code trackers' public lists on December 1, 2026. Any code may be deactivated, used up or region-locked by the time you try it. Copy the capitals exactly into Redemption Code or the HoYoverse gift page.
 
 ## Latest Honkai: Star Rail codes
 

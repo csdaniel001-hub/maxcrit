@@ -1,6 +1,6 @@
 ---
-title: 'Etheria: Restart codes (November 2026)'
-seo_title: 'Etheria: Restart codes (November 2026)'
+title: 'Etheria: Restart codes (December 2026)'
+seo_title: 'Etheria: Restart codes (December 2026)'
 summary: 'Find the reported Etheria: Restart ETHERIASS6 gift code for Anima Prototypes, with the in-game redemption route and account eligibility advice.'
 keyword: 'etheria: restart codes'
 published_at: '2026-11-26T22:36:00Z'
@@ -15,8 +15,9 @@ platforms:
 titles:
 - etheria-restart
 tldr:
-- 1 code listed, checked November 26, 2026.
+- 1 code listed, checked December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T21:10:00Z'
 sources:
 - title: Respawndex code tracker
   url: https://respawndex.com/codes/etheria-restart

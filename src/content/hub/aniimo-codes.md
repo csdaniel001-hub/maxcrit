@@ -1,7 +1,7 @@
 ---
-title: Aniimo codes for November 2026 and how to redeem them
-seo_title: Aniimo codes (November 2026) and how to redeem
-summary: Two Aniimo gift codes reported active in November 2026, worth 30 Glimmer, 20,000 Credits and 5 Aniipod Pro, and how to redeem them.
+title: Aniimo codes for December 2026 and how to redeem them
+seo_title: Aniimo codes (December 2026) and how to redeem
+summary: Two Aniimo gift codes reported active in December 2026, worth 30 Glimmer, 20,000 Credits and 5 Aniipod Pro, and how to redeem them.
 keyword: aniimo codes
 published_at: '2026-11-25T19:37:00Z'
 genres:
@@ -16,6 +16,7 @@ tldr:
 - <b>Two codes</b> are listed as active by code trackers in late November.
 - Redeem them through Settings > Account > Gift Code Redemption.
 - Codes are case-sensitive, and rewards arrive in Mail.
+updated_at: '2026-12-01T21:10:00Z'
 sources:
 - title: GameWith Aniimo code guide, updated November 23
   url: https://gamewith.ai/aniimo/en/articles/how-to-redeem-codes
@@ -37,7 +38,7 @@ image_status: "candidate"
 
 Two codes, 30 free Glimmer and 5 Aniipod Pro: that's what Aniimo has going right now, and it takes under a minute to claim.
 
-These codes were rounded up on November 25, 2026, from code trackers that list them as active as of their November updates. Some codes may already be deactivated, used up or region-locked, so if one fails, move on to the next. Codes are case-sensitive: copy them exactly as written.
+These codes were rounded up on December 1, 2026, from code trackers that list them as active as of their November updates. Some codes may already be deactivated, used up or region-locked, so if one fails, move on to the next. Codes are case-sensitive: copy them exactly as written.
 
 ## Active Aniimo codes
 
