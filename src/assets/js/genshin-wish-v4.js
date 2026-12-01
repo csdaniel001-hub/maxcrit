@@ -4,23 +4,25 @@
   if (!root) return;
   const DAY = 864e5;
   const inst = (local, off) => Date.parse(local + 'Z') - off * 3600e3;
-  const sel = root.querySelector('[data-gv-srv]');
+  const btns = [...root.querySelectorAll('[data-gv-srv]')];
   const KEY = 'mc-gv-srv';
-  try { const v = localStorage.getItem(KEY); if (v && sel.querySelector(`option[value="${v}"]`)) sel.value = v; } catch (e) {}
+  let srv = btns[0];
+  try { const v = localStorage.getItem(KEY); const b = btns.find((x) => x.dataset.gvSrv === v); if (b) srv = b; } catch (e) {}
   const rr = root.querySelector('[data-gv-rr] tbody');
   const rows = rr ? [...rr.rows] : [];
 
   function update() {
-    const off = +sel.value, now = Date.now();
-    const name = sel.selectedOptions[0].dataset.n;
+    const off = +srv.dataset.gvSrv, now = Date.now();
+    const name = srv.dataset.n;
+    btns.forEach((b) => b.setAttribute('aria-pressed', b === srv));
     root.querySelectorAll('[data-gv-srvname]').forEach((n) => (n.textContent = name));
     const left = root.querySelector('[data-gv-left]');
     const ms = inst(root.dataset.end, off) - now;
     if (left) {
-      if (ms <= 0) left.textContent = ', and has now ended on this server';
+      if (ms <= 0) left.textContent = 'Ended on this server';
       else {
-        const d = Math.floor(ms / DAY), h = Math.floor((ms % DAY) / 36e5);
-        left.innerHTML = d >= 1 ? `, <b>in ${d} day${d === 1 ? '' : 's'}</b>` : `, <b>in ${h} hour${h === 1 ? '' : 's'}</b>`;
+        const d = Math.floor(ms / DAY), h = Math.floor((ms % DAY) / 36e5), m = Math.floor((ms % 36e5) / 6e4);
+        left.textContent = d >= 1 ? `${d} day${d === 1 ? '' : 's'} ${h} h left` : `${h} h ${m} min left`;
       }
     }
     rows.forEach((r) => {
@@ -53,7 +55,7 @@
     });
   }
   root.querySelectorAll('[data-gv-sort]').forEach((b) => b.addEventListener('click', () => sort(b.dataset.gvSort)));
-  sel.addEventListener('change', () => { try { localStorage.setItem(KEY, sel.value); } catch (e) {} update(); });
+  btns.forEach((b) => b.addEventListener('click', () => { srv = b; try { localStorage.setItem(KEY, b.dataset.gvSrv); } catch (e) {} update(); }));
 
   // history: search and element highlight
   const tl = root.querySelector('[data-gv-tl]');
@@ -69,7 +71,7 @@
       n.classList.toggle('gv-hit', hit);
       if (hit && !first) first = n;
     });
-    if (first && t) first.closest('td').scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    if (first && t) (first.closest('.gh-col') || first).scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
   }
   q.addEventListener('input', mark);
   root.querySelectorAll('[data-gv-el]').forEach((b) => b.addEventListener('click', () => {

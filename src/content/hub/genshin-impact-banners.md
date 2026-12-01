@@ -123,7 +123,7 @@ banner_tracker:
 
 The next Genshin Impact banners arrive with Version 7.3, which we expect on 16 December. Until then, Zibai and Linnea are the ones to pull for, and the page below tracks every banner since Luna IV so you can see who is overdue a rerun.
 
-{% include "genshin-wish-v3.njk" %}
+{% include "genshin-wish-v4.njk" %}
 
 ## Boosted 4-stars and shared pity
 

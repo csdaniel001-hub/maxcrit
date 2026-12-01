@@ -40,3 +40,11 @@ Checked by Claude, 2026-12-01 ~20:00 UTC. Every official source was opened in fu
 - Copy: end date and next-version date now rendered from data (no hardcoded dates). "Pick one" replaced with "Choose one of these five as your target", names under portraits.
 - Function kept: server select (remembered per browser) recomputes countdown, rerun days and live status; rerun table sorts by wait/runs/A–Z; history search and element highlight; history newest first with links to each official notice.
 - Checked: desktop 1280 and mobile 390 screenshots, no horizontal overflow, no JS errors; check.js 0 errors.
+
+## r4 (2026-12-01, v4 after Daniel rejected v3 as pixelated and generic)
+
+- v3 include replaced by genshin-wish-v4.njk/.css/.js. Same data model and verified archive; no factual changes.
+- Hero and history now use official character art from the HoYoLAB wiki entry pages (header_img_url, 1024px for the two current characters, 640px for the rest) in src/assets/img/genshin/s/. 45 of 47 characters; Anastasya and Danica have no published art and keep their icons.
+- Hero is one stage (two splashes, names, deadline bar with live time left and visible server buttons). History is a sideways track of phase columns with art, weapon names, special-wish avatars and links to each official notice. Rerun table keeps sorting; server choice still recomputes days and live status.
+- Page copy rewritten in plain language; outdated sentence about UTC countdowns removed. 42-day interval and 13-hour server gap rechecked against the archive.
+- Checked full-viewport at 1920 and 390: no JS errors, no horizontal overflow; search, element highlight and sorting exercised.

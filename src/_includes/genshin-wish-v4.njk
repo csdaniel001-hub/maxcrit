@@ -1,0 +1,72 @@
+{# Genshin wish database v3: art-led, brand colours; element colour only where it belongs to a character. genshin-wish-v4.js enhances server, sorting and search. #}
+{% set G = genshinWish %}
+{% set c = G.cur %}
+{% set MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'] %}
+{% macro dms(iso) %}{{ iso.slice(8,10) | int }} {{ MONTHS[(iso.slice(5,7) | int) - 1].slice(0,3) }}{% endmacro %}
+{% macro dmy(iso) %}{{ iso.slice(8,10) | int }} {{ MONTHS[(iso.slice(5,7) | int) - 1] }}{% endmacro %}
+{% macro pic(x, cls='') %}<img class="gv-pic {{ cls }}" src="{{ ('/assets/img/genshin/c/' + x.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy" decoding="async">{% endmacro %}
+{% macro el(x) %}{% if x.element %}<img class="gv-el" src="{{ ('/assets/img/genshin/el/' + (x.element | lower) + '.webp') | rel }}" alt="{{ x.element }}" width="64" height="64" loading="lazy">{% endif %}{% endmacro %}
+<link rel="stylesheet" href="{{ '/assets/css/genshin-wish-v4.css' | rel }}">
+<div class="gv" data-gv data-end="{{ c.end_local }}">
+
+<section class="gs" aria-labelledby="gs-h">
+<h2 id="gs-h">Banners right now: Version {{ c.version }}, Phase {{ c.phase }}</h2>
+<div class="gs-stage">
+{% set heroes = [] %}{% for p in c.pools %}{% if p.kind == 'character' %}{% set heroes = (heroes.push(p), heroes) %}{% endif %}{% endfor %}
+{% for p in heroes %}{% set x = p.chars[0] %}
+<figure class="gs-half gs-{{ 'a' if loop.first else 'b' }} gv-{{ x.element | lower }}">
+<img class="gs-art" src="{{ ('/assets/img/genshin/s/' + x.slug + '.webp') | rel }}" alt="Official art of {{ x.name }}" width="1024" height="1024" decoding="async"{% if loop.first %} fetchpriority="high"{% endif %}>
+<figcaption>
+<strong>{{ x.name }}</strong>
+<span class="gs-meta"><img src="{{ ('/assets/img/genshin/el/' + (x.element | lower) + '.webp') | rel }}" alt="" width="64" height="64">{{ x.element }} {{ x.weapon | lower }}, 5-star</span>
+<em>{{ p.name }}</em>
+</figcaption>
+</figure>
+{% endfor %}
+</div>
+<div class="gs-bar">
+<p class="gs-when"><span>Ends {{ dmy(c.end_local) }}, {{ c.end_local.slice(11,16) }} server time</span><b data-gv-left></b></p>
+<div class="gs-srv" role="group" aria-label="Your server">{% for o in [[8,"Asia"],[1,"Europe"],[-5,"America"]] %}<button type="button" data-gv-srv="{{ o[0] }}" data-n="{{ o[1] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ o[1] }}</button>{% endfor %}</div>
+</div>
+<div class="gs-also">
+{% for p in c.pools %}{% if p.kind == 'weapon' %}
+<div class="gs-pool"><h3>Weapon banner</h3><ul class="gs-weps">{% for w in p.weps %}<li><img src="{{ ('/assets/img/genshin/w/' + w.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy"><span>{{ w.name }}<small>{{ w.type }}</small></span></li>{% endfor %}</ul></div>
+{% elif p.kind != 'character' %}
+<div class="gs-pool"><h3>{{ p.label }}: choose one as your target</h3><ul class="gs-chron">{% for x in p.chars %}<li>{{ pic(x) }}<span>{{ x.name }}</span></li>{% endfor %}</ul></div>
+{% endif %}{% endfor %}
+</div>
+</section>
+
+<section class="gn">
+<h2>What comes next</h2>
+<p>Version {{ G.next.version }} is expected on {{ dmy(G.next.date) }}, but HoYoverse hasn't revealed its banners yet. {% for x in G.next.intro %}<span class="gn-who">{{ pic(x) }}{{ x.name }}</span>{% if loop.first %} and {% endif %}{% endfor %} have been introduced but have no banner yet.</p>
+</section>
+
+<section class="gh">
+<h2>Every banner since Luna IV</h2>
+<div class="gh-tools"><label><span class="gz-sr">Find a character or weapon</span><input type="search" placeholder="Find a character or weapon" data-gv-q></label><div class="gh-els" role="group" aria-label="Highlight an element">{% for e in G.elements %}<button type="button" data-gv-el="{{ e.slug }}" aria-pressed="false" title="{{ e.name }}"><img src="{{ ('/assets/img/genshin/el/' + e.slug + '.webp') | rel }}" alt="{{ e.name }}" width="64" height="64"></button>{% endfor %}</div><span class="gh-hint">Newest first. Scroll sideways for older phases.</span></div>
+<ol class="gh-track" data-gv-tl tabindex="0" aria-label="Banner history, newest first">
+{% for p in G.phases | reverse %}
+<li class="gh-col{% if p.id == c.id %} gh-now{% endif %}">
+<a class="gh-h" href="{{ p.source }}" rel="noopener" title="Official wish notice"><b>{{ p.version }}</b> Phase {{ p.phase }}<small>{% if p.id == c.id %}On now, until {{ dms(p.end_local) }}{% else %}{{ dms(p.start_date) }} to {{ dms(p.end_local) }}{% endif %}</small></a>
+<div class="gh-arts">{% for x in p.pools %}{% if x.kind == 'character' %}{% for y in x.chars %}<span class="gh-art gv-{{ y.element | lower }}" data-name="{{ y.name | lower }}" data-el="{{ y.element | lower }}"><img src="{{ ('/assets/img/genshin/s/' + y.slug + '.webp') | rel }}" alt="" width="640" height="640" loading="lazy" decoding="async"><b>{{ y.name }}</b></span>{% endfor %}{% endif %}{% endfor %}</div>
+<ul class="gh-w">{% for x in p.pools %}{% if x.kind == 'weapon' %}{% for w in x.weps %}<li data-name="{{ w.name | lower }}"><img src="{{ ('/assets/img/genshin/w/' + w.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy"><span>{{ w.name }}</span></li>{% endfor %}{% endif %}{% endfor %}</ul>
+{% for x in p.pools %}{% if x.kind == 'chronicled' or x.kind == 'lightrace' %}<p class="gh-sp" data-name="{{ (x.characters.concat(x.weapons, x.others) | join(' | ')) | lower }}"><span>{{ x.label }}</span><span class="gh-sp-av">{% for y in x.chars %}<img src="{{ ('/assets/img/genshin/c/' + y.slug + '.webp') | rel }}" alt="{{ y.name }}" title="{{ y.name }}" width="144" height="144" loading="lazy">{% endfor %}</span></p>{% endif %}{% endfor %}
+</li>
+{% endfor %}
+</ol>
+</section>
+
+<section class="gr">
+<h2>Who is due a rerun?</h2>
+<p class="gr-note">Days since each character's last banner ended on the <span data-gv-srvname>Asia</span> server, from {{ G.phases[0].version }}, Phase {{ G.phases[0].phase }} onwards.</p>
+<table class="gr-tab" data-gv-rr>
+<thead><tr><th aria-sort="none"><button type="button" data-gv-sort="az">Character</button></th><th>Last banner</th><th class="gr-n" aria-sort="none"><button type="button" data-gv-sort="runs">Runs</button></th><th class="gr-n" aria-sort="descending"><button type="button" data-gv-sort="wait">Days waiting</button></th></tr></thead>
+<tbody>{% for r in G.reruns %}<tr data-name="{{ r.name | lower }}" data-runs="{{ r.limited_count }}" data-end="{{ r.last_limited.end_local }}" data-last="{{ r.last_limited.version }}, Phase {{ r.last_limited.phase }}"><td><span class="gr-who gv-{{ r.element | lower }}"><img src="{{ ('/assets/img/genshin/s/' + r.slug + '.webp') | rel }}" alt="" width="640" height="640" loading="lazy" decoding="async">{{ r.name }}</span></td><td><span data-gv-st>{% if r.live %}<span class="gv-on">On banner now</span>{% else %}{{ r.last_limited.version }}, Phase {{ r.last_limited.phase }}{% endif %}</span>{% if r.specialNow %}<small>Also in the Chronicled Wish</small>{% endif %}</td><td class="gr-n">{{ r.limited_count }}</td><td class="gr-n gr-d{% if r.days > 180 %} gv-long{% endif %}" data-gv-d>{{ '–' if r.live else r.days }}</td></tr>{% endfor %}</tbody>
+</table>
+<h3>Only seen in Chronicled or Lightrace Wishes</h3>
+<ul class="gr-sp">{% for r in G.specialOnly %}<li{% if r.specialNow %} class="gr-in"{% endif %}>{{ pic(r) }}<span>{{ r.name }}{% if r.specialNow %}<small>In the Chronicled Wish now</small>{% endif %}</span></li>{% endfor %}</ul>
+<p class="gr-note">Character art, weapon art and element icons © HoYoverse.</p>
+</section>
+</div>
+<script src="{{ '/assets/js/genshin-wish-v4.js' | rel }}" defer></script>
