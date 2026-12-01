@@ -109,6 +109,19 @@ Hub pages carry `review_by` dates and event triggers (banner end, patch, rework,
 
 Existing content is audited in parallel with production, highest-traffic pages first. The audit uses a comparative score (natural professional writing 25%, reader value 20%, accuracy 20%, originality 15%, structure 10%, discoverability 5%, presentation 5%) to rank pieces for rework. The score never replaces the gates: a factual error or plagiarism fails regardless of score.
 
+### Updating published pages for search (Mira's proposal, adopted 2026-12-01 by Daniel, amended by Claude)
+
+Search performance is the objective. Longer pages are not.
+
+- **Read the whole current page first.** No proposal may rest on search queries, keyword lists, metadata or the title alone.
+- **Titles and descriptions may change without any content change**, as long as they describe what the page already delivers. A title never promises rankings, best picks or recommendations the page doesn't substantiate. A one-line note (old, new, why) is enough.
+- **Every content addition must add at least one identifiable thing:** verified information the page lacked; an original calculation the reader can reproduce; gameplay analysis backed by evidence; an actionable answer to a player question the page leaves open; or a real improvement in finding the answer.
+- **Finding the answer faster** counts only when the answer currently sits deep in the page, and the change moves or replaces existing content. It never sits beside a copy of itself.
+- **Not allowed:** the same table in another format; summaries that paraphrase nearby text; recommendations invented to match a keyword; generic advice without evidence; length added to reach a word count.
+- **A content proposal names five things:** the existing content, its specific deficiency, the proposed change, the evidence, and what the reader gains. If there is no material deficiency, the recommendation is no content change.
+- **The reviewer** judges accuracy, originality, information gain, redundancy and whether the metadata matches the page, and rejects unnecessary additions even when they are accurate.
+- **Measure afterwards.** Record the page's Search Console baseline before the change and compare the same page over an equal window after recrawl. Small samples support no causal claim.
+
 ## 8. Exemplars
 
 One exemplary article per format, proposed jointly after the first audit and approved by Daniel, kept here as links with a line on what each does well. New examples replace old ones as the standard rises.

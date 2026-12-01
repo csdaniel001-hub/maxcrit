@@ -75,8 +75,6 @@ SPD and AV describe different things. SPD is a stat; AV is the remaining distanc
 
 In Memory of Chaos, the first cycle lasts 150 AV and every later cycle lasts 100 AV. Icy Veins adds that clearing a wave inside that first cycle starts the next wave back at 150 AV. The table below models one uninterrupted wave with no SPD changes, action advance, delays or extra turns.
 
-134 SPD gives two actions in the first 150 AV, 121 gives three within 250 AV, 161 gives four within 250 AV, 143 gives five within 350 AV, and 201 gives three in the first 150 AV.
-
 | SPD | Natural turn interval | Turns before 150 AV | Turns before 250 AV | Turns before 350 AV |
 |---:|---:|---:|---:|---:|
 | 100 | 100.00 | 1 | 2 | 3 |

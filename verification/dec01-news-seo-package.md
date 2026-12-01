@@ -20,3 +20,8 @@
 ## Holds (not ingested)
 
 - godforge-beta-2-december-8-pantheon-wars, black-desert-mobile-december-1-world-boss-nightmare, marvel-future-fight-odins-blessing-auto-awaken-guide: Mira could not open the primary sources in full.
+
+## Follow-up (same evening)
+
+- Content-optimization rule added to the editorial standard (section 7). Under it, two of Claude's own additions were removed: the paraphrasing summary sentence in the HSR Speed guide and the untested "level 2 first" advice on the Squads page. Titles, descriptions and the factual housing comparison stay.
+- Baseline for measurement: gsc-page-baseline.json in the package (Search Console export dated 2026-12-01, data through 2026-11-29). Squads 519 impressions, 0 clicks, position 8.78; Speed guide 469, 3, 9.55. Compare after recrawl.
