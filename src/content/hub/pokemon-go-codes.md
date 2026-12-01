@@ -1,7 +1,7 @@
 ---
-title: Pokémon GO codes for November 2026
-seo_title: Pokémon GO codes (November 2026) and how to redeem
-summary: Find Pokémon GO offer codes for November 2026, claim free Pikachu Crocs and adidas avatar shoes, and learn
+title: Pokémon GO codes for December 2026
+seo_title: Pokémon GO codes (December 2026) and how to redeem
+summary: Find Pokémon GO offer codes for December 2026, claim free Pikachu Crocs and adidas avatar shoes, and learn
   which other offers require a purchase.
 keyword: pokémon go codes
 published_at: '2026-11-25T16:31:00Z'
@@ -18,6 +18,7 @@ tldr:
 - The Pikachu Crocs code runs through December 31, 2027.
 - The adidas shoes offer ends January 15, 2027.
 - Redeem offer codes through the official Pokémon GO Web Store.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Pokémon GO Crocs collaboration
   url: https://pokemongo.com/news/pokemon-crocs-2026
@@ -42,7 +43,7 @@ image_alt: "Official Pokémon GO artwork for the Pokémon x Crocs avatar items"
 image_status: "candidate"
 ---
 
-Pokémon GO has two publisher-confirmed public offer codes for avatar footwear as of November 25, 2026. Both are redeemable online and have published end dates. The Gengar and Jigglypuff Crocs clogs are separate offers that come with a matching Crocs purchase. An offer may be deactivated before its end date, region-locked or used up, so a failed code is no reason to skip the other one.
+Pokémon GO has two publisher-confirmed public offer codes for avatar footwear as of December 1, 2026. Both are redeemable online and have published end dates. The Gengar and Jigglypuff Crocs clogs are separate offers that come with a matching Crocs purchase. An offer may be deactivated before its end date, region-locked or used up, so a failed code is no reason to skip the other one.
 
 ## Current Pokémon GO offer codes
 

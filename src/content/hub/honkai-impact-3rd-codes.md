@@ -1,7 +1,7 @@
 ---
-title: 'Honkai Impact 3rd codes (November 2026): every reported code and reward'
-seo_title: 'Honkai Impact 3rd codes: November 2026 rewards'
-summary: 8 reported Honkai Impact 3rd codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Honkai Impact 3rd codes (December 2026): every reported code and reward'
+seo_title: 'Honkai Impact 3rd codes: December 2026 rewards'
+summary: 7 reported Honkai Impact 3rd codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Honkai Impact 3rd codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,6 +13,7 @@ platforms:
 - pc
 titles:
 - honkai-impact-3rd
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/hi3/codes/
@@ -21,7 +22,7 @@ sources:
 - title: animonlifeofficial.com
   url: https://www.animonlifeofficial.com/animon-hub/honkai-impact-3rd-codes
 tldr:
-- <b>8 codes</b> were reported as active on November 24, 2026.
+- <b>7 codes</b> were reported as active on December 1, 2026.
 - 'ZBL0W0QI8T has a listed deadline: Dec 11, 23:59 UTC+8.'
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/honkai-impact-3rd-codes.jpg"
@@ -34,30 +35,29 @@ image_status: "candidate"
 
 Captains can pick up a batch of Asterite, stamina items and Crystals on the Global servers. Several of the newest gifts have published December deadlines.
 
-Public code trackers supplied this Global list on November 24, 2026. A code may already be deactivated, and others can stay region-locked to SEA or another edition or used up after a claim limit. Enter them under Exchange Rewards character for character, capitals included.
+Public code trackers supplied this Global list on December 1, 2026. A code may already be deactivated, and others can stay region-locked to SEA or another edition or used up after a claim limit. Enter them under Exchange Rewards character for character, capitals included.
 
 ## Latest Honkai Impact 3rd codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
 | `ZBL0W0QI8T` | 500 Asterite; 1 Stamina Potion; 4 HOHO Vacation Tickets | Dec 11, 23:59 UTC+8 |
-| `QPAS261QC8` | 500 Asterite; 1 Stamina Potion; 4 HOHO Vacation Tickets | Nov 30, 23:59 UTC+8 |
 | `SPECIALTREATS` | 150 Crystals | Dec 23, 23:59 UTC+8 |
+| `L3SRL2HW5K` | 500 Asterite; 1 Stamina Potion; 4 HOHO Vacation Tickets | Dec 29, 23:59 UTC+8 |
 | `FLAVOR1` | 200 Asterite | No end date given |
 | `FLAVOR2` | 4 HOHO Vacation Tickets | No end date given |
 | `FLAVOR3` | 30,000 Coins | No end date given |
 | `FLAVOR4` | 1 Stamina Potion | No end date given |
-| `LBWY2YI5V4` | 30 Crystals; 8 HOHO Vacation Tickets; 1 Phase Shifter | No end date given |
 
 This list targets the Global edition; SEA and other editions may have different codes.
 
 ## How to use this list
 
-QPAS261QC8 closes first, on November 30, followed by the two December codes; the FLAVOR set and LBWY2YI5V4 have no listed end date. Each is one claim per account, so a second Captain on another server can't reuse it. Rewards are delivered as the game shows on confirmation.
+ZBL0W0QI8T closes first, on December 11, followed by SPECIALTREATS and L3SRL2HW5K; the FLAVOR set has no listed end date. Each is one claim per account, so a second Captain on another server can't reuse it. Rewards are delivered as the game shows on confirmation.
 
 ## Expired or retired codes
 
-`KS58QWGR8W`, `NCU83WRBF2`, `GODENTROPY`.
+`QPAS261QC8` (Nov 30), `LBWY2YI5V4`, `KS58QWGR8W`, `NCU83WRBF2`, `GODENTROPY`.
 
 ## How to redeem Honkai Impact 3rd codes
 

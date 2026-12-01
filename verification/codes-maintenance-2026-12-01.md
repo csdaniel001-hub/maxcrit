@@ -13,3 +13,13 @@ Checked by Claude, 2026-12-01 ~20:00–21:00 UTC, against each hub's listed trac
 - Checkers: "on our side" added to the disclaimer patterns.
 - Genshin banner hub verification record updated with Daniel's approval.
 Remaining codes hubs still say November; they follow in the next batches.
+
+## Batch 2
+- BLEACH: Soul Resonance: SAVEMEKUROSAKI added (GachaFeed Dec 1, AniGacha, Dexerto, GachaHoy; 100 Jade + 2 Spiritual Pressure Nourishers). GQCJQTLMRFL series left out (inconsistent listings).
+- NIKKE: no active codes. NIKKENOWAND4EVER, 4ANNIVVICTORY, TOMONICHIJOUE expired (GachaFeed Dec 1); MEMORIESWITHYOU ended Nov 24 (KeyGold). Page kept with redemption steps and an explicit "no active codes" line; removed research disclaimer "from our account" (pattern added to checkers). Flagged to Daniel: the standard says "no page for a game with no active code".
+- Infinity Nikki: TWOYEARSONANEWSTART added (togame, Pocket Tactics: 10 Revelation Crystals). BIRTHDAYWISHESFORNIKKI reward filled in (Pocket Tactics: 126 Diamonds).
+- Punishing: Gray Raven: unchanged (HAPPY6THBIRTHDAY is Taiwan-server per Pocket Gamer).
+- Pokémon GO: unchanged (publisher-confirmed, long-dated).
+- Honkai Impact 3rd: QPAS261QC8 retired (expired Nov 30), LBWY2YI5V4 retired (GachaFeed expired), L3SRL2HW5K added (GachaFeed + Animon; 500 Asterite, Stamina Potion, 4 HOHO tickets; Dec 29 7:59 AM PT = 23:59 UTC+8).
+- Warframe: unchanged; month only.
+- Found expired and still pending a rewrite: Black Desert Mobile (CRIMSONXBDM ended Nov 30 per official notice) and Diablo Immortal (NOCOWS ended Nov 30). Both would have no active code.

@@ -1,7 +1,7 @@
 ---
-title: Warframe codes (November 2026)
-seo_title: Warframe promo codes (November 2026)
-summary: Find Warframe glyph promo codes for November 2026, including the permanent Carry The Fire glyph, and learn how to redeem them on mobile.
+title: Warframe codes (December 2026)
+seo_title: Warframe promo codes (December 2026)
+summary: Find Warframe glyph promo codes for December 2026, including the permanent Carry The Fire glyph, and learn how to redeem them on mobile.
 keyword: warframe codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -13,8 +13,9 @@ platforms:
 titles:
 - warframe
 tldr:
-- 2 codes listed, checked November 26, 2026.
+- 2 codes listed, checked December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Digital Extremes Quest to Conquer Cancer
   url: https://www.warframe.com/en/qtcc

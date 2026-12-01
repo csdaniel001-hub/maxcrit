@@ -1,6 +1,6 @@
 ---
-title: 'BLEACH: Soul Resonance codes for November 2026'
-seo_title: 'BLEACH: Soul Resonance codes (November 2026)'
+title: 'BLEACH: Soul Resonance codes for December 2026'
+seo_title: 'BLEACH: Soul Resonance codes (December 2026)'
 summary: 'Find reported BLEACH: Soul Resonance anniversary and countdown codes, check regional restrictions, and
   unlock Treasure Redeem to claim free rewards.'
 keyword: bleach soul resonance codes
@@ -17,6 +17,7 @@ tldr:
 - <b>27JANRYUJINJAKKA</b> is reported to grant a Monthly Pass.
 - Unlock Treasure Redeem after the early story tutorial.
 - All listed rewards come from tracker reports.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Official regional BLEACH Soul Resonance site
   url: https://www.bleach-soulresonance.com/zh-TW?af_xp=custom&c=KOL-TW-spalive&pid=KOL-TW-spalive&shortlink=wlxynryk&source_caller=ui
@@ -43,13 +44,14 @@ image_alt: "Official App Store screenshot of BLEACH Soul Resonance"
 image_status: "candidate"
 ---
 
-BLEACH: Soul Resonance's anniversary has brought new reports of gift codes for Spiritual Jade, Gacha Tickets and a Monthly Pass. Availability can vary between regional versions of the game, so our November 25, 2026 list keeps only codes that trackers currently report as active. A few may be deactivated already, region-locked to one regional client or used up once their claim count runs out. A failed code costs nothing, so carry on down the table.
+BLEACH: Soul Resonance's anniversary has brought new reports of gift codes for Spiritual Jade, Gacha Tickets and a Monthly Pass. Availability can vary between regional versions of the game, so our list, last compared on December 1, 2026, keeps only codes that trackers currently report as active. A few may be deactivated already, region-locked to one regional client or used up once their claim count runs out. A failed code costs nothing, so carry on down the table.
 
 ## Anniversary and countdown codes
 
 | Code | Reported reward | Status |
 | --- | --- | --- |
 | `27JANRYUJINJAKKA` | Monthly Pass | Reported active; may be region-locked |
+| `SAVEMEKUROSAKI` | 100 Jade, 2 Spiritual Pressure Nourishers | Reported active |
 | `MYYQCCDPL2` | 200 Jade | Reported active |
 | `COUNTDOWN1` | 5 Star Lock Certificates | Reported active |
 | `COUNTDOWN2` | 10 Gacha Tickets | Reported active |

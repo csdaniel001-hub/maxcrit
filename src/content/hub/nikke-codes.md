@@ -1,7 +1,7 @@
 ---
-title: 'Goddess of Victory: NIKKE codes (November 2026): every reported code and reward'
-seo_title: 'Goddess of Victory: NIKKE codes: November 2026 rewards'
-summary: '1 reported Goddess of Victory: NIKKE code for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+title: 'Goddess of Victory: NIKKE codes (December 2026): active and expired codes'
+seo_title: 'Goddess of Victory: NIKKE codes: December 2026 rewards'
+summary: 'Goddess of Victory: NIKKE codes for December 2026: which anniversary codes have ended, how to redeem the next CD key and why a code fails.'
 keyword: 'Goddess of Victory: NIKKE codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,6 +13,7 @@ platforms:
 - pc
 titles:
 - nikke
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: keygold.gg
   url: https://keygold.gg/blog/detail/goddess-of-victory-nikke-latest-codes
@@ -23,8 +24,8 @@ sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/nikke/codes/
 tldr:
-- <b>1 code</b> was reported as active on November 24, 2026.
-- 'NIKKENOWAND4EVER has a listed deadline: Nov 30, 14:59 UTC.'
+- <b>No codes</b> are reported as active on December 1, 2026; the anniversary codes have all ended.
+- New CD keys usually arrive through NIKKE's official X account and livestreams.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/nikke-codes.jpg"
 image_url: "https://nikke-en.com/pc/ossweb-img/og_image.jpg"
@@ -34,25 +35,21 @@ image_alt: "Official Goddess of Victory: NIKKE key visual"
 image_status: "candidate"
 ---
 
-Commanders still have a chance to collect recruitment vouchers after the fourth-anniversary celebrations. Several anniversary codes reached their deadline earlier today, so start with the remaining November gift.
+The fourth-anniversary codes have run their course: the last of them, NIKKENOWAND4EVER and 4ANNIVVICTORY, ended on November 30 and December 1. As of December 1, 2026, public trackers list no working NIKKE codes, so this page keeps the redemption steps ready for the next one.
 
-Public trackers are behind this list, last updated November 24, 2026. Nothing has gone through the CD-Key Redemption Portal from our account. Some codes may be deactivated, region-locked to a server you don't play on, or used up. Keep the capitals exactly as shown.
+When a new key arrives, it may be deactivated early, region-locked to a server you don't play on or capped by a claim limit, so redeem it quickly and keep the capitals exactly as shown.
 
 ## Latest Goddess of Victory: NIKKE codes
 
-| Code | Reward | Expiry |
-| --- | --- | --- |
-| `NIKKENOWAND4EVER` | 10 Recruit Vouchers | Nov 30, 14:59 UTC |
-
-The five broadcast gifts had a reported cutoff of November 24 at 14:59 UTC.
+No active codes right now. GachaFeed (checked December 1) lists NIKKENOWAND4EVER, 4ANNIVVICTORY and TOMONICHIJOUE as expired, and KeyGold gives MEMORIESWITHYOU a November 24 end.
 
 ## How to use this list
 
-Only one code remains, and its deadline is November 30 at 14:59 UTC. A CD key is normally single-use per account, server switches included. The Recruit Vouchers go to the in-game Mailbox.
+A CD key is normally single-use per account, server switches included, and its rewards go to the in-game Mailbox.
 
 ## Expired or retired codes
 
-`RECLAIMTHESURFACE`, `FORGETMENOT`, `GODDESSMARCHON`, `TOTHEFRONTLINE`, `NIKKE4EVER`, `MEMORIESWITHYOU (reported cutoff; conflicting sources)`.
+`NIKKENOWAND4EVER` (Nov 30), `4ANNIVVICTORY` (Dec 1), `TOMONICHIJOUE` (Nov 30), `RECLAIMTHESURFACE`, `FORGETMENOT`, `GODDESSMARCHON`, `TOTHEFRONTLINE`, `NIKKE4EVER`, `MEMORIESWITHYOU` (Nov 24).
 
 ## How to redeem Goddess of Victory: NIKKE codes
 

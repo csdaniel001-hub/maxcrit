@@ -1,7 +1,7 @@
 ---
-title: 'Punishing: Gray Raven codes (November 2026): every reported code and reward'
-seo_title: 'Punishing: Gray Raven codes: November 2026 rewards'
-summary: '2 reported Punishing: Gray Raven codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+title: 'Punishing: Gray Raven codes (December 2026): every reported code and reward'
+seo_title: 'Punishing: Gray Raven codes: December 2026 rewards'
+summary: '2 reported Punishing: Gray Raven codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
 keyword: 'Punishing: Gray Raven codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,13 +12,14 @@ platforms:
 - android
 titles:
 - punishing-gray-raven
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/punishing-gray-raven/codes/
 - title: game.guide
   url: https://www.game.guide/punishing-gray-raven-codes
 tldr:
-- <b>2 codes</b> were reported as active on November 24, 2026.
+- <b>2 codes</b> were reported as active on December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/punishing-gray-raven-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/0f/8b/7e0f8b4d-a143-3032-1239-bc82b77e9873/03.jpg/2600x2600bb.jpg"
@@ -30,7 +31,7 @@ image_status: "candidate"
 
 Global Commandants have two recently reported codes to try. The Taiwan edition has separate promotions, so check the server before copying anything.
 
-Our list comes from public code trackers and is dated November 24, 2026. Either may already be deactivated, and either could be region-locked to an edition other than Global or used up. Type the capitals exactly.
+Our list comes from public code trackers and is dated December 1, 2026. Either may already be deactivated, and either could be region-locked to an edition other than Global or used up. Type the capitals exactly.
 
 ## Latest Punishing: Gray Raven codes
 
