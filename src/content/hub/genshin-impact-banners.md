@@ -1,10 +1,12 @@
 ---
-title: 'Genshin Impact banner schedule (November 2026): Version 7.2: Zibai, Linnea and the Natlan Chronicled Wish'
-seo_title: 'Genshin Impact Banners: Current & Next (November 2026)'
-summary: Check current and upcoming Genshin Impact banners, featured pulls and schedule details for November and December 2026, with server times kept as published.
-keyword: Genshin Impact banners
+title: Genshin Impact next banners and December 2026 schedule
+seo_title: Genshin Impact Next Banners & Schedule (December 2026)
+summary: See the next Genshin Impact banners, Zibai and Linnea’s December 15 end date, Version 7.3 projections, weapon wishes
+  and server-specific countdowns.
+keyword: Genshin Impact next banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
+updated_at: '2026-12-01T20:30:00Z'
 genres:
 - rpg
 platforms:
@@ -15,38 +17,120 @@ titles:
 - genshin-impact
 topics:
 - gacha
+tier: 3
+review_by: '2026-12-04'
 sources:
-- title: Official notice
+- title: Version 7.2 Event Wishes Notice - Phase II
   url: https://www.hoyolab.com/article/47494924
   primary: true
-- title: Detailed secondary reconstruction
-  url: https://timesaver.gg/blog/genshin-banner-schedule-october-2026
-tldr:
-- 'Character: Zibai; Linnea, 2026-11-24 18:00 to 2026-12-15 14:59.'
-- 'Weapon: Lightbearing Moonshard; Golden Frostbound Oath, 2026-11-24 18:00 to 2026-12-15 14:59.'
-- 'Chronicled Wish: Varesa; Chasca; Xilonen; Mualani; Kinich, 2026-11-24 18:00 to 2026-12-15 14:59.'
-image: "/assets/img/genshin-impact-banners.jpg"
-image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/e3/50/7ae35092-74f7-883b-1e8f-f88ca1784493/3.jpg/2600x2600bb.jpg"
-image_source: "https://apps.apple.com/us/app/genshin-impact/id1517783697"
-image_credit: "HoYoverse"
-image_alt: "Official App Store screenshot of Genshin Impact"
-image_status: "candidate"
+- title: Version 7.2 Event Wishes Notice - Phase I
+  url: https://www.hoyolab.com/article/47284168
+- title: Version 7.1 Event Wishes Notice - Phase II
+  url: https://genshin.hoyoverse.com/en/news/detail/166634
+- title: Version 7.1 Update Maintenance Preview
+  url: https://www.hoyolab.com/article/46771203?lang=en-us
+- title: Version 7.2 Update Details
+  url: https://www.hoyolab.com/article/47306125?reply=1
+- title: Official server offsets in Version 2.1 Update Details
+  url: https://genshin.hoyoverse.com/en/news/detail/104025
+- title: Dawn Breaks the Long Winter
+  url: https://www.hoyolab.com/article/47339559?reply=1
+- title: Steel Sheathed in Courtly Poise
+  url: https://www.hoyolab.com/article/47351623?reply=1
+image: /assets/img/genshin-impact-banners.jpg
+image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/e3/50/7ae35092-74f7-883b-1e8f-f88ca1784493/3.jpg/2600x2600bb.jpg
+image_source: https://apps.apple.com/us/app/genshin-impact/id1517783697
+image_credit: HoYoverse
+image_alt: Official App Store screenshot of Genshin Impact
+image_status: candidate
+banner_tracker:
+  version: '7.2'
+  phase: Phase II
+  server_window: 24 November, 18:00 to 15 December 2026, 14:59 server time
+  servers:
+  - id: asia
+    label: Asia / TW, HK, MO
+    offset: UTC+8
+    starts: '2026-11-24T10:00:00Z'
+    ends: '2026-12-15T06:59:00Z'
+    start_label: 24 Nov 2026, 10:00 UTC
+    end_label: 15 Dec 2026, 06:59 UTC
+  - id: europe
+    label: Europe
+    offset: UTC+1
+    starts: '2026-11-24T17:00:00Z'
+    ends: '2026-12-15T13:59:00Z'
+    start_label: 24 Nov 2026, 17:00 UTC
+    end_label: 15 Dec 2026, 13:59 UTC
+  - id: america
+    label: America
+    offset: UTC-5
+    starts: '2026-11-24T23:00:00Z'
+    ends: '2026-12-15T19:59:00Z'
+    start_label: 24 Nov 2026, 23:00 UTC
+    end_label: 15 Dec 2026, 19:59 UTC
+  pools:
+  - kind: Character Event Wish
+    name: Harmonious Abundance
+    featured: Zibai
+    detail: 5-star · Geo
+    link: /hub/builds/genshin-impact-zibai-build.html
+    link_label: Zibai build
+  - kind: Character Event Wish-2
+    name: Ya-hoho! Compendium
+    featured: Linnea
+    detail: 5-star · Geo
+    link: /hub/builds/genshin-impact-linnea-build.html
+    link_label: Linnea build
+  - kind: Weapon Event Wish
+    name: Epitome Invocation
+    featured: Lightbearing Moonshard / Golden Frostbound Oath
+    detail: 5-star · Sword / Bow
+  - kind: Chronicled Wish
+    name: Names Forged Beneath Blazing Skies
+    featured: Varesa / Chasca / Xilonen / Mualani / Kinich
+    detail: 5-star characters · 5-star weapons also available
+    link: /hub/guides/genshin-impact-names-forged-beneath-blazing-skies-pull-guide.html
+    link_label: Natlan pull guide
 ---
 
-Zibai and Linnea took over Genshin Impact's character event wish on November 24 at 18:00 server time, both as reruns, with the Chronicled Wish Names Forged Beneath Blazing Skies opening alongside them. Dates below come from the official announcements with server times kept as published; a banner listed with a date and no hour switches over at the time shown in the game.
+## Next Genshin Impact banners
 
-## Current and upcoming banners
+Version 7.3 is projected for 16 December 2026, with its banner lineup pending the official reveal. Zibai and Linnea headline the current Version 7.2 wishes through 15 December, alongside Epitome Invocation and the Natlan Chronicled Wish.
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Character | Mitya; Furina | 2026-11-04 after update | 2026-11-24 17:59 | server time | 4-star: Valeriy, Charlotte, Rosaria |
-| Weapon | Starsealed Edict; Splendor of Tranquil Waters | 2026-11-04 after update | 2026-11-24 17:59 | server time | Phase I |
-| Character | Zibai; Linnea | 2026-11-24 18:00 | 2026-12-15 14:59 | server time | 4-star: Illuga, Aino, Ningguang; both reruns |
-| Weapon | Lightbearing Moonshard; Golden Frostbound Oath | 2026-11-24 18:00 | 2026-12-15 14:59 | server time | 4-star: Portable Power Saw, Range Gauge, Sacrificial Sword, Favonius Lance, Eye of Perception |
-| Chronicled Wish | Varesa; Chasca; Xilonen; Mualani; Kinich | 2026-11-24 18:00 | 2026-12-15 14:59 | server time | Names Forged Beneath Blazing Skies; separate wish pool |
+## Genshin Impact 7.2 Phase II banners
 
-## What players should know
+{% include "genshin-banner-hub.njk" %}
 
-Phase II changes over at different real-world times: Asia opens Nov 24 at 10:00 UTC, Europe at 17:00 UTC and America at 23:00 UTC. The corresponding closing times on Dec 15 are 06:59, 13:59 and 19:59 UTC. Your account server sets these times, wherever you happen to be.
+Both limited character banners feature the same boosted 4-stars: Illuga (Geo), Aino (Hydro) and Ningguang (Geo). The two character wishes share a guarantee counter. Pulls towards Zibai and Linnea therefore contribute to the same character-event pity, whereas spending on Epitome Invocation or the Chronicled Wish does not advance it.
 
-The Chronicled Wish also contains Vivid Notions, Astral Vulture's Crimson Plumage, Peak Patrol Song, Surf's Up and Fang of the Mountain King. Featured four-star characters include Ifa, Iansan, Ororon and Kachina. Character event wishes share pity with each other, and the Chronicled Wish counts separately, so pulls on one never carry over to the other. Open the Wish menu, select the intended pool and inspect its Details before using Intertwined Fates.
+## Anastasya and Danica
+
+HoYoverse has introduced Anastasya, the Tsaritsa of All Snezhnaya, and Danica, the head maid of the Zapolyarny Palace Court. Anastasya’s official profile lists a Cryo Gnosis; Danica’s lists an Electro Stellar Linchpin. Character introductions are separate from Event Wish announcements, so treat their banner placement, rarity and release dates as pending. If either is your target, keep your reserved Fates until the lineup is revealed. The projected 7.3 date follows the 42-day interval between the 23 September and 4 November maintenance schedules; it is a planning estimate rather than a confirmed launch time.
+
+## Version 7.2 weapon and Chronicled Wish pools
+
+| Pool | Featured 5-star items |
+|---|---|
+| Epitome Invocation | Lightbearing Moonshard (Sword), Golden Frostbound Oath (Bow) |
+| Chronicled Wish characters | [Varesa](/hub/builds/genshin-impact-varesa-build.html), [Chasca](/hub/builds/genshin-impact-chasca-build.html), [Xilonen](/hub/builds/genshin-impact-xilonen-build.html), [Mualani](/hub/builds/genshin-impact-mualani-build.html), [Kinich](/hub/builds/genshin-impact-kinich-build.html) |
+| Chronicled Wish weapons | Vivid Notions, Astral Vulture's Crimson Plumage, Peak Patrol Song, Surf's Up, Fang of the Mountain King |
+
+Epitome Invocation also boosts Portable Power Saw, Range Gauge, Sacrificial Sword, Favonius Lance and Eye of Perception. Select your intended 5-star weapon with Epitomized Path before committing pulls.
+
+The Natlan pool's 4-star characters are Ifa, Iansan, Ororon and Kachina. Its limited 4-star weapons include Sturdy Bone, Fruitful Hook, Mountain-Bracing Bolt, Waveriding Whirl and Flower-Wreathed Feathers. A separate set of guarantee rules applies: Chronicled Wish and Lightrace Wish share their counter with each other, independently of Character Event Wish and Weapon Event Wish. The [Natlan Chronicled Wish pull guide](/hub/guides/genshin-impact-names-forged-beneath-blazing-skies-pull-guide.html) compares the five featured characters for different account needs.
+
+## Recent Genshin Impact banner history
+
+| Version and phase | Character wishes | Weapon wish | End date (server time) |
+|---|---|---|---|
+| 7.2 Phase I | Mitya, Furina | Starsealed Edict, Splendor of Tranquil Waters | 24 November 2026, 17:59 |
+| 7.1 Phase II | Skirk, Escoffier | Azurelight, Symphonist of Scents | 3 November 2026, 14:59 |
+
+Valeriy debuted alongside Mitya and Furina, with Charlotte and Rosaria in their boosted 4-star lineup. The Phase I notice schedules Valeriy's addition to Wanderlust Invocation in the next version. This gives players another route to obtain him beyond a limited banner.
+
+## Planning your next pulls
+
+Count your available Intertwined Fates by the deadline for your account server, rather than your physical location. The Phase II notices specify the same server-local end time for all four pools; Asia and TW, HK, MO reach that deadline 13 hours before America. The countdowns use UTC and stop at the published closing minute. A projected patch date never receives a live countdown.
+
+If your next priority is a character from Version 7.3, reserve Fates for the character-event pool. Wishes spent in the independent weapon and Chronicled Wish pools do not advance that guarantee. For cost planning, use our [Genshin Impact pity and guarantee guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html). The [event calendar](/hub/events/genshin-impact-events.html) and [redeem codes tracker](/hub/codes/genshin-impact-codes.html) help you identify additional rewards before the current phase ends.

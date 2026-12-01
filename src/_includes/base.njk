@@ -44,6 +44,7 @@
 <link rel="preload" href="{{ '/assets/fonts/barlow-latin-400-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
 {% if lcp %}<link rel="preload" as="image" href="{{ lcp | rel }}" fetchpriority="high">
 {% endif %}<link rel="stylesheet" href="{{ '/assets/css/site.css' | rel }}?v={{ site.build }}">
+{% if banner_tracker %}<link rel="stylesheet" href="{{ '/assets/css/genshin-banner-hub.css' | rel }}?v={{ site.build }}">{% endif %}
 {% if gaId %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});</script>
 {% endif %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ '/feed.xml' | rel }}">
 {% if page.url == '/' or page.url == '/index.html' %}<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"{{ site.url }}/#org","name":"{{ site.name }}","url":"{{ site.url }}/","sameAs":["{{ site.social.facebook }}"],"logo":{"@type":"ImageObject","url":"{{ site.url }}/assets/img/share/logo.png","width":512,"height":512},"email":"{{ site.email }}","description":{{ site.description | jsonify | safe }}},{"@type":"WebSite","@id":"{{ site.url }}/#site","name":"{{ site.name }}","url":"{{ site.url }}/","inLanguage":"en","publisher":{"@id":"{{ site.url }}/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"{{ site.url }}/search.html?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
@@ -118,6 +119,7 @@
 </div></div></div>
 <button class="kx-top" type="button" aria-label="Back to top"><img src="{{ '/assets/img/ui/cat-pink.webp' | rel }}" alt="" width="40" height="40"><span>TOP</span></button>
 <script src="{{ '/assets/js/site.js' | rel }}?v={{ site.build }}" defer></script>
+{% if banner_tracker %}<script type="module" src="{{ '/assets/js/genshin-banner-hub.js' | rel }}?v={{ site.build }}"></script>{% endif %}
 {% if gaId %}<script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id={{ gaId }}"></script>
 <script type="text/plain" data-consent="analytics">gtag('js',new Date());gtag('config','{{ gaId }}');</script>
 {% endif %}{% if cfTok %}<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"{{ cfTok }}"}'></script>

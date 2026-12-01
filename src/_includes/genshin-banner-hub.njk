@@ -1,0 +1,33 @@
+<div class="mc-banner-tracker" data-banner-tracker>
+<p class="mc-banner-eyebrow">Version {{ banner_tracker.version }} · {{ banner_tracker.phase }}</p>
+<p class="mc-banner-window">{{ banner_tracker.server_window }}</p>
+<div class="mc-banner-filter" data-banner-controls hidden>
+<label for="mc-banner-server">Account server</label>
+<select id="mc-banner-server" data-banner-select>
+<option value="all">All servers</option>
+{% for server in banner_tracker.servers %}<option value="{{ server.id }}">{{ server.label }}</option>{% endfor %}
+</select>
+</div>
+<div class="mc-banner-server-grid">
+{% for server in banner_tracker.servers %}
+<div class="mc-banner-server" data-server="{{ server.id }}" data-start="{{ server.starts }}" data-end="{{ server.ends }}">
+<span class="mc-banner-server-name">{{ server.label }} <small>({{ server.offset }})</small></span>
+<span class="mc-banner-state" data-banner-state>Scheduled window</span>
+<time class="mc-banner-count" data-banner-count datetime="{{ server.ends }}">{{ server.end_label }}</time>
+<small>Ends {{ server.end_label }}</small>
+</div>
+{% endfor %}
+</div>
+<div class="mc-banner-pool-grid">
+{% for pool in banner_tracker.pools %}
+<div class="mc-banner-pool">
+<span class="mc-banner-kind">{{ pool.kind }}</span>
+<h3>{{ pool.featured }}</h3>
+<p>{{ pool.name }}</p>
+<p class="mc-banner-detail">{{ pool.detail }}</p>
+{% if pool.link %}<a href="{{ pool.link | rel }}">{{ pool.link_label }} <span aria-hidden="true">›</span></a>{% endif %}
+</div>
+{% endfor %}
+</div>
+<p class="mc-banner-foot">All four wish pools use the server windows above. Times are displayed in UTC.</p>
+</div>
