@@ -10,7 +10,7 @@ platforms:
 titles:
 - gudnak
 type: short
-published_at: '2026-12-01T20:15:00Z'
+published_at: '2026-12-01T19:45:00Z'
 sources:
 - title: Gudnak Digital release and pricing page
   url: https://gudnak.com/digital

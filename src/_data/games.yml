@@ -877,3 +877,10 @@ gudnak:
   official: "https://gudnak.com/digital"
   googleplay: "https://play.google.com/store/apps/details?id=com.alphagudnak.game"
   status: "Android Early Access; iOS test build on TestFlight"
+legend-of-mushroom:
+  name: "Legend of Mushroom"
+  publisher: "JOY MOBILE NETWORK"
+  official: "https://play.google.com/store/apps/details?id=com.mxdzzus.google"
+  appstore: "https://apps.apple.com/us/app/legend-of-mushroom/id6475333787"
+  googleplay: "https://play.google.com/store/apps/details?id=com.mxdzzus.google"
+  status: "Live"

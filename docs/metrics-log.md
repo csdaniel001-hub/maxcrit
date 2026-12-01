@@ -19,5 +19,5 @@ Started 2026-11-30 (Editorial Standard adoption). One row per delivered piece. F
 | 2026-11-30 | FFWS 2026 result | Mira | news / T1 | No (minor) | 1 | 0 | Unreachable TalkEsport cited; no usable official image (real players). |
 | 2026-12-01 | Pokémon GO December GO Pass | Mira | news short / T1 | Yes (minor adds) | 1 | 0 | Accurate; added Super Incubator, region note. |
 | 2026-12-01 | Gudnak Digital Android EA | Mira | news short / T1 | Yes (minor) | 1 | 0 | Accurate; tightened, store links added. |
-| 2026-12-01 | Legend of Mushroom x AoT | Mira | news short / T1 | No: returned | 0 | 0 | Detailed schedule is from the Japanese edition (separate app, different item names: global "Support Robot" vs JP ODM drone); not applicable to the global app readers use. |
+| 2026-12-01 | Legend of Mushroom x AoT | Mira (reworked by Claude) | news short / T1 | No | 1 | 0 | Detailed schedule is from the Japanese edition (separate app, different item names: global "Support Robot" vs JP ODM drone); not applicable to the global app readers use. |
 | 2026-12-01 | Shinovi NEXUS Japan launch | Mira | news short / T1 | Held for Daniel | 0 | 0 | Accurate, but Japan-only launch with no English version; scope decision. |

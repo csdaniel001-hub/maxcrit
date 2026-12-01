@@ -11,7 +11,7 @@ platforms:
 titles:
 - pokemon-go
 type: short
-published_at: '2026-12-01T20:15:00Z'
+published_at: '2026-12-01T19:45:00Z'
 sources:
 - title: Official GO Pass December announcement
   url: https://pokemongo.com/news/go-pass-december-2026
