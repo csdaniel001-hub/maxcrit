@@ -1,7 +1,7 @@
 ---
-title: Summoners War codes (November 2026)
-seo_title: Summoners War codes (November 2026)
-summary: Find the November Summoners War coupon reported active through November 30, with Android and iOS redemption instructions and expiry advice.
+title: Summoners War codes (December 2026)
+seo_title: Summoners War codes (December 2026)
+summary: The December Summoners War coupon, reported valid until December 31, with Android and iOS redemption steps and what to do if it fails.
 keyword: summoners war codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -15,8 +15,9 @@ platforms:
 titles:
 - summoners-war
 tldr:
-- 1 code listed, checked November 26, 2026.
+- 1 code listed, checked December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: SWGT game code tracker
   url: https://swgt.io/gamecodes/
@@ -33,22 +34,22 @@ image_alt: "Official Summoners War App Store screenshot"
 image_status: "candidate"
 ---
 
-The November coupon NOVSW2026T3V appears on multiple Summoners War trackers. UCN Game reports a November 30 expiry; other listings do not provide a matching closing time. The October monthly coupon is no longer a reliable option, so enter the November string first. Some codes may already be deactivated, used up or region-locked.
+December's monthly coupon, DECSW2026Y5P, appeared on November 30 and is listed by SWGT, UCN Game and GachaFeed; UCN Game reports it valid until December 31. November's NOVSW2026T3V reached its reported November 30 end date and has dropped off SWGT's list, so it is retired here. Some codes may already be deactivated, used up or region-locked.
 
 ## Current Summoners War codes
 
 | Code | Reward | Availability |
 | --- | --- | --- |
-| `NOVSW2026T3V` | In-game coupon rewards; quantities not confirmed here | Reported through Nov 30, 2026 |
+| `DECSW2026Y5P` | In-game coupon rewards; quantities not confirmed here | Reported through Dec 31, 2026 |
 
 Check the reward notification for the item quantities. Check the actual reward notification when the game accepts the coupon. No exact expiry hour is established in the sources, and the reported date should not be treated as a guarantee that the offer will remain available until midnight in your timezone.
 
 ## How to redeem on Android
 
-Open the Event area in Summoners War and find the Game Guide tab. Look for Enter Promo Code, enter NOVSW2026T3V and confirm. Check the inbox for the items if the game accepts the coupon. The code belongs to Summoners War: Sky Arena; other games in the franchise have their own redemption systems and are not covered by this offer.
+Open the Event area in Summoners War and find the Game Guide tab. Look for Enter Promo Code, enter DECSW2026Y5P and confirm. Check the inbox for the items if the game accepts the coupon. The code belongs to Summoners War: Sky Arena; other games in the franchise have their own redemption systems and are not covered by this offer.
 
 ## How to redeem on iOS
 
 Use the Hive coupon redemption route linked by the [SWGT code tracker](https://swgt.io/gamecodes/). If the exchange page asks for your server and Hive ID, enter the details for the Sky Arena profile you actually use. Your profile information in the game is the place to verify those details. Then submit the coupon and return to your inbox.
 
-Switching devices will not make an already-claimed coupon available again. If a coupon fails, make sure you have copied the entire monthly string, including the final T3V. Avoid trying a succession of expired monthly offers; the previous month's code does not become valid merely because it looks similar. Check the event and patch information for other rewards before deciding how to spend any currency or scrolls you receive.
+Switching devices will not make an already-claimed coupon available again. If a coupon fails, make sure you have copied the entire monthly string, including the final Y5P. Avoid trying a succession of expired monthly offers; the previous month's code does not become valid merely because it looks similar. Check the event and patch information for other rewards before deciding how to spend any currency or scrolls you receive.

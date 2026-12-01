@@ -85,6 +85,7 @@ EXCUSE = [
     r"\b(no|nobody at|no one at) MaxCrit\b",
     r"\b(redeemed|tested|entered|tried|benchmarked|played) by MaxCrit\b",
     r"\bMaxCrit's own (account|phone|device)\b",
+    r"\bon our side\b",
     r"\b(has|have) not (redeemed|entered|tried|benchmarked)\b",
     r"\buntested on\b",
 ]

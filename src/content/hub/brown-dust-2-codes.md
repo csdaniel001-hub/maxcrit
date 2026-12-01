@@ -1,7 +1,7 @@
 ---
-title: 'BrownDust2 codes (November 2026): every reported code and reward'
-seo_title: 'BrownDust2 codes: November 2026 rewards'
-summary: 2 BrownDust2 codes for late November 2026, including the official December coupon, with rewards, expiry dates, redemption steps and fixes for failed codes.
+title: 'BrownDust2 codes (December 2026): every reported code and reward'
+seo_title: 'BrownDust2 codes: December 2026 rewards'
+summary: 2 BrownDust2 codes for December 2026, including the official monthly coupon, with rewards, expiry dates, redemption steps and fixes for failed codes.
 keyword: BrownDust2 codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,17 +12,17 @@ platforms:
 - android
 titles:
 - brown-dust-2
-updated_at: '2026-11-30T21:45:00Z'
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: "BrownDust2 official notice: December 2026 Coupon"
   url: https://www.browndust2.com/en-us/news/view?id=01M8N1CFNC82QD9RYMXPVMPDN5
   primary: true
 - title: BrownDust2 Meta codes
   url: https://browndust2meta.com/codes/
-- title: gachafeed.moe
+- title: GachaFeed BrownDust2 codes
   url: https://gachafeed.moe/bd2/codes/
 tldr:
-- <b>2 codes</b> listed on November 30, 2026, including the official December coupon.
+- <b>2 codes</b> listed on December 1, 2026, including the official December coupon.
 - '2026BD2DEC works until Dec 31, 14:59 UTC.'
 - Redeem through the official page (the official Brown Dust 2 coupon form) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
@@ -34,26 +34,26 @@ image_alt: "Official App Store screenshot of BrownDust2 - Full Burst RPG"
 image_status: "candidate"
 ---
 
-December's monthly coupon, 2026BD2DEC, went live on November 30 at 15:00 UTC and runs to the end of the month, so it is the one to enter first. The redemption window comes from NEOWIZ's official notice; the three Draw Tickets are a tracker report.
+December's monthly coupon, 2026BD2DEC, went live on November 30 at 15:00 UTC and runs to the end of the month. The redemption window comes from NEOWIZ's official notice; the three Draw Tickets are a tracker report.
 
-The radio coupon below comes from trackers, last compared on November 30, 2026. Some coupons may be deactivated sooner than expected, others used up, and the radio ones in particular may be region-locked. Enter them capital for capital, either in Register Coupon or on the coupon form.
+The radio coupon below comes from trackers, last compared on December 1, 2026. Some coupons may be deactivated sooner than expected, others used up, and the radio ones in particular may be region-locked. Enter them capital for capital, either in Register Coupon or on the coupon form.
 
 ## Latest Brown Dust 2 codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
 | `2026BD2DEC` | 3 Draw Tickets (tracker report) | Dec 31, 14:59 UTC (official notice) |
-| `BD2RADIOMINE` | Radio coupon; approximately 3 Draw Tickets reported | Nov 30 (UTC date) |
+| `BD2RADIOWOLF` | 3 Draw Tickets (tracker report) | Dec 31 (UTC date, reported) |
 
 The monthly coupon is the officially announced one. Radio coupons may originate from Japanese campaigns, so global compatibility is not guaranteed.
 
 ## How to use this list
 
-BD2RADIOMINE closes at the end of November 30 (UTC), so it comes first if you still have time; the December coupon can wait until later in the month. Each coupon counts once against your account, and a second character elsewhere doesn't get a fresh one. Whichever route you use, the Draw Tickets come as mail to collect in the game.
+Both coupons run to December 31, so there is no rush, but there's also no reason to wait: six Draw Tickets in total. Each coupon counts once against your account, and a second character elsewhere doesn't get a fresh one. Whichever route you use, the Draw Tickets come as mail to collect in the game.
 
 ## Expired or retired codes
 
-`2026BD2NOV` (Nov 30, 14:59 UTC), `2026BD2OCT`, `BD2RADIODEMON`, `FULLMOON26`.
+`BD2RADIOMINE` (Nov 30), `2026BD2NOV` (Nov 30, 14:59 UTC), `2026BD2OCT`, `BD2RADIODEMON`, `FULLMOON26`.
 
 ## How to redeem Brown Dust 2 codes
 

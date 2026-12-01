@@ -1,11 +1,11 @@
 ---
-title: 'Whiteout Survival codes (November 2026): every reported code and reward'
-seo_title: 'Whiteout Survival codes: November 2026 rewards'
-summary: 3 reported Whiteout Survival gift codes for November 2026, with rewards, the official deadline, redemption steps and fixes for codes that fail.
+title: 'Whiteout Survival codes (December 2026): every reported code and reward'
+seo_title: 'Whiteout Survival codes: December 2026 rewards'
+summary: The Whiteout Survival gift code still reported active for December 2026, with rewards, recently expired codes, redemption steps and fixes for codes that fail.
 keyword: Whiteout Survival codes
 hub_type: codes
 published_at: '2026-11-25T14:45:00Z'
-updated_at: '2026-11-25T16:31:00Z'
+updated_at: '2026-12-01T20:30:00Z'
 genres:
 - strategy
 platforms:
@@ -28,9 +28,8 @@ sources:
 - title: boostbot.org
   url: https://boostbot.org/blog/whiteout-survival-gift-codes/
 tldr:
-- <b>3 codes</b> were reported as active on November 25, 2026.
-- 'OFFICIALSTORE1124 comes from the official X account and runs until Nov 30, 23:59 UTC.'
-- WOS27TGS carries the biggest listed reward, 2,207 Gems plus Mythic manuals and Gold Keys.
+- <b>1 code</b>, WOS27TGS, is still reported as active on December 1, 2026.
+- OFFICIALSTORE1124 ended on November 30 at 23:59 UTC.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/whiteout-survival-codes.jpg"
 image_url: "https://www.centurygames.com/wp-content/uploads/2024/02/ws%E4%B8%AD%E5%9E%8B%E5%9F%8E%E9%95%87%E7%99%BB%E5%BD%95loading_1920x1080.jpg"
@@ -42,17 +41,15 @@ image_status: "candidate"
 
 Gift codes are the free way to top up Whiteout Survival's Gems, speedups and building resources, and most of them only stay live for a short window.
 
-This roundup is from November 25, 2026. One code comes straight from the game's official X account; the rest are listed as active by several independent code trackers. Any of them may be deactivated, region-locked to certain states or used up, so if the Gift Code Center refuses one, move on. Capitals count, so enter each string as shown.
+This roundup was last compared against independent code trackers on December 1, 2026. Any of them may be deactivated, region-locked to certain states or used up, so if the Gift Code Center refuses one, move on. Capitals count, so enter each string as shown.
 
 ## Latest Whiteout Survival gift codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `OFFICIALSTORE1124` | 500 Gems; 50 min of General Speedups; 200 VIP XP; 3-day Primal Vibe Avatar Frame (reported to need Furnace 9) | Nov 30, 2026, 23:59 UTC (official post) |
-| `WOS27TGS` | 2,207 Gems; 2 Mythic Exploration Manuals; 2 Mythic Expedition Skill Manuals; 2 Gold Keys | Reported active Nov 25 |
-| `WORKERSTHANKS` | 1,000 Gems; 2 Gold Keys; 2x 100 Enhancement XP Components; 50,000 Meat; 50,000 Wood; 10,000 Coal; 5,000 Iron | Reported active Nov 25 |
+| `WOS27TGS` | 2,207 Gems; 2 Mythic Exploration Manuals; 2 Mythic Expedition Skill Manuals; 2 Gold Keys | No end date given |
 
-Redeem OFFICIALSTORE1124 first, since it is the only one with an official deadline, then WOS27TGS for its Gems and Mythic manuals. The posts announcing the official store code also mention a 5% Frost Star bonus on purchases through the official web store; the gift code itself is free.
+WOS27TGS is the one code trackers still agree on. THANKYOU26 and WORKERSTHANKS were left out: GamesRadar lists them as ended and WoSTools no longer shows them as active.
 
 ## How to use this list
 
@@ -60,7 +57,7 @@ Each code can be claimed once per character. If you play several characters in d
 
 ## Recently expired codes
 
-WOS1104, SpookySeason26, WOS1025, VIP1021, WOS1018, VAX5g254j.
+OFFICIALSTORE1124 (Nov 30, 23:59 UTC), WORKERSTHANKS, THANKYOU26, WOS1104, SpookySeason26, WOS1025, VIP1021, WOS1018, VAX5g254j.
 
 ## How to redeem Whiteout Survival codes
 

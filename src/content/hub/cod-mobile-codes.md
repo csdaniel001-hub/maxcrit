@@ -1,7 +1,7 @@
 ---
-title: 'Call of Duty: Mobile codes (November 2026): every reported code and reward'
-seo_title: 'Call of Duty: Mobile codes: November 2026 rewards'
-summary: '17 reported Call of Duty: Mobile codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+title: 'Call of Duty: Mobile codes (December 2026): every reported code and reward'
+seo_title: 'Call of Duty: Mobile codes: December 2026 rewards'
+summary: '17 reported Call of Duty: Mobile codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
 keyword: 'Call of Duty: Mobile codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,13 +12,14 @@ platforms:
 - android
 titles:
 - call-of-duty-mobile
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/call-of-duty-mobile/codes/
 - title: callofduty.com
   url: https://www.callofduty.com/redemption
 tldr:
-- <b>17 codes</b> were reported as active on November 24, 2026.
+- <b>17 codes</b> were reported as active on December 1, 2026.
 - Redeem through the official page (Activision Redemption Center) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/cod-mobile-codes.jpg"
@@ -31,7 +32,7 @@ image_status: "candidate"
 
 Whether you play ranked Multiplayer or Battle Royale, promotional drops may add cosmetics or other items to your CODM account.
 
-Both lists come from public trackers, last rounded up on November 24, 2026. None of the codes has been through the Activision Redemption Center on our side. A promotion may be tied to a single region's edition, may be deactivated when its campaign closes, or can be used up after a set number of claims. Enter each string with the capitals shown.
+Both lists come from public trackers, last rounded up on December 1, 2026. A promotion may be tied to a single region's edition, may be deactivated when its campaign closes, or can be used up after a set number of claims. Enter each string with the capitals shown.
 
 ## Latest Call of Duty: Mobile reward codes
 

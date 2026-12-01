@@ -20,5 +20,5 @@ Checked by Claude, 2026-12-01 ~20:00 UTC. Every official source was opened in fu
 ## Tier 3 gates
 - Adversarial fresh-agent check (2026-12-01, separate agent reading the official endpoints itself): no factual errors. Caveats noted: the Phase II notice doesn't itself say "server time" (HoYoverse convention, supported by the 2.1 zone list); it found no official 7.3 announcement in the official HoYoLAB account's last 30 posts; platforms omit PlayStation/Xbox (MaxCrit lists mobile/PC only, by design).
 - Originality: all remaining sources are official notices; no secondary pages to scan against.
-- Daniel's approval of the push: pending.
+- Daniel's approval of the push: given in chat 2026-12-01 21:01 Budapest; pushed 2026-12-01.
 - Review by 2026-12-04 or at the 7.3 reveal.

@@ -1,7 +1,7 @@
 ---
-title: 'Clash Royale codes (November 2026): every reported code and reward'
-seo_title: 'Clash Royale codes: November 2026 rewards'
-summary: 8 reported Clash Royale codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Clash Royale codes (December 2026): every reported code and reward'
+seo_title: 'Clash Royale codes: December 2026 rewards'
+summary: 8 reported Clash Royale codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Clash Royale codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,13 +12,14 @@ platforms:
 - android
 titles:
 - clash-royale
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: dexerto.com
   url: https://www.dexerto.com/gaming/clash-royale-codes-3287010/
 - title: royaleapi.com
   url: https://royaleapi.com/free
 tldr:
-- <b>8 codes</b> were reported as active on November 24, 2026.
+- <b>8 codes</b> were reported as active on December 1, 2026.
 - Redeem through the official page (Clash Royale Supercell Store) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/clash-royale-crown-series-duels-leagues.jpg"
@@ -31,7 +32,7 @@ image_status: "candidate"
 
 Store promotions can unlock emotes and banner cosmetics without requiring a new deck or a purchase.
 
-Code trackers reported this batch, and our list is dated November 24, 2026. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
+Code trackers reported this batch, and our list is dated December 1, 2026. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
 
 ## Latest Clash Royale reward codes
 

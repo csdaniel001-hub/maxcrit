@@ -1,7 +1,7 @@
 ---
-title: 'The Seven Deadly Sins: Grand Cross codes (November 2026)'
-seo_title: 7DS Grand Cross codes (November 2026)
-summary: Find four reported Seven Deadly Sins Grand Cross coupon codes for November 2026, including Legendary Seals, Skip Tickets and evolution materials.
+title: 'The Seven Deadly Sins: Grand Cross codes (December 2026)'
+seo_title: 7DS Grand Cross codes (December 2026)
+summary: Find four reported Seven Deadly Sins Grand Cross coupon codes for December 2026, including Legendary Seals, Skip Tickets and evolution materials.
 keyword: 'the seven deadly sins: grand cross codes'
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -15,8 +15,9 @@ platforms:
 titles:
 - seven-deadly-sins-grand-cross
 tldr:
-- 4 codes listed, checked November 26, 2026.
+- 4 codes listed, checked December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Pocket Gamer Grand Cross codes
   url: https://www.pocketgamer.com/the-seven-deadly-sins-grand-cross/codes/
