@@ -1,12 +1,11 @@
 ---
 title: Genshin Impact next banners and December 2026 schedule
 seo_title: Genshin Impact Next Banners & Schedule (December 2026)
-summary: See the next Genshin Impact banners, Zibai and Linnea’s December 15 end date, Version 7.3 projections, weapon wishes
-  and server-specific countdowns.
+summary: "See the next Genshin Impact banners, Zibai and Linnea's December 15 end date, banner history since Luna IV and a rerun tracker with server countdowns."
 keyword: Genshin Impact next banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-01T21:00:00Z'
 genres:
 - rpg
 platforms:
@@ -37,6 +36,32 @@ sources:
   url: https://www.hoyolab.com/article/47339559?reply=1
 - title: Steel Sheathed in Courtly Poise
   url: https://www.hoyolab.com/article/47351623?reply=1
+- title: 'Version Luna IV Event Wishes Notice - Phase I'
+  url: https://genshin.hoyoverse.com/m/en/news/detail/162089
+- title: 'Version Luna IV Event Wishes Notice - Phase II'
+  url: https://www.hoyolab.com/article/43195205
+- title: 'Version Luna V Event Wishes Notice - Phase I'
+  url: https://genshin.hoyoverse.com/en/news/detail/162721
+- title: 'Version Luna V Event Wishes Notice - Phase II'
+  url: https://genshin.hoyoverse.com/en/news/detail/163094
+- title: 'Version Luna VI Event Wishes Notice - Phase I'
+  url: https://www.hoyolab.com/article/44512635
+- title: 'Version Luna VI Event Wishes Notice - Phase II'
+  url: https://genshin.hoyoverse.com/en/news/detail/163629
+- title: 'Version Luna VII Event Wishes Notice - Phase I'
+  url: https://genshin.hoyoverse.com/en/news/detail/164019
+- title: 'Version Luna VII Event Wishes Notice - Phase II'
+  url: https://genshin.hoyoverse.com/m/en/news/detail/164591
+- title: 'Version Luna VIII Event Wishes Notice - Phase I'
+  url: https://www.hoyolab.com/article/45647744
+- title: 'Version Luna VIII Event Wishes Notice - Phase II'
+  url: https://www.hoyolab.com/article/45872854
+- title: 'Version 7.0 Event Wishes Notice - Phase I'
+  url: https://www.hoyolab.com/article/46208554
+- title: 'Version 7.0 Event Wishes Notice - Phase II'
+  url: https://genshin.hoyoverse.com/en/news/detail/165901
+- title: 'Version 7.1 Event Wishes Notice - Phase I'
+  url: https://www.hoyolab.com/article/46771531
 image: /assets/img/genshin-impact-banners.jpg
 image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/e3/50/7ae35092-74f7-883b-1e8f-f88ca1784493/3.jpg/2600x2600bb.jpg
 image_source: https://apps.apple.com/us/app/genshin-impact/id1517783697

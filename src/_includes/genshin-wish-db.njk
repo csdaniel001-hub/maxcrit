@@ -41,7 +41,7 @@
 </div>
 <div class="gw-clock" data-gw-clock data-end="{{ c.end_local }}">
 <div class="gw-seg" role="group" aria-label="Account server">{% for s in [['asia','Asia · TW/HK/MO',8],['europe','Europe',1],['america','America',-5]] %}<button type="button" data-srv="{{ s[0] }}" data-off="{{ s[2] }}"{% if loop.first %} aria-pressed="true"{% else %} aria-pressed="false"{% endif %}>{{ s[1] }}</button>{% endfor %}</div>
-<p class="gw-count"><span data-gw-left>Ends {{ c.end_label }}</span> <small>server time · 15 Dec, 14:59</small></p>
+<p class="gw-count"><span data-gw-left>Ends {{ c.end_label }}</span> <small>server time · ends {{ c.end_label | replace('2026-', '') }}</small></p>
 </div>
 </section>
 
@@ -49,8 +49,8 @@
 <section class="gw-next" aria-labelledby="gw-next-h">
 <h2 id="gw-next-h" class="gw-h gw-h-s">Up next</h2>
 <div class="gw-next-in">
-<p><b>Version {{ G.next.version }}</b> · projected 16 Dec 2026 · lineup not announced</p>
-<div class="gw-next-intro">{% for x in G.next.intro %}{{ av(x, 's') }}{% endfor %}<small>Introduced by HoYoverse, banner placement unconfirmed</small></div>
+<p><b>Version {{ G.next.version }}</b> · projected {{ G.next.date }} (not confirmed) · banner lineup not announced</p>
+<div class="gw-next-intro"><span class="gw-kind gw-k-mut">Introduced, no banner announced</span>{% for x in G.next.intro %}{{ av(x, 's') }}<span class="gw-nn">{{ x.name }}</span>{% endfor %}</div>
 </div>
 </section>
 
@@ -71,10 +71,10 @@
 <a class="gw-colh" href="{{ p.source }}" rel="noopener">{{ p.short }}<small>P{{ p.phase }} · {{ p.start_date | replace('2026-', '') | replace('-', '/') }}</small></a>
 <div class="gw-cell gw-c-char">{% for x in p.pools %}{% if x.kind == 'character' %}{% for y in x.chars %}{{ av(y, 'm') }}<span class="gz-sr">{{ y.name }}</span>{% endfor %}{% endif %}{% endfor %}</div>
 <div class="gw-cell gw-c-wep">{% for x in p.pools %}{% if x.kind == 'weapon' %}{% for w in x.weps %}{{ wi(w) }}{% endfor %}{% endif %}{% endfor %}</div>
-<div class="gw-cell gw-c-sp">{% for x in p.pools %}{% if x.kind == 'chronicled' or x.kind == 'lightrace' %}<span class="gw-sp" title="{{ x.label }}: {{ x.name }}">{{ glyph(x.kind) }}<span class="gw-sp-av">{% for y in x.chars %}{{ av(y, 'xs') }}{% endfor %}</span><span class="gz-sr">{{ x.label }}: {% for y in x.chars %}{{ y.name }}{% if not loop.last %}, {% endif %}{% endfor %}</span></span>{% endif %}{% endfor %}</div>
+<div class="gw-cell gw-c-sp">{% for x in p.pools %}{% if x.kind == 'chronicled' or x.kind == 'lightrace' %}<span class="gw-sp" title="{{ x.label }}: {{ x.name }}" data-name="{{ (x.characters.concat(x.weapons, x.others) | join(' | ')) | lower }}">{{ glyph(x.kind) }}<span class="gw-sp-av">{% for y in x.chars %}{{ av(y, 'xs') }}{% endfor %}</span><span class="gz-sr">{{ x.label }}: {% for y in x.chars %}{{ y.name }}{% if not loop.last %}, {% endif %}{% endfor %}</span></span>{% endif %}{% endfor %}</div>
 </li>
 {% endfor %}
-<li class="gw-col gw-col-next"><span class="gw-colh">7.3<small>proj. 12/16</small></span><div class="gw-cell gw-c-char"><span class="gw-q">?</span><span class="gw-q">?</span></div><div class="gw-cell gw-c-wep"></div><div class="gw-cell gw-c-sp"></div></li>
+<li class="gw-col gw-col-next"><span class="gw-colh">{{ G.next.version }}<small>proj. {{ G.next.date | replace('2026-', '') | replace('-', '/') }}</small></span><div class="gw-cell gw-c-char"><span class="gw-q">?</span><span class="gw-q">?</span></div><div class="gw-cell gw-c-wep"></div><div class="gw-cell gw-c-sp"></div></li>
 </ol>
 </section>
 
@@ -82,20 +82,25 @@
 <section class="gw-rr" aria-labelledby="gw-rr-h">
 <header class="gw-led-head">
 <h2 id="gw-rr-h" class="gw-h">Rerun watch</h2>
-<p class="gw-scope">Days since each character's last Character Event Wish closed (Asia server), within this archive. Chronicled and Lightrace appearances are marked separately.</p>
+<p class="gw-scope">Days since each character's last Character Event Wish closed on <b data-gw-srvname>the Asia server</b> (switch servers above). Counts cover {{ G.coverage }} only, so a single diamond means one run this year, not a debut.</p>
 <div class="gw-seg gw-sort" role="group" aria-label="Sort">{% for s in [['wait','Longest wait'],['runs','Most runs'],['az','A–Z']] %}<button type="button" data-gw-sort="{{ s[0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ s[1] }}</button>{% endfor %}</div>
 </header>
 <ol class="gw-board" data-gw-board>
 {% for r in G.reruns %}
-<li class="gw-rrow{% if r.live %} gw-rrow-live{% endif %}" data-name="{{ r.name | lower }}" data-el="{{ r.element | lower }}" data-days="{{ r.days if r.days != null else -1 }}" data-runs="{{ r.limited_count }}" data-live="{{ 1 if r.live else 0 }}">
+<li class="gw-rrow{% if r.live %} gw-rrow-live{% endif %}" data-name="{{ r.name | lower }}" data-el="{{ r.element | lower }}" data-days="{{ r.days if r.days != null else -1 }}" data-runs="{{ r.limited_count }}" data-live="{{ 1 if r.live else 0 }}" data-end="{{ r.last_limited.end_local }}" data-last="Last ran {{ r.last_limited.version }} P{{ r.last_limited.phase }}">
 {{ av(r, 's') }}
-<span class="gw-rn"><b>{{ r.name }}</b><small>{% if r.live %}On banner now{% else %}Last ran {{ r.last_limited.version }} P{{ r.last_limited.phase }}{% endif %}{% if r.last_special %} · {{ 'Chronicled' if r.last_special.kind == 'chronicled' else 'Lightrace' }} {{ r.last_special.version }}{% endif %}</small></span>
+<span class="gw-rn"><b>{{ r.name }}</b><small data-gw-st>{% if r.live %}On banner now{% else %}Last ran {{ r.last_limited.version }} P{{ r.last_limited.phase }}{% endif %}</small>{% if r.specialNow %}<small class="gw-pick">In the Chronicled Wish now</small>{% elif r.last_special %}<small>{{ 'Chronicled' if r.last_special.kind == 'chronicled' else 'Lightrace' }} Wish {{ r.last_special.version }} P{{ r.last_special.phase }}</small>{% endif %}</span>
 <span class="gw-bar" style="--w:{{ ((r.days or 0) / G.maxDays * 100) | round }}%"><i></i></span>
-<span class="gw-days">{% if r.live %}<em>Live</em>{% else %}{{ r.days }}<small>days</small>{% endif %}</span>
+<span class="gw-days">{% if r.live %}<em data-gw-d>Live</em>{% else %}<span data-gw-d>{{ r.days }}</span><small>days</small>{% endif %}</span>
 <span class="gw-pips" title="{{ r.limited_count }} event-wish run{{ 's' if r.limited_count != 1 }} in archive">{% for i in range(0, r.limited_count) %}<i></i>{% endfor %}</span>
 </li>
 {% endfor %}
 </ol>
+<div class="gw-sponly">
+<h3 class="gw-kind">{{ glyph('chronicled') }}Only in Chronicled or Lightrace Wishes</h3>
+<p class="gw-scope">No Character Event Wish of their own in this archive; they could be picked in a special wish instead.</p>
+<ul>{% for r in G.specialOnly %}<li>{{ av(r, 's') }}<span class="gw-rn"><b>{{ r.name }}</b><small>{% if r.specialNow %}<span class="gw-pick">Pickable now</span>{% else %}{{ 'Chronicled' if r.last_special.kind == 'chronicled' else 'Lightrace' }} {{ r.last_special.version }} P{{ r.last_special.phase }}{% endif %}</small></span></li>{% endfor %}</ul>
+</div>
 <button type="button" class="gw-more" data-gw-more hidden>Show all {{ G.reruns.length }} characters</button>
 <p class="gw-scope gw-foot">Counts cover {{ G.coverage }} only, not lifetime totals. Portraits, weapon art and element icons © HoYoverse.</p>
 </section>

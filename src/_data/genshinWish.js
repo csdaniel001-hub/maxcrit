@@ -11,18 +11,21 @@ const phases = H.phases.slice().reverse().map((p) => ({
   ...p,
   short: p.version.replace('Luna ', 'L'),
   startLocal: p.start_date + (p.start_type === 'server' ? 'T18:00:00' : 'T11:00:00'),
-  pools: p.pools.map((x) => ({ ...x, chars: x.characters.map(ch), weps: x.weapons.map(wp) })),
+  pools: p.pools.map((x) => ({ ...x, chars: x.characters.map(ch), weps: x.weapons.map(wp), others: x.other_characters.concat(x.other_weapons) })),
 }));
 const now = Date.now();
 const cur = phases[phases.length - 1];
-const reruns = summarizeHistory(H).map((r) => {
+let reruns = summarizeHistory(H).map((r) => {
   const last = r.last_limited;
   const live = last && now < inst(last.end_local, OFF.america);
   const days = last && !live ? Math.floor((now - inst(last.end_local, OFF.asia)) / 864e5) : null;
   const runs = H.phases.flatMap((p) => p.pools.filter((x) => x.kind === 'character' && x.characters.includes(r.name)).map(() => p.version + ' P' + p.phase));
-  return { ...r, ...ch(r.name), live, days, runs };
-}).filter((r) => r.limited_count > 0);
+  const specialNow = r.last_special && now < inst(r.last_special.end_local, OFF.america) && r.last_special.end_local === cur.end_local;
+  return { ...r, ...ch(r.name), live, days, runs, specialNow };
+});
+const specialOnly = reruns.filter((r) => r.limited_count === 0);
+reruns.splice(0, reruns.length, ...reruns.filter((r) => r.limited_count > 0));
 const maxDays = Math.max(...reruns.map((r) => r.days || 0));
 reruns.sort((a, b) => (b.live - a.live) || ((b.days ?? -1) - (a.days ?? -1)));
 const elements = ['Pyro', 'Hydro', 'Anemo', 'Electro', 'Dendro', 'Cryo', 'Geo'].map((e) => ({ name: e, slug: e.toLowerCase() }));
-export default { phases, cur, reruns, maxDays, elements, coverage: H.coverage_label, asOf: new Date(now).toISOString().slice(0, 10), next: { version: '7.3', date: '2026-12-16', intro: [ch('Anastasya'), ch('Danica')] } };
+export default { phases, cur, reruns, specialOnly, maxDays, elements, coverage: H.coverage_label, asOf: new Date(now).toISOString().slice(0, 10), next: { version: '7.3', date: '2026-12-16', intro: [ch('Anastasya'), ch('Danica')] } };

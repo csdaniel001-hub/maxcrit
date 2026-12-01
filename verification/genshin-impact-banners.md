@@ -22,3 +22,12 @@ Checked by Claude, 2026-12-01 ~20:00 UTC. Every official source was opened in fu
 - Originality: all remaining sources are official notices; no secondary pages to scan against.
 - Daniel's approval of the push: given in chat 2026-12-01 21:01 Budapest; pushed 2026-12-01.
 - Review by 2026-12-04 or at the 7.3 reveal.
+
+## r2 (2026-12-01): banner archive, rerun tracker and redesign (Mira v2 data, Claude design)
+- Archive: 16 phase notices, Luna IV Phase I to 7.2 Phase II (52 pools). Every notice opened in full through HoYoverse's own endpoints (HoYoLAB post API; genshin.hoyoverse.com content API) and checked programmatically: every end date/time and Phase II 18:00 start found in its notice; every pool name, featured 5-star character and weapon found inside that pool's own section; pool kind matches (Character Event Wish / Epitome / Chronicled / Lightrace); every listed character is in the notice's 5-star line; phases chain without gaps (Phase II starts on Phase I's end day, Phase I the day after the previous Phase II). 0 issues.
+- 7.0 Phase II: the official English notice exists at the same ID (genshin.hoyoverse.com/en/news/detail/165901); source switched from the Chinese page.
+- Coverage stated as "Luna IV Phase I through Version 7.2 Phase II"; the summary says "banner history since Luna IV", not lifetime.
+- Rerun tracker: derived at build time from the archive (Character Event Wish appearances only; Chronicled/Lightrace marked separately). Day counts recompute in the browser for the selected server.
+- Art: official portraits, weapon icons, element icons and rarity data from HoYoverse's HoYoLAB wiki API, credited "© HoYoverse" on the page. Wish-type glyphs drawn by MaxCrit.
+- Browser test (Playwright, 1440 and 390 px): server switch updates countdown and rerun days, search/element highlight, sort, mobile clip, no horizontal overflow, no script errors.
+- Daniel approved the redesign direction and asked for the remaining steps on 2026-12-01 (21:41 Budapest).
