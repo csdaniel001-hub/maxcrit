@@ -1,7 +1,7 @@
 ---
-title: Diablo Immortal codes (November 2026)
-seo_title: Diablo Immortal codes (November 2026)
-summary: Redeem the reported Diablo Immortal NOCOWS promotion before November 30 for Crests, random Legendary Gear and gems, with level requirements.
+title: Diablo Immortal codes (December 2026)
+seo_title: Diablo Immortal codes (December 2026)
+summary: 'Diablo Immortal codes for December 2026: NOCOWS has ended, no new promo code is live yet, and here is how to redeem the next one on the official site.'
 keyword: diablo immortal codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -14,8 +14,9 @@ platforms:
 titles:
 - diablo-immortal
 tldr:
-- 1 code listed, checked November 26, 2026.
+- <b>No codes</b> are reported as active on December 1, 2026; NOCOWS ended November 30.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: RaidDex reproduction of promotional terms
   url: https://raiddex.com/en/diablo-immortal/news/code-nocows-crests-gems
@@ -30,24 +31,24 @@ image_alt: "Official Diablo Immortal gameplay artwork"
 image_status: "candidate"
 ---
 
-NOCOWS is a Diablo Immortal promotion scheduled to end on November 30, 2026. A reproduction of the campaign graphic lists rewards for new and existing accounts, with delivery through in-game mail after reaching level 10. The original publisher post could not be independently retrieved, but the reproduced terms provide a much clearer deadline than the undated strings on general code lists. Some codes may already be deactivated, used up or region-locked.
+Diablo Immortal has no working promo code right now. The NOCOWS promotion ended on December 1, 2026, and as of December 1 no tracker lists a newer one; older strings still circulating on general code lists have no current end date and aren't included. Blizzard usually announces codes on its news site, livestreams and Diablo Immortal's social channels. When one arrives, it may be deactivated early or used up, so redeem it quickly.
 
 ## Current Diablo Immortal codes
 
-| Code | Reward | Availability |
-| --- | --- | --- |
-| `NOCOWS` | 1 Legendary Crest, 3 Rare Crests, 1 random Legendary Gear, 6 Aquamarine, 6 Sapphire | Nov 30, 2026; timezone unspecified |
+No active codes right now.
 
-The stated redemption window began November 4. There is no closing hour or timezone on the reproduced terms, so claim the offer well before the last day. A Legendary Crest is included, but the random Legendary Gear does not guarantee a particular equipment slot or item.
+## Recently expired codes
+
+`NOCOWS` (Nov 30; it gave a Legendary Crest, 3 Rare Crests, a random Legendary item, 6 Aquamarine and 6 Sapphire).
 
 ## How to redeem the Diablo Immortal code
 
 1. Find your Player ID in the game's Settings under General.
 2. Open the [Diablo Immortal redemption site](https://diabloimmortal.com/redeem).
-3. Follow the account sign-in and character/server selection prompts, then enter NOCOWS.
-4. Check the in-game mailbox on the eligible character after reaching level 10.
+3. Follow the account sign-in and character/server selection prompts, then enter the code.
+4. Check the in-game mailbox on the character you redeemed for. Some promotions only deliver once that character reaches a set level.
 
-The published campaign wording specifies a limit of one redemption per account, shared across its characters. Check the account and server before submitting. If you have only recently started playing, the level requirement matters for delivery even if you have already entered the code.
+Codes are normally limited to one redemption per account, shared across its characters, so check the account and server before submitting.
 
 ## What to check if the reward does not arrive
 

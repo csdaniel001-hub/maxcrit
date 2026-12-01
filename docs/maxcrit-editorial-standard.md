@@ -57,7 +57,7 @@ This section describes what good looks like. The examples in section 8 show it; 
 | Short news (`type: short`) | One clear fact worth reporting | As the story needs | No subheads or TL;DR |
 | Feature (`type: feature`) | Indie spotlights, analysis, long-form | Around 2,500 at most | 2+ subheads; TL;DR optional, used when it helps a player |
 | Hub guide / tracker | Evergreen, kept current | Around 250 words or more, plus tables | 2+ subheads, `hub_type`, "last checked"; TL;DR required for builds and complex guides |
-| Codes page | Active codes from trackers | As needed | Note near the top that codes may be deactivated, used up or region-locked; disputed or unconfirmed codes left out; no page for a game with no active code |
+| Codes page | Active codes from trackers | As needed | Note near the top that codes may be deactivated, used up or region-locked; disputed or unconfirmed codes left out; no new page for a game with no active code. An existing page is never deleted or hidden: when no code is active, it says so plainly near the top, lists the recently expired codes and keeps the redemption steps (Daniel, 2026-12-01) |
 | Build | Character build, Tier 3 | As needed | The nine sections of `docs/build-page-spec.md` (kit, stats with targets, weapons incl. a free option, sets, teams, rotation, skill priority, duplicates, materials); unverifiable sections declared with `spec_omit`, never padded; builds directory metadata per CLAUDE.md |
 
 Patch notes published only in-game may be sourced from one reliable published copy (Liquipedia or a dedicated patch-notes site), titled as a copy, consistent with the official source on the points both cover; a figure that looks odd gets a second copy, and a disputed figure is left out.

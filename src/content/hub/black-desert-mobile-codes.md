@@ -1,7 +1,7 @@
 ---
-title: Black Desert Mobile codes (November 2026)
-seo_title: Black Desert Mobile codes (November 2026)
-summary: Claim Black Desert Mobile’s publisher-listed CRIMSONXBDM coupon before November 30 for a Dream Horse chest, Restoration Scrolls and crystals.
+title: Black Desert Mobile codes (December 2026)
+seo_title: Black Desert Mobile codes (December 2026)
+summary: 'Black Desert Mobile coupon codes for December 2026: CRIMSONXBDM has ended, no new coupon is live yet, and here is how to redeem the next one.'
 keyword: black desert mobile codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -13,8 +13,9 @@ platforms:
 titles:
 - black-desert-mobile
 tldr:
-- 1 code listed, checked November 26, 2026.
+- <b>No codes</b> are reported as active on December 1, 2026; CRIMSONXBDM ended November 30.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Pearl Abyss official coupon announcement
   url: https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=2311
@@ -29,19 +30,19 @@ image_alt: "Official Black Desert Mobile App Store gameplay screenshot"
 image_status: "candidate"
 ---
 
-Pearl Abyss has published a November 30 deadline for the CRIMSONXBDM coupon. Its rewards include a Dream Horse Selection Chest, Restoration Scrolls and a crystal selection chest, making it a particularly substantial offer for Black Desert Mobile players who have not claimed it yet. Some codes may already be deactivated, used up or region-locked.
+Black Desert Mobile has no working coupon right now. The Crimson Desert collaboration coupon, CRIMSONXBDM, ended on November 30, and as of December 1, 2026 no tracker lists a newer one. Pearl Abyss usually announces coupons in its news posts and livestream recaps, so this page keeps the redemption steps ready. When a new coupon arrives, it may be deactivated early, used up or locked to one region, so redeem it quickly.
 
 ## Current Black Desert Mobile codes
 
-| Code | Reward | Availability |
-| --- | --- | --- |
-| `CRIMSONXBDM` | 1 Dream Horse Selection Chest, 200,000 Restoration Scrolls, 1 Blessed Light/Fog Crystal Selection Chest | Nov 30, 23:59; timezone not stated |
+No active codes right now. Kupon.kr lists CRIMSONXBDM as ended on November 30, matching the end date in Pearl Abyss's own notice.
 
-The publisher lists the closing time as 23:59 without a timezone in the announcement. Redeem early to avoid a timezone mismatch. The two chests are selection items. Read their individual selection prompts before opening them.
+## Recently expired codes
+
+`CRIMSONXBDM` (Nov 30; it gave a Dream Horse Selection Chest, 200,000 Restoration Scrolls and a Blessed Light/Fog Crystal Selection Chest), `DEVCOMMENTARY26` (Oct 26).
 
 ## How to redeem on mobile
 
-Android players can open the in-game menu, go to Settings and select Redeem Coupon. Enter the code and confirm the result. For the web method, visit the [official Pearl Abyss coupon page](https://game.world.blackdesertm.com/coupon). Use your actual region and Family Name. You can find the Family Name in your account information in Settings. Then enter CRIMSONXBDM and submit it.
+Android players can open the in-game menu, go to Settings and select Redeem Coupon. Enter the code and confirm the result. For the web method, visit the [official Pearl Abyss coupon page](https://game.world.blackdesertm.com/coupon). Use your actual region and Family Name. You can find the Family Name in your account information in Settings. Then enter the coupon and submit it.
 
 The web route is useful for players who cannot find the in-game coupon option. Do not substitute the name of an individual character for the Family Name when the site requests the latter. Check the reward mail in the correct region after redemption.
 

@@ -27,3 +27,8 @@ Remaining codes hubs still say November; they follow in the next batches.
 ## Batch 3
 - FC Mobile: CYBERSHARDS (300 Star Shards) and PENTACAMPEAO (119–120 OVR player pack) added: active on FC Mobile Squad, Renderz and FIFA Mobile Guide (Dec 1). FRIDAYFRENZY (Renderz: expired) and FOOTBALLFEAST (FC Mobile Squad: expired) removed as disputed; COMINGHOME retired (expired on two trackers).
 - Call of Dragons, Genshin Impact, Kingshot, Rise of Kingdoms, CookieRun: Kingdom, Dragon Ball Legends: rechecked against the same trackers as yesterday; no status changes. Month labels updated.
+
+## Batch 4: pages with no active code (Daniel's rule, 2026-12-01: never delete or hide an existing page)
+- Searched for new codes for NIKKE, Black Desert Mobile and Diablo Immortal (web search; Pocket Gamer, kupon.kr, GachaFeed, KeyGold, mobi.gg, Blizzard news). None found: Pocket Gamer's BDM list (Nov 21) carries only old codes, with ATUMACH*/BANQUETFORTHANKS in its expired section; kupon.kr lists CRIMSONXBDM ended Nov 30 and DEVCOMMENTARY26 ended Oct 26; mobi.gg reports no valid Diablo Immortal codes; EASTGATE dates from Blizzard's Feb 11, 2026 post with no current status.
+- Black Desert Mobile and Diablo Immortal rewritten like NIKKE: "no active codes right now" near the top, recently expired codes listed, redemption steps kept. Diablo Immortal's research-narration line ("could not be independently retrieved") removed.
+- Editorial standard, codes row: "no new page for a game with no active code"; existing pages stay up and say so plainly.
