@@ -884,3 +884,15 @@ legend-of-mushroom:
   appstore: "https://apps.apple.com/us/app/legend-of-mushroom/id6475333787"
   googleplay: "https://play.google.com/store/apps/details?id=com.mxdzzus.google"
   status: "Live"
+geometry-dash:
+  name: "Geometry Dash"
+  publisher: "RobTop Games"
+  official: "https://www.robtopgames.com/"
+  appstore: "https://apps.apple.com/us/app/geometry-dash/id625334537"
+  status: "Live"
+crossy-road-rush:
+  name: "Crossy Road Rush"
+  publisher: "Hipster Whale"
+  official: "https://www.hipsterwhale.com/crossy-road-rush-support"
+  appstore: "https://apps.apple.com/us/app/crossy-road-rush/id6742085939"
+  status: "Live on Apple Arcade"
