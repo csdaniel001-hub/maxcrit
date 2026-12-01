@@ -1,7 +1,7 @@
 ---
-title: 'Kingshot codes (November 2026): every reported code and reward'
-seo_title: 'Kingshot codes: November 2026 rewards'
-summary: 4 reported Kingshot codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Kingshot codes (December 2026): every reported code and reward'
+seo_title: 'Kingshot codes: December 2026 rewards'
+summary: 4 reported Kingshot codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Kingshot codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,7 +12,7 @@ platforms:
 - android
 titles:
 - kingshot
-updated_at: '2026-11-30T21:45:00Z'
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Kingshot.net gift codes
   url: https://kingshot.net/gift-codes
@@ -23,7 +23,7 @@ sources:
 - title: gamesradar.com
   url: https://www.gamesradar.com/games/strategy/kingshot-codes-gift/
 tldr:
-- <b>4 codes</b> were reported as active on November 30, 2026.
+- <b>4 codes</b> were reported as active on December 1, 2026.
 - 'VIP777 has a listed deadline: Dec 31, 2026.'
 - Redeem through the official page (Kingshot Gift Code Center) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
@@ -37,7 +37,7 @@ image_status: "candidate"
 
 Town upgrades and hero development consume resources quickly. These gift codes can help cover part of the cost.
 
-Kingshot's list is drawn from public trackers and was last compared against them on November 30, 2026. A few may be deactivated, some region-locked, the rest used up once their claim limit is reached. Type them with the capitals shown.
+Kingshot's list is drawn from public trackers and was last compared against them on December 1, 2026. A few may be deactivated, some region-locked, the rest used up once their claim limit is reached. Type them with the capitals shown.
 
 ## Latest Kingshot reward codes
 

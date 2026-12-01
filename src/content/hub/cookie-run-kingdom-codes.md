@@ -1,7 +1,7 @@
 ---
-title: 'CookieRun: Kingdom codes (November 2026): every reported code and reward'
-seo_title: 'CookieRun: Kingdom codes: November 2026 rewards'
-summary: '6 reported CookieRun: Kingdom codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+title: 'CookieRun: Kingdom codes (December 2026): every reported code and reward'
+seo_title: 'CookieRun: Kingdom codes: December 2026 rewards'
+summary: '6 reported CookieRun: Kingdom codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
 keyword: 'CookieRun: Kingdom codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,7 +12,7 @@ platforms:
 - android
 titles:
 - cookierun-kingdom
-updated_at: '2026-11-30T21:45:00Z'
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: "GamesRadar CookieRun: Kingdom codes"
   url: https://www.gamesradar.com/games/rpg/cookie-run-kingdom-codes-crk/
@@ -25,7 +25,7 @@ sources:
 - title: cs-cookierunkingdom.devsisters.com
   url: https://cs-cookierunkingdom.devsisters.com/hc/en-us/articles/57896844683545-How-do-I-register-a-coupon-code-on-the-website
 tldr:
-- <b>6 codes</b> were reported as active on November 30, 2026.
+- <b>6 codes</b> were reported as active on December 1, 2026.
 - Redeem through the official page (official DevPlay coupon form) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/cookie-run-kingdom-codes.jpg"
@@ -38,7 +38,7 @@ image_status: "candidate"
 
 Need Crystals for Cookie pulls or Rainbow Cubes for a costume? These community-reported coupons can help you build a small stockpile, with some also offering rarer progression items.
 
-This roundup is based on tracker reports, last compared on November 30, 2026. Some may be deactivated already, others capped and used up, and a few region-locked, so a single failure tells you nothing about the rest. The form treats capitals as different characters.
+This roundup is based on tracker reports, last compared on December 1, 2026. Some may be deactivated already, others capped and used up, and a few region-locked, so a single failure tells you nothing about the rest. The form treats capitals as different characters.
 
 ## Latest CookieRun: Kingdom codes
 

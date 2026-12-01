@@ -1,6 +1,6 @@
 ---
-title: 'Dragon Ball Legends codes (November 2026): active promo code and how to redeem'
-seo_title: 'Dragon Ball Legends codes: November 2026 rewards'
+title: 'Dragon Ball Legends codes (December 2026): active promo code and how to redeem'
+seo_title: 'Dragon Ball Legends codes: December 2026 rewards'
 summary: The current Dragon Ball Legends promo code for 200 Chrono Crystals, its reported December 10 cutoff, and how to redeem it through the Bandai Namco Web Store.
 keyword: Dragon Ball Legends codes
 hub_type: codes
@@ -15,10 +15,11 @@ platforms:
 titles:
 - dragon-ball-legends
 tldr:
-- <b>1 code</b> is reported as active on November 30, 2026.
+- <b>1 code</b> is reported as active on December 1, 2026.
 - BATTLE2145 gives 200 Chrono Crystals and is reported to end December 10.
 - Codes are redeemed on the Bandai Namco Entertainment Web Store, not in the game.
 - Some codes may already be deactivated, used up or region-locked.
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: GamesRadar Dragon Ball Legends codes
   url: https://www.gamesradar.com/games/rpg/dragon-ball-legends-codes/
@@ -34,9 +35,9 @@ image_alt: "Official DRAGON BALL LEGENDS feature graphic from its Google Play li
 image_status: "candidate"
 ---
 
-Dragon Ball Legends promo codes pay out Chrono Crystals, the currency behind every summon, and they usually come with a short shelf life. One code is live right now, with ten days left on it.
+Dragon Ball Legends promo codes pay out Chrono Crystals, the currency behind every summon, and they usually come with a short shelf life. One code is live right now, and it runs until December 10.
 
-The code comes from public trackers, compared on November 30, 2026. Codes may be deactivated early or used up, and some may be region-locked, so type it exactly as shown.
+The code comes from public trackers, compared on December 1, 2026. Codes may be deactivated early or used up, and some may be region-locked, so type it exactly as shown.
 
 ## Active Dragon Ball Legends codes
 

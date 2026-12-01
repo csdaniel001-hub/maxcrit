@@ -23,3 +23,7 @@ Remaining codes hubs still say November; they follow in the next batches.
 - Honkai Impact 3rd: QPAS261QC8 retired (expired Nov 30), LBWY2YI5V4 retired (GachaFeed expired), L3SRL2HW5K added (GachaFeed + Animon; 500 Asterite, Stamina Potion, 4 HOHO tickets; Dec 29 7:59 AM PT = 23:59 UTC+8).
 - Warframe: unchanged; month only.
 - Found expired and still pending a rewrite: Black Desert Mobile (CRIMSONXBDM ended Nov 30 per official notice) and Diablo Immortal (NOCOWS ended Nov 30). Both would have no active code.
+
+## Batch 3
+- FC Mobile: CYBERSHARDS (300 Star Shards) and PENTACAMPEAO (119–120 OVR player pack) added: active on FC Mobile Squad, Renderz and FIFA Mobile Guide (Dec 1). FRIDAYFRENZY (Renderz: expired) and FOOTBALLFEAST (FC Mobile Squad: expired) removed as disputed; COMINGHOME retired (expired on two trackers).
+- Call of Dragons, Genshin Impact, Kingshot, Rise of Kingdoms, CookieRun: Kingdom, Dragon Ball Legends: rechecked against the same trackers as yesterday; no status changes. Month labels updated.

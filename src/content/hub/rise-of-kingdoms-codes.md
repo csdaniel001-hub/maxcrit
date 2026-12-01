@@ -1,7 +1,7 @@
 ---
-title: 'Rise of Kingdoms codes (November 2026): every reported code and reward'
-seo_title: 'Rise of Kingdoms codes: November 2026 rewards'
-summary: 1 reported Rise of Kingdoms code for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Rise of Kingdoms codes (December 2026): every reported code and reward'
+seo_title: 'Rise of Kingdoms codes: December 2026 rewards'
+summary: 1 reported Rise of Kingdoms code for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Rise of Kingdoms codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,6 +12,7 @@ platforms:
 - android
 titles:
 - rise-of-kingdoms
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: FindGameCodes Rise of Kingdoms codes
   url: https://findgamecodes.com/en/games/rise-of-kingdoms-lost-crusade-com-lilithgame-roc-gp/codes

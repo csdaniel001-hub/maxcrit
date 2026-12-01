@@ -1,7 +1,7 @@
 ---
-title: 'Genshin Impact codes (November 2026): every reported code and reward'
-seo_title: 'Genshin Impact codes: November 2026 rewards'
-summary: 5 reported Genshin Impact codes for November 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+title: 'Genshin Impact codes (December 2026): every reported code and reward'
+seo_title: 'Genshin Impact codes: December 2026 rewards'
+summary: 5 reported Genshin Impact codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Genshin Impact codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - genshin-impact
-updated_at: '2026-11-30T21:45:00Z'
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: dailyrespawn.com
   url: https://dailyrespawn.com/games/genshin-impact/codes
@@ -22,7 +22,7 @@ sources:
 - title: hoyolab.com
   url: https://www.hoyolab.com/article/47478244?reply=1
 tldr:
-- <b>5 codes</b> were reported as active on November 30, 2026.
+- <b>5 codes</b> were reported as active on December 1, 2026.
 - The newest, AZHGG7H2ZQZS, gives Mora, materials and food, not Primogems.
 - Redeem through the official page (HoYoverse's redemption page) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
@@ -36,7 +36,7 @@ image_status: "candidate"
 
 Saving for your next five-star character? Claim these Primogems and upgrade materials before spending any of your resin or currency. The current list includes several version 7.2 rewards.
 
-Trackers supplied this list, last compared against them on November 30, 2026. Any of them may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
+Trackers supplied this list, last compared against them on December 1, 2026. Any of them may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
 
 ## Latest Genshin Impact codes
 

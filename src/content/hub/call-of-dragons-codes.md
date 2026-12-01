@@ -1,7 +1,7 @@
 ---
-title: 'Call of Dragons codes (November 2026): every reported gift code'
-seo_title: 'Call of Dragons codes: November 2026 gift codes'
-summary: Five reported Call of Dragons gift codes for November 2026, including the new FEASTOFCOD, with dates added, expiry and how to redeem them in game.
+title: 'Call of Dragons codes (December 2026): every reported gift code'
+seo_title: 'Call of Dragons codes: December 2026 gift codes'
+summary: Five reported Call of Dragons gift codes for December 2026, including the new FEASTOFCOD, with dates added, expiry and how to redeem them in game.
 keyword: Call of Dragons codes
 hub_type: codes
 published_at: '2026-11-24T19:40:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - call-of-dragons
-updated_at: '2026-11-30T21:45:00Z'
+updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Pocket Gamer Call of Dragons codes
   url: https://www.pocketgamer.com/call-of-dragons/redeem-codes/
@@ -22,7 +22,7 @@ sources:
 - title: codwiki.net gift codes
   url: https://codwiki.net/wiki/Gift_Codes
 tldr:
-- <b>5 codes</b> were reported as active on November 30, 2026.
+- <b>5 codes</b> were reported as active on December 1, 2026.
 - FEASTOFCOD is the newest, reported from November 26.
 - 'League2026 has a listed deadline: December 6, 2026.'
 - Some codes may already be deactivated, used up or region-locked.
@@ -34,7 +34,7 @@ image_alt: "Official App Store screenshot of Call of Dragons"
 image_status: "candidate"
 ---
 
-Farlight Games hands out Call of Dragons gift codes with events and leagues, usually as one-month offers. Five codes were listed as active on November 30, three of them added in the last fortnight.
+Farlight Games hands out Call of Dragons gift codes with events and leagues, usually as one-month offers. Five codes were listed as active on December 1, three of them added in the last fortnight.
 
 All five come from public trackers. Farlight can retire a code early, a claim cap can leave one used up, and some may not work outside a given region or server. Capitals count, which matters most for League2026 with its mix of upper and lower case.
 
