@@ -1,0 +1,946 @@
+{
+  "coverage_start": "2026-01-14",
+  "coverage_label": "Luna IV Phase I through Version 7.2 Phase II",
+  "verified_on": "2026-12-01",
+  "phases": [
+    {
+      "id": "7-2-p2",
+      "version": "7.2",
+      "phase": 2,
+      "start_date": "2026-11-24",
+      "start_type": "server",
+      "end_local": "2026-12-15T14:59:00",
+      "source": "https://www.hoyolab.com/article/47494924?reply=1",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Harmonious Abundance",
+          "characters": [
+            "Zibai"
+          ],
+          "weapons": [],
+          "id": "7-2-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Ya-hoho! Compendium",
+          "characters": [
+            "Linnea"
+          ],
+          "weapons": [],
+          "id": "7-2-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Lightbearing Moonshard",
+            "Golden Frostbound Oath"
+          ],
+          "id": "7-2-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "chronicled",
+          "name": "Names Forged Beneath Blazing Skies",
+          "characters": [
+            "Varesa",
+            "Chasca",
+            "Xilonen",
+            "Mualani",
+            "Kinich"
+          ],
+          "weapons": [
+            "Vivid Notions",
+            "Astral Vulture's Crimson Plumage",
+            "Peak Patrol Song",
+            "Surf's Up",
+            "Fang of the Mountain King"
+          ],
+          "id": "7-2-p2-4",
+          "label": "Chronicled Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2026-12-15",
+      "end_time": "14:59",
+      "start_label": "2026-11-24 18:00",
+      "end_label": "2026-12-15 14:59"
+    },
+    {
+      "id": "7-2-p1",
+      "version": "7.2",
+      "phase": 1,
+      "start_date": "2026-11-04",
+      "start_type": "update",
+      "end_local": "2026-11-24T17:59:00",
+      "source": "https://www.hoyolab.com/article/47284168",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Myriad Patterns Unfold",
+          "characters": [
+            "Mitya"
+          ],
+          "weapons": [],
+          "id": "7-2-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Chanson of Many Waters",
+          "characters": [
+            "Furina"
+          ],
+          "weapons": [],
+          "id": "7-2-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Starsealed Edict",
+            "Splendor of Tranquil Waters"
+          ],
+          "id": "7-2-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "start_source": "https://www.hoyolab.com/article/47306125?reply=1",
+      "end_date": "2026-11-24",
+      "end_time": "17:59",
+      "start_label": "2026-11-04 (after update)",
+      "end_label": "2026-11-24 17:59"
+    },
+    {
+      "id": "7-1-p2",
+      "version": "7.1",
+      "phase": 2,
+      "start_date": "2026-10-13",
+      "start_type": "server",
+      "end_local": "2026-11-03T14:59:00",
+      "source": "https://genshin.hoyoverse.com/en/news/detail/166634",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Void Star's Advent",
+          "characters": [
+            "Skirk"
+          ],
+          "weapons": [],
+          "id": "7-1-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "La Chanson Cerise",
+          "characters": [
+            "Escoffier"
+          ],
+          "weapons": [],
+          "id": "7-1-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Azurelight",
+            "Symphonist of Scents"
+          ],
+          "id": "7-1-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2026-11-03",
+      "end_time": "14:59",
+      "start_label": "2026-10-13 18:00",
+      "end_label": "2026-11-03 14:59"
+    },
+    {
+      "id": "7-1-p1",
+      "version": "7.1",
+      "phase": 1,
+      "start_date": "2026-09-23",
+      "start_type": "update",
+      "end_local": "2026-10-13T17:59:00",
+      "source": "https://www.hoyolab.com/article/46771531",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "When Warm Winds Cavort",
+          "characters": [
+            "Vesna"
+          ],
+          "weapons": [],
+          "id": "7-1-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Surging Ballad",
+          "characters": [
+            "Vodyanitsa"
+          ],
+          "weapons": [],
+          "id": "7-1-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Beyond the Chrysalis",
+            "Hymn of the Maelstrom"
+          ],
+          "id": "7-1-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "start_source": "https://www.hoyolab.com/article/46771203?lang=en-us",
+      "end_date": "2026-10-13",
+      "end_time": "17:59",
+      "start_label": "2026-09-23 (after update)",
+      "end_label": "2026-10-13 17:59"
+    },
+    {
+      "id": "7-0-p2",
+      "version": "7.0",
+      "phase": 2,
+      "start_date": "2026-09-01",
+      "start_type": "server",
+      "end_local": "2026-09-22T14:59:00",
+      "source": "https://genshin.hoyoverse.com/zh-tw/news/detail/165901",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "The Lone Light Knocks at Night",
+          "characters": [
+            "Flins"
+          ],
+          "weapons": [],
+          "id": "7-0-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Astral Actuation",
+          "characters": [
+            "Ineffa"
+          ],
+          "weapons": [],
+          "id": "7-0-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Bloodsoaked Ruins",
+            "Fractured Halo"
+          ],
+          "id": "7-0-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "support_source": "https://traveler.gg/version-7-0-event-wishes-notice-phase-ii/",
+      "end_date": "2026-09-22",
+      "end_time": "14:59",
+      "start_label": "2026-09-01 18:00",
+      "end_label": "2026-09-22 14:59"
+    },
+    {
+      "id": "7-0-p1",
+      "version": "7.0",
+      "phase": 1,
+      "start_date": "2026-08-12",
+      "start_type": "update",
+      "end_local": "2026-09-01T17:59:00",
+      "source": "https://www.hoyolab.com/article/46208554",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Swan's Shadow in Silken Ice",
+          "characters": [
+            "Odette"
+          ],
+          "weapons": [],
+          "id": "7-0-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "The Hearth's Ashen Shadow",
+          "characters": [
+            "Arlecchino"
+          ],
+          "weapons": [],
+          "id": "7-0-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Whitelake Frostfeather",
+            "Crimson Moon's Semblance"
+          ],
+          "id": "7-0-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "start_source": "https://www.hoyolab.com/article/46243924",
+      "end_date": "2026-09-01",
+      "end_time": "17:59",
+      "start_label": "2026-08-12 (after update)",
+      "end_label": "2026-09-01 17:59"
+    },
+    {
+      "id": "luna-viii-p2",
+      "version": "Luna VIII",
+      "phase": 2,
+      "start_date": "2026-07-21",
+      "start_type": "server",
+      "end_local": "2026-08-11T14:59:00",
+      "source": "https://www.hoyolab.com/article/45872854",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Somnias a Luna",
+          "characters": [
+            "Columbina"
+          ],
+          "weapons": [],
+          "id": "luna-viii-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Reign of Serenity",
+          "characters": [
+            "Raiden Shogun"
+          ],
+          "weapons": [],
+          "id": "luna-viii-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Nocturne's Curtain Call",
+            "Engulfing Lightning"
+          ],
+          "id": "luna-viii-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2026-08-11",
+      "end_time": "14:59",
+      "start_label": "2026-07-21 18:00",
+      "end_label": "2026-08-11 14:59"
+    },
+    {
+      "id": "luna-viii-p1",
+      "version": "Luna VIII",
+      "phase": 1,
+      "start_date": "2026-07-01",
+      "start_type": "update",
+      "end_local": "2026-07-21T17:59:00",
+      "source": "https://www.hoyolab.com/article/45647744",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "To the Looking-Glass the Mademoiselle Said",
+          "characters": [
+            "Sandrone"
+          ],
+          "weapons": [],
+          "id": "luna-viii-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Starry Night's Whispers",
+          "characters": [
+            "Citlali"
+          ],
+          "weapons": [],
+          "id": "luna-viii-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "A Teaspoon of Transcendence",
+            "Starcaller's Watch"
+          ],
+          "id": "luna-viii-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "lightrace",
+          "name": "Heavenlit Prophecy",
+          "characters": [
+            "Wriothesley",
+            "Cyno",
+            "Yae Miko"
+          ],
+          "weapons": [
+            "Sunny Morning Sleep-In",
+            "Cashflow Supervision",
+            "Staff of the Scarlet Sands",
+            "Kagura's Verity"
+          ],
+          "id": "luna-viii-p1-4",
+          "label": "Lightrace Wish",
+          "other_characters": [
+            "Yumemizuki Mizuki",
+            "Qiqi"
+          ],
+          "other_weapons": [
+            "Skyward Blade"
+          ]
+        }
+      ],
+      "start_source": "https://www.hoyolab.com/article/45647248?lang=ja-jp",
+      "end_date": "2026-07-21",
+      "end_time": "17:59",
+      "start_label": "2026-07-01 (after update)",
+      "end_label": "2026-07-21 17:59"
+    },
+    {
+      "id": "luna-vii-p2",
+      "version": "Luna VII",
+      "phase": 2,
+      "start_date": "2026-06-09",
+      "start_type": "server",
+      "end_local": "2026-06-30T14:59:00",
+      "source": "https://genshin.hoyoverse.com/m/en/news/detail/164591",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Frostedge Nocturne",
+          "characters": [
+            "Lohen"
+          ],
+          "weapons": [],
+          "id": "luna-vii-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Ancient Flame Ablaze",
+          "characters": [
+            "Mavuika"
+          ],
+          "weapons": [],
+          "id": "luna-vii-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Disaster and Remorse",
+            "A Thousand Blazing Suns"
+          ],
+          "id": "luna-vii-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2026-06-30",
+      "end_time": "14:59",
+      "start_label": "2026-06-09 18:00",
+      "end_label": "2026-06-30 14:59"
+    },
+    {
+      "id": "luna-vii-p1",
+      "version": "Luna VII",
+      "phase": 1,
+      "start_date": "2026-05-20",
+      "start_type": "update",
+      "end_local": "2026-06-09T17:59:00",
+      "source": "https://genshin.hoyoverse.com/en/news/detail/164019",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Angel's Reverie",
+          "characters": [
+            "Nicole"
+          ],
+          "weapons": [],
+          "id": "luna-vii-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Rubedo, of White Stone Born",
+          "characters": [
+            "Durin"
+          ],
+          "weapons": [],
+          "id": "luna-vii-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Angelos' Heptades",
+            "Athame Artis"
+          ],
+          "id": "luna-vii-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "start_source": "https://genshin.hoyoverse.com/en/news/detail/164213",
+      "end_date": "2026-06-09",
+      "end_time": "17:59",
+      "start_label": "2026-05-20 (after update)",
+      "end_label": "2026-06-09 17:59"
+    },
+    {
+      "id": "luna-vi-p2",
+      "version": "Luna VI",
+      "phase": 2,
+      "start_date": "2026-04-28",
+      "start_type": "server",
+      "end_local": "2026-05-19T14:59:00",
+      "source": "https://genshin.hoyoverse.com/en/news/detail/163629",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Moonsong of the Groves",
+          "characters": [
+            "Lauma"
+          ],
+          "weapons": [],
+          "id": "luna-vi-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Temptation of the Crimson Sands",
+          "characters": [
+            "Nefer"
+          ],
+          "weapons": [],
+          "id": "luna-vi-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Nightweaver's Looking Glass",
+            "Reliquary of Truth"
+          ],
+          "id": "luna-vi-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "chronicled",
+          "name": "Dewlit Tranquility",
+          "characters": [
+            "Emilie",
+            "Clorinde",
+            "Sigewinne",
+            "Navia",
+            "Lyney"
+          ],
+          "weapons": [
+            "Absolution",
+            "Verdict",
+            "Lumidouce Elegy",
+            "Silvershower Heartstrings",
+            "The First Great Magic"
+          ],
+          "id": "luna-vi-p2-4",
+          "label": "Chronicled Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2026-05-19",
+      "end_time": "14:59",
+      "start_label": "2026-04-28 18:00",
+      "end_label": "2026-05-19 14:59"
+    },
+    {
+      "id": "luna-vi-p1",
+      "version": "Luna VI",
+      "phase": 1,
+      "start_date": "2026-04-08",
+      "start_type": "update",
+      "end_local": "2026-04-28T17:59:00",
+      "source": "https://www.hoyolab.com/article/44512635",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Ya-hoho! Compendium",
+          "characters": [
+            "Linnea"
+          ],
+          "weapons": [],
+          "id": "luna-vi-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Piercing Shot's Crimson Wake",
+          "characters": [
+            "Chasca"
+          ],
+          "weapons": [],
+          "id": "luna-vi-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Golden Frostbound Oath",
+            "Astral Vulture's Crimson Plumage"
+          ],
+          "id": "luna-vi-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "start_source": "https://genshin.hoyoverse.com/en/news/detail/163409",
+      "end_date": "2026-04-28",
+      "end_time": "17:59",
+      "start_label": "2026-04-08 (after update)",
+      "end_label": "2026-04-28 17:59"
+    },
+    {
+      "id": "luna-v-p2",
+      "version": "Luna V",
+      "phase": 2,
+      "start_date": "2026-03-17",
+      "start_type": "server",
+      "end_local": "2026-04-07T14:59:00",
+      "source": "https://genshin.hoyoverse.com/en/news/detail/163094",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Void Star's Advent",
+          "characters": [
+            "Skirk"
+          ],
+          "weapons": [],
+          "id": "luna-v-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "La Chanson Cerise",
+          "characters": [
+            "Escoffier"
+          ],
+          "weapons": [],
+          "id": "luna-v-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Azurelight",
+            "Symphonist of Scents"
+          ],
+          "id": "luna-v-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2026-04-07",
+      "end_time": "14:59",
+      "start_label": "2026-03-17 18:00",
+      "end_label": "2026-04-07 14:59"
+    },
+    {
+      "id": "luna-v-p1",
+      "version": "Luna V",
+      "phase": 1,
+      "start_date": "2026-02-25",
+      "start_type": "update",
+      "end_local": "2026-03-17T17:59:00",
+      "source": "https://genshin.hoyoverse.com/en/news/detail/162721",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "The Northerly Wind's Song of Triumph",
+          "characters": [
+            "Varka"
+          ],
+          "weapons": [],
+          "id": "luna-v-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "The Lone Light Knocks at Night",
+          "characters": [
+            "Flins"
+          ],
+          "weapons": [],
+          "id": "luna-v-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Gest of the Mighty Wolf",
+            "Bloodsoaked Ruins"
+          ],
+          "id": "luna-v-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "chronicled",
+          "name": "Ode to the Dawn Breeze",
+          "characters": [
+            "Eula",
+            "Albedo",
+            "Klee"
+          ],
+          "weapons": [
+            "Song of Broken Pines",
+            "Elegy for the End"
+          ],
+          "id": "luna-v-p1-4",
+          "label": "Chronicled Wish",
+          "other_characters": [
+            "Mona",
+            "Diluc",
+            "Jean"
+          ],
+          "other_weapons": [
+            "Skyward Blade",
+            "Aquila Favonia",
+            "Wolf's Gravestone",
+            "Skyward Pride",
+            "Skyward Spine",
+            "Lost Prayer to the Sacred Winds",
+            "Skyward Atlas",
+            "Skyward Harp"
+          ]
+        }
+      ],
+      "start_source": "https://genshin.hoyoverse.com/en/news/detail/162712",
+      "end_date": "2026-03-17",
+      "end_time": "17:59",
+      "start_label": "2026-02-25 (after update)",
+      "end_label": "2026-03-17 17:59"
+    },
+    {
+      "id": "luna-iv-p2",
+      "version": "Luna IV",
+      "phase": 2,
+      "start_date": "2026-02-03",
+      "start_type": "server",
+      "end_local": "2026-02-24T14:59:00",
+      "source": "https://www.hoyolab.com/article/43195205",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Harmonious Abundance",
+          "characters": [
+            "Zibai"
+          ],
+          "weapons": [],
+          "id": "luna-iv-p2-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Decree of the Deeps",
+          "characters": [
+            "Neuvillette"
+          ],
+          "weapons": [],
+          "id": "luna-iv-p2-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Lightbearing Moonshard",
+            "Tome of the Eternal Flow"
+          ],
+          "id": "luna-iv-p2-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2026-02-24",
+      "end_time": "14:59",
+      "start_label": "2026-02-03 18:00",
+      "end_label": "2026-02-24 14:59"
+    },
+    {
+      "id": "luna-iv-p1",
+      "version": "Luna IV",
+      "phase": 1,
+      "start_date": "2026-01-14",
+      "start_type": "update",
+      "end_local": "2026-02-03T17:59:00",
+      "source": "https://genshin.hoyoverse.com/m/en/news/detail/162089",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Somnias a Luna",
+          "characters": [
+            "Columbina"
+          ],
+          "weapons": [],
+          "id": "luna-iv-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "Astral Actuation",
+          "characters": [
+            "Ineffa"
+          ],
+          "weapons": [],
+          "id": "luna-iv-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Nocturne's Curtain Call",
+            "Fractured Halo"
+          ],
+          "id": "luna-iv-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "start_source": "https://genshin.hoyoverse.com/en/news/detail/162126",
+      "end_date": "2026-02-03",
+      "end_time": "17:59",
+      "start_label": "2026-01-14 (after update)",
+      "end_label": "2026-02-03 17:59"
+    }
+  ]
+}

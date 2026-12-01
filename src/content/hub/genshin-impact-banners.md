@@ -98,9 +98,9 @@ banner_tracker:
 
 Version 7.3 is projected for 16 December 2026, with its banner lineup pending the official reveal. Zibai and Linnea headline the current Version 7.2 wishes through 15 December, alongside Epitome Invocation and the Natlan Chronicled Wish.
 
-## Genshin Impact 7.2 Phase II banners
+{% include "genshin-wish-db.njk" %}
 
-{% include "genshin-banner-hub.njk" %}
+## Boosted 4-stars and shared pity
 
 Both limited character banners feature the same boosted 4-stars: Illuga (Geo), Aino (Hydro) and Ningguang (Geo). The two character wishes share a guarantee counter. Pulls towards Zibai and Linnea therefore contribute to the same character-event pity, whereas spending on Epitome Invocation or the Chronicled Wish does not advance it.
 
@@ -119,15 +119,6 @@ HoYoverse has introduced Anastasya, the Tsaritsa of All Snezhnaya, and Danica, t
 Epitome Invocation also boosts Portable Power Saw, Range Gauge, Sacrificial Sword, Favonius Lance and Eye of Perception. Select your intended 5-star weapon with Epitomized Path before committing pulls.
 
 The Natlan pool's 4-star characters are Ifa, Iansan, Ororon and Kachina. Its limited 4-star weapons include Sturdy Bone, Fruitful Hook, Mountain-Bracing Bolt, Waveriding Whirl and Flower-Wreathed Feathers. A separate set of guarantee rules applies: Chronicled Wish and Lightrace Wish share their counter with each other, independently of Character Event Wish and Weapon Event Wish. The [Natlan Chronicled Wish pull guide](/hub/guides/genshin-impact-names-forged-beneath-blazing-skies-pull-guide.html) compares the five featured characters for different account needs.
-
-## Recent Genshin Impact banner history
-
-| Version and phase | Character wishes | Weapon wish | End date (server time) |
-|---|---|---|---|
-| 7.2 Phase I | Mitya, Furina | Starsealed Edict, Splendor of Tranquil Waters | 24 November 2026, 17:59 |
-| 7.1 Phase II | Skirk, Escoffier | Azurelight, Symphonist of Scents | 3 November 2026, 14:59 |
-
-Valeriy debuted alongside Mitya and Furina, with Charlotte and Rosaria in their boosted 4-star lineup. The Phase I notice schedules Valeriy's addition to Wanderlust Invocation in the next version. This gives players another route to obtain him beyond a limited banner.
 
 ## Planning your next pulls
 

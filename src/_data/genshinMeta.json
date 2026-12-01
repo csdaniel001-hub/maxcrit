@@ -1,0 +1,537 @@
+{
+ "characters": {
+  "Albedo": {
+   "slug": "albedo",
+   "element": "Geo",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Anastasya": {
+   "slug": "anastasya",
+   "element": "Cryo",
+   "weapon": null,
+   "rarity": 5
+  },
+  "Arlecchino": {
+   "slug": "arlecchino",
+   "element": "Pyro",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Chasca": {
+   "slug": "chasca",
+   "element": "Anemo",
+   "weapon": "Bow",
+   "rarity": 5
+  },
+  "Citlali": {
+   "slug": "citlali",
+   "element": "Cryo",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Clorinde": {
+   "slug": "clorinde",
+   "element": "Electro",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Columbina": {
+   "slug": "columbina",
+   "element": "Hydro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Cyno": {
+   "slug": "cyno",
+   "element": "Electro",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Danica": {
+   "slug": "danica",
+   "element": "Electro",
+   "weapon": null,
+   "rarity": 5
+  },
+  "Diluc": {
+   "slug": "diluc",
+   "element": "Pyro",
+   "weapon": "Claymore",
+   "rarity": 5
+  },
+  "Durin": {
+   "slug": "durin",
+   "element": "Pyro",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Emilie": {
+   "slug": "emilie",
+   "element": "Dendro",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Escoffier": {
+   "slug": "escoffier",
+   "element": "Cryo",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Eula": {
+   "slug": "eula",
+   "element": "Cryo",
+   "weapon": "Claymore",
+   "rarity": 5
+  },
+  "Flins": {
+   "slug": "flins",
+   "element": "Electro",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Furina": {
+   "slug": "furina",
+   "element": "Hydro",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Ineffa": {
+   "slug": "ineffa",
+   "element": "Electro",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Jean": {
+   "slug": "jean",
+   "element": "Anemo",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Kinich": {
+   "slug": "kinich",
+   "element": "Dendro",
+   "weapon": "Claymore",
+   "rarity": 5
+  },
+  "Klee": {
+   "slug": "klee",
+   "element": "Pyro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Lauma": {
+   "slug": "lauma",
+   "element": "Dendro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Linnea": {
+   "slug": "linnea",
+   "element": "Geo",
+   "weapon": "Bow",
+   "rarity": 5
+  },
+  "Lohen": {
+   "slug": "lohen",
+   "element": "Cryo",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Lyney": {
+   "slug": "lyney",
+   "element": "Pyro",
+   "weapon": "Bow",
+   "rarity": 5
+  },
+  "Mavuika": {
+   "slug": "mavuika",
+   "element": "Pyro",
+   "weapon": "Claymore",
+   "rarity": 5
+  },
+  "Mitya": {
+   "slug": "mitya",
+   "element": "Electro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Mona": {
+   "slug": "mona",
+   "element": "Hydro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Mualani": {
+   "slug": "mualani",
+   "element": "Hydro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Navia": {
+   "slug": "navia",
+   "element": "Geo",
+   "weapon": "Claymore",
+   "rarity": 5
+  },
+  "Nefer": {
+   "slug": "nefer",
+   "element": "Dendro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Neuvillette": {
+   "slug": "neuvillette",
+   "element": "Hydro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Nicole": {
+   "slug": "nicole",
+   "element": "Pyro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Odette": {
+   "slug": "odette",
+   "element": "Cryo",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Qiqi": {
+   "slug": "qiqi",
+   "element": "Cryo",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Raiden Shogun": {
+   "slug": "raiden-shogun",
+   "element": "Electro",
+   "weapon": "Polearm",
+   "rarity": 5
+  },
+  "Sandrone": {
+   "slug": "sandrone",
+   "element": "Cryo",
+   "weapon": "Claymore",
+   "rarity": 5
+  },
+  "Sigewinne": {
+   "slug": "sigewinne",
+   "element": "Hydro",
+   "weapon": "Bow",
+   "rarity": 5
+  },
+  "Skirk": {
+   "slug": "skirk",
+   "element": "Cryo",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Varesa": {
+   "slug": "varesa",
+   "element": "Electro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Varka": {
+   "slug": "varka",
+   "element": "Anemo",
+   "weapon": "Claymore",
+   "rarity": 5
+  },
+  "Vesna": {
+   "slug": "vesna",
+   "element": "Anemo",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Vodyanitsa": {
+   "slug": "vodyanitsa",
+   "element": "Hydro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Wriothesley": {
+   "slug": "wriothesley",
+   "element": "Cryo",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Xilonen": {
+   "slug": "xilonen",
+   "element": "Geo",
+   "weapon": "Sword",
+   "rarity": 5
+  },
+  "Yae Miko": {
+   "slug": "yae-miko",
+   "element": "Electro",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Yumemizuki Mizuki": {
+   "slug": "yumemizuki-mizuki",
+   "element": "Anemo",
+   "weapon": "Catalyst",
+   "rarity": 5
+  },
+  "Zibai": {
+   "slug": "zibai",
+   "element": "Geo",
+   "weapon": "Sword",
+   "rarity": 5
+  }
+ },
+ "weapons": {
+  "A Teaspoon of Transcendence": {
+   "slug": "a-teaspoon-of-transcendence",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "A Thousand Blazing Suns": {
+   "slug": "a-thousand-blazing-suns",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "Absolution": {
+   "slug": "absolution",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Angelos' Heptades": {
+   "slug": "angelos-heptades",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Aquila Favonia": {
+   "slug": "aquila-favonia",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Astral Vulture's Crimson Plumage": {
+   "slug": "astral-vultures-crimson-plumage",
+   "type": "Bow",
+   "rarity": 5
+  },
+  "Athame Artis": {
+   "slug": "athame-artis",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Azurelight": {
+   "slug": "azurelight",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Beyond the Chrysalis": {
+   "slug": "beyond-the-chrysalis",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Bloodsoaked Ruins": {
+   "slug": "bloodsoaked-ruins",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Cashflow Supervision": {
+   "slug": "cashflow-supervision",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Crimson Moon's Semblance": {
+   "slug": "crimson-moons-semblance",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Disaster and Remorse": {
+   "slug": "disaster-and-remorse",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Elegy for the End": {
+   "slug": "elegy-for-the-end",
+   "type": "Bow",
+   "rarity": 5
+  },
+  "Engulfing Lightning": {
+   "slug": "engulfing-lightning",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Fang of the Mountain King": {
+   "slug": "fang-of-the-mountain-king",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "Fractured Halo": {
+   "slug": "fractured-halo",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Gest of the Mighty Wolf": {
+   "slug": "gest-of-the-mighty-wolf",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "Golden Frostbound Oath": {
+   "slug": "golden-frostbound-oath",
+   "type": "Bow",
+   "rarity": 5
+  },
+  "Hymn of the Maelstrom": {
+   "slug": "hymn-of-the-maelstrom",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Kagura's Verity": {
+   "slug": "kaguras-verity",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Lightbearing Moonshard": {
+   "slug": "lightbearing-moonshard",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Lost Prayer to the Sacred Winds": {
+   "slug": "lost-prayer-to-the-sacred-winds",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Lumidouce Elegy": {
+   "slug": "lumidouce-elegy",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Nightweaver's Looking Glass": {
+   "slug": "nightweavers-looking-glass",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Nocturne's Curtain Call": {
+   "slug": "nocturnes-curtain-call",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Peak Patrol Song": {
+   "slug": "peak-patrol-song",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Reliquary of Truth": {
+   "slug": "reliquary-of-truth",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Silvershower Heartstrings": {
+   "slug": "silvershower-heartstrings",
+   "type": "Bow",
+   "rarity": 5
+  },
+  "Skyward Atlas": {
+   "slug": "skyward-atlas",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Skyward Blade": {
+   "slug": "skyward-blade",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Skyward Harp": {
+   "slug": "skyward-harp",
+   "type": "Bow",
+   "rarity": 5
+  },
+  "Skyward Pride": {
+   "slug": "skyward-pride",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "Skyward Spine": {
+   "slug": "skyward-spine",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Song of Broken Pines": {
+   "slug": "song-of-broken-pines",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "Splendor of Tranquil Waters": {
+   "slug": "splendor-of-tranquil-waters",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Staff of the Scarlet Sands": {
+   "slug": "staff-of-the-scarlet-sands",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "Starcaller's Watch": {
+   "slug": "starcallers-watch",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Starsealed Edict": {
+   "slug": "starsealed-edict",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Sunny Morning Sleep-In": {
+   "slug": "sunny-morning-sleep-in",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Surf's Up": {
+   "slug": "surfs-up",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Symphonist of Scents": {
+   "slug": "symphonist-of-scents",
+   "type": "Polearm",
+   "rarity": 5
+  },
+  "The First Great Magic": {
+   "slug": "the-first-great-magic",
+   "type": "Bow",
+   "rarity": 5
+  },
+  "Tome of the Eternal Flow": {
+   "slug": "tome-of-the-eternal-flow",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Verdict": {
+   "slug": "verdict",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "Vivid Notions": {
+   "slug": "vivid-notions",
+   "type": "Catalyst",
+   "rarity": 5
+  },
+  "Whitelake Frostfeather": {
+   "slug": "whitelake-frostfeather",
+   "type": "Sword",
+   "rarity": 5
+  },
+  "Wolf's Gravestone": {
+   "slug": "wolfs-gravestone",
+   "type": "Claymore",
+   "rarity": 5
+  }
+ },
+ "elements": {
+  "Geo": "geo",
+  "Cryo": "cryo",
+  "Pyro": "pyro",
+  "Anemo": "anemo",
+  "Electro": "electro",
+  "Hydro": "hydro",
+  "Dendro": "dendro"
+ }
+}
