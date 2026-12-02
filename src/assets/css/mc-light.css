@@ -2207,3 +2207,11 @@ transition:opacity .3s ease,transform .35s cubic-bezier(.2,1.4,.4,1);animation:k
 html[data-gz] body .cc-quick :is(.cc-q,#kx-none){clip-path:none!important} /* fx.css clips .nf via :is(.nf,#gzHero), which carries id weight */
 html[data-gz] body .cc-quick .cc-q > :is(.nf-in,#kx-none){clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important}
 html[data-gz] body .cc-quick .cc-q::after{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important} /* the frame keeps its cut corners too */
+/* quick tiles, v2: the masked ring is rectangular, so it showed square corners around the cut tiles.
+   Tiles use stacked drop-shadows on the tile instead: they follow the real cut-corner shape, and the pink and cyan swap sides while hovered. */
+.cc-quick .cc-q::before{display:none!important}
+.cc-quick .cc-q:is(:hover,:focus-visible){animation:kxCritText .42s ease-out both,kxTileAura 3.2s ease-in-out infinite}
+@keyframes kxTileAura{
+0%,100%{filter:brightness(1.15) saturate(1.1) drop-shadow(-6px -2px 8px rgba(251,33,134,.75)) drop-shadow(6px 2px 8px rgba(0,240,252,.65))}
+50%{filter:brightness(1.15) saturate(1.1) drop-shadow(6px 2px 8px rgba(251,33,134,.75)) drop-shadow(-6px -2px 8px rgba(0,240,252,.65))}}
+@media (prefers-reduced-motion:reduce){.cc-quick .cc-q:is(:hover,:focus-visible){animation:none;filter:brightness(1.15) saturate(1.1) drop-shadow(-6px -2px 8px rgba(251,33,134,.75)) drop-shadow(6px 2px 8px rgba(0,240,252,.65))}}
