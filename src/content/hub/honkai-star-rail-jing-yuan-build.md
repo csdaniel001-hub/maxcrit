@@ -59,7 +59,7 @@ image_status: "candidate"
 
 Jing Yuan is a Lightning damage dealer on the Path of Erudition, and most of his damage isn't his own. At the start of every battle he summons the Lightning-Lord, which acts on its own turn and gets more hits each time Jing Yuan uses his Skill or Ultimate. Building him means making those hits land hard and making the Lightning-Lord act with as many hits as possible.
 
-His rerun runs in Version 4.7 Phase II until December 22 (15:00 server time), alongside his signature Light Cone, Before Dawn. As with the other two reruns, he's also available free this version.
+He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone, Before Dawn. Like Acheron and Imbibitor Lunae, he's also free this version.
 
 ## Get him free in Version 4.7
 

@@ -57,7 +57,7 @@ image_status: "candidate"
 
 Dan Heng • Imbibitor Lunae is an Imaginary damage dealer on the Path of Destruction who focuses on one main target. He doesn't use his Skill to attack: every turn is a Basic ATK that you upgrade by spending Skill Points, and the strongest version, Fulgurant Leap, is where almost all his damage comes from. Building him well means feeding that one attack as often as possible.
 
-His rerun runs in Version 4.7 Phase II until December 22 (15:00 server time), alongside his signature Light Cone. Before you spend a single pass, read the free route below: this version gives him away.
+He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone. Before you spend a single pass, read the free route below: this version gives him away.
 
 ## Get him free in Version 4.7
 
