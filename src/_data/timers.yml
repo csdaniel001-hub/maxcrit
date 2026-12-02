@@ -40,3 +40,7 @@
 - { label: "Gigantamax Inteleon: Remote Raid limit 20", game: pokemon-go, ends: "2026-12-06T04:00:00Z", url: "/hub/events/pokemon-go-events.html", kind: event }
 - { label: "Tennobaum Companion Calendar contest entries", game: warframe, ends: "2026-12-19T04:59:00Z", url: "/hub/events/warframe-events.html", kind: event }
 - { label: "Clone Special Raid Day: Remote Raid limit 20", game: pokemon-go, ends: "2026-12-20T09:59:00Z", url: "/hub/events/pokemon-go-events.html", kind: event }
+- { label: "NIKKE Bready: Santa Stollen banner ends", game: nikke, ends: "2026-12-23T19:59:59Z", url: "/news/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.html", kind: banner }
+- { label: "NIKKE A.C.P.U.! HO HO HOLD IT! event and shop close", game: nikke, ends: "2026-12-30T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
+- { label: "NIKKE Quiry: Blind Rudolph banner ends", game: nikke, ends: "2026-12-31T14:59:59Z", url: "/news/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.html", kind: banner }
+- { label: "NIKKE Union Raid ends", game: nikke, ends: "2026-12-09T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
