@@ -1,6 +1,6 @@
 ---
 title: 'Warframe: Tau arrives December 9 alongside Kullervo Prime'
-seo_title: 'Warframe: Tau release date and Kullervo Prime'
+seo_title: 'Kullervo Prime Release Date: December 9 with Warframe: Tau'
 summary: 'Warframe: Tau arrives December 9 with the Fornax and Perita destinations, new damage types and Brysko. Kullervo
   Prime Access launches the same day.'
 keyword: Warframe Tau release date
@@ -18,7 +18,10 @@ sources:
   primary: true
 - title: 'Digital Extremes: Kullervo Prime Access, November 27'
   url: https://www.warframe.com/en/news/prime-access-do-kullervo-prime
+- title: 'Digital Extremes: Kullervo Prime Access (English)'
+  url: https://www.warframe.com/en/news/kullervo-prime-access
 published_at: '2026-11-29T09:30:00Z'
+updated_at: '2026-12-02T09:50:00Z'
 tier: 1
 image: "/assets/img/warframe-tau-december-9-kullervo-prime.jpg"
 image_url: "https://www-static.warframe.com/uploads/b3bff6cbf14fe176ec4654b4267214b0.png"

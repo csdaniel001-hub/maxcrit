@@ -15,12 +15,15 @@ titles:
 - raid-shadow-legends
 hub_type: codes
 tldr:
-- Plarium lists <b>13 starter codes</b> with published expiry dates.
+- Plarium lists <b>14 starter codes</b> with published expiry dates.
+- "Existing players can use <b>Chickenwing</b> until December 4."
 - Choose a single new-player code within 72 hours of registration.
 - A successful redemption starts a 24-hour cooldown.
 - Use the official web portal for mobile redemption.
-updated_at: '2026-12-02T09:25:00Z'
+updated_at: '2026-12-02T09:50:00Z'
 sources:
+- title: 'Plarium forum: RAID Digest, November 27, 2026'
+  url: https://forum.plarium.com/raid-shadow-legends/843_news/43868_raid-digest--27-11-26/
 - title: 'Plarium: RAID Shadow Legends Christmas promo code and gifts'
   url: https://plarium.com/en/news/raid-shadow-legends-christmas-promo-code-and-gifts/
 - title: Official new-player promo code table
@@ -79,7 +82,7 @@ Coldheart is a specialist option for dungeon bosses; Demytha is worth considerin
 
 ## Codes for existing accounts
 
-Current codes are for new accounts only. Starter offers in the table are restricted to eligible new accounts. Previously circulated Halloween and early-November strings are excluded from the current list because their campaigns may have ended. We'll add a general code when reliable evidence of current availability appears.
+`Chickenwing` gives "some extra bonuses for your account", according to Plarium's [RAID Digest of November 27](https://forum.plarium.com/raid-shadow-legends/843_news/43868_raid-digest--27-11-26/), and works until Friday, December 4. Plarium doesn't list the rewards or a cut-off time, so don't leave it to the last day. Every other code on this page is for new accounts only.
 
 ## How to redeem RAID promo codes on mobile and PC
 

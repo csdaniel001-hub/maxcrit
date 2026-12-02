@@ -4,6 +4,7 @@ seo_title: "Hearthstone Battlegrounds Season 15: December 1 Start, 37.2"
 summary: "Hearthstone Patch 37.2 starts Battlegrounds Season 15, Warped Empire, on December 1 with three keywords, the Timewarped Tavern and a 2v2 Tavern Brawl."
 keyword: "Hearthstone Patch 37.2"
 published_at: 2026-11-26T19:59:00Z
+updated_at: '2026-12-02T09:50:00Z'
 genres: [cards]
 platforms: [ios, android, pc]
 titles: [hearthstone]
@@ -13,6 +14,7 @@ tldr:
   - "New keywords: Resilient, Mission and Elemental Invocation spells."
   - "A 2v2 Tavern Brawl runs December 9 to 23; the first win gives a Reign of the Black Empire Pack."
 sources:
+  - { title: "Blizzard: Patch 37.2 is now live", url: "https://hearthstone.blizzard.com/en-us/news/24315645/patch-372-is-now-live-battlegrounds-season-15-new-event-and-more" }
   - { title: "Blizzard: An early look at Patch 37.2: Battlegrounds Season 15, 2v2 Tavern Brawl and more", url: "https://hearthstone.blizzard.com/en-us/news/24316976/", primary: true }
 image: "/assets/img/hearthstone-37-2-battlegrounds-season-15.jpg"
 image_url: "https://bnetcmsus-a.akamaihd.net/cms/blog_header/yx/YX22BQN59DEU1794435180933.jpg"
@@ -22,7 +24,7 @@ image_alt: "Official Hearthstone Patch 37.2 Battlegrounds Season 15 header art"
 image_status: "candidate"
 ---
 
-Hearthstone Patch 37.2 arrives on December 1 and starts Battlegrounds Season 15, Warped Empire. The season brings back the Timewarped Tavern in place of Trinkets, adds three new keywords and two new heroes, and gives every minion type new cards. A 2v2 Tavern Brawl follows on December 9.
+Hearthstone Patch 37.2 went live on December 1 and started Battlegrounds Season 15, Warped Empire. The season brings back the Timewarped Tavern in place of Trinkets, adds three new keywords and two new heroes, and gives every minion type new cards. A 2v2 Tavern Brawl follows on December 9.
 
 ## Timewarped Tavern returns
 
