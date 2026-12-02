@@ -5,7 +5,7 @@ summary: 'Build Jing Yuan around the Lightning-Lord: relics, SPD and CRIT target
 keyword: Honkai Star Rail Jing Yuan build
 hub_type: builds
 tier: 3
-published_at: '2026-12-02T15:00:00Z'
+published_at: '2026-12-02T12:48:00Z'
 review_by: '2026-12-22'
 build_spec: 1
 genres:

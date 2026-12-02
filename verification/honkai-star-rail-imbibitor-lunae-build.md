@@ -1,5 +1,5 @@
 # Verification record: honkai-star-rail-imbibitor-lunae-build (Tier 3)
-Written by Claude, 2026-12-02 (Mira unavailable; ChatGPT down). No hands-on testing. Awaiting Daniel's push approval. published_at to be set at actual publication.
+Written by Claude, 2026-12-02 (Mira unavailable; ChatGPT down). No hands-on testing. Push approved by Daniel, 2026-12-02; published 2026-12-02T12:48:00Z.
 
 ## Sources and what each supports
 - HoYoLAB "Version 4.7 Event Warp Phase II" (post 47618004, read via the official post API): rerun dates Dec 2 12:00 to Dec 22 15:00 server time; Brighter Than the Sun rerun; Yukong among boosted 4-stars. banner_ends = 15:00 Asia server (UTC+8) = 07:00 UTC, earliest server.

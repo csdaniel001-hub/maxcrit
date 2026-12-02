@@ -5,7 +5,7 @@ summary: 'Build Dan Heng • Imbibitor Lunae around Fulgurant Leap: relics, stat
 keyword: Honkai Star Rail Imbibitor Lunae build
 hub_type: builds
 tier: 3
-published_at: '2026-12-02T15:00:00Z'
+published_at: '2026-12-02T12:48:00Z'
 review_by: '2026-12-22'
 build_spec: 1
 genres:
