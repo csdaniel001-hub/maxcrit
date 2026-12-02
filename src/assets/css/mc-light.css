@@ -2193,3 +2193,16 @@ transition:opacity .3s ease,transform .35s cubic-bezier(.2,1.4,.4,1);animation:k
 /* the aura is the hover on these buttons: no wiggle. They keep the 2px lift and the pink/cyan label split, which now fades in without moving the button. */
 :is(.hz-b1,.hz-rbh-go,.mc-stores a,.kx-mbtn,.hz-moreb,.cc-btn,.mx-foot .hz-link):hover{animation:kxCritText .42s ease-out both}
 @keyframes kxCritText{0%{text-shadow:-3px 0 #fb2186,3px 0 #00f0fc}100%{text-shadow:-1px 0 rgba(251,33,134,.75),1px 0 rgba(0,240,252,.75)}}
+/* homepage quick tiles (Patch trackers, Guides, Gacha games, Game index): same aura, no wiggle (Daniel, 2026-12-02). ::after is the frame, ::before is free. */
+.cc-q::before{content:"";position:absolute;inset:-24px;padding:22px;z-index:-1;pointer-events:none;
+background:linear-gradient(90deg,#fb2186,#6f8bff,#00f0fc,#6f8bff,#fb2186) content-box;background-size:300% 100%;filter:blur(12px);opacity:0;transform:scale(.96);
+-webkit-mask:linear-gradient(#000 0 0),linear-gradient(#000 0 0) 24px 24px/calc(100% - 48px) calc(100% - 48px) no-repeat;-webkit-mask-composite:xor;
+mask:linear-gradient(#000 0 0) exclude,linear-gradient(#000 0 0) 24px 24px/calc(100% - 48px) calc(100% - 48px) no-repeat;
+transition:opacity .3s ease,transform .35s cubic-bezier(.2,1.4,.4,1);animation:kxAura 5s linear infinite;animation-play-state:paused}
+.cc-q:is(:hover,:focus-visible)::before{opacity:.75;transform:scale(1);animation-play-state:running}
+.cc-q:active::before{transform:scale(.98);opacity:.95}
+.cc-quick .cc-q:hover{animation:kxCritText .42s ease-out both}
+@media (prefers-reduced-motion:reduce){.cc-q::before{animation:none;transition:opacity .2s}}
+/* the tile's cut corners move from the outer frame to the inner face, so the aura can spill outside the tile */
+html[data-gz] body .cc-quick :is(.cc-q,#kx-none){clip-path:none!important} /* fx.css clips .nf via :is(.nf,#gzHero), which carries id weight */
+html[data-gz] body .cc-quick .cc-q > .nf-in{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important}
