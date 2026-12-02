@@ -22,7 +22,7 @@ tldr:
 - 'He is a free pick in Version 4.7: Grab Your Opening Gifts offers him as a free character and as a free Affinitive Eidolon.'
 - 'His damage comes from the Lightning-Lord, a summon whose hits grow with every Skill and Ultimate he uses.'
 - 'Build CRIT Rate, CRIT DMG and SPD. The Ashblazing Grand Duke and The Wondrous BananAmusement Park are his best sets.'
-- 'Use his Skill, not his Basic ATK: only Skill and Ultimate add Lightning-Lord hits.'
+- 'Skill every turn you can: only his Skill and Ultimate add Lightning-Lord hits.'
 sources:
 - title: 'HoYoLAB: Version 4.7 Event Warp Phase II'
   url: https://www.hoyolab.com/article/47618004
@@ -57,9 +57,18 @@ image_alt: "Official splash art of Jing Yuan seated beside his white lion"
 image_status: "candidate"
 ---
 
-Jing Yuan is a Lightning damage dealer on the Path of Erudition, and most of his damage isn't his own. At the start of every battle he summons the Lightning-Lord, which acts on its own turn and gets more hits each time Jing Yuan uses his Skill or Ultimate. Building him means making those hits land hard and making the Lightning-Lord act with as many hits as possible.
+Jing Yuan is a general, and he fights like one: he gives the orders and the Lightning-Lord does most of the work. The giant summon arrives at the start of every battle, takes its own turns, and gets more hits every time Jing Yuan uses his Skill or Ultimate. Your job is to load it up between its turns and make each hit count.
 
 He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone, Before Dawn. Like Acheron and Imbibitor Lunae, he's also free this version.
+
+## Quick build
+
+- **Light Cone**: Before Dawn; free option The Seriousness of Breakfast
+- **Relics**: 4-piece The Ashblazing Grand Duke
+- **Planar Ornament**: The Wondrous BananAmusement Park
+- **Main stats**: CRIT Rate body, SPD feet, Lightning DMG sphere, ATK% rope
+- **Team**: Jing Yuan, Sunday, Tribbie, Hyacine
+- **Targets**: 70% CRIT Rate or more, and 134 SPD or more with Sunday
 
 ## Get him free in Version 4.7
 
@@ -68,7 +77,7 @@ The Grab Your Opening Gifts event has two separate free selections, and Jing Yua
 - **Magic Invitation**: a limited 5-star character, with materials to take him to level 60.
 - **Affinitive Starveil**: an Affinitive Eidolon, which works at any regular Eidolon level as long as you own the character.
 
-You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. Version 4.7 ends on December 22 at 22:00 UTC.
+You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. Version 4.7 ends on December 22 at 22:00 UTC. If you don't own him, the Magic Invitation is a free limited 5-star. If you do, the Affinitive Eidolon triples the Lightning-Lord's hit cap, as the Eidolons section explains.
 
 ## Kit overview
 
@@ -93,9 +102,9 @@ His major traces are Battalia Crush (the Lightning-Lord gets +25% CRIT DMG when 
 | Planar Sphere | Lightning DMG Boost | |
 | Link Rope | ATK% | |
 
-Substats: CRIT Rate and CRIT DMG, then ATK%, then SPD. That's the order in the in-game build guide and in Icy Veins. Prydwen moves SPD to the front until you hit your team's SPD breakpoint.
+Substats: CRIT Rate and CRIT DMG, then ATK%, then SPD, until you reach your team's SPD breakpoint, when SPD jumps to the front (Prydwen's approach).
 
-SPD matters more for Jing Yuan than for most damage dealers, because the faster he acts, the more Skills he fits in before each Lightning-Lord turn. Prydwen's preferred setup pairs him with Sunday at 134 SPD or more; with Sparkle in a Hyperspeed setup (or a very fast Hanya) he can stay at base SPD instead. Icy Veins sets 135 SPD as its endgame target.
+SPD matters more for Jing Yuan than for most damage dealers: the faster he acts, the more Skills he fits in before each Lightning-Lord turn. Prydwen's preferred setup pairs him with Sunday at 134 SPD or more; with Sparkle in a Hyperspeed setup (or a very fast Hanya) he can stay at base SPD instead. Icy Veins sets 135 SPD as its endgame target.
 
 For CRIT, Icy Veins aims for 70% CRIT Rate and 170% CRIT DMG; Prydwen gives 80 to 90% CRIT Rate with team buffs and 140 to 160% CRIT DMG. Inert Salsotto's damage bonus switches on at 50% CRIT Rate.
 
@@ -127,7 +136,7 @@ For CRIT, Icy Veins aims for 70% CRIT Rate and 170% CRIT DMG; Prydwen gives 80 t
 | Geniuses' Repose | Stellar Warp (4-star) | ATK, and CRIT DMG after defeating an enemy. Boosted on the Phase II Light Cone banners |
 | The Seriousness of Breakfast | Free (Echo of War, Forgotten Hall store, missions) | The free option: DMG, and ATK that stacks as enemies are defeated |
 
-Light Cone values are at S1. The Today Is Another Peaceful Day figure is arithmetic: 130 Energy × 0.20% per point = 26%. The in-game guide ranks Night on the Milky Way second; the order above follows Icy Veins.
+Light Cone values are at S1. Today Is Another Peaceful Day works out at 26% for him: 130 Energy × 0.20% per point. The game's own guide ranks Night on the Milky Way second; the order above is Icy Veins'.
 
 ## Teams
 
@@ -138,20 +147,20 @@ Light Cone values are at S1. The Today Is Another Peaceful Day figure is arithme
 | Alternatives (Prydwen) | Jing Yuan, Sunday, Tribbie, Aventurine or Luocha | Lower-ranked Prydwen teams; swap the sustain for whoever you've built |
 | Budget (Game8) | Jing Yuan, Asta, Trailblazer (Fire), Natasha | Game8's free-to-play team; Asta is boosted on the Phase II banners |
 
-Sunday appears in every team on Prydwen's list and in the game's own recommendation. Without Sunday, Prydwen's alternative is a Hyperspeed setup with Sparkle, where Jing Yuan stays at base SPD.
+Sunday is in every team on Prydwen's list and in the game's own recommendation, so he's the support to build first. Without him, Prydwen's alternative is a Hyperspeed setup with Sparkle, with Jing Yuan at base SPD.
 
 ## How to play
 
 1. Use his Technique before fights for 3 extra Lightning-Lord hits in the first turn.
-2. Use his Skill every turn you can. Only Skill and Ultimate add Lightning-Lord hits; his Basic ATK doesn't.
+2. Use his Skill every turn you can. Only Skill and Ultimate add Lightning-Lord hits; his Basic ATK adds none.
 3. Aim for 6 or more hits before the Lightning-Lord acts, so Battalia Crush's +25% CRIT DMG applies.
 4. Use his Ultimate when it's ready: its 3 extra hits are the biggest single boost to the Lightning-Lord.
 
-Mistakes to avoid: using Basic ATK to save Skill Points when the Lightning-Lord is about to act with few hits, and leaving Jing Yuan open to Crowd Control, which skips the Lightning-Lord's turn entirely. Prydwen also suggests clearing small enemies first, since the Lightning-Lord picks targets at random.
+The costly mistakes are saving Skill Points with a Basic ATK just before the Lightning-Lord acts with too few hits, and leaving Jing Yuan open to Crowd Control, which cancels the Lightning-Lord's turn entirely. Since it picks targets at random, Prydwen suggests clearing small enemies first so the hits land on the one that matters.
 
 ## Trace priority
 
-Talent first: it controls the Lightning-Lord's damage. After that, the in-game guide goes Skill, then Ultimate, then Basic ATK; Icy Veins swaps Ultimate and Skill; Prydwen rates them equal. Basic ATK is last in every source. For major traces, War Marshal comes first, then Battalia Crush, then Savant Providence.
+Talent first, because it sets the Lightning-Lord's damage. Skill and Ultimate come next in either order (the game's guide puts Skill first, Icy Veins Ultimate), and Basic ATK last. For major traces, War Marshal comes first, then Battalia Crush, then Savant Providence.
 
 ## Eidolons
 
@@ -166,11 +175,11 @@ Talent first: it controls the Lightning-Lord's damage. After that, the in-game g
 
 ### Affinitive Eidolon: One Quiet Cup of Thunder
 
-His Version 4.7 Affinitive Eidolon raises the Lightning-Lord's maximum hits per action by 20, and the Lightning-Lord acts immediately when it reaches the cap. At the start of combat and after every Lightning-Lord action, the Lightning-Lord is enhanced and Jing Yuan's DMG dealt increases by 240%. The game text adds that his Skill and Ultimate then raise the Lightning-Lord's hits by an extra 6 and 12, "lasting for 4 turn(s)". Raising the cap from 10 hits to 30 is the biggest change any single upgrade makes to his kit.
+His Version 4.7 Affinitive Eidolon raises the Lightning-Lord's maximum hits per action by 20, and the Lightning-Lord acts immediately when it reaches the cap. At the start of combat and after every Lightning-Lord action, the Lightning-Lord is enhanced and Jing Yuan's DMG dealt increases by 240%. The game text adds that his Skill and Ultimate then raise the Lightning-Lord's hits by an extra 6 and 12, "lasting for 4 turn(s)". Tripling the cap, from 10 hits to 30, is the biggest single change any upgrade makes to his kit.
 
 ## Materials
 
-Totals for every ascension to level 80 and every trace, including the bonus trace nodes, as listed by Gamepressure; the game data's calculator matches every figure except the bonus nodes. Character EXP materials aren't included:
+Totals for every ascension to level 80 and every trace, including the bonus trace nodes, per Gamepressure. Character EXP materials aren't included:
 
 | Material | Amount | Used for |
 |---|---:|---|

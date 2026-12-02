@@ -55,9 +55,18 @@ image_alt: "Official splash art of Dan Heng • Imbibitor Lunae with the azure d
 image_status: "candidate"
 ---
 
-Dan Heng • Imbibitor Lunae is an Imaginary damage dealer on the Path of Destruction who focuses on one main target. He doesn't use his Skill to attack: every turn is a Basic ATK that you upgrade by spending Skill Points, and the strongest version, Fulgurant Leap, is where almost all his damage comes from. Building him well means feeding that one attack as often as possible.
+Dan Heng • Imbibitor Lunae has one move worth building around, and it eats Skill Points. Every turn is a Basic ATK that he upgrades up to three times, and the top version, the seven-hit Fulgurant Leap, costs 3 Skill Points on its own. Keep him fed and every turn ends in that seven-hit combo. Starve him and he's a dragon doing two-hit pokes.
 
-He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone. Before you spend a single pass, read the free route below: this version gives him away.
+He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone. This version also gives him away for free, so check that route before you spend a single pass.
+
+## Quick build
+
+- **Light Cone**: Brighter Than the Sun; free option On the Fall of an Aeon (S5)
+- **Relics**: 4-piece The Edacious Heretic, or Musketeer of Wild Wheat
+- **Planar Ornament**: Rutilant Arena
+- **Main stats**: CRIT Rate body, ATK% feet, Imaginary DMG sphere, ATK% rope
+- **Team**: Imbibitor Lunae, Sparkle, Tribbie, Hyacine
+- **Target**: 70% CRIT Rate or more
 
 ## Get him free in Version 4.7
 
@@ -66,7 +75,7 @@ The Grab Your Opening Gifts event has two separate free selections, and Imbibito
 - **Magic Invitation**: a limited 5-star character, with materials to take him to level 60.
 - **Affinitive Starveil**: an Affinitive Eidolon, which works at any regular Eidolon level as long as you own the character.
 
-You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. Version 4.7 ends on December 22 at 22:00 UTC. If you already own Imbibitor Lunae, the Affinitive Eidolon is the pick that upgrades him; if you don't, the Magic Invitation gets him without pulling.
+You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. Version 4.7 ends on December 22 at 22:00 UTC. If you don't own him, the Magic Invitation is a free limited 5-star. If you do, take the Affinitive Eidolon: it gives him an extra attack that the next section explains, and it costs nothing.
 
 ## Kit overview
 
@@ -83,7 +92,7 @@ You need Trailblaze Level 4 or higher, and the two picks don't have to be the sa
 
 Figures are at the trace levels shown in the game data (Basic ATK 6, the rest 10).
 
-Two mechanics decide everything. Squama Sacrosancta replaces Skill Points when he enhances his Basic ATK: the Ultimate gives 2, the Technique gives 1, and he can hold up to 3 (4 with his Affinitive Eidolon). Outroar adds 12% CRIT DMG before each hit from the fourth hit of Divine Spear or Fulgurant Leap, up to 4 stacks. Fulgurant Leap's seven hits fill both Righteous Heart (6 stacks, +60% DMG) and Outroar (4 stacks, +48% CRIT DMG) in a single attack, which is why it's the only attack worth building around.
+Two mechanics do the heavy lifting. Squama Sacrosancta stands in for Skill Points when he enhances his Basic ATK: the Ultimate gives 2, the Technique gives 1, and he can hold up to 3 (4 with his Affinitive Eidolon). Outroar adds 12% CRIT DMG before each hit from the fourth hit of Divine Spear or Fulgurant Leap, up to 4 stacks. Fulgurant Leap's seven hits fill both Righteous Heart (6 stacks, +60% DMG) and Outroar (4 stacks, +48% CRIT DMG) in a single attack, so it gets every buff in his kit at once. The cheaper versions only get part of it.
 
 His major traces are Star Veil (15 Energy at the start of battle), Aqua Reign (+35% Crowd Control resistance) and Jolt Anew (+24% CRIT DMG against enemies with Imaginary Weakness). His minor traces add Imaginary DMG, CRIT Rate and HP.
 
@@ -96,9 +105,9 @@ His major traces are Star Veil (15 Energy at the start of battle), Aqua Reign (+
 | Planar Sphere | Imaginary DMG Boost | ATK% only as a stopgap |
 | Link Rope | ATK% | Energy Regeneration Rate is the alternative Icy Veins lists |
 
-Substats: CRIT Rate and CRIT DMG first, then ATK%, then SPD. All three sources put CRIT first and ATK% next; the in-game guide and Icy Veins add SPD last.
+Substats: CRIT Rate and CRIT DMG, then ATK%, then SPD.
 
-The sources split on two slots. The in-game build guide puts CRIT Rate ahead of CRIT DMG on the body and SPD ahead of ATK% on the feet; Prydwen prefers a CRIT DMG body once your gear reaches 70% CRIT Rate without it, and ATK% feet, keeping him at base SPD when a hyperspeed Sparkle or Bronya advances his turns. Our default is CRIT Rate body and ATK% feet, because his CRIT Rate starts low and most of his teams include an action-advance support.
+The body and feet are where guides disagree. The game's own build guide wants CRIT Rate on the body and SPD on the feet. Prydwen switches to a CRIT DMG body once your gear reaches 70% CRIT Rate without it, and to ATK% feet, leaving him at base SPD when a hyperspeed Sparkle or Bronya moves his turns forward. Start with CRIT Rate and ATK%: his CRIT Rate begins low, and most of his teams already include a support that speeds him up.
 
 Aim for 70% CRIT Rate or more, the threshold where Rutilant Arena's extra Basic ATK DMG switches on. The arithmetic: 5% base, +12% from traces, +18% from Brighter Than the Sun at S1 and +8% from Rutilant Arena's 2-piece is 43%. A 5-star CRIT Rate body adds 32.4% at max level, for 75.4% before substats. Without the signature Light Cone you need about 13% more from substats. Prydwen's endgame targets are 75 to 85% CRIT Rate, 145 to 165% CRIT DMG and 2,200 to 2,600 ATK.
 
@@ -129,11 +138,11 @@ Aim for 70% CRIT Rate or more, the threshold where Rutilant Arena's extra Basic 
 | On the Fall of an Aeon | Herta's Store (free) | The free option. Aim for S5: stacking ATK on attacks and extra DMG after Weakness Break |
 | Under the Blue Sky | 4-star | +16% ATK, and +12% CRIT Rate for 3 turns after defeating an enemy. Better in multi-enemy fights |
 
-Don't pull the signature before the character: Imbibitor Lunae works with On the Fall of an Aeon, and Icy Veins calls E2 his strongest Eidolon.
+Pull for copies of him before his Light Cone. On the Fall of an Aeon carries him well enough, and E2, which Icy Veins calls his strongest Eidolon, sends him straight from his Ultimate into a free Fulgurant Leap.
 
 ## Teams
 
-Every strong Imbibitor Lunae team solves the same problem: Fulgurant Leap costs 3 Skill Points per turn, and a Basic ATK only gives 1 back. Supports that speed him up or add Skill Points come first.
+Every Imbibitor Lunae team is built around his Skill Point bill. Fulgurant Leap costs 3 per turn, and a plain Basic ATK only gives 1 back, so the supports that speed him up or refill Skill Points come first.
 
 | Team | Members | Notes |
 |---|---|---|
@@ -151,11 +160,11 @@ If you have Sparkle, start there. Without her, give Imbibitor Lunae SPD boots an
 3. Use his Ultimate as soon as it's ready: it hits hard and refills 2 Squama Sacrosancta, which pays for most of the next Fulgurant Leap.
 4. Use a plain Basic ATK only when the team is out of Skill Points; it gives 1 back.
 
-Mistakes to avoid: spending the last Skill Points on Imbibitor Lunae when a support needs them for a buff he relies on, and letting Squama Sacrosancta sit at the cap of 3, since the Ultimate's 2 are wasted if he can't hold them.
+Two mistakes cost the most. One is spending the team's last Skill Points on him when a support needs them for the buff he depends on. The other is letting Squama Sacrosancta sit at its cap of 3, which wastes the Ultimate's 2.
 
 ## Trace priority
 
-Basic ATK first, then Ultimate, then Talent, then Skill, per Icy Veins. The in-game guide also puts Basic ATK first and Skill last, with Ultimate and Talent ranked equal; Prydwen puts Basic ATK first and treats the other three as equal. For major traces, Jolt Anew is the most important, then Star Veil, then Aqua Reign.
+Basic ATK first, since every Enhanced Basic ATK scales from it. Then Ultimate, then Talent, with Skill last. Icy Veins gives that exact order; the game's own guide and Prydwen agree on Basic ATK first and Skill last. For major traces, Jolt Anew comes first, then Star Veil, then Aqua Reign.
 
 ## Eidolons
 
@@ -185,4 +194,4 @@ Totals for every ascension to level 80 and every trace, including the bonus trac
 | Regret of Infinite Ochema | 12 | Traces |
 | Tracks of Destiny | 11 | Traces |
 
-Each material's in-game details page links to where it drops. If you take him from Magic Invitation, the materials to level 60 are included, so start farming the higher-tier Blades and Immortal materials first.
+If you take him from the Magic Invitation, the materials to level 60 are included, so put your Trailblaze Power into the higher-tier Blades and Immortal materials first. Each material's details page in the game links to where it drops.

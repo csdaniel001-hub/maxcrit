@@ -32,3 +32,4 @@ Update triggers: rerun end Dec 22; Version 4.8; any Jing Yuan rework.
 8. Materials: Gamepressure totals adopted (3,308,000 Credits; 57/71/73 Immortal; 11 Tracks), source added. The Gachabase calculator covers ascension from Lv. 20 and skill levels only, not the Lv. 20 ascension or bonus trace nodes.
 9. Level/S1 qualifiers added for kit values and Light Cone values; note that the in-game guide ranks Night on the Milky Way second.
 Also: "Second in both specialist guides" → "Icy Veins' second pick"; IL cross-reference and the "War Marshal counts" and "which is always" inferences removed or reworded.
+Style pass (2026-12-02, standard section 3): attribution cut to genuine disagreements; quick build box (items from verified tables; free Light Cone = The Seriousness of Breakfast per Icy Veins); intro reframed ("general who lets the Lightning-Lord do the work"); TL;DR "X, not Y" removed; "triples the cap" = 10 → 30. No new facts.
