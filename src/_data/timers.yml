@@ -44,3 +44,5 @@
 - { label: "NIKKE A.C.P.U.! HO HO HOLD IT! event and shop close", game: nikke, ends: "2026-12-30T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
 - { label: "NIKKE Quiry: Blind Rudolph banner ends", game: nikke, ends: "2026-12-31T14:59:59Z", url: "/news/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.html", kind: banner }
 - { label: "NIKKE Union Raid ends", game: nikke, ends: "2026-12-09T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
+- { label: "Wuthering Waves 3.8 Phase I banners end (Asia server)", game: wuthering-waves, ends: "2026-12-03T01:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
+- { label: "Wuthering Waves 3.8 Phase II banners end (Asia server)", game: wuthering-waves, ends: "2026-12-21T03:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }

@@ -1,10 +1,12 @@
 ---
-title: 'Wuthering Waves banner schedule (November 2026): Version 3.8: Lily, Sigrika and Qiuyuan'
-seo_title: 'Wuthering Waves Banners: Current & Next (November 2026)'
-summary: Check current and upcoming Wuthering Waves banners, featured pulls and schedule details for November and December 2026, with server times kept as published.
+title: 'Wuthering Waves banners: Version 3.8 Phase II, December 2026'
+seo_title: 'Wuthering Waves Banners: 3.8 Phase II (December 2026)'
+summary: 'Current Wuthering Waves banners: Yangyang: Xuanling, Suisui and Hiyuki with Azure Oath, Firstlight''s Herald and Frostburn, December 3 to 21, in UTC per server.'
 keyword: Wuthering Waves banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
+updated_at: '2026-12-02T14:05:00Z'
+review_by: '2026-12-21'
 genres:
 - rpg
 platforms:
@@ -16,18 +18,17 @@ titles:
 topics:
 - gacha
 sources:
-- title: Official Phase I notice
+- title: 'Kuro Games: Version 3.8 Featured Resonator/Weapon Convene: Phase II'
+  url: https://wutheringwaves.kurogames.com/en/main/news/detail/5830
+  primary: true
+- title: 'Kuro Games: Version 3.8 Phase I notice'
   url: https://wutheringwaves.kurogames.com/m/en/main/news/detail/5754
-  primary: true
-- title: Official update notes
-  url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
-  primary: true
-- title: Secondary schedule
-  url: https://timesaver.gg/blog/wuthering-waves-banner
+- title: 'Game8: Wuthering Waves server time zones'
+  url: https://game8.co/games/Wuthering-Waves/archives/454085
 tldr:
-- 'Resonator: Lily; Sigrika; Qiuyuan, 2026-11-12 after update to 2026-12-03 09:59.'
-- 'Weapon: Lullaby; Solsworn Ciphers; Emerald Sentence, 2026-11-12 after update to 2026-12-03 09:59.'
-- 'Resonator: Yangyang: Xuanling; Suisui; Hiyuki, 2026-12-03 10:00 to 2026-12-21 11:59.'
+- 'Phase II runs December 3, 10:00 to December 21, 11:59 server time: three Resonator and three weapon banners.'
+- 'Featured 5-stars: Yangyang: Xuanling, Suisui and Hiyuki; weapons Azure Oath, Firstlight''s Herald and Frostburn.'
+- 'All Featured Resonator Convenes share one pity count, so switching banners keeps your progress.'
 image: "/assets/img/wuthering-waves-banners.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/2a/f2/922af28a-e788-b55a-b450-725a34f7e84e/2.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/wuthering-waves/id6475033368"
@@ -36,22 +37,30 @@ image_alt: "Official App Store screenshot of Wuthering Waves"
 image_status: "candidate"
 ---
 
-Pull for Lily now, or hold out for December? The current Wuthering Waves banners run until 2026-12-03 at 09:59 server time, and three reruns take over a minute later.
-
-Server times are kept as published. A banner listed with a date and no hour switches over at the time shown in the game.
+Wuthering Waves runs three featured Resonator banners at once in the second half of Version 3.8: Yangyang: Xuanling, Suisui and Hiyuki, each with its own banner, plus three featured weapon banners. Phase II starts on December 3 at 10:00 server time, a minute after Phase I with Lily, Sigrika and Qiuyuan closes, and runs until December 21 at 11:59 server time, the day before Version 4.0.
 
 ## Current and upcoming banners
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Resonator | Lily; Sigrika; Qiuyuan | 2026-11-12 after update | 2026-12-03 09:59 | server time | 4-star: Youhu, Aalto, Yangyang |
-| Weapon | Lullaby; Solsworn Ciphers; Emerald Sentence | 2026-11-12 after update | 2026-12-03 09:59 | server time | 4-star: Cadenza, Celestial Spiral, Comet Flare |
-| Resonator | Yangyang: Xuanling; Suisui; Hiyuki | 2026-12-03 10:00 | 2026-12-21 11:59 | server time | 4-star: Danjin, Baizhi, Yuanwu |
-| Weapon | Azure Oath; Firstlight's Herald; Frostburn | 2026-12-03 10:00 | 2026-12-21 11:59 | server time | 4-star: Commando of Conviction, Variation, Hollow Mirage |
-| Reverb Convene | Starpath Reverbs II; Tideforge Reverbs II | 2026-11-12 after update | 2026-12-21 11:59 | server time | Featured 5-star pool not transcribed; inspect in-game |
+| Banner | Featured 5-star | Boosted 4-stars | Starts (server time) | Ends (server time) |
+|---|---|---|---|---|
+| Voices on Azure Feathers | Yangyang: Xuanling | Danjin, Baizhi, Yuanwu | Dec 3, 10:00 | Dec 21, 11:59 |
+| Blessings From Dewy Winds | Suisui | Danjin, Baizhi, Yuanwu | Dec 3, 10:00 | Dec 21, 11:59 |
+| Thousand Futures Mirrored in Snow | Hiyuki | Danjin, Baizhi, Yuanwu | Dec 3, 10:00 | Dec 21, 11:59 |
+| Azure Oath (weapon) | Azure Oath | Commando of Conviction, Variation, Hollow Mirage | Dec 3, 10:00 | Dec 21, 11:59 |
+| Firstlight's Herald (weapon) | Firstlight's Herald | Commando of Conviction, Variation, Hollow Mirage | Dec 3, 10:00 | Dec 21, 11:59 |
+| Frostburn (weapon) | Frostburn | Commando of Conviction, Variation, Hollow Mirage | Dec 3, 10:00 | Dec 21, 11:59 |
+| Phase I: Lily, Sigrika, Qiuyuan and their weapons | | | Nov 12, after update | Dec 3, 09:59 |
 
-## What players should know
+## Server times in UTC
 
-Lily is the new face, a Spectro pistol support and healer, with Sigrika and Qiuyuan returning beside her. If none of the three fits your team, the December reruns offer a second, different selection of Resonators and weapons, so waiting is a fair choice.
+| Server | Phase II starts | Phase II ends |
+|---|---|---|
+| Asia, SEA, HMT (UTC+8) | December 3, 02:00 UTC | December 21, 03:59 UTC |
+| Europe (UTC+1) | December 3, 09:00 UTC | December 21, 10:59 UTC |
+| America (UTC-5) | December 3, 15:00 UTC | December 21, 16:59 UTC |
 
-Before you pull, open Convene and look at the Resonator or weapon pool you actually want. Track Reverb Convene and the regular featured Convenes separately for guarantees; the in-game rules are authoritative. Phase II timing is reconstructed from the published version schedule.
+## How the pity works
+
+All Featured Resonator Convenes share one pity count, and it carries over until you get a 5-star, so you can move between the three Resonator banners without losing progress. The weapon banners share a separate count the same way, and on a weapon banner the 5-star is guaranteed to be that banner's featured weapon. Every featured Resonator and weapon is exclusive to its banner and can't be obtained another way once Phase II ends.
+
+The [Phase II news](/news/wuthering-waves-3-8-phase-2-yangyang-xuanling-suisui-hiyuki.html) has more on the lineup, and the [Version 4.0 preview](/news/wuthering-waves-4-0-embers-of-the-everbright-preview.html) covers what arrives on December 22.
