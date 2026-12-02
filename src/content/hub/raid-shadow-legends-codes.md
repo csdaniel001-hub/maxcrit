@@ -19,8 +19,10 @@ tldr:
 - Choose a single new-player code within 72 hours of registration.
 - A successful redemption starts a 24-hour cooldown.
 - Use the official web portal for mobile redemption.
-updated_at: '2026-12-01T21:55:00Z'
+updated_at: '2026-12-02T09:25:00Z'
 sources:
+- title: 'Plarium: RAID Shadow Legends Christmas promo code and gifts'
+  url: https://plarium.com/en/news/raid-shadow-legends-christmas-promo-code-and-gifts/
 - title: Official new-player promo code table
   url: https://raidshadowlegends.com/promo-codes-new-players/
   primary: true
@@ -46,7 +48,7 @@ image_alt: "Official App Store screenshot of RAID: Shadow Legends"
 image_status: "candidate"
 ---
 
-RAID: Shadow Legends offers new accounts a choice of free Champions through Plarium's starter promo codes. The official November 2026 list includes 13 offers, with published deadlines stretching into 2027. You can claim only one new-player code, so choose a Champion that fills a useful role in your early roster before redeeming anything else. An offer may be deactivated, region-locked or used up, so if one is refused, pick another Champion's code.
+RAID: Shadow Legends offers new accounts a choice of free Champions through Plarium's starter promo codes. Plarium's November list has 13 offers and its December Yuletide post adds a 14th, with published deadlines stretching into 2027. You can claim only one new-player code, so choose a Champion that fills a useful role in your early roster before redeeming anything else. An offer may be deactivated, region-locked or used up, so if one is refused, pick another Champion's code.
 
 ## Official RAID new-player promo codes
 
@@ -65,8 +67,9 @@ RAID: Shadow Legends offers new accounts a choice of free Champions through Plar
 | `GETJACK` | Harvest Jack | Sep 30, 2027 |
 | `GETMADAME` | Madame Serris | Sep 30, 2027 |
 | `GETUUGO` | Uugo | Sep 30, 2027 |
+| `FROSTKING` | Tatura Rimehide | Sep 1, 2027 |
 
-Source: [Plarium's official November new-player table](https://raidshadowlegends.com/promo-codes-new-players/), checked December 1, 2026. All 13 are publisher-listed offers. The campaign expiry is separate from your personal 72-hour eligibility window. BORN2BURN, BURNITUP, POISONPOWER and STRIKEFAST are unavailable in Belarus and Russia under the published terms.
+Source: [Plarium's official November new-player table](https://raidshadowlegends.com/promo-codes-new-players/), checked December 1, 2026. All 13 are publisher-listed offers. FROSTKING comes from [Plarium's Yuletide announcement](https://plarium.com/en/news/raid-shadow-legends-christmas-promo-code-and-gifts/) of December 1, which also adds XP Brews, Silver and Ascension Potions. The campaign expiry is separate from your personal 72-hour eligibility window. BORN2BURN, BURNITUP, POISONPOWER and STRIKEFAST are unavailable in Belarus and Russia under the published terms.
 
 ## Which starter code should you choose?
 

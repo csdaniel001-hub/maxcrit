@@ -1,0 +1,47 @@
+---
+title: "Monster Hunter Now Season 12 starts December 17 with Violet Mizutsune and Riftborne Espinas"
+seo_title: "Monster Hunter Now Season 12: December 17 Monsters, Events"
+summary: "Monster Hunter Now's Season 12 Wave 1 starts December 17 with Violet Mizutsune, Daimyo Hermitaur and Acidic Glavenus, plus a month of 50% wider access range."
+keyword: "Monster Hunter Now Season 12"
+tier: 1
+genres: [action]
+platforms: [ios, android]
+titles: [monster-hunter-now]
+tldr:
+- "Season 12 Wave 1 runs December 17, 00:00 UTC to January 17, 14:59 UTC."
+- Violet Mizutsune, Daimyo Hermitaur and Acidic Glavenus debut.
+- Riftborne Espinas (8★) and Base Defense against Riftcharged Khezu follow.
+- Access range is 50% larger, with double gathering materials, for the whole wave.
+sources:
+- title: "Niantic: Check Out the Season 12 Wave 1 Lineup"
+  url: https://monsterhunternow.com/news/season12-1
+  primary: true
+published_at: '2026-12-02T09:19:00Z'
+image: "/assets/img/monster-hunter-now-season-12-wave-1-december-17.jpg"
+image_url: "https://lh3.googleusercontent.com/Ax5HnSEbLFXm32y5PjUAK3o5SRBfmk33V5oLqfBGwbRGYxDqT3bQDHkdGWdS0dpskOwwyRfpuqegxOZdyLQhuopWqhrbIq41rybDyt6nWsU=s0"
+image_source: "https://monsterhunternow.com/news/season12-1"
+image_credit: "Niantic / Capcom"
+image_alt: "Official Monster Hunter Now Season 12 Wave 1 key art"
+image_status: "candidate"
+---
+
+Monster Hunter Now's Season 12 update arrives on Thursday, December 17, 2026 at 00:00 UTC. Wave 1 runs until Sunday, January 17, 2027 at 14:59 UTC.
+
+## New monsters
+
+- **Violet Mizutsune, Daimyo Hermitaur and Acidic Glavenus** make their debut.
+- **Riftborne Espinas** (8★) joins as the wave's Riftborne monster.
+- **Riftcharged Khezu** is the Base Defense monster, from January 11 to 17, 2027, local time.
+
+## Campaigns and events
+
+| What | When |
+|---|---|
+| 50% Expanded Access Range, with 2x materials from small monsters and gathering points | Dec 17, 00:00 UTC to Jan 17, 23:59 local time |
+| Endless Paintballing Tickets daily | Dec 17, 00:00 to Jan 17, 21:59 local time |
+| A Happy Hunting New Year 2027 | Dec 23, 09:00 to Jan 10, 23:59 local time |
+| Superhero Pack on sale | Dec 17, 00:00 to Jan 17, 23:59 UTC |
+
+The Superhero Pack contains a 5-part Superhero Layered Equipment set, two stickers, a pose and a background. Niantic doesn't give a price on the announcement.
+
+The access-range campaign runs for the whole wave, so it is the best stretch of the season to farm materials from a fixed spot. Dates for each step are on our [events tracker](/hub/events/monster-hunter-now-events.html).

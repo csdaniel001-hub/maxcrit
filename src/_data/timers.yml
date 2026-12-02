@@ -32,3 +32,6 @@
 - { label: "Banners of Asgard open beta closes", game: banners-of-asgard, ends: "2026-12-07T11:00:00Z", url: "/news/banners-of-asgard-mobile-beta-launch.html", kind: event }
 - { label: "BrownDust2 December coupon 2026BD2DEC", game: brown-dust-2, ends: "2026-12-31T14:59:00Z", url: "/hub/codes/brown-dust-2-codes.html", kind: event }
 - { label: "Clash Royale Naughty or Nice gifts: last chance to claim", game: clash-royale, ends: "2026-12-27T09:00:00Z", url: "/news/clash-royale-barbarian-king-archer-queen-evolution.html", kind: event }
+- { label: "Petit Planet Archiboo Top team-up closes", game: petit-planet, ends: "2026-12-25T02:00:00Z", url: "/news/petit-planet-launch-december-4.html", kind: event }
+- { label: "Zenless Zone Zero 3.4 issue-fix Polychromes: claim deadline", game: zenless-zone-zero, ends: "2027-01-01T15:59:00Z", url: "/news/zenless-zone-zero-3-4-december-2-honkai-star-rail-crossover.html", kind: event }
+- { label: "Monster Hunter Now Season 12 Wave 1 ends", game: monster-hunter-now, ends: "2027-01-17T14:59:00Z", url: "/news/monster-hunter-now-season-12-wave-1-december-17.html", kind: event }

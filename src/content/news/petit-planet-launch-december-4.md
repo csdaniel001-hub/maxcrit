@@ -4,12 +4,14 @@ seo_title: "Petit Planet launches December 4 on iOS, Android and PC"
 summary: "HoYoverse's first life sim, Petit Planet, launches worldwide on December 4 with cross-platform play, and a Switch 2 version follows in 2027."
 keyword: "Petit Planet release date"
 published_at: 2026-11-23T16:30:00Z
+updated_at: '2026-12-02T09:25:00Z'
 genres: [simulation]
 platforms: [ios, android, pc]
 titles: [petit-planet]
 sources:
   - { title: "HoYoverse press release: Petit Planet Announces December 4 Launch and Nintendo Switch 2 Release in 2027 (November 1, 2026)", url: "https://www.sakuraindex.jp/press-releases/petit-planet-announces-december-4-launch-and-nintendo-switch-2-release-in-2027/", primary: true }
   - { title: "Petit Planet on the App Store", url: "https://apps.apple.com/us/app/petit-planet/id6776621908" }
+  - { title: "HoYoLAB: Petit Planet Official Launch FAQ (December 1, 2026)", url: "https://www.hoyolab.com/article/47616708" }
 tldr:
   - "<b>Petit Planet</b> launches worldwide on December 4, 2026 on PC, iOS and Android, with cross-platform play."
   - "A <b>Nintendo Switch 2</b> version is coming in 2027."
@@ -39,3 +41,13 @@ You won't be alone for long. Planet Coordinator Mobai and Starsea Racer Elsasani
 - A pre-registration lucky draw runs on the official website.
 
 Pre-registration is open on the App Store, Google Play and the Epic Games Store, and the team-of-three reward makes it worth rounding up two friends. Progress is shared across platforms, so a planet started on your phone carries on at your PC.
+
+## Update, December 2: launch time, servers and pre-download
+
+HoYoverse's launch FAQ sets the start for December 4, 2026 at 09:00 (UTC+8), which is 01:00 UTC on December 4 and 17:00 PST on December 3. Pre-downloads are open now on PC through HoYoPlay, on the App Store and on Google Play. If you took part in the Coziness Test, Stardrift Test or Final Beta Test, uninstall that client first.
+
+- **Accounts**: an existing HoYoverse Account works, so you don't need a new one.
+- **Servers**: America, Asia, Europe and TW, HK, MO. Progress stays on the server you pick, and server transfers aren't supported, so choose the one your friends play on.
+- **Controllers**: not supported at launch. HoYoverse plans to add support later.
+- **Pre-registration rewards**: everyone who pre-registered gets a Bestie Star-Light. The 10 million milestone adds the Sproutling outfit, 100 Bazaar Jellies, 2 Sweet Specials, 2 Red Star Fireworks and 2 Blissful Floral & Fruit Teas, all claimed from the in-game Event Center.
+- **Archiboo Top Giveaway**: form a team of three pre-registered players on the event page by December 25 at 10:00 (UTC+8) and each of you gets an Archiboo Top Choice Pack.
