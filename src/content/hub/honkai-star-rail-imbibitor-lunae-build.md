@@ -37,6 +37,8 @@ sources:
   url: https://www.icy-veins.com/honkai-star-rail/dan-heng-il-guide-best-builds
 - title: 'Prydwen: Dan Heng • Imbibitor Lunae'
   url: https://www.prydwen.gg/star-rail/characters/imbibitor-lunae
+- title: 'Game8: Imbibitor Lunae best builds and teams'
+  url: https://game8.co/games/Honkai-Star-Rail/archives/417235
 character: Dan Heng • Imbibitor Lunae
 build_meta:
   path: Destruction
@@ -53,7 +55,7 @@ image_alt: "Official splash art of Dan Heng • Imbibitor Lunae with the azure d
 image_status: "candidate"
 ---
 
-Dan Heng • Imbibitor Lunae is a single-target Imaginary damage dealer on the Path of Destruction. He doesn't use his Skill to attack: every turn is a Basic ATK that you upgrade by spending Skill Points, and the strongest version, Fulgurant Leap, is where almost all his damage comes from. Building him well means feeding that one attack as often as possible.
+Dan Heng • Imbibitor Lunae is an Imaginary damage dealer on the Path of Destruction who focuses on one main target. He doesn't use his Skill to attack: every turn is a Basic ATK that you upgrade by spending Skill Points, and the strongest version, Fulgurant Leap, is where almost all his damage comes from. Building him well means feeding that one attack as often as possible.
 
 His rerun runs in Version 4.7 Phase II until December 22 (15:00 server time), alongside his signature Light Cone. Before you spend a single pass, read the free route below: this version gives him away.
 
@@ -81,7 +83,7 @@ You need Trailblaze Level 4 or higher, and the two picks don't have to be the sa
 
 Figures are at the trace levels shown in the game data (Basic ATK 6, the rest 10).
 
-Two mechanics decide everything. Squama Sacrosancta replaces Skill Points when he enhances his Basic ATK: the Ultimate gives 2, the Technique gives 1, and he can hold up to 3. Outroar adds 12% CRIT DMG before each hit from the fourth hit of Divine Spear or Fulgurant Leap, up to 4 stacks. Fulgurant Leap's seven hits fill both Righteous Heart (6 stacks, +60% DMG) and Outroar (4 stacks, +48% CRIT DMG) in a single attack, which is why it's the only attack worth building around.
+Two mechanics decide everything. Squama Sacrosancta replaces Skill Points when he enhances his Basic ATK: the Ultimate gives 2, the Technique gives 1, and he can hold up to 3 (4 with his Affinitive Eidolon). Outroar adds 12% CRIT DMG before each hit from the fourth hit of Divine Spear or Fulgurant Leap, up to 4 stacks. Fulgurant Leap's seven hits fill both Righteous Heart (6 stacks, +60% DMG) and Outroar (4 stacks, +48% CRIT DMG) in a single attack, which is why it's the only attack worth building around.
 
 His major traces are Star Veil (15 Energy at the start of battle), Aqua Reign (+35% Crowd Control resistance) and Jolt Anew (+24% CRIT DMG against enemies with Imaginary Weakness). His minor traces add Imaginary DMG, CRIT Rate and HP.
 
@@ -94,17 +96,18 @@ His major traces are Star Veil (15 Energy at the start of battle), Aqua Reign (+
 | Planar Sphere | Imaginary DMG Boost | ATK% only as a stopgap |
 | Link Rope | ATK% | Energy Regeneration Rate is the alternative Icy Veins lists |
 
-Substats: CRIT Rate and CRIT DMG first, then ATK%, then SPD. The in-game build guide and both specialist guides agree on that order.
+Substats: CRIT Rate and CRIT DMG first, then ATK%, then SPD. All three sources put CRIT first and ATK% next; the in-game guide and Icy Veins add SPD last.
 
-The sources split on two slots. The in-game build guide puts CRIT Rate ahead of CRIT DMG on the body and SPD ahead of ATK% on the feet; Prydwen prefers CRIT DMG on the body and ATK% on the feet when a fast support such as Sparkle is advancing his turns. Our default is CRIT Rate body and ATK% feet, because his CRIT Rate starts low and most of his teams include an action-advance support.
+The sources split on two slots. The in-game build guide puts CRIT Rate ahead of CRIT DMG on the body and SPD ahead of ATK% on the feet; Prydwen prefers a CRIT DMG body once your gear reaches 70% CRIT Rate without it, and ATK% feet, keeping him at base SPD when a hyperspeed Sparkle or Bronya advances his turns. Our default is CRIT Rate body and ATK% feet, because his CRIT Rate starts low and most of his teams include an action-advance support.
 
-Aim for 70% CRIT Rate or more, the threshold where Rutilant Arena's extra Basic ATK DMG switches on. The arithmetic: 5% base, +12% from traces, +18% from Brighter Than the Sun at S1 and +8% from Rutilant Arena's 2-piece is 43%. A 5-star CRIT Rate body adds 32.4% at max level, for 75.4% before substats. Without the signature Light Cone you need about 18% more from substats. Prydwen's endgame targets are 75 to 85% CRIT Rate, 145 to 165% CRIT DMG and 2,200 to 2,600 ATK.
+Aim for 70% CRIT Rate or more, the threshold where Rutilant Arena's extra Basic ATK DMG switches on. The arithmetic: 5% base, +12% from traces, +18% from Brighter Than the Sun at S1 and +8% from Rutilant Arena's 2-piece is 43%. A 5-star CRIT Rate body adds 32.4% at max level, for 75.4% before substats. Without the signature Light Cone you need about 13% more from substats. Prydwen's endgame targets are 75 to 85% CRIT Rate, 145 to 165% CRIT DMG and 2,200 to 2,600 ATK.
 
 ### Cavern Relics
 
 | Set | Why |
 |---|---|
 | The Edacious Heretic (4-piece) | +16% CRIT DMG, +36% Basic ATK DMG and +20% ATK after a Basic ATK. Best set per Icy Veins and first in the in-game guide |
+| Genius of Brilliant Stars (4-piece) | Icy Veins' second pick: the 4-piece ignores part of the enemy's DEF, more against Quantum Weakness |
 | Musketeer of Wild Wheat (4-piece) | +12% ATK, +6% SPD and +10% Basic ATK DMG. The easy, reliable option |
 | Wastelander of Banditry Desert (4-piece) | +10% Imaginary DMG and +10% CRIT Rate against debuffed enemies. Good with a support who applies debuffs |
 
@@ -122,23 +125,22 @@ Aim for 70% CRIT Rate or more, the threshold where Rutilant Arena's extra Basic 
 | Light Cone | Source | Worth it when |
 |---|---|---|
 | Brighter Than the Sun | Event Warp, on rerun in Phase II | Best in slot: +18% CRIT Rate, and each Basic ATK stacks +18% ATK and +6% Energy Regeneration Rate, up to 2 stacks |
-| I Am As You Behold | Not listed | Icy Veins' second choice: ATK, Energy Regeneration, Ultimate DMG and team CRIT DMG |
-| Thus Burns the Dawn | Event Warp (limited) | A strong alternative if you already own it: base SPD, DEF ignore and a large DMG boost after the Ultimate |
+| Thus Burns the Dawn | Event Warp (limited) | Icy Veins' alternative if you already own it: base SPD, DEF ignore and a large DMG boost after the Ultimate |
 | On the Fall of an Aeon | Herta's Store (free) | The free option. Aim for S5: stacking ATK on attacks and extra DMG after Weakness Break |
 | Under the Blue Sky | 4-star | +16% ATK, and +12% CRIT Rate for 3 turns after defeating an enemy. Better in multi-enemy fights |
 
-Don't pull the signature before the character: Imbibitor Lunae works with On the Fall of an Aeon, and Icy Veins rates E2 as his most important upgrade.
+Don't pull the signature before the character: Imbibitor Lunae works with On the Fall of an Aeon, and Icy Veins calls E2 his strongest Eidolon.
 
 ## Teams
 
-Every strong Imbibitor Lunae team solves the same problem: Fulgurant Leap costs 3 Skill Points per turn, more than a normal team produces. Supports that speed him up or add Skill Points come first.
+Every strong Imbibitor Lunae team solves the same problem: Fulgurant Leap costs 3 Skill Points per turn, and a Basic ATK only gives 1 back. Supports that speed him up or add Skill Points come first.
 
 | Team | Members | Notes |
 |---|---|---|
 | In-game recommendation | Imbibitor Lunae, Sparkle, Tribbie, Hyacine | The team the game itself suggests |
 | Hypercarry | Imbibitor Lunae, Sparkle, Sunday, Dan Heng • Permansor Terrae | Top of Prydwen's list; Sparkle appears in all its recommended teams |
 | Alternative | Imbibitor Lunae, Sparkle, Tribbie or Yao Guang, Dan Heng • Permansor Terrae | Swap the second support for whoever you've built |
-| Budget | Imbibitor Lunae, Yukong, a second support, any sustain | Yukong is a 4-star Imaginary support, boosted on the Phase II banners, and appears in long-standing budget lineups |
+| Budget | Imbibitor Lunae, Yukong, a second support, any sustain | Yukong is in Game8's free-to-play team for him and is boosted on the Phase II banners |
 
 If you have Sparkle, start there. Without her, give Imbibitor Lunae SPD boots and a sustain that uses few Skill Points, and accept Divine Spear on some turns.
 
@@ -153,7 +155,7 @@ Mistakes to avoid: spending the last Skill Points on Imbibitor Lunae when a supp
 
 ## Trace priority
 
-Basic ATK first, then Ultimate, then Talent, then Skill. That's the order in the in-game build guide and in Icy Veins; Prydwen agrees on Basic ATK first and treats the other three as equal. For major traces, Jolt Anew is the most important, then Star Veil, then Aqua Reign.
+Basic ATK first, then Ultimate, then Talent, then Skill, per Icy Veins. The in-game guide also puts Basic ATK first and Skill last, with Ultimate and Talent ranked equal; Prydwen puts Basic ATK first and treats the other three as equal. For major traces, Jolt Anew is the most important, then Star Veil, then Aqua Reign.
 
 ## Eidolons
 
@@ -168,17 +170,17 @@ Basic ATK first, then Ultimate, then Talent, then Skill. That's the order in the
 
 ### Affinitive Eidolon: Moonset Stills the Deep
 
-His Version 4.7 Affinitive Eidolon raises the Squama Sacrosancta cap by 1. For every 5 Skill Points the team spends, he launches a Follow-Up ATK, increases his own DMG by 240% for 3 turns, and hits all enemies with 6 hits for 500% ATK. That attack counts as Basic ATK DMG, so The Edacious Heretic and Rutilant Arena boost it, and it gives him another Squama Sacrosancta. The more Skill Points the team spends, the more often it fires, and that makes it the most valuable free pick for anyone who already owns him.
+His Version 4.7 Affinitive Eidolon raises the Squama Sacrosancta cap by 1. For every 5 Skill Points the team spends, he launches a Follow-Up ATK, increases his own DMG by 240% for 3 turns, and hits all enemies with 6 hits for 500% ATK. That attack counts as Basic ATK DMG, so bonuses to Basic ATK DMG, such as The Edacious Heretic's and Rutilant Arena's, should apply to it, and it gives him another Squama Sacrosancta. The more Skill Points the team spends, the more often it fires, and that makes it the most valuable free pick for anyone who already owns him.
 
 ## Materials
 
-Totals for level 80 with every trace maxed (Basic ATK 6, Skill, Ultimate and Talent 10), from the game data:
+Totals for every ascension to level 80 and every trace maxed (Basic ATK 6, Skill, Ultimate and Talent 10), from the game data. Character EXP materials aren't included:
 
 | Material | Amount | Used for |
 |---|---:|---|
-| Credit | 3,304,000 | Leveling, ascension and traces |
+| Credit | 3,308,000 | Ascension and traces |
 | Suppressing Edict | 65 | Ascension |
-| Immortal Scionette, Aeroblossom, Lumintwig | 51, 71, 73 | Ascension and traces |
+| Immortal Scionette, Aeroblossom, Lumintwig | 56, 71, 73 | Ascension and traces |
 | Shattered Blade, Lifeless Blade, Worldbreaker Blade | 18, 69, 139 | Traces (Destruction) |
 | Regret of Infinite Ochema | 12 | Traces |
 | Tracks of Destiny | 8 | Traces |

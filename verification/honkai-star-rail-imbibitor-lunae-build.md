@@ -21,3 +21,16 @@ Written by Claude, 2026-12-02 (Mira unavailable; ChatGPT down). No hands-on test
 - Source of I Am As You Behold (not listed by Icy Veins).
 
 Update triggers: rerun end Dec 22; Version 4.8 changes; any IL rework.
+
+## Fresh-agent review r1 (independent agent, 2026-12-02): REVISION REQUIRED, all items fixed
+1. CRIT gap without signature: 18% → 13% (5+12+8+32.4 = 57.4).
+2. Trace priority: strict order attributed to Icy Veins; in-game guide ranks Ultimate = Talent.
+3. Substat agreement narrowed: Prydwen lists no SPD.
+4. Prydwen body/feet preference restated without tying it to Sparkle (CRIT DMG body once gear reaches 70% CR; ATK% feet; base SPD with hyperspeed Sparkle/Bronya).
+5. I Am As You Behold row removed (source unknown; "team CRIT DMG" unsupported).
+6. "Icy Veins calls E2 his strongest Eidolon".
+7. Budget row now cites Game8's F2P team (source added); unsupported element/rarity wording removed.
+8. Genius of Brilliant Stars added as Icy Veins' second pick.
+Also: Squama cap note "(4 with his Affinitive Eidolon)"; Affinitive Basic-ATK-DMG bonus framed as "should apply"; intro no longer says "single-target"; SP sentence reworded to the kit fact (Basic gives 1 back).
+Materials: the calculator starts after the Lv. 20 ascension; official wiki Lv. 20 ascension = 5 Immortal (Scionette tier) + 4,000 Credits, so totals are now 56 Scionette and 3,308,000 Credits (EXP excluded). Same fix on the Jing Yuan page.
+Not changed: published_at stays a placeholder until publication; "?reply=1" kept to match the URL used across the HSR pages.

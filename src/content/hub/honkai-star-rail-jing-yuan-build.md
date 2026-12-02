@@ -166,13 +166,13 @@ His Version 4.7 Affinitive Eidolon raises the Lightning-Lord's maximum hits per 
 
 ## Materials
 
-Totals for level 80 with every trace maxed (Basic ATK 6, Skill, Ultimate and Talent 10), from the game data:
+Totals for every ascension to level 80 and every trace maxed (Basic ATK 6, Skill, Ultimate and Talent 10), from the game data. Character EXP materials aren't included:
 
 | Material | Amount | Used for |
 |---|---:|---|
-| Credit | 3,304,000 | Leveling, ascension and traces |
+| Credit | 3,308,000 | Ascension and traces |
 | Shape Shifter's Lightning Staff | 65 | Ascension |
-| Immortal Scionette, Aeroblossom, Lumintwig | 51, 71, 73 | Ascension and traces |
+| Immortal Scionette, Aeroblossom, Lumintwig | 56, 71, 73 | Ascension and traces |
 | Key of Inspiration, Key of Knowledge, Key of Wisdom | 18, 69, 139 | Traces (Erudition) |
 | Destroyer's Final Road | 12 | Traces |
 | Tracks of Destiny | 8 | Traces |
