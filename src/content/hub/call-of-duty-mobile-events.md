@@ -1,10 +1,12 @@
 ---
-title: 'Call of Duty: Mobile events: live schedule, rewards and end dates (November 2026)'
-seo_title: 'Call of Duty: Mobile events: November 2026 schedule'
-summary: 'Every live Call of Duty: Mobile event on November 24, 2026, with start and end dates, rewards and what to do before each one closes.'
+title: 'Call of Duty: Mobile events: Season 10, 7th Anniversary'
+seo_title: 'Call of Duty: Mobile Events: Season 10 7th Anniversary'
+summary: 'Call of Duty: Mobile Season 10 events: Operation: Verdansk Convergence, Mail Call, Ready Set Ford and Create Your Truth, with every reward Activision lists.'
 keyword: 'Call of Duty: Mobile events'
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
+updated_at: '2026-12-02T12:40:00Z'
+review_by: '2026-12-09'
 genres:
 - shooter
 platforms:
@@ -13,15 +15,14 @@ platforms:
 titles:
 - call-of-duty-mobile
 sources:
-- title: callofduty.com (official)
+- title: 'Activision: Call of Duty: Mobile Season 10, 7th Anniversary'
   url: https://www.callofduty.com/blog/2026/11/call-of-duty-mobile-season-10-7th-anniversary
   primary: true
-- title: reddit.com
-  url: https://www.reddit.com/r/CallOfDutyMobile/comments/1xo26mw/introducing_season_10_7th_anniversary/
 tldr:
-- '8 events on the Call of Duty: Mobile schedule as of November 24, 2026.'
-- 'First to end: Chase, on 2026-11-25.'
-- 'Longest running: Super Attack of the Undead 3.0, until 2026-12-09.'
+- 'Season 10, the 7th Anniversary, has been live since November 12, 00:00 UTC (November 11, 4 p.m. PT).'
+- 'Operation: Verdansk Convergence ends in the Legendary AK47: Pharoah''s Decree.'
+- 'Ready Set Ford has 20+ rewards, including the Urban Tracker: Pit Crew Operator Skin.'
+- 'Activision hasn''t published end dates for the season or its events yet.'
 image: "/assets/img/call-of-duty-mobile-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d5/64/d9/d564d958-d782-ae8a-4910-3196f0fc00ff/MilSim_Action_2688x1242-HUD.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/call-of-duty-mobile/id1287282214"
@@ -30,89 +31,35 @@ image_alt: "Official App Store screenshot of Call of Duty®: Mobile"
 image_status: "candidate"
 ---
 
-7 years in, Call of Duty: Mobile marks its anniversary with Season 10 and the arrival of Verdansk. 6 of the 8 events below run until December 9, while two playlists close much sooner.
+Call of Duty: Mobile's 7th Anniversary season brought Verdansk to Battle Royale and a run of anniversary events. Activision's season post lists the events and their rewards but no end dates, so this page sticks to what is official and will add deadlines when Activision publishes them.
 
-The dates are UTC calendar dates, current as of November 24, 2026. Times follow the basis shown in the table, so go by the countdown in your own game when a deadline is close.
+Only the season start has an official time. Earlier versions of this page carried end dates from a community post; they've been removed because Activision hasn't confirmed them. The Firing Range 10v10 and Chase playlists have rotated out.
 
 ## Current event schedule
 
-| Event | Starts | Ends | Time basis | Status |
+| Event | Starts | Ends | Time basis | What you get |
 |---|---|---|---|---|
-| Operation: Verdansk Convergence | 2026-11-12 | 2026-12-09 | UTC calendar dates; hours unpublished | Live window |
-| Mail Call Anniversary | 2026-11-12 | 2026-12-09 | UTC calendar dates; hours unpublished | Live window |
-| 7th Anniversary Login | 2026-11-12 | 2026-12-09 | UTC calendar dates; hours unpublished | Live window |
-| DMZ: Recon Season Rewards | 2026-11-13 | 2026-12-09 | UTC calendar dates; hours unpublished | Live window |
-| Ready Set Ford | 2026-11-19 | 2026-12-09 | UTC calendar dates; hours unpublished | Live window |
-| Super Attack of the Undead 3.0 | 2026-11-12 | 2026-12-09 | UTC calendar dates; hours unpublished | Live window |
-| Firing Range 10v10 | 2026-11-19 | 2026-11-25 | UTC calendar dates; hours unpublished | Live window |
-| Chase | 2026-11-19 | 2026-11-25 | UTC calendar dates; hours unpublished | Live window |
+| Season 10: 7th Anniversary | 2026-11-12 00:00 UTC | Not announced | Exact start | Battle Pass, Verdansk Battle Royale, DMZ: Recon in Verdansk |
+| Operation: Verdansk Convergence | In Season 10 | Not announced | Not published | Ghost: Desert Ghost skin, DLQ33 blueprint, Legendary AK47: Pharoah's Decree |
+| Mail Call | In Season 10 | Not announced | Not published | Epic Kilo 141 blueprint and anniversary rewards |
+| Ready Set Ford | A week after season launch | Not announced | Not published | 20+ rewards incl. Urban Tracker: Pit Crew skin, Rallycar skin, DRH blueprint |
+| Create Your Truth (limited-time mode) | In Season 10 | Not announced | Not published | Calling Card: Verdansk Inbound, Epic Frame and Avatar |
+| Finale: Winner Takes All | In Season 10 | Not announced | Not published | Discount coupons for the World Champs Final Draw |
 
 ## Event details
 
 ### Operation: Verdansk Convergence
 
-- **Event window**: 2026-11-12 to 2026-12-09 (UTC calendar dates; hours unpublished).
-
-Work through the Verdansk story objectives. This one carries the most concrete rewards on the list.
-
-- **Rewards**: Ghost Operator skin and Legendary assault rifle blueprint.
-
-### Mail Call Anniversary
-
-- **Event window**: 2026-11-12 to 2026-12-09 (UTC calendar dates; hours unpublished).
-
-Open the anniversary event and complete its listed objectives.
-
-- **Rewards**: Anniversary rewards.
-
-### 7th Anniversary Login
-
-- **Event window**: 2026-11-12 to 2026-12-09 (UTC calendar dates; hours unpublished).
-
-Log in and claim anniversary rewards.
-
-- **Rewards**: Login rewards.
-
-### DMZ: Recon Season Rewards
-
-- **Event window**: 2026-11-13 to 2026-12-09 (UTC calendar dates; hours unpublished).
-
-Play DMZ: Recon and complete reward objectives.
-
-- **Rewards**: Season rewards.
+A faction-based task event. Its rewards are the Ghost: Desert Ghost Operator Skin and the DLQ33 Verdansk Event sniper rifle blueprint, with the Legendary AK47: Pharoah's Decree as the final reward, so it's the event to finish first.
 
 ### Ready Set Ford
 
-- **Event window**: 2026-11-19 to 2026-12-09 (UTC calendar dates; hours unpublished).
+The Ford Racing task event started a week after the season launched. Besides the Urban Tracker: Pit Crew Operator Skin, it gives the Rallycar: Sports Mode vehicle skin and the DRH: Command Console weapon blueprint among its 20+ rewards.
 
-Complete the Ford collaboration event objectives.
+### Verdansk in DMZ: Recon
 
-- **Rewards**: Collaboration rewards.
+DMZ: Recon now includes Verdansk, with the Chemist boss (a weapon blueprint and the Chemist Operator Skin) and the Prison Highlight Contract.
 
-### Super Attack of the Undead 3.0
+## Before the events end
 
-- **Event window**: 2026-11-12 to 2026-12-09 (UTC calendar dates; hours unpublished).
-
-Join the multiplayer playlist.
-
-- **Rewards**: Match progression.
-
-### Firing Range 10v10
-
-- **Event window**: 2026-11-19 to 2026-11-25 (UTC calendar dates; hours unpublished).
-
-Play 10v10 Firing Range.
-
-- **Rewards**: Match progression.
-
-### Chase
-
-- **Event window**: 2026-11-19 to 2026-11-25 (UTC calendar dates; hours unpublished).
-
-Select Chase from the multiplayer playlist.
-
-- **Rewards**: Match progression.
-
-## Before the event ends
-
-Play Firing Range 10v10 and Chase first if you want them, because both end on 2026-11-25. Everything else gives you until December 9, and the Verdansk story is where to spend that time if you're after the Ghost Operator skin and the Legendary assault rifle blueprint. Claim rewards as they unlock. Dates can change after publication, and a campaign window doesn't mean every activity is open every day.
+Until Activision posts end dates, treat the anniversary events as season-long and work through Verdansk Convergence first, since it holds the Legendary reward. We'll add exact deadlines here as soon as they're official.
