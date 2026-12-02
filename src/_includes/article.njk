@@ -40,7 +40,7 @@ bodyClass: gz-art
 </div>
 <aside class="gz-arail">
 {% if (titles or []).length > 2 %}<div class="gz-box"><div class="gz-box-h"><h2>Games in this article</h2></div>
-<ul class="mc-gamelist">{% for slug in titles %}{% set g = games[slug] %}{% if g %}<li><a href="{{ ('/games/' + slug + '.html') | relp(pre) }}">{{ g.name }} →</a><span>{{ g.publisher }}</span></li>{% endif %}{% endfor %}</ul></div>
+<ul class="mc-gamelist">{% for slug in titles %}{% set g = games[slug] %}{% if g %}<li><a href="{{ ('/games/' + slug + '.html') | relp(pre) }}">{{ g.name }}{{ arr() }}</a><span>{{ g.publisher }}</span></li>{% endif %}{% endfor %}</ul></div>
 {% else %}{% for slug in titles or [] %}{{ getgame(slug, pre) }}{% endfor %}{% endif %}
 {% if tocItems.length > 1 %}<nav class="gz-toc" aria-label="Contents"><h2 class="mono">Contents</h2><ol>{% for t in tocItems %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ol></nav>{% endif %}
 {# Latest news is loaded from /latest.json (lib: site.js) so publishing news doesn't rewrite every article page (2026-11-26). #}<section class="cc-news nf ar-latest" aria-labelledby="h-arl" data-latest="{{ '/latest.json' | rel }}" data-pre="{{ pre }}" data-self="{{ page.url }}"><div class="nf-in"><header class="cc-h"><h2 id="h-arl">Latest news</h2><a class="hz-link" href="{{ '/news.html' | rel }}">All</a></header><div class="ar-latest-list"><a class="cc-nr ar-latest-fb" href="{{ '/news.html' | rel }}"><span class="cc-nx"><b>See the latest mobile gaming news</b></span></a></div></div></section>

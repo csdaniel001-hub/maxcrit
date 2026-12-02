@@ -44,7 +44,7 @@
 {# "Get the game" box with official store links #}
 {% macro getgame(slug, pre) %}{% set g = games[slug] %}{% if g %}
 <div class="gz-box"><div class="gz-box-h"><h2>Get the game</h2></div>
-<a class="gz-rtitle kx-gt" href="{{ ('/games/' + slug + '.html') | relp(pre) }}">{% if not g.noicon %}<img class="kx-ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | relp(pre) }}" alt="" width="48" height="48" loading="lazy">{% endif %}<span>{{ g.name }} →</span></a>
+<a class="gz-rtitle kx-gt" href="{{ ('/games/' + slug + '.html') | relp(pre) }}">{% if not g.noicon %}<img class="kx-ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | relp(pre) }}" alt="" width="48" height="48" loading="lazy">{% endif %}<span>{{ g.name }}</span>{{ arr() }}</a>
 <p class="w-what">{{ g.publisher }}{% if g.status %} · {{ g.status }}{% endif %}</p>
 <div class="mc-stores">{% if g.appstore %}<a href="{{ g.appstore }}" target="_blank" rel="noopener">App Store ↗</a>{% endif %}{% if g.googleplay %}<a href="{{ g.googleplay }}" target="_blank" rel="noopener">Google Play ↗</a>{% endif %}{% if g.official %}<a href="{{ g.official }}" target="_blank" rel="noopener">Official site ↗</a>{% endif %}</div>
 </div>{% endif %}{% endmacro %}
