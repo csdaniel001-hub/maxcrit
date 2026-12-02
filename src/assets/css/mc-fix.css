@@ -48,24 +48,27 @@ html[data-gz] body :is(.hz-b1,.cc-btn,.hz-moreb,.hz-link,.mx-foot .hz-link):hove
 html[data-gz] body .ph-name .ph-ico{grid-row:auto}
 
 /* ===== Light panels (2026-12-02): light where you read, dark where you browse.
-   Article pages: body and side column light. Homepage: the news column next to the hero and the full-width Latest news feed. ===== */
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all):not(#mc-x):not(#mc-y){--lt-ink:#141b38;--lt-mut:#56607e;--lt-line:#c9d1e0;--lt-a:#1d2f7a;--lt-pk:#c8156a;background:linear-gradient(180deg,#e8edf5 0,#dbe2ee 100%)!important;color:var(--lt-ink)!important;backdrop-filter:none!important}
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all) :is(p,li,td,th,dd,dt,b,strong,em,h2,h3,h4,h5,summary,figcaption,label,blockquote,.hz-all-tx b,.cc-nr b,.gz-prose):not(#mc-x){color:var(--lt-ink)!important;text-shadow:none!important}
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all) :is(small,time,.hz-all-tx > span,.hz-all-d,.gz-src span,.mono):not(#mc-x){color:var(--lt-mut)!important}
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all) :is(a:not([class]),.gz-prose a,.gz-src a,.gz-toc a,.hz-link):not(#mc-x){color:var(--lt-a)!important}
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all) :is(li,tr,td,th,.gz-box-h,.cc-h,#gzAll li,.cc-nr,.gz-src li,hr):not(#mc-x){border-color:var(--lt-line)!important}
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all) .hz-arr{color:var(--lt-a)!important}
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all) :is(h2,h3)::before{background:var(--lt-a)!important;box-shadow:none!important}
-html[data-gz] body :is(.gz-abody,.gz-arail .gz-box,.gz-toc,.cc-news > .nf-in,.hz-all):not(#mc-x):not(#mc-y){border-image:url(../img/ui/sr-lines-pink.svg) 28 / 28px stretch!important}
-html[data-gz] body .cc-news:not(#mc-x)::after{border-image:url(../img/ui/sr-lines-pink.svg) 28 / 28px stretch!important}
-html[data-gz] body :is(.hz-all,.gz-abody,.gz-arail,.cc-news) :is(.hz-chip,.cc-tab):not(#mc-x):not(#mc-y){background:#141b38!important;color:#fff!important;border-color:#141b38!important}
+   Light: article body, homepage news column, Latest news feeds. Side boxes stay dark everywhere.
+   Light panels get their own cut corners with a pink line along each cut and a solid blue-grey edge. ===== */
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all):not(#mc-x):not(#mc-y){--lt-ink:#141b38;--lt-mut:#56607e;--lt-line:#c9d1e0;--lt-a:#1d2f7a;--lt-pk:#c8156a;background:linear-gradient(135deg,transparent 9.9px,#fb2186 9.9px,#fb2186 12.6px,transparent 12.6px) 0 0/32px 32px no-repeat,linear-gradient(#fb2186,#fb2186) 14px 0/16px 3px no-repeat,linear-gradient(#fb2186,#fb2186) 0 14px/3px 16px no-repeat,linear-gradient(315deg,transparent 9.9px,#fb2186 9.9px,#fb2186 12.6px,transparent 12.6px) 100% 100%/32px 32px no-repeat,linear-gradient(#fb2186,#fb2186) calc(100% - 14px) 100%/16px 3px no-repeat,linear-gradient(#fb2186,#fb2186) 100% calc(100% - 14px)/3px 16px no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 0 0/100% 1px no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 0 100%/100% 1px no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 0 0/1px 100% no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 100% 0/1px 100% no-repeat,linear-gradient(180deg,#e8edf5 0,#dbe2ee 100%)!important;background-origin:border-box!important;border:0!important;border-image:none!important;border-radius:0!important;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important;box-shadow:none!important;color:var(--lt-ink)!important;backdrop-filter:none!important}
+html[data-gz] body .cc-news:not(.ar-latest):not(#mc-x)::after{content:none!important;border-image:none!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(p,li,td,th,dd,dt,b,strong,em,h2,h3,h4,h5,summary,figcaption,label,blockquote,.hz-all-tx b,.cc-nr b,.gz-prose):not(#mc-x){color:var(--lt-ink)!important;text-shadow:none!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(small,time,.hz-all-tx > span,.hz-all-d,.gz-src span,.mono):not(#mc-x){color:var(--lt-mut)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(a:not([class]),.gz-prose a,.gz-src a,.hz-link):not(#mc-x){color:var(--lt-a)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(li,tr,td,th,.cc-h,#gzAll li,.cc-nr,.gz-src li,hr):not(#mc-x){border-color:var(--lt-line)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) .hz-arr{color:var(--lt-a)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(h2,h3)::before{background:var(--lt-a)!important;box-shadow:none!important}
+html[data-gz] body :is(.hz-all,.gz-abody,.cc-news:not(.ar-latest)) :is(.hz-chip,.cc-tab):not(#mc-x):not(#mc-y){background:#141b38!important;color:#fff!important;border-color:#141b38!important}
 html[data-gz] body :is(.hz-all,.gz-abody) .hz-chip.hz-gacha:not(#mc-x):not(#mc-y){background:var(--lt-pk)!important;border-color:var(--lt-pk)!important}
-html[data-gz] body .cc-news .cc-nt img{box-shadow:none!important}
+html[data-gz] body .cc-news:not(.ar-latest) .cc-nt img{box-shadow:none!important}
 html[data-gz] body .hz-all .hz-tabs button:not(#mc-x){background:#f2f5fa!important;color:var(--lt-ink)!important;border:1px solid var(--lt-line)!important;box-shadow:none!important}
 html[data-gz] body .hz-all .hz-tabs button.on:not(#mc-x){background:#141b38!important;color:#fff!important;border-color:#141b38!important}
 html[data-gz] body .hz-all .hz-moreb:not(#mc-x){background:#141b38!important;color:#fff!important;border-color:#141b38!important;box-shadow:0 6px 16px rgba(20,27,56,.25)!important}
 html[data-gz] body .hz-all .hz-moreb svg{color:#fff!important}
-html[data-gz] body .gz-abody .gz-tldr:not(#mc-x):not(#mc-y){background:#f2f5fa!important;border:1px solid #c9d1e0!important;border-left:4px solid #1d2f7a!important;box-shadow:none!important;border-image:none!important}
+/* inside the article body: plain boxes, no neon frames */
+html[data-gz] body .gz-abody :is(.gz-tldr,.gz-src,.gz-faq details,.gz-prose table):not(#mc-x):not(#mc-y){background:#f2f5fa!important;border:1px solid #c9d1e0!important;border-image:none!important;clip-path:none!important;box-shadow:none!important}
+html[data-gz] body .gz-abody div.gz-tldr:not(#mc-x):not(#mc-y):not(#mc-z){border-left:4px solid #1d2f7a!important}
+html[data-gz] body .gz-abody :is(.gz-tldr,.gz-src)::after{content:none!important}
 html[data-gz] body .gz-abody .gz-tldr :is(h2,li,p):not(#mc-x){color:#141b38!important}
 html[data-gz] body .gz-abody .gz-tldr h2:not(#mc-x){color:#1d2f7a!important}
 html[data-gz] body .gz-abody .gz-tldr li::before{background:#1d2f7a!important}
@@ -73,10 +76,9 @@ html[data-gz] body .gz-abody .gz-tldr li::marker{color:#1d2f7a!important}
 html[data-gz] body .gz-abody .gz-prose :is(td,tr):not(#mc-x):not(#mc-y){background:transparent!important;color:#141b38!important}
 html[data-gz] body .gz-abody .gz-prose tr:nth-child(even) td:not(#mc-x):not(#mc-y){background:rgba(20,27,56,.04)!important}
 html[data-gz] body .gz-abody .gz-prose th:not(#mc-x):not(#mc-y){background:#d3dbe9!important;color:#141b38!important}
-html[data-gz] body .gz-abody .gz-prose table:not(#mc-x){background:#f2f5fa!important;border-color:#c9d1e0!important}
 html[data-gz] body .gz-abody .gz-prose code{background:#d3dbe9!important;color:#141b38!important}
-html[data-gz] body .gz-abody :is(.gz-src,.gz-faq details){background:#f2f5fa!important;border-color:#c9d1e0!important}
-html[data-gz] body .gz-arail .gz-box :is(.gz-rtitle,.gz-rtitle span,.mc-gamelist a):not(#mc-x){color:#141b38!important;text-shadow:none!important}
-html[data-gz] body .gz-arail .gz-box .mc-stores a:not(#mc-x):not(#mc-y){background:#f2f5fa!important;color:#1d2f7a!important;border:1.5px solid #1d2f7a!important;box-shadow:none!important;text-shadow:none!important}
-html[data-gz] body .gz-arail .gz-box .mc-stores a:first-child:not(#mc-x):not(#mc-y){background:#1d2f7a!important;color:#fff!important}
-html[data-gz] body .gz-arail .gz-box .mc-stores a *{color:inherit!important}
+html[data-gz] body .gz-arail .gz-box-h h2:not(#mc-x):not(#mc-y){color:#fff!important;font-style:normal!important}
+html[data-gz] body .gz-arail .gz-toc h2:not(#mc-x):not(#mc-y){color:#aab4e6!important;font-style:normal!important}
+/* Contents heading: same style as the other sidebar box headings */
+html[data-gz] body .gz-arail .gz-toc h2:not(#mc-x):not(#mc-y):not(#mc-z){display:flex!important;align-items:center;font:700 20px/1.1 Poppins,sans-serif!important;letter-spacing:normal!important;text-transform:uppercase;color:#fff!important;margin:0 0 4px!important;padding:0 0 10px!important;border-bottom:1px solid rgba(225,232,255,.22)!important}
+html[data-gz] body .gz-arail .gz-toc h2::before{content:""!important;flex:none;display:inline-block!important;width:8px!important;height:8px!important;margin:0 10px 0 2px!important;background:#35d6ec!important;transform:rotate(45deg)!important;box-shadow:0 0 8px rgba(53,214,236,.6)!important}
