@@ -37,6 +37,10 @@ sources:
   url: https://www.icy-veins.com/honkai-star-rail/jing-yuan-guide-best-builds
 - title: 'Prydwen: Jing Yuan'
   url: https://www.prydwen.gg/star-rail/characters/jing-yuan
+- title: 'Game8: Jing Yuan best builds and teams'
+  url: https://game8.co/games/Honkai-Star-Rail/archives/405756
+- title: 'Gamepressure: Jing Yuan materials for ascension and traces'
+  url: https://gamepressure.com/newsroom/hsr-jing-yuan-materials-for-ascension-and-traces/z45654
 character: Jing Yuan
 build_meta:
   path: Erudition
@@ -76,7 +80,7 @@ You need Trailblaze Level 4 or higher, and the two picks don't have to be the sa
 | Talent | Prana Extirpated | Summons the Lightning-Lord at the start of battle |
 | Technique | Spiritus Invocation | Lightning-Lord gets 3 more hits in its first turn of the next battle |
 
-The Lightning-Lord starts with 60 SPD and 3 hits per action. Every hit is a Follow-Up ATK for 66% of Jing Yuan's ATK on a random enemy, with 25% of that damage splashing to enemies next to the target. Each extra hit adds 10 SPD, up to 10 hits, so a fully charged Lightning-Lord also acts sooner. After it acts, its SPD and hit count reset. If Jing Yuan is knocked down, the Lightning-Lord disappears, and if he's under a Crowd Control debuff, it can't act.
+Values are at the trace levels in the game data (Basic ATK 6, the rest 10). The Lightning-Lord starts with 60 SPD and 3 hits per action. Every hit is a Follow-Up ATK for 66% of Jing Yuan's ATK on a random enemy, with 25% of that damage splashing to enemies next to the target. Each extra hit adds 10 SPD, up to 10 hits, so a fully charged Lightning-Lord also acts sooner. After it acts, its SPD and hit count reset. If Jing Yuan is knocked down, the Lightning-Lord disappears, and if he's under a Crowd Control debuff, it can't act.
 
 His major traces are Battalia Crush (the Lightning-Lord gets +25% CRIT DMG when it has 6 or more hits), Savant Providence (15 Energy at the start of battle) and War Marshal (+10% CRIT Rate for 2 turns after his Skill). His minor traces add ATK, DEF and CRIT Rate.
 
@@ -86,14 +90,14 @@ His major traces are Battalia Crush (the Lightning-Lord gets +25% CRIT DMG when 
 |---|---|---|
 | Body | CRIT Rate | CRIT DMG if your CRIT Rate is already high |
 | Feet | SPD | ATK% if a Hyperspeed support handles his turns |
-| Planar Sphere | Lightning DMG Boost | ATK% as a stopgap |
+| Planar Sphere | Lightning DMG Boost | |
 | Link Rope | ATK% | |
 
 Substats: CRIT Rate and CRIT DMG, then ATK%, then SPD. That's the order in the in-game build guide and in Icy Veins. Prydwen moves SPD to the front until you hit your team's SPD breakpoint.
 
-SPD matters more for Jing Yuan than for most damage dealers, because the faster he acts, the more Skills he fits in before each Lightning-Lord turn. Prydwen's preferred setup pairs him with Sunday at 134 SPD or more; with a very fast Sparkle he can stay at base SPD instead. Icy Veins sets 135 SPD as its endgame target.
+SPD matters more for Jing Yuan than for most damage dealers, because the faster he acts, the more Skills he fits in before each Lightning-Lord turn. Prydwen's preferred setup pairs him with Sunday at 134 SPD or more; with Sparkle in a Hyperspeed setup (or a very fast Hanya) he can stay at base SPD instead. Icy Veins sets 135 SPD as its endgame target.
 
-For CRIT, Icy Veins aims for 70% CRIT Rate and 170% CRIT DMG; Prydwen gives 80 to 90% CRIT Rate with team buffs and 140 to 160% CRIT DMG. Inert Salsotto's damage bonus switches on at 50% CRIT Rate, and War Marshal's +10% counts while it's active.
+For CRIT, Icy Veins aims for 70% CRIT Rate and 170% CRIT DMG; Prydwen gives 80 to 90% CRIT Rate with team buffs and 140 to 160% CRIT DMG. Inert Salsotto's damage bonus switches on at 50% CRIT Rate.
 
 ### Cavern Relics
 
@@ -107,7 +111,7 @@ For CRIT, Icy Veins aims for 70% CRIT Rate and 170% CRIT DMG; Prydwen gives 80 t
 
 | Set | Why |
 |---|---|
-| The Wondrous BananAmusement Park | +16% CRIT DMG, plus 32% more while one of his summons is on the field, which is always. Best in every source |
+| The Wondrous BananAmusement Park | +16% CRIT DMG, plus 32% more while one of his summons is on the field, which covers the Lightning-Lord. Best in every source |
 | Inert Salsotto | +8% CRIT Rate, and +15% Ultimate and Follow-Up ATK DMG at 50% CRIT Rate |
 | Firmament Frontline: Glamoth | ATK, plus extra damage at 135 and 160 SPD (Icy Veins) |
 | Sigonia, the Unclaimed Desolation | +4% CRIT Rate, and CRIT DMG that stacks as enemies are defeated (in-game guide) |
@@ -117,13 +121,13 @@ For CRIT, Icy Veins aims for 70% CRIT Rate and 170% CRIT DMG; Prydwen gives 80 t
 | Light Cone | Source | Worth it when |
 |---|---|---|
 | Before Dawn | Event Warp, on rerun in Phase II | Best in slot: +36% CRIT DMG, +18% Skill and Ultimate DMG, and +48% Follow-Up ATK DMG after a Skill or Ultimate |
-| A Dream Scented in Wheat | Nameless Glory | Second in both specialist guides: CRIT Rate plus Ultimate and Follow-Up ATK DMG |
+| A Dream Scented in Wheat | Nameless Glory | Icy Veins' second pick: CRIT Rate plus Ultimate and Follow-Up ATK DMG |
 | Today Is Another Peaceful Day | Nameless Glory | Always-on DMG bonus from his Max Energy (130 Energy gives +26% at S1) |
 | Night on the Milky Way | Stellar Warp (5-star) | Best when there are many enemies: ATK per enemy on the field |
 | Geniuses' Repose | Stellar Warp (4-star) | ATK, and CRIT DMG after defeating an enemy. Boosted on the Phase II Light Cone banners |
 | The Seriousness of Breakfast | Free (Echo of War, Forgotten Hall store, missions) | The free option: DMG, and ATK that stacks as enemies are defeated |
 
-The Today Is Another Peaceful Day figure is arithmetic: 130 Energy × 0.20% per point = 26% at S1.
+Light Cone values are at S1. The Today Is Another Peaceful Day figure is arithmetic: 130 Energy × 0.20% per point = 26%. The in-game guide ranks Night on the Milky Way second; the order above follows Icy Veins.
 
 ## Teams
 
@@ -131,10 +135,10 @@ The Today Is Another Peaceful Day figure is arithmetic: 130 Energy × 0.20% per 
 |---|---|---|
 | In-game recommendation | Jing Yuan, Sunday, Tribbie, Hyacine | The team the game itself suggests |
 | Top Prydwen team | Jing Yuan, Robin, Sunday, Dan Heng • Permansor Terrae | Its best Memory of Chaos result for him |
-| Alternatives | Jing Yuan, Sunday, Tribbie, Aventurine or Luocha | Swap the sustain for whoever you've built |
-| Budget | Jing Yuan, Asta, Trailblazer (Preservation), a healer | Asta is boosted on the Phase II banners and appears in long-standing budget lineups |
+| Alternatives (Prydwen) | Jing Yuan, Sunday, Tribbie, Aventurine or Luocha | Lower-ranked Prydwen teams; swap the sustain for whoever you've built |
+| Budget (Game8) | Jing Yuan, Asta, Trailblazer (Fire), Natasha | Game8's free-to-play team; Asta is boosted on the Phase II banners |
 
-Sunday appears in almost every strong Jing Yuan team, and the game's own recommendation is built around him. If you don't have Sunday, prioritize SPD on Jing Yuan.
+Sunday appears in every team on Prydwen's list and in the game's own recommendation. Without Sunday, Prydwen's alternative is a Hyperspeed setup with Sparkle, where Jing Yuan stays at base SPD.
 
 ## How to play
 
@@ -158,23 +162,23 @@ Talent first: it controls the Lightning-Lord's damage. After that, the in-game g
 | E3 Strike, Suns Subdued | Ultimate +2 levels, Basic ATK +1 level | Small |
 | E4 Spin, Stars Sieged | He regains 2 Energy for every Lightning-Lord hit | More Ultimates, so more hits |
 | E5 Stride, Spoils Seized | Skill +2 levels, Talent +2 levels | Talent levels raise Lightning-Lord damage |
-| E6 Sweep, Souls Slain | Each Lightning-Lord hit makes the target Vulnerable: +12% DMG taken, stacking 3 times, for the rest of its turn | The strongest Eidolon, per Icy Veins |
+| E6 Sweep, Souls Slain | Each Lightning-Lord hit makes the target Vulnerable: +12% DMG taken, stacking 3 times, for the rest of its turn | Icy Veins lists it first as his biggest damage boost |
 
 ### Affinitive Eidolon: One Quiet Cup of Thunder
 
-His Version 4.7 Affinitive Eidolon raises the Lightning-Lord's maximum hits per action by 20, and the Lightning-Lord acts immediately when it reaches the cap. At the start of combat and after every Lightning-Lord action, the Lightning-Lord is enhanced and Jing Yuan's DMG dealt increases by 240%. While that lasts (4 turns), his Skill adds 6 more hits and his Ultimate 12 more. It turns the Lightning-Lord from a 10-hit attack into a much larger one, which makes it the pick for anyone who already owns Jing Yuan.
+His Version 4.7 Affinitive Eidolon raises the Lightning-Lord's maximum hits per action by 20, and the Lightning-Lord acts immediately when it reaches the cap. At the start of combat and after every Lightning-Lord action, the Lightning-Lord is enhanced and Jing Yuan's DMG dealt increases by 240%. The game text adds that his Skill and Ultimate then raise the Lightning-Lord's hits by an extra 6 and 12, "lasting for 4 turn(s)". Raising the cap from 10 hits to 30 is the biggest change any single upgrade makes to his kit.
 
 ## Materials
 
-Totals for every ascension to level 80 and every trace maxed (Basic ATK 6, Skill, Ultimate and Talent 10), from the game data. Character EXP materials aren't included:
+Totals for every ascension to level 80 and every trace, including the bonus trace nodes, as listed by Gamepressure; the game data's calculator matches every figure except the bonus nodes. Character EXP materials aren't included:
 
 | Material | Amount | Used for |
 |---|---:|---|
 | Credit | 3,308,000 | Ascension and traces |
 | Shape Shifter's Lightning Staff | 65 | Ascension |
-| Immortal Scionette, Aeroblossom, Lumintwig | 56, 71, 73 | Ascension and traces |
+| Immortal Scionette, Aeroblossom, Lumintwig | 57, 71, 73 | Ascension and traces |
 | Key of Inspiration, Key of Knowledge, Key of Wisdom | 18, 69, 139 | Traces (Erudition) |
 | Destroyer's Final Road | 12 | Traces |
-| Tracks of Destiny | 8 | Traces |
+| Tracks of Destiny | 11 | Traces |
 
-Each material's in-game details page links to where it drops. Imbibitor Lunae uses the same Immortal materials, so if you're building both, farm those first.
+Each material's in-game details page links to where it drops.

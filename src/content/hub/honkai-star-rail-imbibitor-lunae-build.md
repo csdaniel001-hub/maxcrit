@@ -122,7 +122,7 @@ Aim for 70% CRIT Rate or more, the threshold where Rutilant Arena's extra Basic 
 
 ## Light Cones
 
-| Light Cone | Source | Worth it when |
+| Light Cone | Source | Worth it when (values at S1) |
 |---|---|---|
 | Brighter Than the Sun | Event Warp, on rerun in Phase II | Best in slot: +18% CRIT Rate, and each Basic ATK stacks +18% ATK and +6% Energy Regeneration Rate, up to 2 stacks |
 | Thus Burns the Dawn | Event Warp (limited) | Icy Veins' alternative if you already own it: base SPD, DEF ignore and a large DMG boost after the Ultimate |
@@ -174,15 +174,15 @@ His Version 4.7 Affinitive Eidolon raises the Squama Sacrosancta cap by 1. For e
 
 ## Materials
 
-Totals for every ascension to level 80 and every trace maxed (Basic ATK 6, Skill, Ultimate and Talent 10), from the game data. Character EXP materials aren't included:
+Totals for every ascension to level 80 and every trace, including the bonus trace nodes. Character EXP materials aren't included:
 
 | Material | Amount | Used for |
 |---|---:|---|
 | Credit | 3,308,000 | Ascension and traces |
 | Suppressing Edict | 65 | Ascension |
-| Immortal Scionette, Aeroblossom, Lumintwig | 56, 71, 73 | Ascension and traces |
+| Immortal Scionette, Aeroblossom, Lumintwig | 57, 71, 73 | Ascension and traces |
 | Shattered Blade, Lifeless Blade, Worldbreaker Blade | 18, 69, 139 | Traces (Destruction) |
 | Regret of Infinite Ochema | 12 | Traces |
-| Tracks of Destiny | 8 | Traces |
+| Tracks of Destiny | 11 | Traces |
 
 Each material's in-game details page links to where it drops. If you take him from Magic Invitation, the materials to level 60 are included, so start farming the higher-tier Blades and Immortal materials first.

@@ -20,3 +20,15 @@ Written by Claude, 2026-12-02 (Mira unavailable; ChatGPT down). No hands-on test
 - Exact farm locations (in-game source link pointed to).
 
 Update triggers: rerun end Dec 22; Version 4.8; any Jing Yuan rework.
+
+## Fresh-agent review r1 (independent agent, 2026-12-02): REVISION REQUIRED, all items fixed
+1. "Without Sunday, prioritize SPD" removed; replaced by Prydwen's stated alternative (Sparkle Hyperspeed, base SPD).
+2. "very fast" now refers to Hanya; Sparkle described as the Hyperspeed setup.
+3. E6: "Icy Veins lists it first as his biggest damage boost" (Icy ranks no Eidolons).
+4. Budget team credited to Game8 (source added), exact members Trailblazer (Fire) and Natasha, "long-standing" dropped.
+5. Sphere "ATK% as a stopgap" removed (no source).
+6. Affinitive Eidolon: game wording quoted for the 4-turn clause; unsourced "the pick for anyone" replaced by the factual cap change (10 → 30).
+7. Alternative teams credited to Prydwen as lower-ranked.
+8. Materials: Gamepressure totals adopted (3,308,000 Credits; 57/71/73 Immortal; 11 Tracks), source added. The Gachabase calculator covers ascension from Lv. 20 and skill levels only, not the Lv. 20 ascension or bonus trace nodes.
+9. Level/S1 qualifiers added for kit values and Light Cone values; note that the in-game guide ranks Night on the Milky Way second.
+Also: "Second in both specialist guides" → "Icy Veins' second pick"; IL cross-reference and the "War Marshal counts" and "which is always" inferences removed or reworded.
