@@ -91,3 +91,9 @@ html[data-gz] body .mc-gamelist a .mc-dash{color:#35e0f0}
 html[data-gz] body .gz-abody .gv:not(#mc-x){position:relative;padding:20px 18px 6px;margin:18px 0 32px;background:linear-gradient(165deg,#141c46,#0b1033)!important;color:#e6ecff!important;border-style:solid!important;border-width:1px!important;border-image:url(../img/ui/sr-lines.svg) 28 / 28px stretch!important;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
 html[data-gz] body .gz-abody .gv :is(h2,h3,h4,b,strong,p,li,span,small,label,a):not(.gv-on):not(.gv-long){color:inherit}
 html[data-gz] body .gz-abody .gv h3{color:#fff}
+/* Heading diamonds: a quick flip every few seconds, like a spinning gem (staggered; off with reduced motion) */
+html[data-gz] body :is(.cc-h,.hz-sh,.hz-ph,.mc-sec header,.gz-box,.gz-side-h,.gp-side .cc-f,.lr-side .cc-f,.hz-all,.mx-hub,.nx-hub,.hz-rv) h2:not(#mc-x)::before,html[data-gz] body .gz-box :is(h2,h3):not(#mc-x)::before,html[data-gz] body .gz-foot nav h2:not(#mc-x)::before,html[data-gz] body .gz-arail .gz-toc h2:not(#mc-x)::before{animation:mcFlip 3.6s ease-in-out infinite}
+@keyframes mcFlip{0%,62%{rotate:y 0deg}82%,100%{rotate:y 180deg}}
+html[data-gz] body :is(.mc-sec,section,aside,.cc-f,.gz-box):nth-of-type(2n) h2:not(#mc-x)::before{animation-delay:-1.2s}
+html[data-gz] body :is(.mc-sec,section,aside,.cc-f,.gz-box):nth-of-type(3n) h2:not(#mc-x)::before{animation-delay:-2.4s}
+@media (prefers-reduced-motion:reduce){html[data-gz] body h2::before,html[data-gz] body h3::before{animation:none!important}}
