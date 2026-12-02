@@ -159,14 +159,13 @@ export default function (eleventyConfig) {
   // Homepage selection (2026-11-25): news surfaces show only news; the carousel picks important news
   // (full articles before shorts) and spreads it across games and genres instead of taking the newest 4.
   eleventyConfig.addFilter("fullNews", (arr) => (arr || []).filter((n) => n.data.type !== "short"));
-  // Features (type: feature) get their own homepage block and archive; the newest one also leads the hero for 7 days (Daniel, 2026-11-30).
+  // Features (type: feature) get their own homepage block and archive. A feature from the last 3 days takes hero slide 2; slide 1 is always the newest article (Daniel, 2026-12-02; was slide 1 for 7 days).
   eleventyConfig.addFilter("features", (arr) => (arr || []).filter((x) => x.data.type === "feature"));
   eleventyConfig.addFilter("diverseFeatured", (arr, n = 4, pool = 40) => {
     const c = (arr || []).filter((x) => x.data.image).slice(0, pool);
     const out = [], games = new Set(), genres = new Set();
     const key = (x) => [((x.data.titles || [])[0] || x.url), ((x.data.genres || [])[0] || "none")];
-    const fresh = c.find((x) => x.data.type === "feature" && Date.now() - new Date(x.data.published_at) < 7 * 864e5);
-    if (fresh) { out.push(fresh); const [g, ge] = key(fresh); games.add(g); genres.add(ge); }
+    const fresh = c.find((x) => x.data.type === "feature" && Date.now() - new Date(x.data.published_at) < 3 * 864e5);
     const passes = [
       (x) => x.data.type !== "short" && !games.has(key(x)[0]) && !genres.has(key(x)[1]),
       (x) => x.data.type !== "short" && !games.has(key(x)[0]),
@@ -175,6 +174,10 @@ export default function (eleventyConfig) {
       () => true,
     ];
     for (const ok of passes) for (const x of c) { if (out.length >= n) break; if (!out.includes(x) && ok(x)) { out.push(x); const [g, ge] = key(x); games.add(g); genres.add(ge); } }
+    if (fresh && out.indexOf(fresh) !== 1) {
+      const rest = out.filter((x) => x !== fresh);
+      return [rest[0], fresh, ...rest.slice(1)].filter(Boolean).slice(0, n);
+    }
     return out;
   });
   eleventyConfig.addFilter("guidesBuilds", (arr) => (arr || []).filter((x) => ["builds", "guides"].includes(x.data.hub_type)));

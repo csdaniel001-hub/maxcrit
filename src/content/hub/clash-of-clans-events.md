@@ -1,10 +1,11 @@
 ---
-title: 'Clash of Clans events: live schedule, rewards and end dates (November 2026)'
-seo_title: 'Clash of Clans events: November 2026 schedule'
-summary: Every live Clash of Clans event on November 24, 2026, with start and end dates, rewards and what to do before each one closes.
+title: 'Clash of Clans events: December 2026 Winter Hunt calendar'
+seo_title: 'Clash of Clans Events: December 2026 Winter Hunt Calendar'
+summary: 'Every Clash of Clans event in the December 2026 Winter Hunt season: Clan War League, the Craft Event, Clan Games, hero skins and the Controllable Hunt.'
 keyword: Clash of Clans events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
+updated_at: '2026-12-02T10:05:00Z'
 genres:
 - strategy
 platforms:
@@ -13,13 +14,16 @@ platforms:
 titles:
 - clash-of-clans
 sources:
-- title: supercell.com (official)
-  url: https://supercell.com/en/games/clashofclans/blog/news/clash-of-titans-is-hot-off-the-press/
+- title: 'Supercell: The Winter Hunt has begun'
+  url: https://supercell.com/en/games/clashofclans/blog/news/the-winter-hunt-has-begun/
   primary: true
+- title: 'Supercell: Meet your Clan War League rivals in Global Chat'
+  url: https://supercell.com/en/games/clashofclans/blog/news/meet-your-clan-war-league-rivals-in-global-chat/
 tldr:
-- 4 events on the Clash of Clans schedule as of November 24, 2026.
-- 'First to end: Snackable Troops, on 2026-11-26.'
-- 'Longest running: Fully Forged Challenge, until 2026-12-01.'
+- 'December Clan War League runs December 1 to 11.'
+- 'The Craft Event and Battle Options run December 9 to 23.'
+- 'December Clan Games run December 22 to 28.'
+- 'The Gold Pass and Clashmas Tree run until January 1.'
 image: "/assets/img/clash-of-clans-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a2/eb/93/a2eb93cf-39ec-dc0f-32e4-b4a91971fe6d/COC_enUS_Progression_Update2026V3_SS1_iOS_6.9_2796x1290_Phiture.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/clash-of-clans/id529479190"
@@ -28,53 +32,30 @@ image_alt: "Official App Store screenshot of Clash of Clans"
 image_status: "candidate"
 ---
 
-You have until November 26 to use Snackable Troops, the limited backup troops of the Clash of Titans season's final stretch, and November Clan Games close two days later.
+Clash of Clans' Winter Hunt season fills December from the first day to the last. The two events that ask the most of you are the Craft Event (December 9 to 23), which feeds Rune Giant's new Legendary Equipment, and the December Clan Games (December 22 to 28).
 
-The dates come from Supercell's official calendar as of November 24, 2026. That calendar gives days without hours, so the countdown on your own server is the one to trust near a deadline.
+Supercell publishes dates without start times, so events usually switch over at the daily reset.
 
 ## Current event schedule
 
-| Event | Starts | Ends | Time basis | Status |
+| Event | Starts | Ends | Time basis | What you get |
 |---|---|---|---|---|
-| Snackable Troops | 2026-11-20 | 2026-11-26 | Publisher calendar; hours not given | Live window |
-| November Clan Games | 2026-11-22 | 2026-11-28 | Publisher calendar; hours not given | Live window |
-| Fully Forged Challenge | 2026-11-24 | 2026-12-01 | Publisher calendar; hours not given | Scheduled live Nov 24; start hour unspecified |
-| November Gold Pass | 2026-11-01 | 2026-11-30 | Publisher calendar; hours not given | Live window |
+| Clashmas Tree | 2026-12-01 | 2027-01-01 | Dates only | Seasonal tree in your village |
+| Gold Pass | 2026-12-01 | 2027-01-01 | Dates only | Rewards, boosts and the Grouch Duke hero skin |
+| December Clan War League | 2026-12-01 | 2026-12-11 | Dates only | CWL medals; temporary Global Chat with your rivals |
+| The Winter Hunt Scenery | 2026-12-03 | 2027-01-01 | Dates only | 12 interactive gifts that change the decor |
+| Mass Troop Event (Frost Yeti) | 2026-12-04 | 2026-12-05 | Dates only | Frost Yeti in regular armies |
+| Wolf King skin (Barbarian King) | 2026-12-05 | 2027-01-01 | Dates only | Hero skin |
+| Jingle Prince skin (Minion Prince) | 2026-12-07 | 2027-01-01 | Dates only | Hero skin |
+| Craft Event | 2026-12-09 | 2026-12-23 | Dates only | Materials, Orders and an event track toward new Legendary Equipment |
+| Battle Options | 2026-12-09 | 2026-12-23 | Dates only | Clashmas unit help or extra resources, including Craft Event resources |
+| Wild Champion skin (Royal Champion) | 2026-12-09 | 2027-01-01 | Dates only | Hero skin |
+| Dark Wood Queen skin (Archer Queen) | 2026-12-11 | 2027-01-01 | Dates only | Hero skin |
+| Winter Warden skin (Grand Warden) | 2026-12-13 | 2027-01-01 | Dates only | Hero skin |
+| December Clan Games | 2026-12-22 | 2026-12-28 | Dates only | Shared clan rewards |
+| Controllable Hunt Challenge | 2026-12-23 | 2027-01-01 | Dates only | Hero-controlled challenge campaign |
+| Mass Troops: Mega C.O.O.K.I.E | 2026-12-28 | 2026-12-29 | Dates only | Limited reinforcements |
 
-## Event details
+## Before the events end
 
-### Snackable Troops
-
-- **Event window**: 2026-11-20 to 2026-11-26 (Publisher calendar; hours not given).
-
-Use limited backup troops when attacking; supplies are finite.
-
-- **Rewards**: Temporary troop access.
-
-### November Clan Games
-
-- **Event window**: 2026-11-22 to 2026-11-28 (Publisher calendar; hours not given).
-
-Complete challenges to contribute points to the clan; backup troops accompany the first four days.
-
-- **Rewards**: Clan Games reward tiers; exact reward selection in game.
-
-### Fully Forged Challenge
-
-- **Event window**: 2026-11-24 to 2026-12-01 (Publisher calendar; hours not given).
-
-Play the themed Titan Foundry hero challenge.
-
-- **Rewards**: Challenge rewards.
-
-### November Gold Pass
-
-- **Event window**: 2026-11-01 to 2026-11-30 (Publisher calendar; hours not given).
-
-Progress through the November track; Grand Titan is the featured Grand Warden skin.
-
-- **Rewards**: Track rewards; featured skin subject to pass eligibility.
-
-## Before the season ends
-
-The November Gold Pass runs the whole month and closes on November 30, with Grand Titan as its featured Grand Warden skin. The Fully Forged Challenge is the last to close, on December 1. With no end hours published, aim to finish each event and claim its rewards the day before it closes. Dates may change after publication, and a campaign window does not guarantee every activity is available every day.
+Use Battle Options during the Craft Event, since attacks can top up Craft Event resources while both run. The Frost Yeti weekend (December 4 to 5) is a separate army experiment and doesn't help the Craft Event. The [Winter Hunt overview](/news/clash-of-clans-winter-hunt-december-2026.html) covers the season in more detail.

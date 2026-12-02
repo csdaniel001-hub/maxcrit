@@ -1,10 +1,11 @@
 ---
-title: 'Honkai: Star Rail events: live schedule, rewards and end dates (November 2026)'
-seo_title: 'Honkai: Star Rail events: November 2026 schedule'
-summary: 'Every live Honkai: Star Rail event on November 24, 2026, with start and end dates, rewards and what to do before each one closes.'
+title: 'Honkai: Star Rail events: Version 4.7 schedule to December 23 (December 2026)'
+seo_title: 'Honkai: Star Rail Events: December 2026 Schedule'
+summary: 'Every live Honkai: Star Rail event in December 2026, with end dates from December 21 to 23, rewards, and the Version 4.7 Phase II Event Warps.'
 keyword: 'Honkai: Star Rail events'
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
+updated_at: '2026-12-02T10:05:00Z'
 genres:
 - rpg
 platforms:
@@ -20,8 +21,11 @@ sources:
 - title: hoyolab.com (official)
   url: https://www.hoyolab.com/article/47398071
   primary: true
+- title: 'HoYoLAB: Version 4.7 Event Warp Phase II'
+  url: https://www.hoyolab.com/article/47618004
 tldr:
-- '5 events on the Honkai: Star Rail schedule as of November 24, 2026.'
+- '5 Version 4.7 events, all closing between December 21 and 23.'
+- 'Phase II Event Warps (Acheron, Imbibitor Lunae, Jing Yuan) run December 2 to 22.'
 - 'First to end: Version 4.7 Discord Quest reward redemption, on 2026-12-21.'
 - 'Longest running: The Fluffy Movie: Overheated, until 2026-12-23.'
 image: "/assets/img/honkai-star-rail-events.jpg"
@@ -34,7 +38,9 @@ image_status: "candidate"
 
 Every Honkai: Star Rail event on this list closes between December 21 and 23, so the end of this version comes down to one short stretch. Version 4.7 mixes a comic-themed event, relic farming, a cosmetic draw and a Resonance campaign for Affinitive Eidolons.
 
-Dates come from the official announcements as of November 24, 2026. All times are UTC+8, so convert them to your own server before you count on a late-night finish.
+Dates come from the official announcements, rechecked on December 2, 2026. All times are UTC+8, so convert them to your own server before you count on a late-night finish.
+
+Phase II of the Version 4.7 Event Warps started on December 2: Acheron, Dan Heng • Imbibitor Lunae and Jing Yuan rerun alongside Aeon ★ Aha until December 22 at 15:00 server time. The [Phase II article](/news/honkai-star-rail-4-7-phase-2-acheron-imbibitor-lunae-jing-yuan.html) lists the Light Cones and boosted 4-stars.
 
 ## Current event schedule
 

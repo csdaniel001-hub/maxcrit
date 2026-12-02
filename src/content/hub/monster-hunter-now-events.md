@@ -1,10 +1,11 @@
 ---
-title: 'Monster Hunter Now events: live schedule, rewards and end dates (November 2026)'
-seo_title: 'Monster Hunter Now events: November 2026 schedule'
-summary: Every live Monster Hunter Now event on November 24, 2026, with start and end dates, rewards and what to do before each one closes.
+title: 'Monster Hunter Now events: December 2026 and Season 12 schedule'
+seo_title: 'Monster Hunter Now Events: December 2026 and Season 12'
+summary: 'Monster Hunter Now events in December 2026: the Season 11 Wave 3 token deadline, then Season 12 from December 17 with new monsters and a 50% access range boost.'
 keyword: Monster Hunter Now events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
+updated_at: '2026-12-02T10:05:00Z'
 genres:
 - action
 platforms:
@@ -13,16 +14,14 @@ platforms:
 titles:
 - monster-hunter-now
 sources:
-- title: monsterhunternow.com (official)
-  url: https://monsterhunternow.com/news/riftbornepinkrathiancoralpukei-pukei-112026
-  primary: true
-- title: monsterhunternow.com (official)
-  url: https://monsterhunternow.com/en/news/season11-3
+- title: 'Niantic: Check Out the Season 12 Wave 1 Lineup'
+  url: https://monsterhunternow.com/news/season12-1
   primary: true
 tldr:
-- 3 events on the Monster Hunter Now schedule as of November 24, 2026.
-- 'First to end: Carnival countdown login quests, on 2026-11-29.'
-- 'Longest running: Season 11 Wave 3 Exchange Token acquisition, until 2026-12-15.'
+- 'Season 11 Wave 3 Exchange Tokens can be earned until December 15, 23:59 local time.'
+- 'Season 12 Wave 1 runs December 17, 00:00 UTC to January 17, 14:59 UTC.'
+- 'Access range is 50% larger, with double gathering materials, for all of Wave 1.'
+- 'A Happy Hunting New Year 2027 runs December 23 to January 10.'
 image: "/assets/img/monster-hunter-now-events.jpg"
 image_url: "https://lh3.googleusercontent.com/TBpVcPXKkKVd6y7C3W8JBihkftKsxPMCSPwWpyyT6G_6pm47LHRf2veGNCQHgSMBN-2XcOjuflep-DvHgyVwKqC2jQnYtYJwaw=e365-pa-nu-w1200-rj"
 image_source: "https://monsterhunternow.com/"
@@ -31,48 +30,22 @@ image_alt: "Official Monster Hunter Now logo artwork"
 image_status: "candidate"
 ---
 
-Log in each day through November 29 and Monster Hunter Now's Carnival countdown quests pay out up to six Wyvern Gem Shards. Around them, the Wave 3 campaign raises monster appearances, with Riftborne Assault featuring Pink Rathian and Coral Pukei-Pukei over the same week.
+December is a changeover month in Monster Hunter Now. Season 11's last Exchange Tokens run out on December 15, and Season 12 arrives on December 17 with Violet Mizutsune, Daimyo Hermitaur and Acidic Glavenus. The access-range campaign then lasts the whole first wave.
 
-All times below are as published in the official announcements on November 24, 2026, and they run on player local time, so a window closes at 23:59 wherever you play.
+Niantic mixes UTC and local time, so each row keeps the basis from the announcement.
 
 ## Current event schedule
 
-| Event | Starts | Ends | Time basis | Status |
+| Event | Starts | Ends | Time basis | What you get |
 |---|---|---|---|---|
-| Riftborne Assault: Pink Rathian / Coral Pukei-Pukei | 2026-11-23 09:00 | 2026-11-29 23:59 | Player local time | Live window |
-| Carnival countdown login quests | 2026-11-23 09:00 | 2026-11-29 23:59 | Player local time | Live window |
-| Season 11 Wave 3 Exchange Token acquisition | 2026-11-23 09:00 | 2026-12-15 23:59 | Player local time | Live window |
+| Season 11 Wave 3 Exchange Token acquisition | 2026-11-23 09:00 | 2026-12-15 23:59 | Local time | Exchange Tokens for Season 11 rewards |
+| Season 12 Wave 1 | 2026-12-17 00:00 | 2027-01-17 14:59 | UTC | Violet Mizutsune, Daimyo Hermitaur, Acidic Glavenus debut |
+| 50% Expanded Access Range | 2026-12-17 00:00 UTC | 2027-01-17 23:59 local | UTC / local | 50% larger range, 2x materials from small monsters and gathering |
+| Endless Paintballing Tickets daily | 2026-12-17 00:00 | 2027-01-17 21:59 | Local time | Daily Paintball tickets |
+| A Happy Hunting New Year 2027 | 2026-12-23 09:00 | 2027-01-10 23:59 | Local time | Event-exclusive equipment and layered equipment |
+| Riftcharged Khezu Base Defense | 2027-01-11 | 2027-01-17 | Local time | Base Defense hunts |
+| Superhero Pack (paid) | 2026-12-17 00:00 | 2027-01-17 23:59 | UTC | 5-part Superhero layered set, 2 stickers, pose, background |
 
-## Event details
+## Before the events end
 
-### Riftborne Assault: Pink Rathian / Coral Pukei-Pukei
-
-- **Event window**: 2026-11-23 09:00 to 2026-11-29 23:59 (Player local time).
-
-Hunt featured monsters and clear limited quests. Increased material rewards in Hunt-a-thons, Elder Dragon Interceptions and group hunts. Riftborne monsters require field 8-star unlock.
-
-- **Rewards**: Monster materials, Riftscales and style customization progression.
-
-- **Eligibility**: Complete the prologue; 8-star field unlock for Riftborne encounters.
-
-### Carnival countdown login quests
-
-- **Event window**: 2026-11-23 09:00 to 2026-11-29 23:59 (Player local time).
-
-Log in and claim the special quests in the Special Quests tab.
-
-- **Rewards**: Up to six Wyvern Gem Shards.
-
-- **Eligibility**: Complete the prologue.
-
-### Season 11 Wave 3 Exchange Token acquisition
-
-- **Event window**: 2026-11-23 09:00 to 2026-12-15 23:59 (Player local time).
-
-Hunt large monsters and slay or repel elder dragons to earn exchange tokens.
-
-- **Rewards**: Exchange rewards include Wyvern Gem Shards; combined Wave 3 login and exchange campaigns offer up to 35 shards, not 35 from this event alone.
-
-## Planning the run-up to Carnival
-
-Riftborne Assault and the login quests both end on November 29, so those are the week's priorities. Exchange Tokens keep coming until December 15, which leaves them as the one thing you can spread out. Dates may change after publication, and a campaign window does not guarantee every activity is available every day.
+Spend any Season 11 Exchange Tokens before December 15 ends in your time zone, because they belong to Wave 3. From December 17 the access-range campaign makes stationary farming twice as productive, so save gathering-heavy goals for then. The [Season 12 overview](/news/monster-hunter-now-season-12-wave-1-december-17.html) has the full lineup.
