@@ -2190,3 +2190,6 @@ transition:opacity .3s ease,transform .35s cubic-bezier(.2,1.4,.4,1);animation:k
 :is(.hz-b1,.hz-rbh-go,.mc-stores a,.kx-mbtn,.hz-moreb,.cc-btn,.mx-foot .hz-link):active::before{transform:scale(.97);opacity:1}
 @keyframes kxAura{to{background-position:300% 0}}
 @media (prefers-reduced-motion:reduce){:is(.hz-b1,.hz-rbh-go,.mc-stores a,.kx-mbtn,.hz-moreb,.cc-btn,.mx-foot .hz-link)::before{animation:none;transition:opacity .2s}}
+/* the aura is the hover on these buttons: no wiggle. They keep the 2px lift and the pink/cyan label split, which now fades in without moving the button. */
+:is(.hz-b1,.hz-rbh-go,.mc-stores a,.kx-mbtn,.hz-moreb,.cc-btn,.mx-foot .hz-link):hover{animation:kxCritText .42s ease-out both}
+@keyframes kxCritText{0%{text-shadow:-3px 0 #fb2186,3px 0 #00f0fc}100%{text-shadow:-1px 0 rgba(251,33,134,.75),1px 0 rgba(0,240,252,.75)}}
