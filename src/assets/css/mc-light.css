@@ -2205,4 +2205,5 @@ transition:opacity .3s ease,transform .35s cubic-bezier(.2,1.4,.4,1);animation:k
 @media (prefers-reduced-motion:reduce){.cc-q::before{animation:none;transition:opacity .2s}}
 /* the tile's cut corners move from the outer frame to the inner face, so the aura can spill outside the tile */
 html[data-gz] body .cc-quick :is(.cc-q,#kx-none){clip-path:none!important} /* fx.css clips .nf via :is(.nf,#gzHero), which carries id weight */
-html[data-gz] body .cc-quick .cc-q > .nf-in{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important}
+html[data-gz] body .cc-quick .cc-q > :is(.nf-in,#kx-none){clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important}
+html[data-gz] body .cc-quick .cc-q::after{clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important} /* the frame keeps its cut corners too */
