@@ -55,9 +55,9 @@ image_alt: "Official splash art of Dan Heng • Imbibitor Lunae with the azure d
 image_status: "candidate"
 ---
 
-Dan Heng • Imbibitor Lunae has one move worth building around, and it eats Skill Points. Every turn is a Basic ATK that he upgrades up to three times, and the top version, the seven-hit Fulgurant Leap, costs 3 Skill Points on its own. Keep him fed and every turn ends in that seven-hit combo. Starve him and he's a dragon doing two-hit pokes.
+Dan Heng • Imbibitor Lunae builds his whole game around one attack. Instead of using a Skill, he upgrades his Basic ATK up to three times by spending Skill Points, and the strongest version, the seven-hit Fulgurant Leap, costs 3 of them. Almost everything below, from his relics to his teammates, is about affording that attack as often as possible.
 
-He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone. This version also gives him away for free, so check that route before you spend a single pass.
+He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone. He's also free this version, so check that before you spend any passes.
 
 ## Quick build
 
@@ -92,7 +92,7 @@ You need Trailblaze Level 4 or higher, and the two picks don't have to be the sa
 
 Figures are at the trace levels shown in the game data (Basic ATK 6, the rest 10).
 
-Two mechanics do the heavy lifting. Squama Sacrosancta stands in for Skill Points when he enhances his Basic ATK: the Ultimate gives 2, the Technique gives 1, and he can hold up to 3 (4 with his Affinitive Eidolon). Outroar adds 12% CRIT DMG before each hit from the fourth hit of Divine Spear or Fulgurant Leap, up to 4 stacks. Fulgurant Leap's seven hits fill both Righteous Heart (6 stacks, +60% DMG) and Outroar (4 stacks, +48% CRIT DMG) in a single attack, so it gets every buff in his kit at once. The cheaper versions only get part of it.
+Two mechanics matter most. Squama Sacrosancta stands in for Skill Points when he enhances his Basic ATK: the Ultimate gives 2, the Technique gives 1, and he can hold up to 3 (4 with his Affinitive Eidolon). Outroar adds 12% CRIT DMG before each hit from the fourth hit of Divine Spear or Fulgurant Leap, up to 4 stacks. Fulgurant Leap's seven hits fill both Righteous Heart (6 stacks, +60% DMG) and Outroar (4 stacks, +48% CRIT DMG) in a single attack, so it gets every buff in his kit at once. The cheaper versions only get part of it.
 
 His major traces are Star Veil (15 Energy at the start of battle), Aqua Reign (+35% Crowd Control resistance) and Jolt Anew (+24% CRIT DMG against enemies with Imaginary Weakness). His minor traces add Imaginary DMG, CRIT Rate and HP.
 
@@ -142,7 +142,7 @@ Pull for copies of him before his Light Cone. On the Fall of an Aeon carries him
 
 ## Teams
 
-Every Imbibitor Lunae team is built around his Skill Point bill. Fulgurant Leap costs 3 per turn, and a plain Basic ATK only gives 1 back, so the supports that speed him up or refill Skill Points come first.
+Every Imbibitor Lunae team is built around his Skill Point cost. Fulgurant Leap costs 3 per turn, and a plain Basic ATK only gives 1 back, so the supports that speed him up or refill Skill Points come first.
 
 | Team | Members | Notes |
 |---|---|---|

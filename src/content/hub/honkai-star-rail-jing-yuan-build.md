@@ -57,7 +57,7 @@ image_alt: "Official splash art of Jing Yuan seated beside his white lion"
 image_status: "candidate"
 ---
 
-Jing Yuan is a general, and he fights like one: he gives the orders and the Lightning-Lord does most of the work. The giant summon arrives at the start of every battle, takes its own turns, and gets more hits every time Jing Yuan uses his Skill or Ultimate. Your job is to load it up between its turns and make each hit count.
+Most of Jing Yuan's damage comes from the Lightning-Lord, a summon that joins him at the start of every battle and acts on its own turns. Each Skill and Ultimate he uses adds hits to its next attack, so building him is mostly about making that attack as big and as hard-hitting as possible.
 
 He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone, Before Dawn. Like Acheron and Imbibitor Lunae, he's also free this version.
 
