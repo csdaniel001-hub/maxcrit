@@ -52,12 +52,12 @@ html[data-gz] body .ph-name .ph-ico{grid-row:auto}
    Light panels get their own cut corners with a pink line along each cut and a solid blue-grey edge. ===== */
 html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all):not(#mc-x):not(#mc-y){--lt-ink:#141b38;--lt-mut:#56607e;--lt-line:#c9d1e0;--lt-a:#1d2f7a;--lt-pk:#c8156a;background:linear-gradient(135deg,transparent 9.9px,#fb2186 9.9px,#fb2186 12.6px,transparent 12.6px) 0 0/32px 32px no-repeat,linear-gradient(#fb2186,#fb2186) 14px 0/16px 3px no-repeat,linear-gradient(#fb2186,#fb2186) 0 14px/3px 16px no-repeat,linear-gradient(315deg,transparent 9.9px,#fb2186 9.9px,#fb2186 12.6px,transparent 12.6px) 100% 100%/32px 32px no-repeat,linear-gradient(#fb2186,#fb2186) calc(100% - 14px) 100%/16px 3px no-repeat,linear-gradient(#fb2186,#fb2186) 100% calc(100% - 14px)/3px 16px no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 0 0/100% 1px no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 0 100%/100% 1px no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 0 0/1px 100% no-repeat,linear-gradient(#a9b6cd,#a9b6cd) 100% 0/1px 100% no-repeat,linear-gradient(180deg,#e8edf5 0,#dbe2ee 100%)!important;background-origin:border-box!important;border:0!important;border-image:none!important;border-radius:0!important;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)!important;box-shadow:none!important;color:var(--lt-ink)!important;backdrop-filter:none!important}
 html[data-gz] body .cc-news:not(.ar-latest):not(#mc-x)::after{content:none!important;border-image:none!important}
-html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(p,li,td,th,dd,dt,b,strong,em,h2,h3,h4,h5,summary,figcaption,label,blockquote,.hz-all-tx b,.cc-nr b,.gz-prose):not(#mc-x){color:var(--lt-ink)!important;text-shadow:none!important}
-html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(small,time,.hz-all-tx > span,.hz-all-d,.gz-src span,.mono):not(#mc-x){color:var(--lt-mut)!important}
-html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(a:not([class]),.gz-prose a,.gz-src a,.hz-link):not(#mc-x){color:var(--lt-a)!important}
-html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(li,tr,td,th,.cc-h,#gzAll li,.cc-nr,.gz-src li,hr):not(#mc-x){border-color:var(--lt-line)!important}
-html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) .hz-arr{color:var(--lt-a)!important}
-html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(h2,h3)::before{background:var(--lt-a)!important;box-shadow:none!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(p,li,td,th,dd,dt,b,strong,em,h2,h3,h4,h5,summary,figcaption,label,blockquote,.hz-all-tx b,.cc-nr b,.gz-prose):not(#mc-x):not(.gv *){color:var(--lt-ink)!important;text-shadow:none!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(small,time,.hz-all-tx > span,.hz-all-d,.gz-src span,.mono):not(#mc-x):not(.gv *){color:var(--lt-mut)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(a:not([class]),.gz-prose a,.gz-src a,.hz-link):not(#mc-x):not(.gv *){color:var(--lt-a)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(li,tr,td,th,.cc-h,#gzAll li,.cc-nr,.gz-src li,hr):not(#mc-x):not(.gv *){border-color:var(--lt-line)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) .hz-arr:not(.gv *){color:var(--lt-a)!important}
+html[data-gz] body :is(.gz-abody,.cc-news:not(.ar-latest) > .nf-in,.hz-all) :is(h2,h3):not(.gv *)::before{background:var(--lt-a)!important;box-shadow:none!important}
 html[data-gz] body :is(.hz-all,.gz-abody,.cc-news:not(.ar-latest)) :is(.hz-chip,.cc-tab):not(#mc-x):not(#mc-y){background:#141b38!important;color:#fff!important;border-color:#141b38!important}
 html[data-gz] body :is(.hz-all,.gz-abody) .hz-chip.hz-gacha:not(#mc-x):not(#mc-y){background:var(--lt-pk)!important;border-color:var(--lt-pk)!important}
 html[data-gz] body .cc-news:not(.ar-latest) .cc-nt img{box-shadow:none!important}
@@ -66,19 +66,28 @@ html[data-gz] body .hz-all .hz-tabs button.on:not(#mc-x){background:#141b38!impo
 html[data-gz] body .hz-all .hz-moreb:not(#mc-x){background:#141b38!important;color:#fff!important;border-color:#141b38!important;box-shadow:0 6px 16px rgba(20,27,56,.25)!important}
 html[data-gz] body .hz-all .hz-moreb svg{color:#fff!important}
 /* inside the article body: plain boxes, no neon frames */
-html[data-gz] body .gz-abody :is(.gz-tldr,.gz-src,.gz-faq details,.gz-prose table):not(#mc-x):not(#mc-y){background:#f2f5fa!important;border:1px solid #c9d1e0!important;border-image:none!important;clip-path:none!important;box-shadow:none!important}
+html[data-gz] body .gz-abody :is(.gz-tldr,.gz-src,.gz-faq details,.gz-prose table):not(#mc-x):not(#mc-y):not(.gv *){background:#f2f5fa!important;border:1px solid #c9d1e0!important;border-image:none!important;clip-path:none!important;box-shadow:none!important}
 html[data-gz] body .gz-abody div.gz-tldr:not(#mc-x):not(#mc-y):not(#mc-z){border-left:4px solid #1d2f7a!important}
 html[data-gz] body .gz-abody :is(.gz-tldr,.gz-src)::after{content:none!important}
 html[data-gz] body .gz-abody .gz-tldr :is(h2,li,p):not(#mc-x){color:#141b38!important}
 html[data-gz] body .gz-abody .gz-tldr h2:not(#mc-x){color:#1d2f7a!important}
 html[data-gz] body .gz-abody .gz-tldr li::before{background:#1d2f7a!important}
 html[data-gz] body .gz-abody .gz-tldr li::marker{color:#1d2f7a!important}
-html[data-gz] body .gz-abody .gz-prose :is(td,tr):not(#mc-x):not(#mc-y){background:transparent!important;color:#141b38!important}
-html[data-gz] body .gz-abody .gz-prose tr:nth-child(even) td:not(#mc-x):not(#mc-y){background:rgba(20,27,56,.04)!important}
-html[data-gz] body .gz-abody .gz-prose th:not(#mc-x):not(#mc-y){background:#d3dbe9!important;color:#141b38!important}
-html[data-gz] body .gz-abody .gz-prose code{background:#d3dbe9!important;color:#141b38!important}
+html[data-gz] body .gz-abody .gz-prose :is(td,tr):not(#mc-x):not(#mc-y):not(.gv *){background:transparent!important;color:#141b38!important}
+html[data-gz] body .gz-abody .gz-prose tr:nth-child(even) td:not(#mc-x):not(#mc-y):not(.gv *){background:rgba(20,27,56,.04)!important}
+html[data-gz] body .gz-abody .gz-prose th:not(#mc-x):not(#mc-y):not(.gv *){background:#d3dbe9!important;color:#141b38!important}
+html[data-gz] body .gz-abody .gz-prose code:not(.gv *){background:#d3dbe9!important;color:#141b38!important}
 html[data-gz] body .gz-arail .gz-box-h h2:not(#mc-x):not(#mc-y){color:#fff!important;font-style:normal!important}
 html[data-gz] body .gz-arail .gz-toc h2:not(#mc-x):not(#mc-y){color:#aab4e6!important;font-style:normal!important}
 /* Contents heading: same style as the other sidebar box headings */
 html[data-gz] body .gz-arail .gz-toc h2:not(#mc-x):not(#mc-y):not(#mc-z){display:flex!important;align-items:center;font:700 20px/1.1 Poppins,sans-serif!important;letter-spacing:normal!important;text-transform:uppercase;color:#fff!important;margin:0 0 4px!important;padding:0 0 10px!important;border-bottom:1px solid rgba(225,232,255,.22)!important}
 html[data-gz] body .gz-arail .gz-toc h2::before{content:""!important;flex:none;display:inline-block!important;width:8px!important;height:8px!important;margin:0 10px 0 2px!important;background:#35d6ec!important;transform:rotate(45deg)!important;box-shadow:0 0 8px rgba(53,214,236,.6)!important}
+/* Get the game: dash-trail icon after the game name instead of a text arrow */
+html[data-gz] body .gz-rtitle.kx-gt{display:flex!important;align-items:center;gap:10px}
+html[data-gz] body .gz-rtitle.kx-gt .mc-dash{margin-left:2px;color:#35e0f0}
+html[data-gz] body .mc-gamelist a{display:inline-flex;align-items:center;gap:8px}
+html[data-gz] body .mc-gamelist a .mc-dash{color:#35e0f0}
+/* Embedded game widgets (Genshin wish tracker) keep their own dark panel inside the light article */
+html[data-gz] body .gz-abody .gv:not(#mc-x){position:relative;padding:20px 18px 6px;margin:18px 0 32px;background:linear-gradient(165deg,#141c46,#0b1033)!important;color:#e6ecff!important;border-style:solid!important;border-width:1px!important;border-image:url(../img/ui/sr-lines.svg) 28 / 28px stretch!important;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+html[data-gz] body .gz-abody .gv :is(h2,h3,h4,b,strong,p,li,span,small,label,a):not(.gv-on):not(.gv-long){color:inherit}
+html[data-gz] body .gz-abody .gv h3{color:#fff}
