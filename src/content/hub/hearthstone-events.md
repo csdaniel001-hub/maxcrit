@@ -6,7 +6,7 @@ keyword: "Hearthstone events"
 published_at: 2026-11-26T20:28:00Z
 hub_type: events
 tier: 2
-review_by: 2026-12-02
+review_by: 2026-12-09
 genres: [cards]
 platforms: [ios, android, pc]
 titles: [hearthstone]

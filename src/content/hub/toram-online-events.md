@@ -1,10 +1,12 @@
 ---
-title: 'Toram Online events: live schedule, rewards and end dates (November 2026)'
-seo_title: 'Toram Online events: November 2026 schedule'
-summary: Every live Toram Online event on November 24, 2026, with start and end dates, rewards and what to do before each one closes.
+title: 'Toram Online events: limited recipes to December 10'
+seo_title: 'Toram Online Events: Limited Recipes to December 10'
+summary: 'Toram Online events in December 2026: the 16 million downloads crafting and refinement recipes run until December 10, with boss battle rewards due in December.'
 keyword: Toram Online events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
+updated_at: '2026-12-02T13:10:00Z'
+review_by: '2026-12-10'
 genres:
 - mmorpg
 platforms:
@@ -18,9 +20,9 @@ sources:
   url: https://en.toram.jp/information/detail/?information_id=11397
   primary: true
 tldr:
-- 4 events on the Toram Online schedule as of November 24, 2026.
-- 'First to end: 16 Million Downloads Boss Battle: Period III, on 2026-11-26.'
-- 'Longest running: Limited crafting and refinement recipes, until 2026-12-10.'
+- 'The limited crafting and refinement recipes stay until maintenance on December 10.'
+- 'Orb Shards from the 16 million downloads boss battles are scheduled for distribution in December.'
+- 'The boss battles, emblems and Potum Hood gift ended in late November.'
 image: "/assets/img/toram-online-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/d5/f4/fdd5f449-b0b7-4073-ae85-d5b1a7b4ba90/580ae244-0b7b-470d-a92d-c2e61457ecce_EN_2778x2048_04.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/toram-online/id988683886"
@@ -29,57 +31,25 @@ image_alt: "Official App Store screenshot of Toram Online"
 image_status: "candidate"
 ---
 
-16 million downloads is Toram Online's reason to celebrate, and the party comes as limited boss encounters, daily emblems, special crafting recipes and a login gift.
-
-The schedule mixes two clocks. Limited Special Emblems run on Japan time (JST, UTC+9), while the other events open after or close before the publisher's scheduled maintenance. All dates are from the official announcement as of November 24, 2026.
+The 16 million downloads celebration in Toram Online is mostly over. One limited feature remains: special crafting and refinement recipes, available until the maintenance on December 10. The boss battles, the daily emblems and the Potum Hood gift ended in late November, and their battle rewards are scheduled to arrive in December.
 
 ## Current event schedule
 
-| Event | Starts | Ends | Time basis | Status |
+| Event | Starts | Ends | Time basis | What you get |
 |---|---|---|---|---|
-| 16 Million Downloads Boss Battle: Period III | 2026-11-22 00:00 | 2026-11-26 before maintenance | Publisher schedule | Live window |
-| Limited Special Emblems | 2026-11-12 after maintenance | 2026-11-27 05:00 | JST (UTC+9) | Live window |
-| Limited crafting and refinement recipes | 2026-11-12 after maintenance | 2026-12-10 before maintenance | Publisher schedule | Live window |
-| Potum Hood and celebration gift | 2026-11-12 (announcement date) | 2026-11-26 before maintenance | Publisher schedule | Live window |
+| Limited crafting and refinement recipes | 2026-11-12 after maintenance | 2026-12-10 before maintenance | Maintenance schedule | Gold, Silver and Bronze Pom Refine items |
+| Boss battle reward distribution | December 2026 | | Date not announced | Orb Shards earned in the event battles |
 
 ## Event details
 
-### 16 Million Downloads Boss Battle: Period III
-
-- **Event window**: 2026-11-22 00:00 to 2026-11-26 before maintenance (Publisher schedule).
-
-Enter the portal at Government Office and defeat a celebration boss. A level 260 battle joins the previous challenges. Stay inside the battlefield to qualify.
-
-- **Rewards**: 40 Orb Shards for a qualifying win in this period; distribution scheduled for December.
-
-- **Eligibility**: Complete an eligible event battle.
-
-### Limited Special Emblems
-
-- **Event window**: 2026-11-12 after maintenance to 2026-11-27 05:00 (JST (UTC+9)).
-
-Log in, play for over 60 minutes, and defeat 100 monsters. Claim through Menu > News > You’ve got Emblem; resets at 05:00 JST.
-
-- **Rewards**: 70 Ticket Pieces, 50 Orb Shards and 3 Teleport Tickets per completed daily set.
-
 ### Limited crafting and refinement recipes
 
-- **Event window**: 2026-11-12 after maintenance to 2026-12-10 before maintenance (Publisher schedule).
+Visit the Blacksmith or Synthesist in Sofya City, El Scaro or Hora Diomedea and pick the Limited-Time recipes. The Gold, Silver and Bronze Pom Refine items add 15%, 10% and 5% to refinement success and have 95%, 85% and 75% chances to prevent degradation.
 
-Visit the Blacksmith or Synthesist in Sofya City, El Scaro or Hora Diomedea; select Limited-Time recipes.
+### Boss battle rewards
 
-- **Rewards**: Gold, Silver and Bronze Pom Refine items: success bonuses of 15%, 10%, 5% and degradation prevention chances of 95%, 85%, 75%.
-
-### Potum Hood and celebration gift
-
-- **Event window**: 2026-11-12 (announcement date) to 2026-11-26 before maintenance (Publisher schedule).
-
-Log in; claim via Menu > Community > Mailbox > Present.
-
-- **Rewards**: Potum Hood, consumables including 10 Life Potions, 10 Mana Potions, 15 Revive Droplets, 10 Fairy Sewing Tools and 15 Teleport Tickets.
-
-- **Eligibility**: New players must finish the tutorial.
+Orb Shards for qualifying wins in the three 16 million downloads boss battle periods are scheduled for distribution in December.
 
 ## Before the event ends
 
-The boss battle and the Potum Hood gift both close before maintenance on November 26, so deal with those two first. Emblems follow on November 27 at 05:00 JST, and the crafting recipes stay until December 10. Announced dates can shift after publication, and some activities may not run on every day of a window.
+If you planned to refine gear with the limited Pom Refine items, craft them before the December 10 maintenance; the recipes disappear with it.

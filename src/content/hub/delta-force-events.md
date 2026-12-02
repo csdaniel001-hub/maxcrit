@@ -6,7 +6,7 @@ keyword: "Delta Force events"
 published_at: 2026-11-26T21:04:00Z
 hub_type: events
 tier: 2
-review_by: 2026-12-01
+review_by: 2026-12-15
 genres: [shooter]
 platforms: [ios, android, pc]
 titles: [delta-force]

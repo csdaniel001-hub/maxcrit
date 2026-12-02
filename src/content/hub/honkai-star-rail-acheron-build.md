@@ -6,8 +6,8 @@ summary: Build Acheron around debuff frequency, CRIT and Slashed Dream. Compare 
 keyword: Honkai Star Rail Acheron build
 hub_type: builds
 tier: 3
-updated_at: '2026-11-30T07:40:00Z'
-review_by: '2026-12-02'
+updated_at: '2026-12-02T13:05:00Z'
+review_by: '2026-12-22'
 published_at: '2026-11-25T13:11:00Z'
 genres:
 - rpg
@@ -27,6 +27,8 @@ tldr:
 sources:
 - title: HoYoverse Version 4.7 update details
   url: https://www.hoyolab.com/article/47394097?reply=1
+- title: 'HoYoLAB: Version 4.7 Event Warp Phase II'
+  url: https://www.hoyolab.com/article/47618004
   primary: true
 - title: HoYoverse Version 2.1 update
   url: https://www.hoyolab.com/article/26377561
@@ -44,6 +46,8 @@ build_meta:
   type: Lightning
   role: DPS
 game_version: '4.7'
+banner_ends: '2026-12-22T07:00:00Z'
+banner_name: 'Acheron rerun, Version 4.7 Phase II'
 image: "/assets/img/honkai-star-rail-acheron-build.jpg"
 image_url: "https://upload-os-bbs.hoyolab.com/upload/2024/11/11/40281c03c7a8b04aed8e02eb6bb8250c_380772471928459353.png"
 image_source: "https://www.hoyolab.com/article/34893008"
@@ -53,6 +57,8 @@ image_status: "candidate"
 ---
 
 Acheron doesn't build ordinary Energy. Her Ultimate charges from enemy debuffs, and that one rule reshapes both her relics and her teammates: a support who applies debuffs often can matter more than one with a big damage buff on paper. The default build below is for E0 and does not assume her new Affinitive Eidolon is active.
+
+She's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with her signature Light Cone, Along the Passing Shore. She's also one of this version's free picks, covered in the [Affinitive Eidolon section](#version-4-7-affinitive-eidolon) below.
 
 ## Relics and stats
 
