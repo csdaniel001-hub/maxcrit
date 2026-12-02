@@ -1,6 +1,6 @@
 ---
 title: "Hearthstone Battlegrounds Season 15 brings back the Timewarped Tavern on December 1"
-seo_title: "Hearthstone 37.2: Battlegrounds Season 15 and 2v2 Brawl"
+seo_title: "Hearthstone Battlegrounds Season 15: December 1 Start, 37.2"
 summary: "Hearthstone Patch 37.2 starts Battlegrounds Season 15, Warped Empire, on December 1 with three keywords, the Timewarped Tavern and a 2v2 Tavern Brawl."
 keyword: "Hearthstone Patch 37.2"
 published_at: 2026-11-26T19:59:00Z
