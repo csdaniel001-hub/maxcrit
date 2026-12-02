@@ -896,3 +896,23 @@ crossy-road-rush:
   official: "https://www.hipsterwhale.com/crossy-road-rush-support"
   appstore: "https://apps.apple.com/us/app/crossy-road-rush/id6742085939"
   status: "Live on Apple Arcade"
+monster-hunter-outlanders:
+  name: "Monster Hunter Outlanders"
+  publisher: "Level Infinite / TiMi Studio Group (licensed by Capcom)"
+  official: "https://monsterhunteroutlanders.com/en/"
+  appstore: "https://apps.apple.com/us/app/monster-hunter-outlanders/id6444520814"
+  status: "Live since October 2026"
+clash-of-critters:
+  name: "Clash of Critters"
+  publisher: "Farlight Games"
+  official: "https://cc.farlightgames.com/"
+  appstore: "https://apps.apple.com/us/app/clash-of-critters/id6741567125"
+  googleplay: "https://play.google.com/store/apps/details?id=com.farlightgames.pgame.gp"
+  status: "Live since May 2026"
+sword-x-staff:
+  name: "Sword x Staff"
+  publisher: "Boltray Games"
+  official: "https://swordxstaff.boltray.com/"
+  appstore: "https://apps.apple.com/us/app/sword-x-staff/id6751270546"
+  googleplay: "https://play.google.com/store/apps/details?id=com.zjcs.android.us"
+  status: "Live since May 2026"
