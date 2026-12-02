@@ -2185,7 +2185,8 @@ background:linear-gradient(90deg,#fb2186,#6f8bff,#00f0fc,#6f8bff,#fb2186) conten
 mask:linear-gradient(#000 0 0) exclude,linear-gradient(#000 0 0) 24px 24px/calc(100% - 48px) calc(100% - 48px) no-repeat;
 transition:opacity .3s ease,transform .35s cubic-bezier(.2,1.4,.4,1);animation:kxAura 4s linear infinite;animation-play-state:paused}
 :is(.hz-moreb,.cc-btn,.mx-foot .hz-link,.mc-stores a:not(:first-child),.kx-mbtn:not(.pri))::before{background-image:linear-gradient(90deg,#00f0fc,#6f8bff,#00f0fc)}
-:is(.hz-b1,.hz-rbh-go,.mc-stores a,.kx-mbtn,.hz-moreb,.cc-btn,.mx-foot .hz-link):is(:hover,:focus-visible)::before,a:hover .hz-b1::before,a:focus-visible .hz-b1::before,.hz-rbh:hover .hz-rbh-go::before{opacity:.9;transform:scale(1);animation-play-state:running}
+/* only when the button itself is hovered: the whole hero slide and section banners are links, so a card-level trigger kept the glow on while the cursor was anywhere on the card */
+:is(.hz-b1,.hz-rbh-go,.mc-stores a,.kx-mbtn,.hz-moreb,.cc-btn,.mx-foot .hz-link):is(:hover,:focus-visible)::before,a:focus-visible .hz-b1::before,a:focus-visible .hz-rbh-go::before{opacity:.9;transform:scale(1);animation-play-state:running}
 :is(.hz-moreb,.cc-btn,.mx-foot .hz-link,.mc-stores a:not(:first-child),.kx-mbtn:not(.pri)):is(:hover,:focus-visible)::before{opacity:.7}
 :is(.hz-b1,.hz-rbh-go,.mc-stores a,.kx-mbtn,.hz-moreb,.cc-btn,.mx-foot .hz-link):active::before{transform:scale(.97);opacity:1}
 @keyframes kxAura{to{background-position:300% 0}}
