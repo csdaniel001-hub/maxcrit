@@ -32,7 +32,7 @@ sources:
   url: https://endfield.gryphline.com/en-us/news/8992
 
 published_at: '2026-11-29T22:20:00Z'
-review_by: '2026-12-02'
+review_by: '2026-12-09'
 tier: 2
 image: "/assets/img/arknights-endfield-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/97/c5/d497c55b-d828-311c-6261-4057250d5db1/en_US.jpg/2600x2600bb.jpg"
