@@ -14,3 +14,5 @@ Metadata: genre action (press kit says casual and adventure; Action & adventure 
 
 Image: official press-kit winter art (winter-wide.png, 3840x2160, no text), resized to 1600x900; the press kit allows cropping and resizing; credit Society Rebel; candidate.
 No timer: the March 1 season end has no time or time zone.
+
+r2 (2026-12-03, Daniel): privacy policy paragraph removed as irrelevant to players; privacy source dropped; device and price paragraph tightened.

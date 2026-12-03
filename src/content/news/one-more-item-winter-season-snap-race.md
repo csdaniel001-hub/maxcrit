@@ -26,9 +26,6 @@ sources:
 - title: Official support FAQ
   url: https://onemoreitem.com/support/
   primary: false
-- title: Official privacy policy
-  url: https://onemoreitem.com/privacy/
-  primary: false
 image: /assets/img/one-more-item-winter-season-snap-race.jpg
 image_url: https://onemoreitem.com/press/files/one-more-item-winter-and-spring-art.zip
 image_source: https://onemoreitem.com/press/
@@ -78,10 +75,8 @@ Picture a race around a kitchen. Once another player claims the kettle, hunting 
 
 Everything you snap during a race also goes into your personal collection, so even the losing players come away with something.
 
-## Platforms, recognition and pricing
+## Platforms and pricing
 
-One More Item is [free on the App Store](https://apps.apple.com/us/app/one-more-item-find-collect/id6826324692) for iPhones and iPads running iOS or iPadOS 27 or later. Naming things and inventing fusions work best on devices with Apple Intelligence; on other devices the game recognises about 1,300 kinds of everyday things, and thousands of lab recipes work on every device.
-
-The US store lists permanent ad removal at $9.99 and 24 hours of unlimited film at $0.99. The developer's [privacy policy](https://onemoreitem.com/privacy/) says camera pictures are analysed on the device and then thrown away, and that optional location data stays on the device to pin each find on your map. Ads come from Google's mobile ads SDK, with its own data practices.
+One More Item is [free on the App Store](https://apps.apple.com/us/app/one-more-item-find-collect/id6826324692) for iPhones and iPads running iOS or iPadOS 27 or later. The US store lists permanent ad removal at $9.99 and 24 hours of unlimited film at $0.99. Devices with Apple Intelligence are best at naming things and inventing fusions; on other devices the game recognises about 1,300 kinds of everyday things, and the lab's recipes work everywhere.
 
 The appeal is a collection game that fits around ordinary life. The next useful find might already be sitting on your desk.
