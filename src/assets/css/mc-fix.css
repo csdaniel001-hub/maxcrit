@@ -97,3 +97,14 @@ html[data-gz] body :is(.cc-h,.hz-sh,.hz-ph,.mc-sec header,.gz-box,.gz-side-h,.gp
 html[data-gz] body :is(.mc-sec,section,aside,.cc-f,.gz-box):nth-of-type(2n) h2:not(#mc-x)::before{animation-delay:-1.2s}
 html[data-gz] body :is(.mc-sec,section,aside,.cc-f,.gz-box):nth-of-type(3n) h2:not(#mc-x)::before{animation-delay:-2.4s}
 @media (prefers-reduced-motion:reduce){html[data-gz] body h2::before,html[data-gz] body h3::before{animation:none!important}}
+/* Background test (2026-12-03): ice castle scene with a code snowfall layer */
+html[data-gz=light] body::before{background-image:url(../img/kit/bg-ice.webp)!important;background-position:center 30%!important}
+@media (max-width:700px){html[data-gz=light] body::before{background-image:url(../img/kit/bg-ice-m.webp)!important}}
+html[data-gz=light] .mc-snow{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+html[data-gz=light] .mc-snow i{position:absolute;inset:-100% 0 0;background-image:radial-gradient(2px 2px at 20px 30px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90px 140px,#e8f4ff 50%,transparent 51%),radial-gradient(2.5px 2.5px at 160px 60px,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 240px 190px,#dfefff 50%,transparent 51%),radial-gradient(2px 2px at 300px 100px,#fff 50%,transparent 51%);background-size:340px 240px;opacity:.55;animation:mcSnow 22s linear infinite}
+html[data-gz=light] .mc-snow i:nth-child(2){background-size:520px 380px;opacity:.35;animation-duration:34s;filter:blur(.6px)}
+html[data-gz=light] .mc-snow i:nth-child(3){background-size:220px 170px;opacity:.25;animation-duration:15s}
+@keyframes mcSnow{from{transform:translate3d(0,0,0)}to{transform:translate3d(-60px,50%,0)}}
+@media (prefers-reduced-motion:reduce){html[data-gz=light] .mc-snow{display:none}}
+html[data-gz=light] body::after{background:linear-gradient(180deg,rgba(8,10,32,.15) 0,rgba(8,10,32,.5) 55%,rgba(8,10,30,.8) 100%)!important}
+html[data-gz=light] body:not(.hz-home)::after{background:linear-gradient(180deg,rgba(8,10,32,.45),rgba(8,10,30,.8))!important}
