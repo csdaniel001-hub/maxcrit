@@ -916,3 +916,16 @@ sword-x-staff:
   appstore: "https://apps.apple.com/us/app/sword-x-staff/id6751270546"
   googleplay: "https://play.google.com/store/apps/details?id=com.zjcs.android.us"
   status: "Live since May 2026"
+abyss-expedition:
+  name: "Abyss Expedition"
+  publisher: "SONGI STORE"
+  official: "https://abyss-expedition-ljh.web.app/share/en/"
+  appstore: "https://apps.apple.com/us/app/abyss-expedition-roguelike/id6811085449"
+  googleplay: "https://play.google.com/store/apps/details?id=com.songistore.abyssexpedition"
+  status: "Live since October 2026"
+one-more-item:
+  name: "One More Item: Find & Collect"
+  publisher: "Society Rebel"
+  official: "https://onemoreitem.com/"
+  appstore: "https://apps.apple.com/us/app/one-more-item-find-collect/id6826324692"
+  status: "Live since November 2026 (iPhone and iPad)"
