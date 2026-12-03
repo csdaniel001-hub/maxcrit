@@ -48,3 +48,4 @@
 - { label: "Wuthering Waves 3.8 Phase II banners end (Asia server)", game: wuthering-waves, ends: "2026-12-21T03:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
 - { label: "Sea of Remnants Dawnbreaker closed beta ends", game: sea-of-remnants, ends: "2026-12-18T12:00:00Z", url: "/news/sea-of-remnants-dawnbreaker-beta-mobile-access.html", kind: event }
 - { label: "Infinity Nikki Version 3.0 codes expire (4 codes)", game: infinity-nikki, ends: "2026-12-07T15:59:00Z", url: "/hub/codes/infinity-nikki-codes.html", kind: event }
+- { label: "Etheria: Restart Guilty Gear crossover ends (free Jack-O' sign-in, Sol Badguy and Queen Dizzy banners)", game: etheria-restart, ends: "2026-12-23T07:59:00Z", url: "/news/etheria-restart-guilty-gear-free-jack-o.html", kind: event }

@@ -121,3 +121,12 @@ html[data-gz] body .cc-f a.cc-li.has-ico:not(#mc-x):not(#mc-y){overflow:visible!
 /* Footer headings: same diamond and upright type as every other section heading */
 html[data-gz] body .gz-foot nav h2:not(#mc-x){font-style:normal!important}
 html[data-gz] body .gz-foot nav h2:not(#mc-x)::before{transform:rotate(45deg)!important}
+/* Sidebar column: tint the whole left column down to the footer instead of only the sticky panel, so it never ends in a fuzzy edge above the footer */
+@media (min-width:1181px){
+html[data-gz] body .gz-frame:not(#mc-x){background:linear-gradient(90deg,rgba(9,12,36,.72) 0 232px,transparent 232px)}
+html[data-gz=light] body .gz-side:not(#mc-x):not(#mc-y){background:transparent!important;backdrop-filter:none!important}
+}
+@media (min-width:1181px){
+html[data-gz] body .gz-frame:not(#mc-x){padding-bottom:56px}
+html[data-gz] body .gz-foot:not(#mc-x){margin-top:0!important}
+}
