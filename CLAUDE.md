@@ -38,5 +38,6 @@ Articles without `image` are dropped from the build automatically. Order of pref
 ## Publishing workflow
 - One build, commit and push per batch. Report a batch as "pushed, live in about 8 minutes", never as "live". At the start of the next batch, check the previous deploy once (`gh run list -L 1`) and fix it if it failed. Mira and Daniel confirm live pages in the browser.
 - Tier 3 pushes wait for Daniel's approval until the delegation criteria in the standard are met.
+- Standing rule (Daniel, 2026-12-03): Tier 1 and Tier 2 batches are pushed by Claude without waiting for Daniel's "push", once the build and `node lib/check.js` end with 0 errors; Daniel is told afterwards. Images still need Daniel's look: he approves them in chat (`image_status: approved` only after that), and a batch whose images he hasn't seen waits for him.
 - Standing approval (Daniel): Claude resolves minor, evidence-backed corrections directly and records them in the verification record; substantive factual disagreements go to Daniel.
 - Packages should reach Claude through a shared staging channel instead of through Daniel (to be set up). An automated publisher was assessed on 2026-11-26 and parked.

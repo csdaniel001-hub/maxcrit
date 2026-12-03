@@ -929,3 +929,10 @@ one-more-item:
   official: "https://onemoreitem.com/"
   appstore: "https://apps.apple.com/us/app/one-more-item-find-collect/id6826324692"
   status: "Live since November 2026 (iPhone and iPad)"
+sea-of-remnants:
+  name: "Sea of Remnants"
+  publisher: "NetEase Games"
+  developer: "Joker Studio"
+  official: "https://www.seaofremnants.com/"
+  googleplay: "https://play.google.com/store/apps/details?id=com.netease.sor"
+  status: "Dawnbreaker closed beta, December 2026"
