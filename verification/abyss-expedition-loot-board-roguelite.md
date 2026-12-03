@@ -16,3 +16,5 @@ Metadata: genre action (our taxonomy puts roguelites under Action & adventure); 
 
 Image: official App Store iPad screenshot (2048x2732), placed unaltered on the right of a 1600x900 canvas filled with the screenshot's own background colour (a 16:9 crop put interface text behind the headline); credit SONGI STORE; candidate. The press-kit screenshots are 390 px wide and the official site images 600 px, below the 1000 px minimum.
 No timer: no exact UTC deadline.
+
+r2 (2026-12-03, Daniel): store link list removed (duplicated the Get the game box); internet-connection line cut; section renamed Platforms and pricing.

@@ -63,10 +63,6 @@ Combat combines automatic basic attacks with equipment skills you trigger yourse
 
 The November 22 iOS update added three loot-board companions, Chaebi, Baron and Roko, and improved weapon specialization. A later update also lets players open other players' gear and saved layouts from the Season 2 rankings, a handy way to see how top builds fill their bags.
 
-## Where to download Abyss Expedition
+## Platforms and pricing
 
-Abyss Expedition is available on Android, iPhone and iPad. It includes rewarded advertising and optional purchases, including randomized items. The iOS version requires iOS or iPadOS 15 or later. Account linking, cloud saves and online features require an internet connection.
-
-- [Google Play](https://play.google.com/store/apps/details?id=com.songistore.abyssexpedition)
-- [App Store](https://apps.apple.com/us/app/abyss-expedition-roguelike/id6811085449)
-- [Official website](https://abyss-expedition-ljh.web.app/share/en/)
+Abyss Expedition is free on Android, iPhone and iPad, with rewarded ads and optional purchases, including randomized items. The iOS version requires iOS or iPadOS 15 or later.
