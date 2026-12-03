@@ -1,7 +1,7 @@
 ---
 title: 'Etheria: Restart codes (December 2026)'
 seo_title: 'Etheria: Restart codes (December 2026)'
-summary: 'Find the reported Etheria: Restart ETHERIASS6 gift code for Anima Prototypes, with the in-game redemption route and account eligibility advice.'
+summary: 'Etheria: Restart codes for December 2026: the official SS7 code ETHERIASS7 for 10 Anima Prototypes, plus ETHERIASS6, with redemption steps.'
 keyword: 'etheria: restart codes'
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -15,13 +15,15 @@ platforms:
 titles:
 - etheria-restart
 tldr:
-- 1 code listed, checked December 1, 2026.
+- 2 codes listed, including the official SS7 code, checked December 3, 2026.
 - Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-01T21:10:00Z'
+updated_at: '2026-12-03T13:35:00Z'
 sources:
+- title: 'XD: Etheria: Restart SS7 season preview (official)'
+  url: https://etheria.xd.com/us/previewss7/
+  primary: true
 - title: Respawndex code tracker
   url: https://respawndex.com/codes/etheria-restart
-  primary: true
 - title: Genz Game Code tracker
   url: https://genzgamecode.com/games/etheria-restart/
 image: "/assets/img/etheria-restart-codes.jpg"
@@ -32,28 +34,27 @@ image_alt: "Official Etheria: Restart Phantom Pursuit artwork"
 image_status: "candidate"
 ---
 
-ETHERIASS6 is a reported Etheria: Restart gift code for 10 Anima Prototypes. It appears on two independent code listings, although the original promotion is several months old. Neither establishes that the offer is guaranteed to remain active indefinitely. The shortlist excludes older, disputed codes. Some codes may already be deactivated, used up or region-locked.
+XD's official SS7 season page lists a new gift code, ETHERIASS7, for 10 Anima Prototypes. Redeem it first. The older ETHERIASS6 code from last season is still reported as working on two code trackers.
 
 ## Current Etheria: Restart codes
 
 | Code | Reward | Availability |
 | --- | --- | --- |
+| `ETHERIASS7` | 10 Anima Prototype | Official SS7 code; no end date listed |
 | `ETHERIASS6` | 10 Anima Prototype | Reported available; no listed end date |
 
-Try the listed string before spending time on older event codes that have no corroborating current listing. If the redemption succeeds, inspect the reward mail and the resulting inventory before making any plans for the items. The listed reward is 10 Anima Prototypes. Summoning outcomes are separate from the coupon reward.
+The SS7 page gives no deadline for ETHERIASS7. The December 23 date on that page is the end of the Sol Badguy banner, not the code. Codes from earlier seasons can close without notice, so if ETHERIASS6 fails, it has most likely ended.
 
 ## How to redeem Etheria: Restart codes
 
 1. Finish the introductory tutorial if the main menu is still locked.
 2. Open the main menu and enter Settings.
 3. Go to Other and find Redeem Code.
-4. Enter ETHERIASS6 and submit it.
+4. Enter the code exactly as listed and submit it.
 5. Check the in-game Mail section for your reward.
 
-The redemption interface may be unavailable while a new account is still following its mandatory introductory sequence. Complete the required steps before assuming the gift feature has been removed. The code is intended for Etheria: Restart, so it should not be entered into a redemption page for another XD game.
+The redemption menu may be unavailable while a new account is still in the tutorial, so finish that first. Codes are for Etheria: Restart only, not for other XD games.
 
-## Why a previously reported code may fail
+## Why a code may fail
 
-There is no listed end date for ETHERIASS6, but an absent deadline is different from confirmation of permanent availability. The campaign may already have closed, or an account may have claimed it during the original promotion. If you receive an error, verify the capitalization and remove any accidental spaces at the beginning or end of the string.
-
-Older launch and community codes are left out because trackers disagree on whether they still work.
+Some codes may already be deactivated, used up or region-locked. If a code is refused, check the capitalization and remove any spaces at the start or end of the string. Each code works once per account, so an account that claimed it during the original promotion gets an error. Older launch and community codes are left out because trackers disagree on whether they still work.
