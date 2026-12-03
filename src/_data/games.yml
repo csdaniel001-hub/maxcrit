@@ -943,3 +943,17 @@ door-kickers-2:
   appstore: "https://apps.apple.com/us/app/door-kickers-2/id6817019580"
   googleplay: "https://play.google.com/store/apps/details?id=com.khg.doorkickers2"
   status: "Out now on iOS and Android, $9.99"
+cut-the-rope-remastered:
+  name: "Cut the Rope Remastered"
+  publisher: "ZeptoLab"
+  official: "https://www.zeptolab.com/"
+  appstore: "https://apps.apple.com/us/app/cut-the-rope-remastered/id6790417429"
+  googleplay: "https://play.google.com/store/apps/details?id=com.zeptolab.ctr.remastered"
+  status: "Out now on iOS and Android, $2.99"
+mongil-star-dive:
+  name: "MONGIL: STAR DIVE"
+  publisher: "Netmarble"
+  official: "https://stardive.netmarble.com/en"
+  appstore: "https://apps.apple.com/us/app/mongil-star-dive/id6483252725"
+  googleplay: "https://play.google.com/store/apps/details?id=com.netmarble.monster2"
+  status: "Live on iOS, Android and PC"

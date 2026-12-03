@@ -49,3 +49,5 @@
 - { label: "Sea of Remnants Dawnbreaker closed beta ends", game: sea-of-remnants, ends: "2026-12-18T12:00:00Z", url: "/news/sea-of-remnants-dawnbreaker-beta-mobile-access.html", kind: event }
 - { label: "Infinity Nikki Version 3.0 codes expire (4 codes)", game: infinity-nikki, ends: "2026-12-07T15:59:00Z", url: "/hub/codes/infinity-nikki-codes.html", kind: event }
 - { label: "Etheria: Restart Guilty Gear crossover ends (free Jack-O' sign-in, Sol Badguy and Queen Dizzy banners)", game: etheria-restart, ends: "2026-12-23T07:59:00Z", url: "/news/etheria-restart-guilty-gear-free-jack-o.html", kind: event }
+- { label: "MONGIL: STAR DIVE maintenance rewards: log in to claim", game: mongil-star-dive, ends: "2026-12-04T14:59:00Z", url: "/news/mongil-star-dive-rue-december-update-login-rewards.html", kind: event }
+- { label: "MONGIL: STAR DIVE Race event ends", game: mongil-star-dive, ends: "2026-12-15T23:59:00Z", url: "/news/mongil-star-dive-rue-december-update-login-rewards.html", kind: event }

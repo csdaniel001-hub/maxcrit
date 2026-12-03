@@ -1,0 +1,7 @@
+# Verification: call-of-duty-mobile-season-11-fallout-power-armor
+
+Checked 2026-12-03 against Activision's "Call of Duty: Mobile Season 11 — Winter Wasteland" blog post.
+
+Confirmed: launch December 9 at 4PM PT, which is December 10 00:00 UTC (PST is UTC-8); Nuka-Cola bottle caps from airdrops and from bottles on the ground (bottles can be thrown for buffs); caps turned in at a Buy Station call in the Power Armor airdrop; Power Armor boosts firepower and protection, thrusters give short bursts of flight; Wasteland 141: Into the Wasteland (opens December 10) and Scorpion Country (opens December 17) give bottle caps and an Epic Vault 141 themed Operator Skin, West Tek Secrets (opens December 24) gives caps for the event's Exchange Store, rewards include Legendary Medic, Vault-Tec Field Kit; Fallout Series Vault duplicate pulls give Golden Caps, converted to Golden Vouchers for use in the Exchange Store; Bounty Cashout: eight-player Free for All, coins from eliminations, treasure chests and in-match challenges, banked at ATM-style Deposit Points or lost on death, first to bank 100 wins.
+
+Corrections (minor): genre slug shooters -> shooter; added firepower to the Power Armor effects and the throwable bottles; "the Vault's own exchange" changed to "the Exchange Store", since the post doesn't say whether it is separate from the event store. Chapter dates have no times, so no timers. Image: official Season 11 announcement art, 1920x1080, Activision.
