@@ -53,3 +53,14 @@ Quotes are short (one sentence) and copied exactly. Recommendations are marked `
 ## What happens on review
 
 Claude spot-checks the critical claims against the quotes and sources. Pass: published. Fail: returned with the failed claim; Claude doesn't rewrite. Tier 3 (builds, tier lists, pull guides) also gets an independent agent review.
+
+## Reader value (Daniel, 2026-12-03)
+
+Every paragraph must serve the player. Leave these out of article.md; `lib/check.js` now flags them:
+
+- Store or official-site link lists in the body: the "Get the game" box already shows them (register the game in `game_registration` instead).
+- Privacy-policy or data-practice summaries (camera handling, location storage, ad SDKs), unless the story is about privacy.
+- Editorial notes and "not hands-on" disclaimers: a plain developer pitch is not mentioned, and a piece that claims no play needs no disclaimer (standard 1.6).
+- Endings padded with completeness facts nobody asked for. Price, platforms and requirements are enough.
+
+Evidence files list each consequential claim with its URL and a short exact quote, as above, not only a per-source "supports" list.
