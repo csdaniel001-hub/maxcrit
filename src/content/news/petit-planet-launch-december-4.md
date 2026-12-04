@@ -51,3 +51,5 @@ HoYoverse's launch FAQ sets the start for December 4, 2026 at 09:00 (UTC+8), whi
 - **Controllers**: not supported at launch. HoYoverse plans to add support later.
 - **Pre-registration rewards**: everyone who pre-registered gets a Bestie Star-Light. The 10 million milestone adds the Sproutling outfit, 100 Bazaar Jellies, 2 Sweet Specials, 2 Red Star Fireworks and 2 Blissful Floral & Fruit Teas, all claimed from the in-game Event Center.
 - **Archiboo Top Giveaway**: form a team of three pre-registered players on the event page by December 25 at 10:00 (UTC+8) and each of you gets an Archiboo Top Choice Pack.
+
+For the Event Center unlock, the two login and growth reward tracks, and the Launch a Planet mail deadline, see our [Petit Planet launch rewards guide](/hub/guides/petit-planet-launch-setup-rewards-guide.html).
