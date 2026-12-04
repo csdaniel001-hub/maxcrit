@@ -976,3 +976,10 @@ circuit-sundown:
   appstore: "https://apps.apple.com/us/app/circuit-sundown/id6834219567"
   googleplay: "https://play.google.com/store/apps/details?id=com.obxsoftware.circuitsundown"
   status: "Free on iOS and Android"
+my-hero-ultra-rumble-mobile:
+  name: "MY HERO ULTRA RUMBLE Mobile"
+  publisher: "Bandai Namco Entertainment"
+  official: "https://mhaur.bn-ent.net/mobile/en/"
+  appstore: "https://apps.apple.com/us/app/my-hero-ultra-rumble-mobile/id6761742181"
+  googleplay: "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_us"
+  status: "Out now on iOS and Android"

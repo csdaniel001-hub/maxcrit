@@ -1,0 +1,7 @@
+# Verification: my-hero-ultra-rumble-mobile-launch-rewards
+
+Checked 2026-12-04 against Bandai Namco's PR Newswire release (Irvine, Dec. 2, 2026), the official mobile site and the US App Store listing (iTunes lookup: Bandai Namco Entertainment Inc., free, 508 ratings, iOS 18+).
+
+Confirmed: now available on the App Store and Google Play (release dated Dec 2; the App Store lists 2026-11-30 as its release date, likely the pre-order listing; copy keeps the official Dec 2); release names no supported-country list, so none claimed; login bonus up to 400 Roll Tickets over 14 days, "Ongoing after release (permanent)"; missions up to 300 Roll Tickets, "Now until Tuesday, January 26, 2027, 7:29 PM PST (planned)" = Jan 27 03:29 UTC; Hot Picks Select Roll Part 1: choose 4 characters to feature, examples Lady Nagant, Armored All Might, until Dec 22 7:29 PM PST (planned) = Dec 23 03:29 UTC; mobile-exclusive rolls for Midoriya OFA "Rising" and Bakugo "Cluster" Battle Styles until Jan 5 2027 7:29 PM PST (planned) = Jan 6 03:29 UTC; no cross-play with console, account data not transferable; cross-play and multi-login between iOS and Android; 8 teams of 3; Quirk Skill Cards found across the field. Official site: one-tap Quirk Skills, shorter matches.
+
+No copy corrections. Image: the package's roster grid replaced by the official mobile og:image key art (1200x630). Game registered with App Store icon. Timers (planned times, from the release): 2026-12-23T03:29Z, 2027-01-06T03:29Z, 2027-01-27T03:29Z.

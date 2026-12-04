@@ -14,6 +14,8 @@ platforms:
 titles:
 - genshin-impact
 sources:
+- title: 'HoYoverse: The new limited-time web event "Long Night" is now available'
+  url: https://genshin.hoyoverse.com/en/news/detail/167624
 - title: hoyobuild.com
   url: https://hoyobuild.com/en/genshin/news/stress-block-smashing-project-digging-challenge
 - title: hoyobuild.com
@@ -44,7 +46,8 @@ Dates are as of November 24, 2026. Most are server time and date-only; the table
 
 | Event | Starts | Ends | Time basis | Status |
 |---|---|---|---|---|
-| Stress Block Smashing Project | 2026-11-20 10:00 | 2026-11-30 03:59 | Server time | Live window |
+| Long Night web event | 2026-12-04 | 2026-12-15 23:59 | UTC+8 (ends 15:59 UTC) | Live window |
+| Stress Block Smashing Project | 2026-11-20 10:00 | 2026-11-30 03:59 | Server time | Ended |
 | The Grand Defense: Defy the Unjust Judgment | 2026-11-04 version window | 2026-12-16 | Server time, date only | Live window |
 | Hour of Ruin limited quest rewards | 2026-11-04 version update | 2026-12-15 | Server time, date only | Live window |
 | Where Kristall Roots Run Deep | 2026-11-04 version window | 2027-01-26 | Server time, date only | Live window |
@@ -52,6 +55,16 @@ Dates are as of November 24, 2026. Most are server time and date-only; the table
 | Top-Up Center sharing campaign Phase 2 | 2026-11-24 | 2026-12-15 23:59:59 | UTC+8 | Live window |
 
 ## Event details
+
+### Long Night web event
+
+- **Event window**: 2026-12-04 to 2026-12-15 23:59 (UTC+8), which is 15:59 UTC.
+
+Sign in with your HoYoverse Account from Adventure Rank 1 and pick the character who should receive the rewards. Web tasks give random Silhouettes of the Long Night; spend them to light up the matching silhouettes for Primogems, and light up all of them for extra Primogems.
+
+- **Deadline**: claim on the web page by December 15 at 15:59 UTC. The rewards then arrive by in-game mail, which expires after 30 days, but that mail window doesn't extend the web deadline.
+
+- **Eligibility**: Adventure Rank 1+.
 
 ### Stress Block Smashing Project
 
