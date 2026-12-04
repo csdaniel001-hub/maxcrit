@@ -957,3 +957,22 @@ mongil-star-dive:
   appstore: "https://apps.apple.com/us/app/mongil-star-dive/id6483252725"
   googleplay: "https://play.google.com/store/apps/details?id=com.netmarble.monster2"
   status: "Live on iOS, Android and PC"
+godforge:
+  name: "Godforge"
+  publisher: "Fateless"
+  official: "https://godforge.gg/"
+  status: "Beta 2 from December 8, 2026 (iOS, Android, PC, Mac)"
+  noicon: true
+hidden-around-the-world:
+  name: "Hidden around the World"
+  publisher: "Ogre Pixel"
+  official: "https://store.epicgames.com/p/hidden-around-the-world-android-11f5f3"
+  status: "Free on the Epic Games Store mobile until December 10, 2026"
+  noicon: true
+circuit-sundown:
+  name: "Circuit Sundown"
+  publisher: "OBX Software Corporation"
+  official: "https://obxs.io/"
+  appstore: "https://apps.apple.com/us/app/circuit-sundown/id6834219567"
+  googleplay: "https://play.google.com/store/apps/details?id=com.obxsoftware.circuitsundown"
+  status: "Free on iOS and Android"

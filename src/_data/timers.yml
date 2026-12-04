@@ -51,3 +51,6 @@
 - { label: "Etheria: Restart Guilty Gear crossover ends (free Jack-O' sign-in, Sol Badguy and Queen Dizzy banners)", game: etheria-restart, ends: "2026-12-23T07:59:00Z", url: "/news/etheria-restart-guilty-gear-free-jack-o.html", kind: event }
 - { label: "MONGIL: STAR DIVE maintenance rewards: log in to claim", game: mongil-star-dive, ends: "2026-12-04T14:59:00Z", url: "/news/mongil-star-dive-rue-december-update-login-rewards.html", kind: event }
 - { label: "MONGIL: STAR DIVE Race event ends", game: mongil-star-dive, ends: "2026-12-15T23:59:00Z", url: "/news/mongil-star-dive-rue-december-update-login-rewards.html", kind: event }
+- { label: "Hidden around the World free on Epic mobile: claim deadline", game: hidden-around-the-world, ends: "2026-12-10T16:00:00Z", url: "/news/hidden-around-the-world-free-epic-mobile-december-2026.html", kind: event }
+- { label: "Godforge Beta 2: Pantheon rosters lock", game: godforge, ends: "2026-12-15T16:00:00Z", url: "/news/godforge-beta-2-start-time-pantheon-wars.html", kind: event }
+- { label: "Godforge Pantheon Wars: final scores", game: godforge, ends: "2026-12-21T16:00:00Z", url: "/news/godforge-beta-2-start-time-pantheon-wars.html", kind: event }
