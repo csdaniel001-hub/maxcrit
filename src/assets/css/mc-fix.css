@@ -133,3 +133,5 @@ html[data-gz] body .gz-foot:not(#mc-x){margin-top:0!important}
 /* Game page "More <game> news" on the light panel: readable summary and arrow */
 html[data-gz] body .cc-news:not(.ar-latest) > .nf-in .gp-sum:not(#mc-x):not(#mc-y){color:var(--lt-mut)!important;font-size:14px;line-height:1.45}
 html[data-gz] body .cc-news:not(.ar-latest) > .nf-in .cc-nr .mc-dash:not(#mc-x){color:var(--lt-a)!important}
+/* Sources numbers on light panels: muted navy instead of the dark-theme lavender */
+html[data-gz] body .gz-abody .gz-src li::before{color:var(--lt-mut)!important}
