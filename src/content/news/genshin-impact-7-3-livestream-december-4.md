@@ -27,3 +27,5 @@ HoYoverse's special program for Genshin Impact Version 7.3 premieres on December
 The notice promises details on the new content in Version 7.3 and says the broadcast will drop redemption codes. The announcement art names the update "The World She Loves".
 
 The 7.3 banners haven't been announced yet. Anastasya and Danica have been introduced without a banner, and the current Zibai and Linnea banners run until December 15. Our [banner tracker](/hub/banners/genshin-impact-banners.html) and [codes page](/hub/codes/genshin-impact-codes.html) will be updated after the stream.
+
+Update, December 4: the stream has aired. Version 7.3 launches December 16 with Anastasya and Danica; see [our Version 7.3 recap](/news/genshin-impact-7-3-the-world-she-loves-anastasya-danica.html) and the [livestream codes](/hub/codes/genshin-impact-codes.html).
