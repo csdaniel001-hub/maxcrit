@@ -9,10 +9,10 @@ titles: ["stumble-guys"]
 published_at: "2026-12-03T13:24:33Z"
 tier: 1
 sources:
-  - label: "Scopely: Update 0.105.0 Ho Ho Havoc patch notes"
+  - title: "Scopely: Update 0.105.0 Ho Ho Havoc patch notes"
     url: "https://www.stumbleguys.com/news/update105"
     primary: true
-  - label: "App Store: Ho Ho Havoc season listing"
+  - title: "App Store: Ho Ho Havoc season listing"
     url: "https://apps.apple.com/us/app/stumble-guys/id1541153375?eventid=6821019179"
     primary: false
 image: "/assets/img/stumble-guys-ho-ho-havoc-advent-calendar-love-bomb.jpg"

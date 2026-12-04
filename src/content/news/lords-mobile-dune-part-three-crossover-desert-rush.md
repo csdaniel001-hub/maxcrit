@@ -13,10 +13,10 @@ titles:
 published_at: "2026-12-03T20:11:38Z"
 tier: 1
 sources:
-- label: 'IGG: Dune: Part Three collaboration dates, events and rewards'
+- title: 'IGG: Dune: Part Three collaboration dates, events and rewards'
   url: https://prtimes.jp/main/html/rd/p/000000595.000020234.html
   primary: true
-- label: 'IGG: Desert Rush reward probabilities'
+- title: 'IGG: Desert Rush reward probabilities'
   url: https://lordsmobile.igg.com/project/probability/?game_id=1051010707
   primary: false
 image: "/assets/img/lords-mobile-dune-part-three-crossover-desert-rush.jpg"

@@ -9,13 +9,13 @@ titles: []
 published_at: "2026-12-03T13:24:33Z"
 tier: 1
 sources:
-  - label: "Samsung Korea: PlayConnect announcement"
+  - title: "Samsung Korea: PlayConnect announcement"
     url: "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EB%84%A5%EC%8A%A8%EA%B3%BC-%EC%8B%A0%EA%B7%9C-%EA%B2%8C%EC%9E%84-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%BB%A4%EB%84%A5%ED%8A%B8-%ED%95%9C"
     primary: true
-  - label: "Samsung Global: One UI 9.5 beta program"
+  - title: "Samsung Global: One UI 9.5 beta program"
     url: "https://news.samsung.com/global/samsung-begins-one-ui-9-5-beta-program?sfmc_id=98767848"
     primary: false
-  - label: "Samsung US: One UI 9.5 beta program"
+  - title: "Samsung US: One UI 9.5 beta program"
     url: "https://news.samsung.com/us/samsung-begins-one-ui-9-5-beta-program/"
     primary: false
 image: "/assets/img/samsung-nexon-playconnect-galaxy-s26-korea-beta.jpg"

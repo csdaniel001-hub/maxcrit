@@ -13,16 +13,16 @@ seo_title: Cut the Rope Remastered arrives on Android and iOS
 published_at: "2026-12-03T22:59:49Z"
 tier: 1
 sources:
-- label: 'ZeptoLab: December 3 launch'
+- title: 'ZeptoLab: December 3 launch'
   url: https://www.zeptolab.com/news/cut-the-rope-remastered-the-adventure-continues
   primary: true
-- label: 'ZeptoLab: standalone edition, contents and price'
+- title: 'ZeptoLab: standalone edition, contents and price'
   url: https://www.zeptolab.com/news/cut-the-rope-remastered-is-coming-to-ios-and-android-on-december-3
   primary: false
-- label: 'App Store: Cut the Rope Remastered'
+- title: 'App Store: Cut the Rope Remastered'
   url: https://apps.apple.com/us/app/cut-the-rope-remastered/id6790417429
   primary: false
-- label: 'Google Play: Cut the Rope Remastered'
+- title: 'Google Play: Cut the Rope Remastered'
   url: https://play.google.com/store/apps/details?id=com.zeptolab.ctr.remastered
   primary: false
 image: "/assets/img/cut-the-rope-remastered-android-ios-standalone-launch.jpg"

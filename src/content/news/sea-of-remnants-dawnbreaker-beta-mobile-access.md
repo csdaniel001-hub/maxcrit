@@ -9,16 +9,16 @@ titles: ["sea-of-remnants"]
 published_at: "2026-12-03T13:24:33Z"
 tier: 1
 sources:
-  - label: "Sea of Remnants: Dawnbreaker beta dates and access"
+  - title: "Sea of Remnants: Dawnbreaker beta dates and access"
     url: "https://www.seaofremnants.com/news/update/20261118/43353_1319915.html"
     primary: true
-  - label: "Sea of Remnants: December 3 Dawnbreaker FAQ"
+  - title: "Sea of Remnants: December 3 Dawnbreaker FAQ"
     url: "https://www.seaofremnants.com/news/update/20261203/43353_1321951.html"
     primary: false
-  - label: "Sea of Remnants: pre-download and installation guide"
+  - title: "Sea of Remnants: pre-download and installation guide"
     url: "https://www.seaofremnants.com/news/update/20261130/43353_1321562.html"
     primary: false
-  - label: "NetEase Games: Dawnbreaker announcement"
+  - title: "NetEase Games: Dawnbreaker announcement"
     url: "https://www.neteasegames.com/news/20261110/37000_1319180.html"
     primary: false
 image: "/assets/img/sea-of-remnants-dawnbreaker-beta-mobile-access.jpg"

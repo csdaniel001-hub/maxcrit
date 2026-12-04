@@ -15,16 +15,16 @@ titles:
 published_at: "2026-12-04T08:52:34Z"
 tier: 1
 sources:
-- label: 'Fateless: Godforge beta registration'
+- title: 'Fateless: Godforge beta registration'
   url: https://godforge.gg/beta
   primary: true
-- label: 'Fateless: Pantheon Wars schedule and rules'
+- title: 'Fateless: Pantheon Wars schedule and rules'
   url: https://godforge.gg/pantheon-wars
   primary: false
-- label: 'Fateless: Beta 2 terms'
+- title: 'Fateless: Beta 2 terms'
   url: https://godforge.gg/beta-terms-of-service
   primary: false
-- label: 'Fateless: Beta 2 roadmap'
+- title: 'Fateless: Beta 2 roadmap'
   url: https://www.fateless.gg/news/godforge-beta-2-roadmap/
   primary: false
 image: "/assets/img/godforge-beta-2-start-time-pantheon-wars.jpg"

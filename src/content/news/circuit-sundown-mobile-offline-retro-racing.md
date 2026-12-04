@@ -14,10 +14,10 @@ titles:
 published_at: "2026-12-04T08:52:34Z"
 tier: 1
 sources:
-- label: 'OBX Software: Circuit Sundown on the App Store'
+- title: 'OBX Software: Circuit Sundown on the App Store'
   url: https://apps.apple.com/us/app/circuit-sundown/id6834219567
   primary: true
-- label: 'OBX Software: Circuit Sundown on Google Play'
+- title: 'OBX Software: Circuit Sundown on Google Play'
   url: https://play.google.com/store/apps/details?id=com.obxsoftware.circuitsundown
   primary: false
 image: "/assets/img/circuit-sundown-mobile-offline-retro-racing.jpg"

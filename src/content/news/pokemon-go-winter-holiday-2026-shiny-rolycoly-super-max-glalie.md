@@ -14,7 +14,7 @@ titles:
 published_at: "2026-12-04T08:52:34Z"
 tier: 1
 sources:
-- label: 'Pokémon GO: Winter Holiday 2026 event details'
+- title: 'Pokémon GO: Winter Holiday 2026 event details'
   url: https://pokemongo.com/en/news/winter-holiday-2026
   primary: true
 image: "/assets/img/pokemon-go-winter-holiday-2026-shiny-rolycoly-super-max-glalie.jpg"

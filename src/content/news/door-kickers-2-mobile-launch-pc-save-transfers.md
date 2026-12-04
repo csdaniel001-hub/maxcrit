@@ -13,13 +13,13 @@ titles:
 published_at: "2026-12-03T20:11:38Z"
 tier: 1
 sources:
-- label: 'KillHouse Games: mobile release and PC update'
+- title: 'KillHouse Games: mobile release and PC update'
   url: https://steamcommunity.com/app/1239080/announcements/
   primary: true
-- label: Door Kickers 2 on the App Store
+- title: Door Kickers 2 on the App Store
   url: https://apps.apple.com/us/app/door-kickers-2/id6817019580
   primary: false
-- label: Door Kickers 2 on Google Play
+- title: Door Kickers 2 on Google Play
   url: https://play.google.com/store/apps/details?id=com.khg.doorkickers2
   primary: false
 image: "/assets/img/door-kickers-2-mobile-launch-pc-save-transfers.jpg"

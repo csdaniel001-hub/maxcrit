@@ -21,10 +21,10 @@ image_credit: XD Games / Arc System Works
 image_alt: "Official artwork of Jack-O' from Etheria: Restart's Guilty Gear -Strive- crossover"
 image_status: "approved"
 sources:
-- label: 'XD Games: SS7.1 patch notes'
+- title: 'XD Games: SS7.1 patch notes'
   url: https://steamcommunity.com/app/2084970/allnews
   primary: true
-- label: 'XD Games: Season SS7 event page'
+- title: 'XD Games: Season SS7 event page'
   url: https://etheria.xd.com/us/previewss7/
   primary: false
 ---

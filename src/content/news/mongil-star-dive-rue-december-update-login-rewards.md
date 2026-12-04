@@ -15,10 +15,10 @@ seo_title: 'MONGIL: STAR DIVE Rue update and December login rewards'
 published_at: "2026-12-03T22:59:49Z"
 tier: 1
 sources:
-- label: 'Netmarble: December maintenance and compensation notice'
+- title: 'Netmarble: December maintenance and compensation notice'
   url: https://forum.netmarble.com/stardive_gl/view/2/817
   primary: true
-- label: 'Netmarble Japan: corresponding maintenance notice'
+- title: 'Netmarble Japan: corresponding maintenance notice'
   url: https://forum.netmarble.com/stardive_ja/view/8/271
   primary: false
 image: "/assets/img/mongil-star-dive-rue-december-update-login-rewards.jpg"

@@ -14,13 +14,13 @@ titles:
 published_at: "2026-12-04T08:52:34Z"
 tier: 1
 sources:
-- label: 'Epic Games Store: Android giveaway'
+- title: 'Epic Games Store: Android giveaway'
   url: https://store.epicgames.com/p/hidden-around-the-world-android-11f5f3
   primary: true
-- label: 'Epic Games Store: iOS giveaway'
+- title: 'Epic Games Store: iOS giveaway'
   url: https://store.epicgames.com/p/hidden-around-the-world-ios-4d0b8c
   primary: false
-- label: 'Epic Games Store: mobile installation and supported regions'
+- title: 'Epic Games Store: mobile installation and supported regions'
   url: https://store.epicgames.com/mobile?lang=en-US
   primary: false
 image: "/assets/img/hidden-around-the-world-free-epic-mobile-december-2026.jpg"

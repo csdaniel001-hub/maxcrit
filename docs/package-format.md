@@ -33,7 +33,7 @@ batch-YYYY-MM-DD/
 
 ## article.md
 
-Repo front matter exactly as CLAUDE.md section 3 lists it (slugs, not display names: `platforms: [ios, android]`, `titles: [free-fire]`, `genres: [shooter]`, `hub_type` for hub pages, `tldr` list, `sources` with one `primary: true`). Leave `published_at` out; Claude sets it. Run `lib/stylecheck.py` before delivery: 0 errors.
+Repo front matter exactly as CLAUDE.md section 3 lists it (slugs, not display names: `platforms: [ios, android]`, `titles: [free-fire]`, `genres: [shooter]`, `hub_type` for hub pages, `tldr` list, `sources` with one `primary: true`; each source is `title:` + `url:` + `primary:`, never `label:`, which renders as an empty line). Leave `published_at` out; Claude sets it. Run `lib/stylecheck.py` before delivery: 0 errors.
 
 ## evidence.yml
 

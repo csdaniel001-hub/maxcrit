@@ -14,7 +14,7 @@ seo_title: 'COD Mobile Season 11: Fallout dates and Power Armor'
 published_at: "2026-12-03T22:59:49Z"
 tier: 1
 sources:
-- label: 'Activision: Winter Wasteland Season 11 announcement'
+- title: 'Activision: Winter Wasteland Season 11 announcement'
   url: https://www.callofduty.com/au/en/blog/2026/12/call-of-duty-mobile-season-11-winter-wasteland
   primary: true
 image: "/assets/img/call-of-duty-mobile-season-11-fallout-power-armor.jpg"
