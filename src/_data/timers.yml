@@ -54,3 +54,4 @@
 - { label: "Hidden around the World free on Epic mobile: claim deadline", game: hidden-around-the-world, ends: "2026-12-10T16:00:00Z", url: "/news/hidden-around-the-world-free-epic-mobile-december-2026.html", kind: event }
 - { label: "Godforge Beta 2: Pantheon rosters lock", game: godforge, ends: "2026-12-15T16:00:00Z", url: "/news/godforge-beta-2-start-time-pantheon-wars.html", kind: event }
 - { label: "Godforge Pantheon Wars: final scores", game: godforge, ends: "2026-12-21T16:00:00Z", url: "/news/godforge-beta-2-start-time-pantheon-wars.html", kind: event }
+- { label: "Genshin Impact 7.3 livestream codes expire (300 Primogems)", game: genshin-impact, ends: "2026-12-07T04:00:00Z", url: "/hub/codes/genshin-impact-codes.html", kind: event }

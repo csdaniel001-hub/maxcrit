@@ -1,7 +1,7 @@
 ---
 title: 'Genshin Impact codes (December 2026): every reported code and reward'
 seo_title: 'Genshin Impact codes: December 2026 rewards'
-summary: 5 reported Genshin Impact codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+summary: The three Genshin Impact 7.3 livestream codes for 300 Primogems, valid until December 7 at 04:00 UTC, plus 5 more codes and redemption steps.
 keyword: Genshin Impact codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,8 +13,13 @@ platforms:
 - pc
 titles:
 - genshin-impact
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-04T15:25:00Z'
 sources:
+- title: 'Genshin Impact (official X): Version 7.3 Special Program codes and deadline'
+  url: https://x.com/GenshinImpact/status/2128836742530666818
+  primary: true
+- title: 'HoYoLAB: Version 7.3 Special Program Livestream Overview'
+  url: https://www.hoyolab.com/article/47663845
 - title: dailyrespawn.com
   url: https://dailyrespawn.com/games/genshin-impact/codes
 - title: gachafeed.moe
@@ -22,8 +27,8 @@ sources:
 - title: hoyolab.com
   url: https://www.hoyolab.com/article/47478244?reply=1
 tldr:
-- <b>5 codes</b> were reported as active on December 1, 2026.
-- The newest, AZHGG7H2ZQZS, gives Mora, materials and food, not Primogems.
+- <b>3 livestream codes</b> from the 7.3 Special Program give 100 Primogems each.
+- They're valid until <b>December 7, 04:00 UTC</b> (12:00 UTC+8), per HoYoverse.
 - Redeem through the official page (HoYoverse's redemption page) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/genshin-impact-codes.jpg"
@@ -34,21 +39,24 @@ image_alt: "Official App Store screenshot of Genshin Impact"
 image_status: "candidate"
 ---
 
-Saving for your next five-star character? Claim these Primogems and upgrade materials before spending any of your resin or currency. The current list includes several version 7.2 rewards.
+The Version 7.3 Special Program aired on December 4, and HoYoverse posted three codes worth 300 Primogems in total. They expire on December 7 at 04:00 UTC, so redeem those first. Some sites list an earlier deadline; the time here comes from HoYoverse's own post.
 
-Trackers supplied this list, last compared against them on December 1, 2026. Any of them may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
+The livestream codes come from HoYoverse directly. The rest of the list was last compared against public trackers on December 4, 2026. Any of them may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
 
 ## Latest Genshin Impact codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `THEWORLDSHELOVES` | 100 Primogems; 10 Mystic Enhancement Ore | Dec 7, 04:00 UTC |
+| `CRYOARCHONAFS` | 100 Primogems; 5 Hero’s Wit | Dec 7, 04:00 UTC |
+| `THEHEADMAID` | 100 Primogems; 50,000 Mora | Dec 7, 04:00 UTC |
 | `AZHGG7H2ZQZS` | 10,000 Mora; 10 Adventurer’s Experience; 5 Fine Enhancement Ore; 5 Jueyun Chili Chicken; 5 Stir-Fried Fish Noodles | No end date given |
 | `POYMANSXF877` | 20 Primogems; 160 Geode of Replication | No end date given |
 | `QYJWFB784MFL` | 60 Primogems; 5 Adventurer’s Experience | No end date given |
 | `CDOF4X83H7X2` | 10,000 Mora; 10 Adventurer’s Experience; 5 Fine Enhancement Ore; 5 Stir-Fried Fish Noodles; 5 Jueyun Chili Chicken | No end date given |
 | `PJ2KEBRAYSRM` | 60 Primogems; 5 Adventurer’s Experience | No end date given |
 
-None of the five has a published end date. Start with the Primogem codes if you are saving for a banner; AZHGG7H2ZQZS is the newest, added on November 25.
+The three livestream codes are the only ones with a deadline. The other five have no published end date, so they can wait until after December 7.
 
 ## How to use this list
 
