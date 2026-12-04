@@ -130,3 +130,6 @@ html[data-gz=light] body .gz-side:not(#mc-x):not(#mc-y){background:transparent!i
 html[data-gz] body .gz-frame:not(#mc-x){padding-bottom:56px}
 html[data-gz] body .gz-foot:not(#mc-x){margin-top:0!important}
 }
+/* Game page "More <game> news" on the light panel: readable summary and arrow */
+html[data-gz] body .cc-news:not(.ar-latest) > .nf-in .gp-sum:not(#mc-x):not(#mc-y){color:var(--lt-mut)!important;font-size:14px;line-height:1.45}
+html[data-gz] body .cc-news:not(.ar-latest) > .nf-in .cc-nr .mc-dash:not(#mc-x){color:var(--lt-a)!important}
