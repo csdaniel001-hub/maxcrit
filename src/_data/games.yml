@@ -983,3 +983,17 @@ my-hero-ultra-rumble-mobile:
   appstore: "https://apps.apple.com/us/app/my-hero-ultra-rumble-mobile/id6761742181"
   googleplay: "https://play.google.com/store/apps/details?id=com.bandainamcoent.heroacaur_us"
   status: "Out now on iOS and Android"
+mo-co:
+  name: "mo.co"
+  publisher: "Supercell"
+  official: "https://mo.co/"
+  appstore: "https://apps.apple.com/us/app/mo-co/id6474323148"
+  googleplay: "https://play.google.com/store/apps/details?id=com.supercell.moco"
+  status: "Live on iOS and Android (beta)"
+fantasy-online-2:
+  name: "Fantasy Online 2"
+  publisher: "Pixel Games LLC"
+  official: "https://fantasyonline2.com/"
+  appstore: "https://apps.apple.com/us/app/fantasy-online-2/id6744559109"
+  googleplay: "https://play.google.com/store/apps/details?id=com.fantasyonline2.fov4"
+  status: "Free on iOS, Android and Steam"

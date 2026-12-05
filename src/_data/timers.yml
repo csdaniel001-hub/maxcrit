@@ -61,3 +61,6 @@
 - { label: "MY HERO ULTRA RUMBLE Mobile: Rising and Cluster rolls end (planned)", game: my-hero-ultra-rumble-mobile, ends: "2027-01-06T03:29:00Z", url: "/news/my-hero-ultra-rumble-mobile-launch-rewards.html", kind: banner }
 - { label: "MY HERO ULTRA RUMBLE Mobile: launch missions end (300 Roll Tickets, planned)", game: my-hero-ultra-rumble-mobile, ends: "2027-01-27T03:29:00Z", url: "/news/my-hero-ultra-rumble-mobile-launch-rewards.html", kind: event }
 - { label: "Genshin Impact Long Night web event: claim Primogems", game: genshin-impact, ends: "2026-12-15T15:59:00Z", url: "/hub/events/genshin-impact-events.html", kind: event }
+- { label: "Petit Planet code PTPL1204 expires (10 Curio Sea Whistles)", game: petit-planet, ends: "2027-01-03T02:00:00Z", url: "/hub/codes/petit-planet-codes.html", kind: event }
+- { label: "Petit Planet Floradise Starsea Call ends", game: petit-planet, ends: "2027-02-23T21:29:59Z", url: "/hub/banners/petit-planet-starsea-call-banners.html", kind: banner }
+- { label: "Petit Planet code EB6BZW2FK4YV expires", game: petit-planet, ends: "2027-02-24T15:59:00Z", url: "/hub/codes/petit-planet-codes.html", kind: event }

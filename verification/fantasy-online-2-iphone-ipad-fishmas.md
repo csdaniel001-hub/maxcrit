@@ -1,0 +1,9 @@
+# Verification: fantasy-online-2-iphone-ipad-fishmas
+
+Checked 2026-12-05 against the official press kit (fantasyonline2.com/press) and Pixel Games' Steam announcement "Patch Notes #154 - Season of Cheer" (2026-12-05; the same text as the Patreon post, which was not reachable here).
+
+Confirmed: iOS and iPadOS release December 2, 2026, iOS/iPadOS 26.0+; free with optional in-app purchases; Steam players keep characters and progress by signing in with Steam (Steam post of Dec 2 says on iOS and Android); Android launched July 29, 2026; Season of Cheer December 5, 2026 UTC to March 6, 2027 UTC; Cookies for Claus and Fishmas both run until January 16, 2027 UTC; cookies from Holiday Isle or Isle of Coal, 100 to Mrs. Claus for Elf Ear Bait; three Fishmas Fishing Holes, the Fishmas Vendor and the Help Sign on Holiday Isle; "Something special coming December 18!".
+
+Changes: primary source switched to the Steam copy of the patch notes; added the December 18 teaser. No exact end hour, so no timer. Game registered with the App Store icon. Image: official press-kit landscape art, 1920x1080, Pixel Games LLC.
+
+- Image approved by Daniel in chat, 2026-12-05T20:42:24Z.
