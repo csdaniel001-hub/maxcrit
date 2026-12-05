@@ -48,3 +48,7 @@ Checked by Claude, 2026-12-01 ~20:00 UTC. Every official source was opened in fu
 - Hero is one stage (two splashes, names, deadline bar with live time left and visible server buttons). History is a sideways track of phase columns with art, weapon names, special-wish avatars and links to each official notice. Rerun table keeps sorting; server choice still recomputes days and live status.
 - Page copy rewritten in plain language; outdated sentence about UTC countdowns removed. 42-day interval and 13-hour server gap rechecked against the archive.
 - Checked full-viewport at 1920 and 390: no JS errors, no horizontal overflow; search, element highlight and sorting exercised.
+
+## 2026-12-05 update (Claude)
+- Replaced the outdated "no rarity, banner or date yet" section with the official 7.3 lineup from HoYoverse's Dec 4 press release: Dec 16 launch, Anastasya (5-star Cryo Bow) and Danica (5-star Electro Claymore) in phase 1, Nicole and Varka rerun in phase 2. Kit lines match verification/genshin-impact-7-3-the-world-she-loves-anastasya-danica.md.
+- Not added: phase dates, weapon banner, boosted 4-stars (no wish notice yet). Removed the "16 December is our estimate" line, now official.

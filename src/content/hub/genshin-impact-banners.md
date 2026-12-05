@@ -1,11 +1,11 @@
 ---
 title: Genshin Impact next banners and December 2026 schedule
 seo_title: Genshin Impact Next Banners & Schedule (December 2026)
-summary: "See the next Genshin Impact banners, Zibai and Linnea's December 15 end date, banner history since Luna IV and a rerun tracker with server countdowns."
+summary: "Genshin Impact 7.3 banners: Anastasya and Danica from December 16, then Nicole and Varka. Plus Zibai and Linnea's end date and a rerun tracker."
 keyword: Genshin Impact next banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-01T21:00:00Z'
+updated_at: '2026-12-05T21:00:00Z'
 genres:
 - rpg
 platforms:
@@ -17,11 +17,13 @@ titles:
 topics:
 - gacha
 tier: 3
-review_by: '2026-12-04'
+review_by: '2026-12-12'
 sources:
 - title: Version 7.2 Event Wishes Notice - Phase II
   url: https://www.hoyolab.com/article/47494924
   primary: true
+- title: "HoYoverse press release: Genshin Impact Version 7.3, No Turning Back as Teyvat's Final Battle Begins"
+  url: https://www.sakuraindex.jp/press-releases/genshin-impact-version-7-3-no-turning-back-as-teyvats-final-battle-begins/
 - title: Version 7.2 Event Wishes Notice - Phase I
   url: https://www.hoyolab.com/article/47284168
 - title: Version 7.1 Event Wishes Notice - Phase II
@@ -121,7 +123,7 @@ banner_tracker:
 
 ## Next Genshin Impact banners
 
-The next Genshin Impact banners arrive with Version 7.3, which we expect on 16 December. Until then, Zibai and Linnea are the ones to pull for, and the page below tracks every banner since Luna IV so you can see who is overdue a rerun.
+The next Genshin Impact banners arrive with Version 7.3 on 16 December: Anastasya and Danica first, then Nicole and Varka. Until then, Zibai and Linnea are the ones to pull for, and the page below tracks every banner since Luna IV so you can see who is overdue a rerun.
 
 {% include "genshin-wish-v4.njk" %}
 
@@ -129,13 +131,13 @@ The next Genshin Impact banners arrive with Version 7.3, which we expect on 16 D
 
 Both character banners boost the same three 4-stars: Illuga (Geo), Aino (Hydro) and Ningguang (Geo). Zibai's and Linnea's banners also share one pity counter, so every pull on either one counts towards your next guarantee. Pulls on Epitome Invocation or the Chronicled Wish don't.
 
-## Anastasya and Danica
+## Version 7.3 banners: Anastasya, Danica, Nicole and Varka
 
-HoYoverse has introduced Anastasya, the Tsaritsa of All Snezhnaya, and Danica, the head maid of the Zapolyarny Palace Court. Anastasya's official profile lists a Cryo Gnosis and Danica's an Electro Stellar Linchpin.
+HoYoverse has confirmed the Version 7.3 lineup. Anastasya (5-star Cryo, Bow) and Danica (5-star Electro, Claymore) share the first phase of Event Wishes when the update arrives on 16 December. Nicole and Varka rerun in the second phase.
 
-An introduction isn't a banner announcement, though. Neither character has a rarity, a banner or a release date yet, so if you want one of them, hold your Fates until the 7.3 lineup is out.
+Both new characters are built around Stellar-Conduct reactions, so they're meant to share a team. Anastasya can support from off-field or play as a burst damage dealer. Danica lowers enemies' Cryo and Electro RES, then either shields the active character or deals damage herself. Our [Version 7.3 recap](/news/genshin-impact-7-3-the-world-she-loves-anastasya-danica.html) covers both kits.
 
-The 16 December date is our estimate, not HoYoverse's. Versions 7.1 and 7.2 arrived 42 days apart (23 September and 4 November), and 7.3 would follow the same rhythm.
+Phase end dates, the weapon banner and boosted 4-stars come with HoYoverse's 7.3 wish notices, and we'll add them to the tracker as soon as they're out.
 
 ## Version 7.2 weapon and Chronicled Wish pools
 
@@ -153,4 +155,4 @@ The Natlan pool's 4-star characters are Ifa, Iansan, Ororon and Kachina. Its lim
 
 The deadline that matters is your account server's, not your own time zone. All four banners end at the same server time, which means Asia and TW, HK, MO lose them 13 hours before America. Pick your server in the tracker above to see your own countdown.
 
-Saving for someone in 7.3? Keep your Fates for the character banner, because weapon and Chronicled Wish pulls don't move that pity. For cost planning, use our [Genshin Impact pity and guarantee guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html). The [event calendar](/hub/events/genshin-impact-events.html) and [redeem codes tracker](/hub/codes/genshin-impact-codes.html) list the extra Primogems you can still collect before this phase ends.
+Saving for Anastasya or Danica? Keep your Fates for the character banner, because weapon and Chronicled Wish pulls don't move that pity. For cost planning, use our [Genshin Impact pity and guarantee guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html). The [event calendar](/hub/events/genshin-impact-events.html) and [redeem codes tracker](/hub/codes/genshin-impact-codes.html) list the extra Primogems you can still collect before this phase ends.
