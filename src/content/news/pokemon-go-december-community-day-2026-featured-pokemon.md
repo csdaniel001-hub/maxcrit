@@ -22,9 +22,7 @@ image_alt: "Official December Community Day 2026 key art with this year's Commun
 image_status: "candidate"
 ---
 
-Missed a Community Day this year? Pokémon GO's December Community Day 2026 is a recap event, as in past years, and brings back Pokémon from this year's Community Days on Saturday, December 12, and Sunday, December 13, 2026, from 2:00 p.m. to 5:00 p.m. local time each day.
-
-Shiny odds match the original Community Days, and some of these Pokémon can appear with a Special Background. Outside the three-hour windows, any of the featured Pokémon may still appear from 9:00 a.m. to 9:00 p.m. local time on either day.
+Pokémon GO is closing out 2026 the way it closes out every year, with a December Community Day that brings back the stars of this year's Community Days across two afternoons, Saturday, December 12 and Sunday, December 13, from 2:00 p.m. to 5:00 p.m. local time each day. The Shiny odds match the original events, some of the Pokémon can turn up with a Special Background, and even outside the three-hour windows any of the featured Pokémon may still appear from 9:00 a.m. to 9:00 p.m. local time on either day.
 
 ## Which Pokémon appear on each day
 
@@ -33,7 +31,7 @@ Shiny odds match the original Community Days, and some of these Pokémon can app
 | Saturday, December 12 | Vulpix, Alolan Vulpix, Grookey, Scorbunny, Lechonk, Tinkatink | Piplup |
 | Sunday, December 13 | Zorua, Pawniard, Sobble, Nickit, Frigibax | Gible, Deino |
 
-All of them can be Shiny. If you can only play one afternoon, the split matters: the two Galar starters you need for Rillaboom and Cinderace are on Saturday, while Inteleon's Sobble, the Pawniard line for Kingambit and the Frigibax line for Baxcalibur are on Sunday.
+All of them can be Shiny, and if you can only play one afternoon, the split decides which evolutions you can chase: the two Galar starters you need for Rillaboom and Cinderace are on Saturday, while Inteleon's Sobble, the Pawniard line for Kingambit and the Frigibax line for Baxcalibur are on Sunday.
 
 ## Featured attacks
 
@@ -56,7 +54,7 @@ Evolving these Pokémon from Saturday 9:00 a.m. to Sunday 9:00 p.m. local time g
 | Bisharp | Kingambit | Kowtow Cleave (Charged) |
 | Arctibax | Baxcalibur | Glaive Rush (Charged) |
 
-Kingambit also gets a temporary shortcut. With Bisharp as your buddy, you only need to defeat one Dark- or Steel-type Raid Boss to evolve it. The usual requirement returns on December 13 at 9:00 p.m. local time.
+Kingambit gets a temporary shortcut as well: with Bisharp as your buddy, a single Dark- or Steel-type Raid Boss victory is enough to evolve it, until the usual requirement returns on December 13 at 9:00 p.m. local time.
 
 ## Bonuses
 
@@ -75,10 +73,10 @@ These run all weekend, from Saturday 9:00 a.m. to Sunday 9:00 p.m. local time:
 
 ## Special Research and Web Store box
 
-The December Community Day Special Research costs US$4.99, or the equivalent tier in your currency. It gives encounters with 2026 Community Day and Community Day Classic Pokémon with Special Backgrounds, one Elite Charged TM, one Elite Fast TM, a Rocket Radar and more. It has no medal. You can gift a ticket to a friend at Great Friends level or higher, as long as they don't already have one.
+The December Community Day Special Research costs US$4.99, or the equivalent tier in your currency, and pays out encounters with 2026 Community Day and Community Day Classic Pokémon with Special Backgrounds, along with one Elite Charged TM, one Elite Fast TM, a Rocket Radar and more, though it carries no medal. You can also gift a ticket to a friend at Great Friends level or higher, as long as they don't already own one.
 
 The Pokémon GO Web Store will also sell an Ultra Community Day Box for US$4.99 during the event, with one Premium Battle Pass and one Special Research ticket.
 
-Free Field Research during the event leads to encounters with the same 2026 Community Day Pokémon. Checking in at a Community Ambassador event adds Timed Research with more encounters and premium items.
+Free Field Research during the event leads to encounters with the same 2026 Community Day Pokémon, and checking in at a Community Ambassador event adds Timed Research with more encounters and premium items.
 
 The two Elite TMs are the strongest reason to pay. If you missed a 2026 Community Day move, the free featured attacks above already cover it this weekend, so the TMs are better kept for a Pokémon outside this list.

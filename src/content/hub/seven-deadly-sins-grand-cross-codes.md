@@ -34,7 +34,7 @@ image_alt: "Official Grand Cross anniversary artwork"
 image_status: "candidate"
 ---
 
-Grand Cross has four coupon strings that appear on multiple current code listings. Among their reported rewards are Legendary Seals, Skip Tickets and SSR Evolution Pendants. Several similar-looking anniversary codes have conflicting availability reports, so this shortlist excludes those until the discrepancy can be resolved. Some codes may already be deactivated, used up or region-locked.
+The Seven Deadly Sins: Grand Cross has four coupons doing the rounds, all built on the same 777 prefix, and the best of them hand out 77 Legendary Seals with 77 Skip Tickets or 77 SSR Evolution Pendants. Some codes may already be deactivated, used up or region-locked.
 
 ## Current The Seven Deadly Sins: Grand Cross codes
 
@@ -45,16 +45,16 @@ Grand Cross has four coupon strings that appear on multiple current code listing
 | `777NIGHTMARE` | 77 SSR Evolution Pendants | Reported available; Feb 25, 2027 reported |
 | `777FLAME` | Free rewards; quantity unconfirmed | Reported available; Jan 28, 2027 reported |
 
-The dates in the table come from a third-party coupon tracker. They are reported campaign deadlines, not guarantees from Netmarble, and a code can become unavailable earlier. Claim the rewards early to avoid a change in campaign availability.
+The dates in the table come from a third-party coupon tracker, and Netmarble hasn't confirmed them, so a coupon can close earlier than listed, which is a good reason to claim all four now.
 
 ## How to redeem Grand Cross coupons
 
-On Android, open the in-game menu and select Misc. Find the Coupons option and follow the coupon entry prompts. On iOS, use the [Netmarble coupon page](https://couponview.netmarble.com/coupon/nanagb/1363) instead. Follow the instructions for identifying your account and enter the coupon string. Check the in-game mail after a successful submission.
+On Android, the coupon box sits in the in-game menu under Misc, behind the Coupons option. On iOS you redeem through the [Netmarble coupon page](https://couponview.netmarble.com/coupon/nanagb/1363) instead, where you identify your account and enter the code. Either way, the rewards arrive in your in-game mail.
 
-Coupon codes and Secret Box passwords are different types of entry. Enter these strings in the coupon exchange. If the redemption page requests an account identifier, copy it from the game. Keep your account password private.
+These are coupon codes, not Secret Box passwords, so they belong in the coupon exchange, and if the redemption page asks for an account identifier, copy it from the game, never your password.
 
 ## How to prioritize the rewards
 
-777ENDAND has the most specifically described reward pair in the shortlist. The Skip Tickets and Legendary Seals are distinct items. 777NIGHTMARE is worth checking if you are collecting SSR Evolution Pendants. The rewards for 777PERFECT and 777FLAME are not established in enough detail to include in a resource total.
+777ENDAND is the clearest win on the list, with 77 Legendary Seals and 77 Skip Tickets, and 777NIGHTMARE is worth grabbing next if you're collecting SSR Evolution Pendants. 777PERFECT and 777FLAME are listed simply as free rewards.
 
-The strings share the 777 prefix, but each must be entered independently. Copy the full suffix and do not assume that a near-identical string will grant the same item. If the coupon is refused, check whether you have already redeemed it and whether the offer applies to your version of Grand Cross.
+The shared 777 prefix makes the strings easy to mix up, so copy each suffix in full and enter them one at a time, and if a coupon is refused, check whether you've already redeemed it and whether the offer covers your version of Grand Cross.

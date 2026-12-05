@@ -7,3 +7,5 @@ Checked 2026-12-05.
 Timers: 2027-01-03T02:00:00Z, 2027-02-24T15:59:00Z. Image: official App Store screenshot, HoYoverse / COGNOSPHERE.
 
 - Image approved by Daniel in chat, 2026-12-05T20:42:24Z.
+
+- 2026-12-05: prose rewrite for Voice rules (Editorial Standard 3). Same facts; removed research narration where present.

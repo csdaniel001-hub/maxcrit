@@ -20,7 +20,7 @@ image_alt: "Official Petit Planet screenshot of three characters sailing the Sta
 image_status: "approved"
 ---
 
-Use `PTPL1204` to pick up 10 Curio Sea Whistles in *Petit Planet*. Spend Curio Sea Whistles on seasonal Curios in Starsea Call. Regular Sea Whistles give you Yarn for seasonal outfit redemptions.
+*Petit Planet* has two working codes at launch, and the more valuable one, `PTPL1204`, drops 10 Curio Sea Whistles into your PuffPost Box, the whistles that pay for the seasonal Curios in Starsea Call. The second code adds a regular Sea Whistle, the kind that turns into Yarn for the seasonal outfits, along with 60 Lucasprout.
 
 ## Petit Planet codes and rewards
 
@@ -29,14 +29,13 @@ Use `PTPL1204` to pick up 10 Curio Sea Whistles in *Petit Planet*. Spend Curio S
 | `PTPL1204` | 10 Curio Sea Whistles | January 3, 2027 at 02:00 UTC |
 | `EB6BZW2FK4YV` | 1 Sea Whistle and 60 Lucasprout | February 24, 2027 at 15:59 UTC |
 
-`PTPL1204` comes from HoYoverse's pre-launch program. COGNOSPHERE issued `EB6BZW2FK4YV` during its Japanese pre-launch broadcast on December 3.
+`PTPL1204` came out of HoYoverse's pre-launch program, while COGNOSPHERE handed out `EB6BZW2FK4YV` during its Japanese pre-launch broadcast on December 3, and it stays redeemable for almost two months longer.
 
-Some codes may already be deactivated, used up or limited to certain regions or servers, so if one is refused, check the capitals and remove any spaces before trying the next. Each code works once per account.
+Some codes may already be deactivated, used up or limited to certain regions or servers, so if one is refused, check the capitals and strip out any spaces before you move on to the next. Each code works once per account.
 
 ## How to redeem a code
 
 1. Open Settings > Account > Redemption Code in the game.
 2. Enter the code, then open the PuffPost Box to claim the reward.
 
-The reward mail expires after 30 days. That's a separate clock from the deadline to enter the code. If you're new to the game, finish the “Miracle Parade Station” story memo to unlock Starsea Call before spending the whistles. See the [Starsea Call tracker](/hub/banners/petit-planet-starsea-call-banners.html) for how long the current seasonal draws last.
-
+Once a reward lands in the PuffPost Box, it waits there for 30 days, a separate clock from the deadline for entering the code, so a code redeemed in late December still needs claiming before the end of January. New players should also finish the “Miracle Parade Station” story memo first, because that's what unlocks Starsea Call, and the [Starsea Call tracker](/hub/banners/petit-planet-starsea-call-banners.html) shows how long each seasonal draw has left.

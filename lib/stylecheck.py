@@ -337,6 +337,17 @@ def check_file(path):
     n_int = len(re.findall(r"\binteresting\b", body, re.I))
     if n_int > 2:
         add("WARN", f'"interesting" used {n_int} times: show what makes it interesting instead of saying so')
+    # Voice rule 2 (Editorial Standard 3, 2026-12-05): choppy prose. Prose paragraphs only, no tables, lists or headings.
+    prose = re.sub(r"\{%.*?%\}", "", body)
+    prose = re.sub(r"\b(a\.m|p\.m|e\.g|i\.e|vs|approx|No)\.", lambda m: m.group(1).replace(".", ""), prose)
+    prose = "\n".join(l for l in prose.splitlines() if l.strip() and not re.match(r"\s*(\||#|[-*]\s|\d+\.\s|<)", l))
+    sents = [s for s in re.split(r"(?<=[.!?])\s+", prose) if len(s.split()) > 2]
+    if len(sents) >= 6:
+        lens = [len(s.split()) for s in sents]
+        share = sum(1 for n in lens if n <= 12) / len(lens)
+        avg = sum(lens) / len(lens)
+        if share >= 0.35 or avg < 15:
+            add("WARN", f"choppy prose: {round(share * 100)}% of sentences are 12 words or fewer (average {avg:.1f}); connect them (Voice rule 2, aim for most sentences at 15-30 words)")
     return issues
 
 

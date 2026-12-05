@@ -32,7 +32,7 @@ image_alt: "Official Monster Hunter Now logo artwork"
 image_status: "candidate"
 ---
 
-Five Monster Hunter Now offers appear in both an English-language code tracker and a recently updated Japanese list. Their rewards cover several types of supplies, including Paintballs, refining parts and Zenny. Exact future expiry dates were not established by both sources. Some codes may already be deactivated, used up or region-locked.
+Monster Hunter Now has five offer codes in circulation right now, and between them they cover most of the supplies a hunter burns through, from Paintballs and FriendLink Tokens to refining parts, Premium Steaks and a pile of Zenny. None of them carries a published end date. Some codes may already be deactivated, used up or region-locked.
 
 ## Current Monster Hunter Now codes
 
@@ -44,7 +44,7 @@ Five Monster Hunter Now offers appear in both an English-language code tracker a
 | `NOWNAVI1ST` | 5 FriendLink Tokens, 5 Paintballs, 3 Weapon Refining Parts, 3 Armor Refining Parts | Reported available |
 | `MHNS8YT` | 5 each of Weapon Refining Parts, Armor Refining Parts, Paintballs and Potions; 10,000 Zenny | Reported available |
 
-LetsGoOsaka and MHNS8YT are useful candidates when you need refining materials. MHNOW3333 instead includes Tracker Scopes and Wander Droplets. We have omitted older anniversary and gift codes for which the reported expiry or item quantities conflict.
+If refining parts are what's holding your gear back, LetsGoOsaka and MHNS8YT are the two to redeem first, while MHNOW3333 leans towards tracking instead, with Tracker Scopes and Wander Droplets.
 
 ## How to redeem Monster Hunter Now offer codes
 
@@ -53,10 +53,10 @@ LetsGoOsaka and MHNS8YT are useful candidates when you need refining materials. 
 3. Enter a code exactly as listed, including its capitalization.
 4. Check the redemption result and open the game to collect or inspect the items.
 
-The official help page requires Google sign-in for the redemption route. If you currently sign in through Apple only, follow the account-linking instructions in the official help article to add a Google login method before trying to claim a code. Avoid creating a separate hunter account simply to complete the login form.
+Redemption on the website runs through a Google sign-in, so if your hunter is tied only to an Apple login, add Google as a login method through the account-linking steps in the official help article first, and skip creating a second hunter account just to get past the form.
 
 ## Inventory limits and missing rewards
 
-The support instructions warn that inventory capacity can affect redemption. Check your Item Box if the website refuses to add items. If the site accepts the offer but the supplies do not appear in the game, restart the application and inspect the inventory again.
+A full inventory can block a redemption, so if the website refuses to add items, make room in your Item Box and try again, and if the site accepts the offer but nothing shows up in the game, restart the app and check the inventory once more.
 
-A code that worked for another hunter may not work for you if it has expired or you already redeemed it. Enter each code individually. Preserve the mixed capitalization in Brachydios and LetsGoOsaka. If an offer fails, move on to the next eligible one and consult the official support page before changing your login method.
+A code that worked for a friend can still fail for you if it has expired since or you've already used it, so enter each one separately, keep the mixed capitals in Brachydios and LetsGoOsaka exactly as written, and if one is refused, move on to the next and check the official support page before you touch your login method.

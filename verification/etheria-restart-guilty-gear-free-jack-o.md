@@ -7,3 +7,5 @@ Confirmed: Sol Badguy (Kinetic SSR, HP-based damage) and Queen Dizzy (Apex SSR, 
 Correction (minor): "separate limited banners" softened to "available on limited banners"; the patch notes give availability periods, not banner structure.
 
 Image: the SS7.1 patch-notes image is 900 px wide (below minimum). Hero is XD's official Jack-O' character art from the SS7 page (character-jack-body-native.png) placed on the same page's official key-visual background (hero-kv-background-v2.jpg), 1600x900, as the page itself layers them. Credit XD Games / Arc System Works. Nothing generated. Timer added: 2026-12-23T07:59:00Z.
+
+- 2026-12-05: prose rewrite for Voice rules (Editorial Standard 3). Same facts; removed research narration where present.

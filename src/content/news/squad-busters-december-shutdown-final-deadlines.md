@@ -27,19 +27,15 @@ image_alt: "Official App Store screenshot of Squad Busters"
 image_status: "candidate"
 ---
 
-Squad Busters is entering its last stretch. Supercell plans to remove the game from Google Play and the App Store on December 1, 2026, but anyone with an existing installation can continue playing until December 14.
+Squad Busters has reached its final stretch: Supercell is pulling the game from Google Play and the App Store on December 1, 2026, but anyone who already has it installed can keep playing until the servers close on December 14.
 
-The two dates mark different stages of the shutdown. If you want to play during the remaining days, keep the installed app on your device. Do not assume it will remain available to reinstall after the delisting.
+Those two dates do different things, and the gap between them matters if you want a last few matches. Once the store listings are gone you shouldn't count on being able to reinstall, so keep the app on your device until the end.
 
 | Date | What changes |
 |---|---|
 | December 1 | Mobile store listings are removed. |
 | December 14 | The game becomes unplayable and its events end. |
 
-In-app purchases ended on October 30, 2025, and the window to transfer purchase value to another Supercell game closed at the end of 2025. The final timeline does not announce a fresh refund or currency-transfer opportunity.
+The money side of the shutdown wrapped up long ago, with in-app purchases ending on October 30, 2025 and the window to move purchase value into another Supercell game closing at the end of 2025, and the final timeline adds no new refund or transfer.
 
-Player profiles and statistics will become inaccessible when the servers close. This is the time to save screenshots of favorite squads, achievements and matches. An offline version or sanctioned private server is not planned.
-
-The final timeline does not require players to perform any special account action. For unresolved questions, squadbusters@supercell.com is the game's contact address.
-
-Supercell hasn't given a shutdown hour, so plan any farewell session with friends before December 14 itself.
+Profiles and statistics disappear with the servers, and Supercell has no offline version or official private server planned, so screenshots of your favourite squads, achievements and matches are the only way to keep them. No account action is needed before the closure, squadbusters@supercell.com remains the contact for anything unresolved, and since Supercell hasn't named a shutdown hour, a farewell session with friends is safest before December 14 itself.

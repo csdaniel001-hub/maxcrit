@@ -37,6 +37,13 @@ This section describes what good looks like. The examples in section 8 show it; 
 
 **Natural editorial prose.** Strong, precise vocabulary; varied sentence length; logical transitions; one idea per paragraph. Mostly third person; "you" where it helps a player picture an action. Avoid both extremes: sterile corporate or academic language ("particularly", "in principle", "offers players a variety of") and forced gamer chumminess (puns, running jokes, fragments for effect). Humour is welcome when the subject produces it naturally and it fits the piece; it is never a structural requirement, never a running gag and never at the expense of a fact. Editorial judgment decides, not a count.
 
+**Voice: connected, concrete, alive (adopted 2026-12-05 by Daniel).** Accurate but choppy copy fails this standard as surely as a wrong date does. Four rules:
+1. *Order by the player's experience, not the source's.* Walk the reader through the update the way they will meet it (where they go, what they do, what they earn, what comes next), not in the order the press release lists it.
+2. *Connect the sentences.* Each sentence picks up from the one before ("as you climb towards the new cap...", "to go with the new level cap..."). A paragraph of short, same-shaped statements is a list with the bullets removed: combine them. Aim for most sentences in the 15 to 30 word range, with short ones used for emphasis, not as the default.
+3. *Show one concrete example instead of a summary.* "The Mage tree can now summon a golem that tanks for you" beats "talent trees add flexibility".
+4. *Use verbs that move, taken from the facts.* Colour comes from what the source actually describes (zip along rails, scale the peaks, hand out a free SSR), never from invented scenes, assumed feelings or guesses about intent.
+Read every piece once as prose, start to finish, before it ships; fact-checking line by line is not a read.
+
 **Opinions earned by evidence.** A judgment sits next to the fact that earns it and is stated once, the way a critic would: "building rest into the reward loop is the right call". No arm's-length hedging ("may appeal to players who..."), and no evaluations that read like hands-on experience.
 
 **Attribution like a journalist.** Attribute where it establishes origin or how far to trust a claim: developer claims nobody has independently tested, quotes, disputed or reported claims, codes from trackers. Routine official facts stand plainly; the sources box carries them.

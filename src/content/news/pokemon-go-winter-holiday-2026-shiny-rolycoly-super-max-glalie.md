@@ -25,16 +25,16 @@ image_alt: "Official Pokémon GO Winter Holiday 2026 event artwork"
 image_status: "approved"
 ---
 
-Shiny Rolycoly makes its Pokémon GO debut in one-star raids during Winter Holiday. The event runs December 22 at 10:00 a.m. through December 28 at 8:00 p.m. local time. It also unlocks Super Max Mega Level for Mega Glalie.
+Pokémon GO's Winter Holiday event runs from December 22 at 10:00 a.m. to December 28 at 8:00 p.m. local time, and it brings Shiny Rolycoly into the game for the first time through one-star raids while also unlocking the Super Max Mega Level for Mega Glalie.
 
-Look for holiday-attire Tangela and Paldean Wooper in the wild. Their evolutions, holiday Tangrowth and Clodsire, appear in three-star raids. All four costumes can be Shiny.
+Holiday-attire Tangela and Paldean Wooper wander the wild for the week, their dressed-up evolutions, Tangrowth and Clodsire, show up in three-star raids, and all four costumes can be Shiny.
 
 ## How to get Mega Glalie to Super Max
 
-Mega Glalie must already be at Max, its third Mega Level, before you can move it to Super Max. Repeated Mega Evolutions alone won’t take it past Max: the final step costs Glalie Mega Energy. Some event Field Research tasks award that energy, and it’s also on the free Winter Holiday GO Pass. Mega Glalie also gets access to the Charged Attack Ice Beam+.
+Mega Glalie has to reach Max, its third Mega Level, before it can climb to Super Max, and repeated Mega Evolutions won't carry it the rest of the way, because the final step costs Glalie Mega Energy. You'll find that energy in some of the event's Field Research tasks and on the free Winter Holiday GO Pass, and Mega Glalie also gains access to the Charged Attack Ice Beam+.
 
 ## Winter Holiday GO Pass dates
 
-The free pass unlocks half Egg Hatch Distance at Rank 1 for Eggs placed in Incubators during the event and 1.5× raid XP at Rank 20. Deluxe adds double Stardust from opening Gifts at Rank 1 and one additional free daily Raid Pass from Gym Photo Discs at Rank 20.
+The free pass halves Egg Hatch Distance at Rank 1 for Eggs placed in Incubators during the event and adds 1.5× raid XP at Rank 20, while Deluxe stacks double Stardust from opening Gifts at Rank 1 and one extra free daily Raid Pass from Gym Photo Discs at Rank 20 on top.
 
-You can earn GO Points until the event ends on December 28 at 8:00 p.m. local time. From December 26 at midnight local time, there’s no daily cap on GO Points, so the last three days are the time to catch up on ranks. Claim unlocked rewards by December 30 at 8:00 p.m. local time.
+GO Points keep coming until the event ends on December 28 at 8:00 p.m. local time, and the daily cap disappears from December 26 at midnight local time, which makes the final three days the time to catch up on ranks before you claim everything you've unlocked by December 30 at 8:00 p.m. local time.

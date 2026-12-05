@@ -29,14 +29,12 @@ sources:
   primary: false
 ---
 
-Etheria: Restart players can claim SSR Jack-O’ without spending summons. Log in on two days during G.U.E.S.T. Sign In, then collect her from the event. The two days do not need to be consecutive. The Guilty Gear -Strive- crossover sign-in ends December 23 at 07:59 UTC.
-
-Seven total login days unlock the Jack-O’ avatar frame and upgrade materials. Her outfit comes from a different event, G.U.E.S.T. Puzzle. Do its daily tasks for Puzzle Pieces and Oath Medals, then advance the puzzle to claim the outfit. Clearing Oaths of Concord, the crossover story, earns all of Jack-O’s Anima.
+Etheria: Restart is handing out its Guilty Gear -Strive- crossover's SSR support for free: Jack-O' joins your roster after just two days of logging in to the G.U.E.S.T. Sign In event, and since the days don't have to be back to back, you have until December 23 at 07:59 UTC to pick her up. Keep logging in and seven days will add her avatar frame and a batch of upgrade materials, while the rest of her kit is spread across the crossover's other events: her outfit waits at the end of the G.U.E.S.T. Puzzle, built from the Puzzle Pieces and Oath Medals you earn through its daily tasks, and clearing Oaths of Concord, the crossover story, hands you all of her Anima.
 
 ## What requires a banner pull?
 
-Sol Badguy and Queen Dizzy are available on limited banners through December 23 at 07:59 UTC. Sol Badguy is a Kinetic SSR whose damage scales with HP. Queen Dizzy is an Apex SSR whose Gamma Ray hits all enemies and grows stronger each time she casts it. Jack-O’ is an Anima SSR support, and you can claim her from the sign-in without pulling on either banner.
+The other two crossover characters cost summons. Sol Badguy, a Kinetic SSR whose damage scales with his HP, and Queen Dizzy, an Apex SSR whose Gamma Ray hits every enemy and grows stronger each time she casts it, sit on limited banners until the same December 23 deadline. Jack-O' herself is an Anima SSR support, so you can have her without touching either banner.
 
-If you only want Jack-O’, start with the sign-in. If you also want her outfit or Anima, work through the puzzle or story before the crossover closes. Oath Medals from the puzzle and Hyper Matches can be spent in the Oath Shop.
+If she's the only one you want, the sign-in is all it takes, but her outfit and Anima mean working through the puzzle and the story before the crossover closes, and any Oath Medals left over from the puzzle and from Hyper Matches can go into the Oath Shop.
 
-XD’s SS7 page also lists the season gift code `ETHERIASS7` for 10 Anima Prototypes. See the [Etheria: Restart codes tracker](/hub/codes/etheria-restart-codes) for redemption steps.
+XD's SS7 page also lists the season gift code `ETHERIASS7`, worth 10 Anima Prototypes, and our [Etheria: Restart codes tracker](/hub/codes/etheria-restart-codes) explains how to redeem it.

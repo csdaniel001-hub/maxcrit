@@ -25,13 +25,11 @@ image_alt: "Official Monster Hunter Now Season 12 Wave 1 key art"
 image_status: "candidate"
 ---
 
-Monster Hunter Now's Season 12 update arrives on Thursday, December 17, 2026 at 00:00 UTC. Wave 1 runs until Sunday, January 17, 2027 at 14:59 UTC.
+Monster Hunter Now's Season 12 update lands on Thursday, December 17, 2026 at 00:00 UTC, and its first wave, which runs until Sunday, January 17, 2027 at 14:59 UTC, brings three monsters to the game for the first time: Violet Mizutsune, Daimyo Hermitaur and Acidic Glavenus.
 
 ## New monsters
 
-- **Violet Mizutsune, Daimyo Hermitaur and Acidic Glavenus** make their debut.
-- **Riftborne Espinas** (8★) joins as the wave's Riftborne monster.
-- **Riftcharged Khezu** is the Base Defense monster, from January 11 to 17, 2027, local time.
+Riftborne Espinas, an 8★ hunt, takes the wave's Riftborne slot, and Riftcharged Khezu steps in as the Base Defense monster for the last week, from January 11 to 17, 2027, local time.
 
 ## Campaigns and events
 
@@ -42,6 +40,6 @@ Monster Hunter Now's Season 12 update arrives on Thursday, December 17, 2026 at 
 | A Happy Hunting New Year 2027 | Dec 23, 09:00 to Jan 10, 23:59 local time |
 | Superhero Pack on sale | Dec 17, 00:00 to Jan 17, 23:59 UTC |
 
-The Superhero Pack contains a 5-part Superhero Layered Equipment set, two stickers, a pose and a background. Niantic doesn't give a price on the announcement.
+The Superhero Pack bundles a 5-part Superhero Layered Equipment set with two stickers, a pose and a background.
 
-The access-range campaign runs for the whole wave, so it is the best stretch of the season to farm materials from a fixed spot. Dates for each step are on our [events tracker](/hub/events/monster-hunter-now-events.html).
+Because the access-range campaign runs for the whole wave, with double materials from small monsters and gathering points on top, this is the stretch of the season to farm from a fixed spot, and our [events tracker](/hub/events/monster-hunter-now-events.html) keeps the dates for each step.
