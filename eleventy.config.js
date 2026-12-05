@@ -112,6 +112,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("byHub", (arr) => (arr || []).filter((n) => n.data.hub_type));
   eleventyConfig.addFilter("notHub", (arr) => (arr || []).filter((n) => !n.data.hub_type));
   eleventyConfig.addFilter("byHubType", (arr, t) => (arr || []).filter((n) => n.data.hub_type === t));
+  // Hub type listings (2026-12-05, Daniel): most recently updated first, so refreshed trackers rise to the top
+  eleventyConfig.addFilter("byUpdated", (arr) => [...(arr || [])].sort((x, y) => new Date(y.data.updated_at || y.data.published_at) - new Date(x.data.updated_at || x.data.published_at)));
   // Lead slider: the newest five items that have a real image
   eleventyConfig.addFilter("featured", (arr) => (arr || []).filter((x) => x.data.image).slice(0, 5));
   eleventyConfig.addFilter("find", (arr, key, val) => (arr || []).find((x) => x[key] === val) || {});
