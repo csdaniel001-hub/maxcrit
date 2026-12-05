@@ -15,3 +15,5 @@
 - Removed: community reference source and the names taken only from it (Windtail Express, A Year Encountered); hypothetical 12/7 arithmetic example; "depends on which gifts" filler.
 - Deadline calendar stays out until official evidence with a time zone is available.
 - Image: official anniversary letter key art, NetEase Games, candidate.
+
+- 2026-12-05: prose rewrite for Voice rules (Editorial Standard 3). Same facts and numbers; methodology/research narration removed where present.

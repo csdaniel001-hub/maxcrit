@@ -53,11 +53,11 @@ The two Hunts overlap from December 4 through 8. If you already have progress to
 
 ## Make the Club event count
 
-The season's Club TLE falls inside both Car Hunts. It is the clearest scheduled chance to pursue season-car Blueprints with your clubmates. When Gameloft introduced the Club Series in September, full rewards required 15 participating members, and Gameloft said the event returns on the last weekend of each Season. Coordinate participation with your clubmates before the event ends.
+The season's Club TLE falls inside both Car Hunts, which makes it the clearest scheduled chance to chase season-car Blueprints alongside your clubmates. When Gameloft introduced the Club Series in September, full rewards needed 15 participating members, and the event returns on the last weekend of every Season, so line up your club's participation well before it ends.
 
 Club Milestones increased from 24 to 28, with the full Reputation target remaining 6,000,000. The first half contains Blueprints for season cars, while the second half contains their EIPs. A useful team target is the next Blueprint milestone. If the club can reach all 28 milestones, the later parts are an additional benefit.
 
-For illustration, dividing the full 6,000,000 Reputation by 15 equally contributing players (the September full-reward threshold) yields 400,000 each. Actual contributions will vary.
+As a rough yardstick, splitting the full 6,000,000 Reputation evenly across 15 players, the September full-reward threshold, works out at 400,000 each, although actual contributions will vary.
 
 ## Decide when to commit upgrade resources
 

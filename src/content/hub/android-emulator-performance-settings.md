@@ -63,9 +63,9 @@ In BlueStacks these are in Settings, then Performance. A good rule of thumb is t
 | 6 to 8 cores, 16 GB RAM | 4 | 4 to 6 GB |
 | 8+ cores, 32 GB RAM | 4 to 6 | 6 to 8 GB |
 
-Giving more than this rarely helps a single game and can make Windows itself stutter. If you run several instances, divide these numbers between them.
+Going beyond that rarely helps a single game and can leave Windows itself stuttering, and if you run several instances, those numbers get divided between them.
 
-BlueStacks also has a performance mode with low memory, balanced and high performance options. Balanced suits laptops and older PCs. High performance is for desktops with headroom.
+BlueStacks adds a performance mode with low memory, balanced and high performance options, where balanced suits laptops and older PCs and high performance is meant for desktops with headroom to spare.
 
 ## Frame rate
 
@@ -89,7 +89,7 @@ Leave pixel density on its default unless menus look too large or small in a par
 
 ## Graphics renderer and GPU
 
-In BlueStacks, Settings, then Graphics lets you choose the graphics renderer. Recent versions offer OpenGL, DirectX and Vulkan. There is no universal best choice: if a game shows black screens, flickers or crashes, switch renderer, restart and test again.
+Under Settings and then Graphics, recent versions of BlueStacks let you choose between the OpenGL, DirectX and Vulkan renderers, and none of them is best for every game, so if one shows black screens, flickers or crashes, switch renderer, restart and test again.
 
 On laptops with both integrated and dedicated graphics, make sure the emulator runs on the dedicated chip:
 
@@ -97,7 +97,7 @@ On laptops with both integrated and dedicated graphics, make sure the emulator r
 2. Add the emulator's program if it is not listed.
 3. Set it to High performance and restart the emulator.
 
-Plug laptops in while playing. On battery, Windows and the graphics driver often limit performance.
+Keep laptops plugged in while you play, because on battery power Windows and the graphics driver often hold performance back.
 
 ## In-game settings
 
@@ -122,7 +122,7 @@ The game's own options matter as much as the emulator's:
 3. Play the same route for ten minutes while watching the FPS counter and Task Manager.
 4. Change one setting, restart if the emulator asks, and repeat the same test.
 
-A steady 60 FPS feels smoother than a frame rate that jumps between 60 and 120. Ten minutes in is the real test. The peak number in a menu tells you very little.
+A steady 60 FPS feels smoother than a frame rate bouncing between 60 and 120, and the real test comes ten minutes into a session, long after the peak number in a menu has stopped meaning much.
 
 ## Quick fixes for common performance problems
 

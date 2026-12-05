@@ -22,3 +22,5 @@ Review trigger: changed manufacturer menus, charger requirements, model compatib
 - Image: REDMAGIC banners rejected (photographed model on screen). Used the official ASUS ROG Phone 9 Pro render from the spec page, placed unaltered on a 16:9 dark canvas. Status candidate.
 - Originality: every listed source is official manufacturer documentation, so there were no non-official pages to scan; text was rewritten in MaxCrit structure.
 - Cross-links: overheating guide, REDMAGIC 11S Pro news. No existing URLs changed.
+
+- 2026-12-05: prose rewrite for Voice rules (Editorial Standard 3). Same facts and numbers; methodology/research narration removed where present.

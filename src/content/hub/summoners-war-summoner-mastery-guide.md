@@ -43,13 +43,13 @@ image_status: "candidate"
 
 Your first visit to Summoner Mastery after updating to v9.4.0 may leave you with a surprisingly uneven score. A veteran account can have strong dungeon records and a large monster collection while still showing unfinished Trial of Ascension milestones. Before rebuilding teams or spending Mana Stones on runes, check which achievements actually need another run.
 
-Sort the work into two piles: permanent progression and temporary events. Dungeon speed records will still be there next month. A missed seasonal battle deadline won't come back.
+Sort the work into two piles, permanent progression and temporary events, because a dungeon speed record will still be waiting for you next month, while a missed seasonal battle deadline won't come back.
 
 ## How Summoner Mastery works
 
-Go to Summoner's Tower, select Profile and open Mastery. Com2uS introduced ten scoring categories, with your own score updating immediately and ranking information refreshed periodically. Achievement records persist after completion, including rune records after the qualifying rune is sold. Collaboration monsters and their corresponding original monsters share collection credit. Our [v9.4.0 update story](/news/summoners-war-v9-4-0-summoner-mastery-siege-season-23.html) covers the rest of the patch.
+You'll find the new system in Summoner's Tower, under Profile and then Mastery, where Com2uS splits your account into ten scoring categories: your own score updates the moment you earn something, while the rankings refresh periodically. Records stay put once they're earned, including rune records after you've sold the qualifying rune, and collaboration monsters share collection credit with the original monsters they're based on. Our [v9.4.0 update story](/news/summoners-war-v9-4-0-summoner-mastery-siege-season-23.html) covers the rest of the patch.
 
-Read the score as an account audit. A low category points at progression you left unfinished. A high one says little about whether your current PvP or farming teams are well built. Check the specific requirements before committing resources.
+The score works best as an account audit: a low category points straight at progression you left unfinished, whereas a high one says very little about whether your current PvP or farming teams are actually well built, so read each category's requirements before you pour resources into it.
 
 ## Which Mastery records count retroactively?
 
@@ -72,11 +72,11 @@ For example, if you are trying to improve your Giant's Keep record, start by com
 3. Re-enter eligible ongoing seasonal content before deciding that older results have been lost.
 4. Reserve rune upgrades, skill-ups and monster development for objectives that also improve an actual farming or PvP team.
 
-Still building a reliable dungeon team? Then one faster Mastery record is not worth losing farming consistency over. A stable team is what pays for future rune upgrades. Endgame players with established farming teams can focus more selectively on individual speed thresholds or collection gaps.
+If you're still building a reliable dungeon team, a faster Mastery record isn't worth trading away farming consistency, since a stable team is what pays for every future rune upgrade. Endgame players with established farming teams have more room to chase individual speed thresholds or fill collection gaps.
 
 ## What to finish before the December reset
 
-The November events overlap with the new account progression system. Use the following deadlines to plan your sessions.
+November's events overlap with the new progression system, so these deadlines are the ones to plan your sessions around.
 
 | Content | Deadline or start | Recommended action |
 |---|---|---|
@@ -85,13 +85,13 @@ The November events overlap with the new account progression system. Use the fol
 | SWC Special Battle | Ends Dec 6, 6:59 AM PST | Play before the battle window closes. |
 | SWC Special Battle Pass sale | Ends Dec 13, 6:59 AM PST | Check your earned rewards and the in-game purchase terms before spending. |
 
-The SWC event provides World Finals support monsters with their equipment already assigned, in a single pre-ban format. That makes it a cheap way to see unfamiliar drafts before you invest in the same monsters on your own account. Use the opponent's opening choices to identify their intended strategy. A tournament lineup is only useful if you understand its draft matchups.
+The SWC event provides World Finals support monsters with their equipment already assigned, in a single pre-ban format. That makes it a cheap way to see unfamiliar drafts before you invest in the same monsters on your own account. Watch your opponent's opening picks to read the strategy they're building towards, because a tournament lineup only helps you if you understand the draft matchups behind it.
 
 For players in Central Europe, the SWC battle cutoff converts to December 6 at 3:59 PM CET. Siege uses the game's server clock, so do not automatically apply the SWC conversion to the guild schedule.
 
 ## Keep Repeat Battle running while you catch up
 
-The new Gateway > Teleport menu allows you to enter eligible other modes while Repeat Battle continues. Use it to check available attempts before choosing a second activity. Certain event dungeons only appear when active.
+The new Gateway > Teleport menu lets you jump into other eligible modes while Repeat Battle keeps running, which makes it a handy place to check your remaining attempts before you pick a second activity, although some event dungeons only appear there while they're active.
 
 If you have a reliable farming team, this is a practical way to fit Mastery catch-up and time-limited content into the same session. Check your remaining event attempts first, then work on the permanent objectives you identified in your initial audit.
 
@@ -99,11 +99,11 @@ If you have a reliable farming team, this is a practical way to fit Mastery catc
 
 ### Does selling a rune remove a Mastery achievement?
 
-No. Once the achievement has registered, selling that rune does not erase the record. Keep runes that your actual teams still need.
+No. Once the achievement has registered, selling the rune doesn't erase the record, so keep only the runes your actual teams still need.
 
 ### Do I have to clear every lower ToA milestone individually?
 
-No. A qualifying higher floor also grants credit for the lower thresholds. Normal and Hard still require fresh clears after the update.
+No. Clearing a qualifying higher floor credits the lower thresholds too, although Normal and Hard still need fresh clears after the update.
 
 ### Is the SWC Special Battle Pass sale deadline the same as the event deadline?
 

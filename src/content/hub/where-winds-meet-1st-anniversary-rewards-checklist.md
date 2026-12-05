@@ -36,7 +36,7 @@ image_alt: "Where Winds Meet first anniversary art from the official anniversary
 image_status: "candidate"
 ---
 
-Fell behind in Where Winds Meet? The first anniversary is the easiest moment all year to come back. Logging in is enough for a free outfit, and the campaign puts 42 Lingering Melody and 27 Resonating Melody draws on the table across its events. You don't need to be caught up on the story to collect most of it.
+If you fell behind in Where Winds Meet, its first anniversary is the easiest moment all year to come back: logging in is enough for a free outfit, the campaign spreads 42 Lingering Melody and 27 Resonating Melody draws across its events, and you don't need to be caught up on the story to collect most of it.
 
 The celebration started with the Hutuo update on November 13, and the outfit is the reward to grab first.
 
@@ -48,13 +48,13 @@ The celebration started with the Hutuo update on November 13, and the outfit is 
 | Lingering Melody draws | 42 | Anniversary activities |
 | Resonating Melody draws | 27 | Anniversary activities |
 
-Keep the two Melody counts apart in your head. They're separate currencies, so 42 Lingering and 27 Resonating draws are not 69 pulls on the same banner. They also arrive bit by bit across the whole campaign.
+Keep the two Melody counts apart, because they're separate currencies, which means 42 Lingering and 27 Resonating draws don't add up to 69 pulls on one banner, and they trickle in across the whole campaign.
 
 ## Grab the outfit first
 
 The outfit is a pure login reward: you pick 1 of 12 designs. It's valued at 2,580 Echo Beads, but that's the price tag on the outfit, so don't expect 2,580 beads in your wallet.
 
-You only get one pick, so try the designs on your own character before you confirm. And if your evenings are short, do this before anything else. It costs you one login, while the Melody draws take actual playtime.
+You only get one pick, so try the designs on your own character before you confirm, and if your evenings are short, make this the first thing you do, since it costs a single login while the Melody draws take real playtime.
 
 ## Then work through the Melody draws
 
@@ -71,4 +71,4 @@ The anniversary also adds two cumulative spending tracks, and they don't work th
 
 Both count the base Echo Beads of each purchase tier, so bonus beads don't move your progress. If you've spent in the past, open Soaring Record before you buy anything new: your old purchases may already have earned you something. If you play free, ignore both tracks: the outfit and the Melody draws come from logging in and playing the events.
 
-Came back for the combat? The new Dual Spears Path arrives on November 26, and our [Bellstrike - Bolt coverage](/news/where-winds-meet-version-2-4-november-26-update-bellstrike-bolt.html) explains how the two spears play.
+If you came back for the combat, the new Dual Spears Path arrived on November 26, and our [Bellstrike - Bolt coverage](/news/where-winds-meet-version-2-4-november-26-update-bellstrike-bolt.html) explains how the two spears play.

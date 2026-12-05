@@ -47,15 +47,15 @@ The game supports compatible Apple Arcade devices across iPhone, iPad, Apple TV,
 
 ## Set up local multiplayer
 
-Pair each player's supported controller with the device. From the lobby, each player can press a controller button to join. You can connect up to four players to the same device.
+Pair each player's supported controller with the device, and from the lobby every player can then press a controller button to join, up to four on the same device.
 
 Hipster Whale lists DualSense, DUALSHOCK 4 and Bluetooth Xbox Wireless Controllers among supported options, with compatible MFi controllers also potentially supported. This makes a shared Apple TV or iPad setup an option if you already own controllers; you do not need a separate phone for each player.
 
 ## Play with friends using a Party Code
 
-The host opens Multiplayer in the lobby and selects Create Code. Other players open Multiplayer, choose Join and enter the host's code. Wait until everyone has connected before starting the game: players cannot join that party after Play has been pressed. Each participating Apple device needs a different Game Center account for this mode, and codes expire.
+The host opens Multiplayer in the lobby and selects Create Code, while everyone else opens Multiplayer, chooses Join and types in that code. Wait until every player has connected before starting, because nobody can join the party once Play has been pressed, and remember that each Apple device needs its own Game Center account for this mode and that codes expire.
 
-Wi-Fi Game is the alternative when all devices share a local network. Open Multiplayer, select WiFi Game and join the available party. The local-network mode needs a Game Center account aged 13 or over. If that prevents your family from connecting, the developer specifically identifies online Party Codes and Quick Match as alternatives accessible to Game Center accounts of any age.
+When all the devices share a local network, Wi-Fi Game is the alternative: open Multiplayer, select WiFi Game and join the available party. This mode needs a Game Center account aged 13 or over, so if that keeps part of your family out, the developer points to online Party Codes and Quick Match, which work with Game Center accounts of any age.
 
 ## What happens to coins in multiplayer?
 

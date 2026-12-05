@@ -64,7 +64,7 @@ The biggest danger with emulators comes from where you get them.
 
 ## Breaking a game's rules
 
-Each game sets its own policy. Here is how some of the biggest publishers handle it.
+Every game sets its own policy, and the biggest publishers take noticeably different lines on emulators.
 
 | Game or publisher | Emulator position |
 |---|---|
@@ -91,7 +91,7 @@ Playing a game normally on an emulator the publisher allows, with standard key m
 
 ## Losing your progress
 
-This is the risk people forget until it happens. Progress on a guest account is often stored only on the device, and an emulator instance counts as a device. Deleting the instance, reinstalling the emulator or switching emulators can wipe it.
+This is the risk people forget until it happens to them: progress on a guest account is often stored only on the device, an emulator instance counts as a device, and so deleting the instance, reinstalling the emulator or switching to another one can wipe that progress completely.
 
 To protect yourself:
 
@@ -102,7 +102,7 @@ To protect yourself:
 
 ## Google account security
 
-Signing into Google on an emulator is safe when you use the normal Google sign-in screen inside the Play Store. Expect a "new sign-in" alert from Google the first time. A few extra precautions:
+Signing into Google on an emulator is safe as long as you use the normal Google sign-in screen inside the Play Store, and the "new sign-in" alert Google sends the first time is expected. A few extra precautions still help:
 
 - Never type your Google password into a website or tool that claims to "activate" an emulator or unlock games.
 - Use a strong, unique password and two-step verification.

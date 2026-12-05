@@ -37,13 +37,13 @@ image_alt: "Official App Store screenshot of Stumble Guys"
 image_status: "candidate"
 ---
 
-Ability Keys and Ability Tokens have different jobs in Stumble Guys. Keys unlock abilities; Tokens upgrade the ones you already own. If you have returned after a long break, the old 15-level upgrade guides are no longer the right reference for the redesigned system introduced in version 0.100.
+Ability Keys and Ability Tokens do different jobs in Stumble Guys: Keys unlock abilities, while Tokens upgrade the ones you already own. If you're back after a long break, the old 15-level upgrade guides no longer apply, because version 0.100 redesigned the whole system.
 
 ## How ability progression works now
 
-The new system has nine levels per ability. Upgrades use Ability Tokens and follow a fixed progression path instead of asking you to select a stat manually. Cooldown and two ability-specific attributes make up the three upgradeable stats. Not every upgrade improves all three at once.
+Each ability now has nine levels, and upgrades spend Ability Tokens along a fixed progression path instead of letting you pick a stat yourself. The three upgradeable stats are Cooldown plus two attributes specific to the ability, and a single upgrade doesn't always improve all three.
 
-Cat Splat, introduced in version 0.104, is a useful example. Its three stats are Cooldown, Stumble Strength and Area of Effect. Tokens go into the ability as a whole, and the game decides which stat each level improves. The four ability slots on the main menu provide a shortcut to your loadout.
+Cat Splat, added in version 0.104, shows how that works: its three stats are Cooldown, Stumble Strength and Area of Effect, you put Tokens into the ability as a whole, and the game decides which stat each level improves. The four ability slots on the main menu are the quickest way into your loadout.
 
 | Resource | Purpose | Where to earn it |
 |---|---|---|

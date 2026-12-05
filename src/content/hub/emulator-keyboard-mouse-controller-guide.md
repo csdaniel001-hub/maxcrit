@@ -42,7 +42,7 @@ Every key you press in an emulator ends up as a fake finger on a touchscreen. Ge
 
 ## How key mapping works
 
-Every mapped key is tied to a spot on the screen. When you press the key, the emulator taps that spot. More advanced controls simulate gestures:
+Every mapped key is tied to a spot on the screen, and pressing it makes the emulator tap that spot for you, while the more advanced controls go further and simulate whole gestures:
 
 - **Tap**: a single key presses one spot, such as a skill button.
 - **D-pad or joystick**: WASD moves an on-screen joystick.
@@ -62,7 +62,7 @@ BlueStacks handles this through the Game controls menu on the side toolbar.
 4. Save, then test in a safe area like a training mode.
 5. Before experimenting, make a copy of a working scheme so you can go back.
 
-BlueStacks also supports gamepads. Connect the controller before starting the game, then open the gamepad controls to see or change which button maps to which spot.
+BlueStacks supports gamepads as well: connect the controller before you start the game, then open the gamepad controls to see or change which button lands on which spot.
 
 ## Setting up controls in MuMuPlayer
 
@@ -76,7 +76,7 @@ Controllers connect the same way: plug in or pair before launching the game, the
 
 ## Google Play Games on PC
 
-Games on Google Play Games on PC are tested for mouse and keyboard. Some have proper PC controls built in, while others run in a compatibility mode where clicks become taps. You do not draw your own layout as you do in emulators. Check each game's settings menu for control options.
+Every game on Google Play Games on PC is tested for mouse and keyboard, but how it handles them varies: some have proper PC controls built in, while others run in a compatibility mode that turns clicks into taps. Either way, you don't draw your own layout the way you would in an emulator, so each game's settings menu is where you'll find whatever control options it offers.
 
 ## Recommended layouts by genre
 
@@ -115,7 +115,7 @@ Games on Google Play Games on PC are tested for mouse and keyboard. Some have pr
 
 ## Macros and automation: where the line is
 
-Emulators often ship with macro recorders, rapid-fire toggles and multi-instance sync. In single-player grinds where a game allows them, they save time. In competitive and online modes they can cost you the account:
+Emulators often ship with macro recorders, rapid-fire toggles and multi-instance sync, which save real time in single-player grinds where a game allows them, but the same tools can cost you the account in competitive and online modes:
 
 - **Never** use rapid-fire, recoil compensation or aim assist tools in shooters.
 - **Never** use macros in ranked or PvP modes.

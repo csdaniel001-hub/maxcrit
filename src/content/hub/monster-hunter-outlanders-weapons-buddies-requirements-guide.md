@@ -37,13 +37,13 @@ image_alt: "Official App Store screenshot of Monster Hunter Outlanders"
 image_status: "candidate"
 ---
 
-Monster Hunter Outlanders is an open-field Monster Hunter built for phones. TiMi Studio Group develops it under licence from Capcom, and Level Infinite publishes it. It went live worldwide on October 28, 2026 at 22:00 UTC, which was already October 29 in Asia. That's why the official site gives both dates. A mainland Chinese version is scheduled for 2027 or later.
+Monster Hunter Outlanders is an open-field Monster Hunter built for phones, developed by TiMi Studio Group under licence from Capcom and published by Level Infinite. It went live worldwide on October 28, 2026 at 22:00 UTC, when it was already October 29 in Asia, which is why the official site lists both dates, and a mainland Chinese version is scheduled for 2027 or later.
 
 ## What kind of game it is
 
 You play an Adventurer on the island of Aesoland, hunting alone in the open field or forming a four-player squad with one tap. Alongside classic Monster Hunter monsters, Outlanders adds its own: the Elder Dragon Ruger Aidal and Radiant Monsters, variants shaped by the changing environment.
 
-The big difference from the console games is the Adventurers. You recruit original characters through a gacha, and each pairs with a weapon type to unlock Follow-up moves. The Festival Recruitment below is one of those banners.
+The biggest break from the console games is the Adventurers, original characters you recruit through a gacha who each pair with a weapon type to unlock Follow-up moves, and the Festival Recruitment below is one of those banners.
 
 ## Weapons and Buddies at launch
 
@@ -65,7 +65,7 @@ Three Buddies come along on hunts: Palico, Rutaco and Trillan.
 | Memory | 6 GB of RAM or more |
 | Controller | Supported |
 
-These are the recommended specs, not hard minimums. The App Store rates the game 17+.
+These are the recommended specs, and the App Store rates the game 17+.
 
 ## Current recruitment: Freya
 

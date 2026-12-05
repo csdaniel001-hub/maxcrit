@@ -43,9 +43,9 @@ Season 26 of Cosmic Crucible starts its first Trial on December 4 at 21:00 UTC. 
 | Ultimate 32 | Nov 25, 21:00 | Nov 26, 21:00 |
 | Season 26 | Dec 2, 21:00 | Dec 4, 21:00 |
 
-Both grant defenders 20% extra Max Health and 10% extra Damage. Completed attacks add 1 Exhausted to the defense; canceled attempts do not. Ultimate 32 applies a 15% Max Health self-attack on each character's turn. Season 26 instead heals Acolytes of Doom, on attack and defense, for 5% Max Health whenever one of their allies dies.
+Both give defenders 20% extra Max Health and 10% extra Damage, and every completed attack adds 1 Exhausted to the defense, while a canceled attempt doesn't. Where they split is the twist: Ultimate 32 hits each character for 15% of their Max Health on their own turn, whereas Season 26 heals Acolytes of Doom, on attack and defense, for 5% Max Health whenever one of their allies dies.
 
-That changes how you should read the matchup before committing a squad. A character's recovery and the timing of its turns matter more under Ultimate 32's global modifier. In Season 26, plan for the opposing Acolytes of Doom to recover when allies fall. Recalculate the next kill after each recovery.
+That changes how you read a matchup before committing a squad, because recovery and turn timing weigh more heavily under Ultimate 32's global modifier, while in Season 26 the opposing Acolytes of Doom recover every time one of them falls, so recalculate the next kill after each heal.
 
 ## Ultimate 32 room rules
 
@@ -55,7 +55,7 @@ That changes how you should read the matchup before committing a squad. A charac
 | 2: When It Rains | Applying a positive or negative effect adds 1 duration to all corresponding effects on allies of the recipient, capped at 3. |
 | 3: Repair Protocol | TECH characters flip Defense Down and receive Repair on their turn. |
 
-Do not treat every death in Stage 1 as ordinary attrition. A crowded field can create successive bursts of damage as characters fall. The repeated-summon effect specifically increases health for matching future summons; switching summon types is different from repeatedly producing the same unit. In Stage 2, check what the enemy can extend before you rely on a short debuff window ending.
+Deaths in Stage 1 are more than ordinary attrition, since a crowded field can chain successive bursts of damage as characters fall, and the repeated-summon effect only boosts health for matching future summons, so switching summon types plays differently from producing the same unit again. In Stage 2, check what the enemy can extend before you count on a short debuff window running out.
 
 ## Season 26 room rules
 

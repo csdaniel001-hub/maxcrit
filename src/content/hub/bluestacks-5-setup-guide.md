@@ -102,7 +102,7 @@ Emulator settings and in-game settings work together. For a shooter, BlueStacks'
 
 ## Keyboard, mouse and controller controls
 
-BlueStacks maps keys to on-screen touches through the Game controls menu. Many popular games come with a ready-made scheme.
+BlueStacks maps keys to on-screen touches through the Game controls menu, and many popular games come with a ready-made scheme you can use straight away.
 
 1. Start the game and open the Game controls menu from the side toolbar.
 2. Check the existing scheme first. If it works, keep it and only change the keys you dislike.
@@ -110,9 +110,9 @@ BlueStacks maps keys to on-screen touches through the Game controls menu. Many p
 4. Save, then test in a safe area such as a training mode.
 5. Duplicate a working scheme before you experiment, so you can go back to it.
 
-Gamepads are supported too. Connect the controller before starting the game, then open the gamepad controls to check or change the button layout.
+Gamepads work too: connect the controller before you start the game, then open the gamepad controls to check or change the button layout.
 
-Avoid macros and repeated-input tools in competitive modes. Many games treat automated input as a rules violation, even if the emulator offers it.
+Keep macros and repeated-input tools out of competitive modes, because many games treat automated input as a rules violation even when the emulator offers it.
 
 ## Multi-instance: running several games or accounts
 
@@ -139,4 +139,4 @@ If nothing helps, update BlueStacks to the latest version before reinstalling, a
 
 ## Is BlueStacks safe for your account?
 
-BlueStacks itself is a legitimate program, but game rules vary. Some publishers allow emulators, some restrict them in ranked modes, and a few ban them entirely. Read the game's terms or support pages, avoid modified game files and third-party "boosters", and never use macros in competitive play. Our emulator safety guide explains the risks in more detail.
+BlueStacks itself is a legitimate program, but each game sets its own rules, with some publishers allowing emulators, some restricting them in ranked modes and a few banning them entirely. Read the game's terms or support pages, avoid modified game files and third-party "boosters", and never use macros in competitive play. Our emulator safety guide explains the risks in more detail.

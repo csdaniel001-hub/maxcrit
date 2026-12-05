@@ -47,7 +47,7 @@ Start with the number of Intertwined Fates you still need, not a target number o
 
 ## Daily Primogem income
 
-Daily Commissions unlock at Adventure Rank 12. The four tasks award 10 Primogems apiece, and the additional Adventurers' Guild reward contains another 20. The total is 60 per day if you collect all five rewards. This recurring income provides a useful floor for a farming plan.
+Daily Commissions unlock at Adventure Rank 12, and their four tasks pay 10 Primogems apiece, with the Adventurers' Guild reward adding another 20 for a total of 60 a day when you collect all five, a steady income that makes a reliable floor for any farming plan.
 
 | Days with all daily rewards collected | Primogems | Full wishes | Primogems left |
 |---:|---:|---:|---:|
@@ -56,7 +56,7 @@ Daily Commissions unlock at Adventure Rank 12. The four tasks award 10 Primogems
 | 21 | 1,260 | 7 | 140 |
 | 30 | 1,800 | 11 | 40 |
 
-If you have unlocked Encounter Points, questing, exploration and event rewards can contribute toward the commission claims. You can receive up to four daily commission rewards through this route. Excess points become Long-Term Encounter Points. When you have stored points, every 30 Original Resin you spend converts one of them into a commission reward. Spending 120 Resin can therefore cover four claims, subject to your available points. Collect the Adventurers' Guild reward as well.
+Once Encounter Points are unlocked, questing, exploration and event rewards count toward the commission claims too, covering up to four daily rewards through that route, and any excess turns into Long-Term Encounter Points. With points stored, every 30 Original Resin you spend converts one of them into a commission reward, so 120 Resin can cover all four claims if you have enough points banked, and the Adventurers' Guild reward still needs collecting on top.
 
 Do not treat Encounter Points as a second 60-Primogem allowance; they replace the commission tasks. This is most useful on days when you have little playing time or already intend to spend Resin upgrading your team.
 
@@ -64,7 +64,7 @@ Do not treat Encounter Points as a second 60-Primogem allowance; they replace th
 
 Read the current [event calendar](/hub/events/genshin-impact-events.html) and complete the available stages whose rewards expire before your target banner. Leave permanent quests for later if a limited event is about to end. Redeem currently available [Genshin Impact codes](/hub/codes/genshin-impact-codes.html) before their claim windows close.
 
-For an established account, the remaining backlog may be small. For a returning player, open the quest log first and look for incomplete Archon, Story and World Quests. A quest that opens an unexplored area can lead to additional chests and waypoints as well as its completion reward. Check unclaimed achievements as you finish those objectives. Don't count a chest you opened last month as future income.
+An established account may have little backlog left, but a returning player should open the quest log first and hunt for unfinished Archon, Story and World Quests, since a quest that opens an unexplored area leads to extra chests and waypoints on top of its completion reward. Claim achievements as you finish those objectives, and leave chests you opened last month out of your income estimate.
 
 For a new account, progress through the early story before making a long journey solely for a handful of chests. Unlocking the daily routine early gives you additional claim opportunities on every subsequent day. Progress also opens more permanent content to clear when there is time.
 

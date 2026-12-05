@@ -20,3 +20,5 @@
 - Style and reader-value fixes F7-F14 applied; Action Advance decision paragraph added from the section's own maths.
 - Cross-site consistency (F6): the Yao Guang build now says 200 SPD lands the third action exactly on the 150 AV boundary and 201 is the safe target.
 - Links: Sunday, Yao Guang and Silver Wolf LV.999 builds; existing banners and events links kept.
+
+- 2026-12-05: prose rewrite for Voice rules (Editorial Standard 3). Same facts and numbers; methodology/research narration removed where present.

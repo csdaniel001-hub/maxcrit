@@ -66,7 +66,7 @@ A USB-C controller that advertises passthrough charging is not automatically com
 
 ## Which phones support bypass charging?
 
-The phones below are examples documented by their manufacturers. Support can vary by model, region and software, so check the setting on the exact variant before buying a phone for this feature.
+The phones below are examples their manufacturers document, but support varies by model, region and software, so check the setting on the exact variant before you buy a phone for this feature.
 
 | Phone family or example | Feature name | Where to look |
 |---|---|---|
@@ -75,7 +75,7 @@ The phones below are examples documented by their manufacturers. Support can var
 | REDMAGIC 11S Pro | Charge Separation | Settings > Battery, or Game Space charging settings on the 11S Pro |
 | Sony Xperia 1 VIII and Xperia 1 VII | H.S. power control | Game enhancer > Game mode |
 
-The feature is on select models within these Galaxy families. ASUS has its Game Genie option, REDMAGIC has Charge Separation on its gaming phones and Sony has H.S. power control on Xperia. If the toggle is missing on your phone, look up that specific model before spending money on accessories.
+On Samsung, the feature appears on select models within these Galaxy families, while ASUS offers it through Game Genie, REDMAGIC calls it Charge Separation on its gaming phones and Sony has H.S. power control on Xperia, so if the toggle is missing, look up your specific model before spending money on accessories.
 
 ## Enable Pause USB PD charging on a Samsung Galaxy
 
@@ -86,7 +86,7 @@ The feature is on select models within these Galaxy families. ASUS has its Game 
 
 Connect the PD charger before opening Gaming Hub. On One UI 6.0 or later, Game Booster shows whether your phone supports the feature without a charger attached. On older software, the option appears only after a PD charger has been connected once. The game also has to stay on screen: the feature stops working if you turn the screen off or switch to another screen, even with the game still running.
 
-If the control is greyed out, check the charger first. A high wattage figure says nothing about PPS support. Connect the charger straight to the phone, without a controller, dock or hub in between, and use an undamaged cable rated for that charger. If the option is still missing, check whether your model and software are on Samsung's list before buying a pricier charger.
+If the control is greyed out, check the charger first, because a high wattage figure says nothing about PPS support. Connect the charger straight to the phone, without a controller, dock or hub in between, and use an undamaged cable rated for that charger. If the option is still missing, check whether your model and software are on Samsung's list before buying a pricier charger.
 
 ## Enable bypass charging on ROG, REDMAGIC and Xperia
 
@@ -94,7 +94,7 @@ On supported ROG phones, open the game, connect the charger to either USB-C port
 
 Charge Separation is in Settings > Battery. On the [REDMAGIC 11S Pro](/news/redmagic-11s-pro-pmgc-2026-official-phone.html), it is also in Game Space under the charging settings. You can set a charging percentage: once the battery reaches it, the phone runs directly from the power source and the battery stays untouched. Charge Separation applies to wired charging only, so wireless charging on the 11S Pro charges the battery in the usual way.
 
-Sony's version is H.S. power control (Heat Suppression power control). When you game with a charging cable connected, it powers the phone's systems directly and the battery does not charge while it is on. Start the game through Game enhancer, tap the floating Game enhancer icon, open Game mode and switch H.S. power control on. Turn it off when you want the battery to charge.
+Sony's version is H.S. power control (Heat Suppression power control), which powers the phone's systems directly while you game with a charging cable connected, so the battery doesn't charge while it's on. Start the game through Game enhancer, tap the floating Game enhancer icon, open Game mode and switch H.S. power control on. Turn it off when you want the battery to charge.
 
 ## Pixel and iPhone offer charge limits
 
@@ -106,8 +106,6 @@ iPhone 15 models and later have Charge Limit in Settings > Battery > Charging, a
 
 Probably not. Start with the output details printed on the charger you already own. For Galaxy, check that it supports USB PD with PPS at 25W or more. A 65W or 100W label on its own does not tell you that. Samsung's threshold applies to Samsung phones, so don't carry it over to other brands.
 
-If you play with a telescopic controller, check the charging mode with the phone connected directly, then again through the controller, keeping the charger, game and battery level the same. If the feature disappears only with the controller attached, look into that accessory's power compatibility. Treat the result as a home diagnostic. It does not certify the controller as compatible.
+If you play with a telescopic controller, check the charging mode with the phone connected directly, then again through the controller, keeping the charger, game and battery level the same. If the feature disappears only with the controller attached, look into that accessory's power compatibility. It's a home diagnostic, though, and doesn't certify the controller as compatible.
 
-For long plugged-in sessions, use a supported bypass mode if your phone has one. For portable play, charge normally when you need to. If the phone still runs hot, our guide on how to [stop your phone overheating while gaming](/hub/guides/stop-phone-overheating-while-gaming.html) covers frame rate caps, graphics settings and the warning signs that mean you should stop. Never try to defeat the phone's thermal protection.
-
-Methodology: this setup guide is built on manufacturer documentation. It makes no claim of a measured temperature drop, battery-lifespan gain or FPS increase, because those depend on the phone, the game and the room.
+For long plugged-in sessions, a supported bypass mode is the one to use if your phone has it, while for portable play you can simply charge normally when you need to. If the phone still runs hot, our guide on how to [stop your phone overheating while gaming](/hub/guides/stop-phone-overheating-while-gaming.html) covers frame rate caps, graphics settings and the warning signs that mean you should stop. Never try to defeat the phone's thermal protection.

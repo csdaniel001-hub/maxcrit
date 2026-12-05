@@ -15,3 +15,5 @@
 - Official Century Games update (July 6, 2026): Charm Lv. 12-16 and Charm Material Exchange "will now unlock together when Gen 5 Heroes become available": VERIFIED.
 - Fixes under standing approval: Charm stat names (Health/Lethality) UNSUPPORTED by the opened source, paragraph reframed by troop type (INTERPRETATION); Amber source corrected to Material Exchanges and packs; Hardened Alloy sources made exact; unverified event name "State of Power" made generic.
 - Image: official Century Games key art (Bear Hunt), centurygames.com, cropped to 16:9, candidate.
+
+- 2026-12-05: prose rewrite for Voice rules (Editorial Standard 3). Same facts and numbers; methodology/research narration removed where present.

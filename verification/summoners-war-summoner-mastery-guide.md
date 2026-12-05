@@ -20,3 +20,5 @@ Direct page retrieval ACCESS BLOCKED; indexed primary text available. No definit
 - Dimension Arena Beta Season 1 end: VERIFIED in the official v9.3.9 Update Notice (Steam, Nov 6): "Season Period: Nov. 9, 7:00 PM - Nov. 30, 6:59 AM PST", corroborated by the Nov 4 Developer's Note. Exact time added.
 - Fixes: game slug set to the existing summoners-war entry; primary URL set to the verified sw.com2us.com notice; topics: [gacha] added; link to the v9.4.0 news story added.
 - Image: official App Store screenshot (Com2uS), candidate.
+
+- 2026-12-05: prose rewrite for Voice rules (Editorial Standard 3). Same facts and numbers; methodology/research narration removed where present.

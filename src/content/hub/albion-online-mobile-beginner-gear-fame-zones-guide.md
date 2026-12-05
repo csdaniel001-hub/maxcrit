@@ -52,7 +52,7 @@ If one death would wipe out your savings, your gear is too expensive for a first
 
 ## Two Tier 4 starting builds
 
-Sandbox Interactive's 2023 Basic Builds series has two good starting points. Treat them as historical templates: the current Armory is the better reference for recent balance changes.
+Sandbox Interactive's 2023 Basic Builds series offers two good starting points, though they work best as historical templates, with the current Armory the better reference for recent balance changes.
 
 | Slot | Battleaxe starter | Spear starter |
 |---|---|---|
@@ -62,7 +62,7 @@ Sandbox Interactive's 2023 Basic Builds series has two good starting points. Tre
 | Chest | Mercenary Jacket | Mercenary Jacket |
 | Feet | Mercenary Shoes | Soldier Boots |
 
-Battleaxe's Blood Bandit mixes damage with recovery. The Spear template trades that for mobility and steady damage. Pick whichever feels more natural on a touchscreen and drill its movement and skill timing. We would compare the affordable versions of each piece before sinking Silver into a pricier copy of the same build.
+Battleaxe's Blood Bandit mixes damage with recovery, while the Spear template trades that for mobility and steady damage, so pick whichever feels more natural on a touchscreen and drill its movement and skill timing until they're automatic. We would compare the affordable versions of each piece before sinking Silver into a pricier copy of the same build.
 
 ## Where to earn your first Fame
 
@@ -89,6 +89,6 @@ Our rule of thumb: have three complete replacement sets before you risk a full-l
 
 Albion supports the same account across desktop and mobile. Dragonfire Patch 3 introduced targeting modes for All, Enemies, Party, Allies and Automatic. Enable them under Settings > Controls > Auto-Targeting; the HUD then lets you switch modes. They are disabled by default. Double Tap to Self-Cast is enabled by default under Settings > Controls > General and can be disabled to avoid unintended self-casts.
 
-Practice in a non-lethal zone. Get movement and normal attacks comfortable first, then repeat similar fights while picking targets and aiming abilities on purpose. Change one setting at a time so you know which one helped. Once ordinary fights feel repeatable, you are ready to add the pressure of losing your inventory.
+Practise in a non-lethal zone, getting comfortable with movement and normal attacks before you repeat similar fights while picking targets and aiming abilities on purpose, and change one setting at a time so you know which one made the difference. Once ordinary fights feel repeatable, you're ready to add the pressure of losing your inventory.
 
 Time-limited bonuses are tracked in the [Albion Online events hub](/hub/events/albion-online-events.html) and the [Dragonfire Patch 4 update](/news/albion-online-dragonfire-patch-4-firewing-drake-eggs-ancient-lands.html).

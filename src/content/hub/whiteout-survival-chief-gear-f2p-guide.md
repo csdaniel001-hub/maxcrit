@@ -63,13 +63,13 @@ The plan below is for F2P players who join rallies, defend with their alliance a
 | 29 | Prerequisite for the next Furnace upgrade | Embassy and Marksman Camp upgrades |
 | 30 | Progression toward Fire Crystal buildings and level 30 troop camps | Embassy, Research Center and state unlocks |
 
-A level 30 Furnace on its own doesn't upgrade your troops. You still raise the camps and train or promote troops as each tier opens. Fire Crystal progression also depends on your state's development. The first Fire Crystal Furnace stage requires a level 30 Embassy and Research Center.
+A level 30 Furnace doesn't upgrade your troops by itself, since you still have to raise the camps and train or promote troops as each tier opens, and Fire Crystal progression also waits on your state's development, with the first Fire Crystal Furnace stage requiring a level 30 Embassy and Research Center.
 
 Run two construction plans side by side: one for the next Furnace prerequisite, one for the systems behind your army. If healing, training or upgrade costs are holding you back, fix that in the gap before the next big building milestone. A high Furnace with weak troops is expensive to defend.
 
 ## Chief Gear upgrade order for F2P
 
-Chief Gear consists of six slots. Each pair improves Attack and Defense for a different troop class.
+Chief Gear has six slots, and each pair of them raises Attack and Defense for a different troop class.
 
 | Troop class | Chief Gear pieces | General PvP investment order |
 |---|---|---:|
@@ -81,7 +81,7 @@ Infantry comes first because your front line soaks damage while the rest of your
 
 That order is where spending starts, but set bonuses can jump the queue. Three matching-quality pieces provide a troop-wide Defense bonus; a six-piece matching-quality set adds an Attack bonus. If you already have two pieces at your next quality tier, upgrading the cheapest useful third piece may give more immediate value than another upgrade to your strongest Infantry item. Check the set markers in your Chief profile before committing materials.
 
-In practice: get all six pieces, push the Infantry pair toward the next quality, then spend what's left on the three- and six-piece milestones. Compare the previewed bonus with the upgrade cost every time.
+In practice that means getting all six pieces first, pushing the Infantry pair toward the next quality, then spending what's left on the three- and six-piece milestones, comparing the previewed bonus with the upgrade cost every time.
 
 ## Where to get Chief Gear materials
 
@@ -98,11 +98,11 @@ Design Plans enter the upgrade path at Blue (Rare) quality, and Amber from Red (
 
 Charms add percentage bonuses for each troop type and use their own upgrade materials, so Furnace 25 opens a second spending decision alongside Chief Gear.
 
-For general PvP, prioritize Infantry Charms when your front line consistently collapses. For a Bear Hunt-oriented account, Marksman Charms are a reasonable early focus if Marksmen make up a large share of your march. Lancer upgrades become more valuable when your alliance's recommended formation or available heroes favor that troop type. Compare actual troop composition before spending.
+For general PvP, prioritize Infantry Charms when your front line consistently collapses. For a Bear Hunt-oriented account, Marksman Charms are a reasonable early focus if Marksmen make up a large share of your march. Lancer upgrades become more valuable when your alliance's recommended formation or available heroes favor that troop type. Either way, check your actual troop composition before you spend.
 
-Charm Designs, Charm Guides and Charm Secrets come from events and shops. Frostfire Mine and Castle Battle are particularly relevant. Check event rewards before buying with limited shop currency.
+Charm Designs, Charm Guides and Charm Secrets come from events and shops, with Frostfire Mine and Castle Battle the two events that matter most, so check what they're paying out before you spend limited shop currency.
 
-State progression matters: Century Games moved the unlock for Charm levels 12 through 16 and the Charm Material Exchange to Generation 5 in its July 6, 2026 update. Later upgrades have additional state-dependent gates. Use your own state's available upgrade screen when planning endgame purchases.
+State progression matters: Century Games moved the unlock for Charm levels 12 through 16 and the Charm Material Exchange to Generation 5 in its July 6, 2026 update. Later upgrades carry more state-dependent gates, so plan endgame purchases from what your own state's upgrade screen actually offers.
 
 ## A weekly spending routine
 
