@@ -7,3 +7,5 @@ Confirmed: mo.co "going back to beta" to work on clearer goals; Dragonling World
 Change: added why mo.co is back in beta and the November 30 date, so it doesn't read as a new launch. Game registered with the App Store icon. Image: official App Store screenshot (missions), Supercell; generic, not campaign-specific.
 
 - Image approved by Daniel in chat, 2026-12-05T20:42:24Z.
+
+- 2026-12-05 rewrite (Claude): prose tightened after Daniel flagged the FO2 piece; same confirmed facts, no additions.

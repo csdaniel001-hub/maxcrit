@@ -7,3 +7,5 @@ Confirmed: iOS and iPadOS release December 2, 2026, iOS/iPadOS 26.0+; free with 
 Changes: primary source switched to the Steam copy of the patch notes; added the December 18 teaser. No exact end hour, so no timer. Game registered with the App Store icon. Image: official press-kit landscape art, 1920x1080, Pixel Games LLC.
 
 - Image approved by Daniel in chat, 2026-12-05T20:42:24Z.
+
+- 2026-12-05 rewrite (Claude, after Daniel flagged the prose): restructured as one story with context (developer, Android July launch), removed repetition and filler. No new facts; all lines map to the confirmed list above. "Seven weeks before the season ends": Jan 16 to Mar 6 = 49 days.

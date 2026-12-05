@@ -18,9 +18,12 @@ image_alt: "Official mo.co App Store screenshot of the missions screen"
 image_status: "approved"
 ---
 
-Supercell put *mo.co* back into beta to work on what players asked for most, clearer goals with more to work towards. The first beta update, which arrived on November 30, brings Dragonling World back as a campaign across seven connected areas. Existing progress stays in place for this update. Expeditions and Elite Contracts are still available, so you can start the campaign without giving up the hunts you already play.
+Supercell has taken *mo.co* back into beta to fix what players asked for most: clearer goals and more to work towards. The first beta update arrived on November 30 and rebuilds Dragonling World as a campaign across seven connected areas. Supercell isn't resetting anyone's progress, and Expeditions and Elite Contracts are still there, so the campaign adds to the hunts you already play instead of replacing them.
 
-If your route is blocked by Chaos Fog, enter it, beat the monsters and destroy the Nexus. Those fights are solo, but the campaign areas themselves are shared, so Portal events still let you hunt with other players. Campaign quests unlock Weapons and award Upgrade Cores and Chaos Energy. mo.co Stations let you manage your Weapons and Cores or fast travel between teleporters you've unlocked.
+## How the campaign works
 
-Keep the monster materials you find along the way. Some go towards quests; you can also turn them in at the scrapper for rewards once per day. The campaign sits alongside the existing modes and doesn't change the Shop or Sprints.
+Chaos Fog blocks the way between areas. To clear it, step into the fog, defeat the monsters inside and destroy the Nexus. Those fights are solo, but the areas themselves are shared, so Portal events still put you alongside other Hunters.
 
+Campaign quests unlock new Weapons and pay out Upgrade Cores and Chaos Energy. mo.co Stations along the route let you swap Weapons and Cores or fast travel to any teleporter you've unlocked. Hang on to the monster materials you pick up: some are needed for quests, and the scrapper trades them for rewards once a day.
+
+The Shop and Sprints work as before.

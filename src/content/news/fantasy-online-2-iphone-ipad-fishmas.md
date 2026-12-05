@@ -1,13 +1,14 @@
 ---
-title: "Fantasy Online 2 lands on iPhone and iPad just in time for Fishmas"
-seo_title: "Fantasy Online 2 iOS Launch and Fishmas Guide"
-summary: "Fantasy Online 2 is free on iPhone and iPad. Keep your Steam character, then trade 100 Gingerbread Cookies for bait in the new Fishmas event."
-keyword: "Fantasy Online 2 Fishmas"
+title: "Fantasy Online 2 reaches iPhone and iPad as its Season of Cheer begins"
+seo_title: "Fantasy Online 2 on iPhone and iPad: Season of Cheer"
+summary: "Pixel Games' MMORPG Fantasy Online 2 is out on iPhone and iPad, Steam progress carries over, and the winter Season of Cheer runs until March 6."
+keyword: "Fantasy Online 2 iOS"
 genres: ["mmorpg"]
 platforms: ["ios","android","pc"]
 titles: ["fantasy-online-2"]
 published_at: "2026-12-05T20:42:24Z"
 tier: 2
+type: short
 review_by: "2027-01-15"
 sources: [{"title":"Pixel Games: Patch Notes #154, Season of Cheer (Steam)","url":"https://store.steampowered.com/news/app/2957110","primary":true},{"title":"Pixel Games: Fantasy Online 2 press kit","url":"https://fantasyonline2.com/press","primary":false},{"title":"Pixel Games: Fantasy Online 2 App Store listing","url":"https://apps.apple.com/us/app/fantasy-online-2/id6744559109","primary":false}]
 image: "/assets/img/fantasy-online-2-iphone-ipad-fishmas.jpg"
@@ -18,11 +19,12 @@ image_alt: "Official Fantasy Online 2 landscape artwork"
 image_status: "approved"
 ---
 
-*Fantasy Online 2* came to iPhone and iPad on December 2. The pixel-art MMORPG is a free download with optional purchases and requires iOS or iPadOS 26 or later. If you already play on Steam, sign in with that Steam account on your phone or tablet to keep your character and progress.
+Pixel Games' pixel-art MMORPG *Fantasy Online 2* is now on iPhone and iPad, following its Android launch in July. The iOS version arrived on December 2, costs nothing to download, carries optional purchases and needs iOS or iPadOS 26. Steam players don't have to start over: sign in with the same Steam account and your character and progress come with you.
 
-## How to get Elf Ear Bait for Fishmas
+The launch lands just ahead of the game's winter event. Season of Cheer started on December 5 and runs until March 6, 2027 (UTC), and it opens with two linked activities, Cookies for Claus and Fishmas.
 
-Head to Holiday Isle or Isle of Coal to collect Gingerbread Cookies. Bring 100 to Mrs. Claus to get Elf Ear Bait, then use it at the Fishmas fishing holes on Holiday Isle to catch holiday fish. You can collect the cookies on either island, but the patch adds the three Fishmas fishing holes on Holiday Isle. That's also where you'll find the Fishmas Vendor and Help Sign.
+## Cookies for Claus and Fishmas
 
-Fishmas is part of the Season of Cheer, which starts December 5. Fishmas and Cookies for Claus both end on January 16, 2027 (UTC). The wider season lasts until March 6, 2027 (UTC), so don't wait until the season finale to turn those cookies into bait. Pixel Games says more events arrive during the season, starting with something on December 18.
+Gingerbread Cookies drop on Holiday Isle and the Isle of Coal. Hand 100 of them to Mrs. Claus for Elf Ear Bait, which you need at the three new Fishmas fishing holes. The holes sit on Holiday Isle, next to the Fishmas Vendor and the event's Help Sign.
 
+Both activities close on January 16, 2027 (UTC), seven weeks before the season ends. Pixel Games has also promised a second Season of Cheer addition on December 18 but hasn't said what it is.

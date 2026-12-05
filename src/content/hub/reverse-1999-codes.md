@@ -1,11 +1,11 @@
 ---
-title: 'Reverse: 1999 codes (December 2026): every reported code and reward'
+title: 'Reverse: 1999 codes (December 2026): Version 4.0 livestream codes and rewards'
 seo_title: 'Reverse: 1999 codes: December 2026 rewards'
-summary: '6 reported Reverse: 1999 codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+summary: 'Three Reverse: 1999 Version 4.0 livestream codes expire December 7, plus six older reported codes, rewards and how to redeem them.'
 keyword: 'Reverse: 1999 codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-01T21:10:00Z'
+updated_at: '2026-12-05T21:10:00Z'
 genres:
 - rpg
 platforms:
@@ -14,6 +14,11 @@ platforms:
 titles:
 - reverse-1999
 sources:
+- title: "Reverse: 1999 (official X): Version 4.0 Preview Program exchange codes"
+  url: https://x.com/Reverse1999_GL/status/2129224272644334033
+  primary: true
+- title: "Sportskeeda: Reverse 1999 4.0 livestream summary"
+  url: https://www.sportskeeda.com/esports/reverse-1999-4-0-livestream-summary-redeem-codes-upcoming-banners
 - title: gamingroute.com
   url: https://gamingroute.com/reverse-1999-codes/
 - title: game.guide
@@ -21,7 +26,8 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/re1999/codes/
 tldr:
-- <b>6 codes</b> were reported as active on December 1, 2026.
+- Bluepoch's three Version 4.0 livestream codes give 240 Clear Drops in total and expire on <b>December 7 at 13:00 UTC</b>.
+- Six older codes were reported as active on December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/reverse-1999-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/ba/2e/e9ba2ec8-5e11-e5cf-4207-a1539d196642/5.2732x2048.jpg/2600x2600bb.jpg"
@@ -35,7 +41,19 @@ Build up your supply of Clear Drops and character-development resources before y
 
 These codes come from public trackers as of December 1, 2026. Clear Drop gifts may be deactivated without warning, and a few can be region-locked or used up. Paste each one exactly, since mixed-case strings such as DaisyinRuins must match letter for letter.
 
-## Latest Reverse: 1999 codes
+## Version 4.0 livestream codes (expire December 7)
+
+Bluepoch posted three exchange codes after today's Mystery Box Carnival Version 4.0 Preview Program. Together they're worth 240 Clear Drops, and all three stop working on December 7 at 08:00 (UTC-5), which is 13:00 UTC.
+
+| Code | Reward | Expiry |
+| --- | --- | --- |
+| `LilyainhotPursuit` | 80 Clear Drops plus growth materials | Dec 7, 13:00 UTC |
+| `GunsNDrake` | 80 Clear Drops plus growth materials | Dec 7, 13:00 UTC |
+| `MysteryBoxCamelot` | 80 Clear Drops plus growth materials | Dec 7, 13:00 UTC |
+
+Each code works once per account. Version 4.0 itself arrives on December 17 on mobile and PC.
+
+## Older Reverse: 1999 codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
@@ -50,7 +68,7 @@ These six codes were corroborated by a dated secondary roundup. GhostAlert has b
 
 ## How to use this list
 
-Nothing in the table carries an end date, so 1999GIFT, with the most Clear Drops, is a good first pick. Claims are normally one per account, with no second helping on another server. The rewards arrive after you confirm in Exchange Code Reward.
+Redeem the three livestream codes first, because they're the only ones with a deadline. Of the older codes, none carries an end date, and 1999GIFT gives the most Clear Drops. Claims are normally one per account, with no second helping on another server. The rewards arrive after you confirm in Exchange Code Reward.
 
 ## How to redeem Reverse: 1999 codes
 
