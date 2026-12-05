@@ -9,3 +9,4 @@ Changes: primary source switched to the Steam copy of the patch notes; added the
 - Image approved by Daniel in chat, 2026-12-05T20:42:24Z.
 
 - 2026-12-05 rewrite (Claude, after Daniel flagged the prose): restructured as one story with context (developer, Android July launch), removed repetition and filler. No new facts; all lines map to the confirmed list above. "Seven weeks before the season ends": Jan 16 to Mar 6 = 49 days.
+- 2026-12-05 second rewrite: longer sentences and more colour at Daniel's request, no assumptions; facts unchanged.

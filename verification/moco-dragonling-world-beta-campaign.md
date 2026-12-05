@@ -9,3 +9,4 @@ Change: added why mo.co is back in beta and the November 30 date, so it doesn't 
 - Image approved by Daniel in chat, 2026-12-05T20:42:24Z.
 
 - 2026-12-05 rewrite (Claude): prose tightened after Daniel flagged the FO2 piece; same confirmed facts, no additions.
+- 2026-12-05 second rewrite: longer sentences and more colour at Daniel's request, no assumptions; facts unchanged.

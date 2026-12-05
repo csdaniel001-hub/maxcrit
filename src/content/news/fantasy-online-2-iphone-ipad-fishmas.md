@@ -19,12 +19,12 @@ image_alt: "Official Fantasy Online 2 landscape artwork"
 image_status: "approved"
 ---
 
-Pixel Games' pixel-art MMORPG *Fantasy Online 2* is now on iPhone and iPad, following its Android launch in July. The iOS version arrived on December 2, costs nothing to download, carries optional purchases and needs iOS or iPadOS 26. Steam players don't have to start over: sign in with the same Steam account and your character and progress come with you.
+Pixel Games' pixel-art MMORPG *Fantasy Online 2* arrived on iPhone and iPad on December 2, four months after its Android release, and it brings Steam players along with it: sign in with the same Steam account and your character carries over with all of its progress, so you can move between your PC and your phone without starting over. The download is free, with optional purchases, although the app needs iOS or iPadOS 26.
 
-The launch lands just ahead of the game's winter event. Season of Cheer started on December 5 and runs until March 6, 2027 (UTC), and it opens with two linked activities, Cookies for Claus and Fishmas.
+Three days later, on December 5, the winter Season of Cheer began. It runs until March 6, 2027 (UTC), and its two opening events, Cookies for Claus and Fishmas, feed into each other as a single festive loop.
 
 ## Cookies for Claus and Fishmas
 
-Gingerbread Cookies drop on Holiday Isle and the Isle of Coal. Hand 100 of them to Mrs. Claus for Elf Ear Bait, which you need at the three new Fishmas fishing holes. The holes sit on Holiday Isle, next to the Fishmas Vendor and the event's Help Sign.
+Gingerbread Cookies drop across Holiday Isle and the Isle of Coal, and once you've gathered 100 of them, Mrs. Claus will trade you Elf Ear Bait, the bait you need for the three new Fishmas fishing holes. Those holes are on Holiday Isle, alongside the Fishmas Vendor and the event's Help Sign.
 
-Both activities close on January 16, 2027 (UTC), seven weeks before the season ends. Pixel Games has also promised a second Season of Cheer addition on December 18 but hasn't said what it is.
+Both events close on January 16, 2027 (UTC), seven weeks before the season itself winds down, and Pixel Games has marked December 18 for the next addition to Season of Cheer without revealing yet what it will be.
