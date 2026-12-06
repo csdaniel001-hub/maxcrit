@@ -19,7 +19,7 @@ image_alt: "Official Fantasy Online 2 landscape artwork"
 image_status: "approved"
 ---
 
-Pixel Games' pixel-art MMORPG *Fantasy Online 2* arrived on iPhone and iPad on December 2, four months after its Android release, and it brings Steam players along with it: sign in with the same Steam account and your character carries over with all of its progress, so you can move between your PC and your phone without starting over. The download is free, with optional purchases, although the app needs iOS or iPadOS 26.
+Pixel Games' pixel-art MMORPG *Fantasy Online 2* arrived on iPhone and iPad on December 2, four months after its Android release, and it brings Steam players along with it: sign in with the same Steam account and your character carries over with all of its progress, so you can move between your PC and your phone without starting over. The iPhone and iPad app is free to download, with optional purchases, and needs iOS or iPadOS 26, while the Steam version remains a paid Early Access release.
 
 Three days later, on December 5, the winter Season of Cheer began. It runs until March 6, 2027 (UTC), and its two opening events, Cookies for Claus and Fishmas, feed into each other as a single festive loop.
 

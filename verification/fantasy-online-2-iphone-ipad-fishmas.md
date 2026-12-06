@@ -10,3 +10,5 @@ Changes: primary source switched to the Steam copy of the patch notes; added the
 
 - 2026-12-05 rewrite (Claude, after Daniel flagged the prose): restructured as one story with context (developer, Android July launch), removed repetition and filler. No new facts; all lines map to the confirmed list above. "Seven weeks before the season ends": Jan 16 to Mar 6 = 49 days.
 - 2026-12-05 second rewrite: longer sentences and more colour at Daniel's request, no assumptions; facts unchanged.
+
+- 2026-12-06: games.yml "Get the game" status corrected from "Free on iOS, Android and Steam" to "Free on iOS and Android, paid Early Access on Steam". Steam appdetails (appid 2957110): is_free false, US$9.99, genre Early Access. Article body only calls the iOS download free (App Store listing), unchanged.
