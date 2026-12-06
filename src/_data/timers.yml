@@ -68,3 +68,6 @@
 - { label: "Silver Palace launch code SILVERPALACE1214 expires", game: silver-palace, ends: "2026-12-21T15:59:00Z", url: "/news/silver-palace-global-launch-december-14-banners-code.html", kind: event }
 - { label: "Stella Sora: Kaede limited banner ends", game: stella-sora, ends: "2026-12-22T02:59:00Z", url: "/news/stella-sora-kaede-labor-of-love-sweetness-brewing-event.html", kind: banner }
 - { label: "Infinity Nikki birthday events end (1,206 Diamonds, Frosted Warmth)", game: infinity-nikki, ends: "2026-12-16T01:59:00Z", url: "/news/infinity-nikki-birthday-2026-frosted-warmth-1206-diamonds.html", kind: event }
+- { label: "StarSavior: Butterfly Dream: Lacy banner ends", game: starsavior, ends: "2026-12-17T19:00:00Z", url: "/hub/banners/starsavior-banners.html", kind: banner }
+- { label: "StarSavior: Memoirs of a Year Yet to Come events end", game: starsavior, ends: "2026-12-24T19:00:00Z", url: "/hub/events/starsavior-events.html", kind: event }
+- { label: "StarSavior coupon 26THXCAPTAIN1ST expires", game: starsavior, ends: "2027-01-13T14:59:00Z", url: "/hub/codes/starsavior-codes.html", kind: event }
