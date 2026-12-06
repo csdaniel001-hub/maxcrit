@@ -1,0 +1,2 @@
+
+- 2026-12-06: v9.4.1 section added; checked against Com2uS Steam announcement: Dimension Arena Beta S2 Dec 2 7:00 PM PST (Dec 3 03:00 UTC) to Dec 31 6:59 AM PST (14:59 UTC), 4v4, 69 Light + 76 Dark, same-attribute damage -30%; Avg. Record (30x); Rift average score; collection filters; Siege base shortcut; Fire ToC Dec 6-13, 100,000 score = 10 Mystical Scrolls; Dec check-in. published_at restored.

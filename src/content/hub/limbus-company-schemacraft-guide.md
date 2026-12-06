@@ -1,47 +1,64 @@
 ---
-title: "Limbus Company Schemacraft Beta guide: unlock, teams, combat and rewards"
-seo_title: "Limbus Company Schemacraft Guide: Teams and Rewards"
-summary: "How to unlock Schemacraft Beta in Limbus Company, pick a Manual or Randomized Team, manage dice rolls and E.G.O resources, and earn Schemacraft Pass rewards."
-keyword: "Limbus Company Schemacraft"
-published_at: 2026-11-25T23:50:00Z
+title: 'Limbus Company Schemacraft Beta guide: unlock, teams, combat and rewards'
+seo_title: 'Limbus Company Schemacraft Guide: Teams and Rewards'
+summary: How to unlock Schemacraft Beta in Limbus Company, pick a Manual or Randomized Team, manage dice rolls and E.G.O resources, and earn Schemacraft Pass rewards.
+keyword: Limbus Company Schemacraft
 hub_type: guides
 tier: 2
-updated_at: 2026-11-29T23:55:00Z
-review_by: 2026-12-03
-genres: [rpg]
-topics: [gacha]
-platforms: [ios, android, pc]
-titles: [limbus-company]
+review_by: 2026-12-10
+genres:
+- rpg
+topics:
+- gacha
+platforms:
+- ios
+- android
+- pc
+titles:
+- limbus-company
 tldr:
-  - "Clear every stage of Chapter 9.5 and Chapter 10 to unlock Schemacraft on the Drive tab. Entry is free."
-  - "A Randomized Team gets 10 Cost and <b>40% more Schemacraft Pass EXP</b>; a Manual Team gets 6 Cost."
-  - "Each Schema zone gives you 5 dice rolls before Schema Deformation starts strengthening enemies."
-  - "E.G.O resources reset every battle and start at half your team's Attack Skills of each Sin Affinity, rounded down."
-  - "Pass EXP caps at 1,000 a week (reset Wednesday 21:00 UTC); Pass Level 10 gives a Nominable Announcer Ticket."
+- Clear every stage of Chapter 9.5 and Chapter 10 to unlock Schemacraft on the Drive tab. Entry is free.
+- A Randomized Team gets 10 Cost and <b>40% more Schemacraft Pass EXP</b>; a Manual Team gets 6 Cost.
+- Each Schema zone gives you 5 dice rolls before Schema Deformation starts strengthening enemies.
+- E.G.O resources reset every battle and start at half your team's Attack Skills of each Sin Affinity, rounded down.
+- Pass EXP caps at 1,000 a week (reset Wednesday 21:00 UTC); Pass Level 10 gives a Nominable Announcer Ticket.
 sources:
-  - { title: "Project Moon: New Content - Schemacraft Beta (Steam, November 24, 2026)", url: "https://store.steampowered.com/news/app/1973530/view/667256672057558433", primary: true }
-  - { title: "Project Moon: 2026, Nov. 26th Scheduled Update Notice (Steam)", url: "https://store.steampowered.com/news/app/1973530/view/667256672057558019" }
-  - { title: "Project Moon: Regarding Schemacraft and E.G.O Synergies Going Forward (Steam, November 27, 2026)", url: "https://store.steampowered.com/news/app/1973530/view/667257305800115809" }
-image: "/assets/img/limbus-company-schemacraft-guide.jpg"
-image_source: "https://apps.apple.com/us/app/limbus-company/id6444112366"
-image_credit: "Project Moon"
-image_alt: "Official Limbus Company App Store screenshot of a battle"
-image_status: "candidate"
+- title: 'Project Moon: New Content - Schemacraft Beta (Steam, November 24, 2026)'
+  url: https://store.steampowered.com/news/app/1973530/view/667256672057558433
+  primary: true
+- title: 'Project Moon: 2026, Nov. 26th Scheduled Update Notice (Steam)'
+  url: https://store.steampowered.com/news/app/1973530/view/667256672057558019
+- title: 'Project Moon: Regarding Schemacraft and E.G.O Synergies Going Forward (Steam, November 27, 2026)'
+  url: https://store.steampowered.com/news/app/1973530/view/667257305800115809
+- title: 'Project Moon: Schemacraft Beta Survey Notice (December 3, 2026)'
+  url: https://store.steampowered.com/news/app/1973530/view/667257940512604677
+- title: 'Project Moon: official Steam announcements (survey and December 3 hotfix)'
+  url: https://steamcommunity.com/app/1973530/announcements/
+- title: 'Project Moon: December 3 known issues and hotfix ETA'
+  url: https://steamcommunity.com/app/1973530/announcements/detail/1844751498230978/
+image: /assets/img/limbus-company-schemacraft-guide.jpg
+image_source: https://apps.apple.com/us/app/limbus-company/id6444112366
+image_credit: Project Moon
+image_alt: Official Limbus Company App Store screenshot of a battle
+image_status: candidate
+published_at: 2026-11-25T23:50:00Z
+updated_at: '2026-12-06T22:19:44Z'
 ---
 
-Schemacraft moves the important decisions in Limbus Company out of the fight. Combat Progression is automated, so instead of picking every Skill you draft a team, set Deployment Orders and Defense Strategy, decide when to spend E.G.O, and choose a route and rewards between battles. The beta arrives with the November 26 update and lets you field Identities you don't own, with lower upgrade caps than the ones you do.
 
-Project Moon calls this a playable beta that will keep changing after launch. This guide follows the rules in its November 24 notice and will be updated as the mode changes.
+Schemacraft moves the important decisions in Limbus Company out of the fight. Combat Progression is automated, so instead of picking every Skill you draft a team, set Deployment Orders and Defense Strategy, decide when to spend E.G.O, and choose a route and rewards between battles. The beta arrived with the November 26 update and lets you field Identities you don't own, with lower upgrade caps than the ones you do.
+
+Last checked: December 6, 2026.
 
 ## How to unlock Schemacraft
 
 Clear all stages of Chapter 9.5 "Mnestic Experience" and Chapter 10 "The Gaze Bearing". The Schemacraft button on the Drive tab then becomes active. Runs cost no Enkephalin or Enkephalin Modules.
 
-Schemacraft has its own pass. It does not raise Limbus Pass levels or EXP, and nothing you do in it counts toward Limbus Pass Missions.
+Schemacraft has its own pass, so its progression neither raises Limbus Pass levels or EXP nor counts toward Limbus Pass Missions.
 
 ## Manual Team or Randomized Team
 
-Your Starting Team holds up to 4 Sinners. Each Identity has a Cost based on its rarity and release date.
+Your Starting Team holds up to 4 Sinners, with each Identity carrying a Cost based on its rarity and release date.
 
 | Starting Team | Cost budget | Pass EXP |
 |---|---|---|
@@ -54,7 +71,7 @@ Pick a Manual Team when you want a specific lineup or want to learn how one play
 
 ## Owned and unowned Identities
 
-You can draft Identities and E.G.O you haven't obtained, but they upgrade less.
+You can draft Identities and E.G.O you haven't obtained, although their upgrade caps are lower than those for owned copies.
 
 | | Owned on your account | Not owned |
 |---|---|---|
@@ -83,7 +100,7 @@ E.G.O is your direct intervention:
 - **Drag** it onto an enemy to choose the target.
 - **Drag down** to Overclock.
 
-Each battle allows up to 2 retries, and forfeiting a stage uses one. Losing or forfeiting with no retries left ends the run. A run also ends when you clear the final boss of Schema 5 or choose Forfeit Schemacraft Run in the options menu. Pause and Exit lets you continue later or restart with a new team.
+Each battle allows up to 2 retries, with a forfeited stage consuming one; losing or forfeiting when none remain ends the run. You can also end a run through Forfeit Schemacraft Run in the options menu. Pause and Exit lets you continue later or restart with a new team.
 
 ## Plan your team around E.G.O resources
 
@@ -117,7 +134,13 @@ Pass Level 10 gives the Nominable Announcer Ticket [Yisang Exchange] (Schemacraf
 
 Project Moon has changed its plans for Synergies since launch. Schemacraft-exclusive Synergies will give themed teams stat boosts and visual effects, sit at E.G.O Threadspin Tier 3 and only work inside Schemacraft. E.G.O Synergies at Tiers 4 and 5 are a separate system for the rest of the game.
 
-E.G.O will also be Threadspinnable up to Tier 5 during a run, including E.G.O you don't own, so you won't need to Threadspin on your account to use the Schemacraft Synergies once they arrive. The 4th Match Flame Synergy stays as released. A Schemacraft survey starts December 3, and Project Moon will share its improvement plans after that, so it's sensible to hold your Threadspin materials for now.
+E.G.O will also be Threadspinnable up to Tier 5 during a run, including E.G.O you don't own, so you won't need to Threadspin on your account to use the Schemacraft Synergies once they arrive. The 4th Match Flame Synergy stays as released. Project Moon plans to share its improvements after gathering feedback.
+
+## December 3 achievement hotfix and survey
+
+Clearing the Schema 6 Boss Encounter wasn't fulfilling the "Clear Schema 5 Boss Encounter" achievement condition, which blocked 41 achievements across Loadout (24), Cohesion (4), Crafting (12) and Obstacles (1). Project Moon scheduled a hotfix for December 3 at 09:00 UTC that applies when you restart the game, with no separate client update, and promised to clear the achievements retroactively for Managers who finished their runs before it went out, on a schedule it will announce separately.
+
+If you've played the beta, you can also submit feedback through the [Schemacraft survey](https://forms.gle/SA4LoQeaCz8RxHHL7) before December 9 at 14:59 UTC. The survey takes approximately 20 minutes, asks for your in-game UID and accepts one response per account.
 
 ## First-run checklist
 

@@ -71,3 +71,5 @@
 - { label: "StarSavior: Butterfly Dream: Lacy banner ends", game: starsavior, ends: "2026-12-17T19:00:00Z", url: "/hub/banners/starsavior-banners.html", kind: banner }
 - { label: "StarSavior: Memoirs of a Year Yet to Come events end", game: starsavior, ends: "2026-12-24T19:00:00Z", url: "/hub/events/starsavior-events.html", kind: event }
 - { label: "StarSavior coupon 26THXCAPTAIN1ST expires", game: starsavior, ends: "2027-01-13T14:59:00Z", url: "/hub/codes/starsavior-codes.html", kind: event }
+- { label: "Limbus Company Schemacraft Beta survey closes", game: limbus-company, ends: "2026-12-09T14:59:00Z", url: "/hub/guides/limbus-company-schemacraft-guide.html", kind: event }
+- { label: "Summoners War Dimension Arena Beta Season 2 ends", game: summoners-war, ends: "2026-12-31T14:59:00Z", url: "/hub/patch-trackers/summoners-war-patch-notes.html", kind: event }

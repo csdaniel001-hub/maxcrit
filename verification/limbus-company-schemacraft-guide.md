@@ -13,3 +13,5 @@ Calculated: Thursday 06:00 KST = Wednesday 21:00 UTC. Gloom example 5/2 = 2, 6/2
 INTERPRETATION (editorial, from verified premises): Randomized Team as the stronger start for pass progress (more Cost + 40% EXP, conditional on survival); spending Reshuffles toward shared Sin Affinities (follows from the resource formula); staying within 5 rolls unless a detour fills a gap (Deformation rule); Uptie IV only in Schemas 4–5 (cap rule); Temptation costs rolls.
 
 Update triggers: live release (check UI names against the preview, notice warns images may differ), any Schemacraft adjustment notice, review_by 2026-12-03.
+
+- 2026-12-06: hotfix section rewritten by Claude from the Dec 3 notice (re-read): 'Clear Schema 5 Boss Encounter' not fulfilled when clearing Schema 6; 41 achievements Loadout 24/Cohesion 4/Crafting 12/Obstacles 1; ETA Dec 3 18:00 KST = 09:00 UTC; restart, no client update; retroactive clears with schedule TBA. Notice confirms Schema 6 exists, so the fixed 'ends at Schema 5' line was removed. Survey deadline Dec 9 23:59 KST = 14:59 UTC per survey notice. published_at restored.
