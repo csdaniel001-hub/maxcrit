@@ -1025,3 +1025,10 @@ stella-sora:
   appstore: "https://apps.apple.com/us/app/stella-sora/id6738407069"
   googleplay: "https://play.google.com/store/apps/details?id=com.YoStarEN.StellaSora"
   status: "Live"
+star-sailors:
+  name: "Star Sailors"
+  publisher: "Com2uS Holdings"
+  official: "https://starsailors.com2us.com/en"
+  appstore: "https://apps.apple.com/us/app/star-sailors/id6749404408"
+  googleplay: "https://play.google.com/store/apps/details?id=com.com2usholdings.starsailors.android.google.global.normal"
+  status: "Live"
