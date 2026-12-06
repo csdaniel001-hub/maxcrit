@@ -1011,3 +1011,17 @@ archero-2:
   appstore: "https://apps.apple.com/us/app/archero-2/id6502820653"
   googleplay: "https://play.google.com/store/apps/details?id=com.xq.archeroii"
   status: "Live"
+silver-palace:
+  name: "Silver Palace"
+  publisher: "Elementa Games"
+  official: "https://silverpalace.elementagames.com/en-us"
+  appstore: "https://apps.apple.com/us/app/silver-palace/id6758292278"
+  googleplay: "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google"
+  status: "Launches December 14, 2026"
+stella-sora:
+  name: "Stella Sora"
+  publisher: "Yostar"
+  official: "https://stellasora.global/"
+  appstore: "https://apps.apple.com/us/app/stella-sora/id6738407069"
+  googleplay: "https://play.google.com/store/apps/details?id=com.YoStarEN.StellaSora"
+  status: "Live"

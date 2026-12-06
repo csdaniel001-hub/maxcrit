@@ -1,0 +1,44 @@
+---
+title: "Silver Palace launches December 14 with Cinderella, Red Rose and a 1,600-crystal launch code"
+seo_title: "Silver Palace global launch: December 14, banners, code"
+summary: "Elementa's detective RPG Silver Palace launches December 14 with Version 1.0, limited Cinderella and Red Rose banners, a free 5-star and code SILVERPALACE1214."
+keyword: "Silver Palace launch"
+genres: [rpg]
+topics: [gacha]
+platforms: [ios, android]
+published_at: "2026-12-06T19:07:00Z"
+titles: [silver-palace]
+tier: 2
+review_by: "2026-12-15"
+sources:
+  - { title: "Silver Palace: Official Launch Special Preview Information Overview (December 5, 2026)", url: "https://silverpalace.elementagames.com/en-us/newsDetail?id=228", primary: true }
+  - { title: "Silver Palace on the App Store", url: "https://apps.apple.com/us/app/silver-palace/id6758292278" }
+tldr:
+  - "Silver Palace launches worldwide on <b>December 14</b>, opening with Version 1.0, Burned to Cinders, until January 24, 2027."
+  - "Cinderella and Red Rose head the limited banners, and the beginner banner guarantees a 5-star within 50 Revelations."
+  - "Code <b>SILVERPALACE1214</b> gives 1,600 Reactor Crystals and more from launch until December 21, 15:59 UTC."
+image: "/assets/img/silver-palace-global-launch-december-14-banners-code.jpg"
+image_url: "https://s.elementagames.com/uploads/file/20260624/3ae4043903b25b0ac443b70209ce4c06.jpg"
+image_source: "https://silverpalace.elementagames.com/en-us"
+image_credit: "Elementa"
+image_alt: "Official Silver Palace key art"
+image_status: "approved"
+---
+
+Silver Palace, Elementa's detective RPG set in the fairy-tale city of Silvernia, launches worldwide on December 14, and its official launch preview lays out the first two months in detail: Version 1.0, Burned to Cinders, runs from launch until January 24, 2027, and the next version, Of Bygone Dreams and First Snow, takes over from January 25 until February 18 (UTC+8). You play a once-celebrated detective who returns to Silvernia and reopens the agency left behind, chasing crimes and conspiracies through characters drawn from fairy tales and fables.
+
+## Launch banners
+
+Two Limited-Time Repertoire banners open the gacha, each built around a 5-star from a darker take on a familiar story: Cinderella, an Outlaw, in The Ant's Revenge, and Red Rose, a Saviour, in The Rose Upon the Rood of Blood. Each has a matching Limited-Time Monologue, The Burning Stone Mystery for Cinderella and The Bloodbath Mystery for Red Rose, while Starlight Gleaning offers the outfit Ashley: Night of Enchantment and the mount Silverium Pegasus: Nightstride.
+
+New players also get the Debut Performance banner, A New Curtain Rises, which guarantees a 5-star character within 50 Revelations from a lineup of Rex, Gratia, Tinsley, Cynthia II and Morgane. Before you pull on a limited banner, open its details in the game at launch for its exact dates and pity.
+
+## Free rewards and the launch code
+
+The launch events hand out a lot before you spend anything. Fortnight of Deduction, the login event, gives the 5-star Cynthia II | Luna's Scion, her Motive: The Daydream Mystery, the mount Silverium Pegasus: Zephyr, 10 Judgement Shots and 20 Simulation Shots, while A Tale of Growth adds 1,200 Reactor Crystals and 50 Simulation Shots, Vestigia another 1,400 Reactor Crystals and 20 Simulation Shots, and the pre-registration milestone 20 more Simulation Shots. Every 160 Reactor Crystals exchange for one Judgement Shot, Deduction Shot or Simulation Shot.
+
+On top of that, the code SILVERPALACE1214 works from launch until December 21 at 23:59 (UTC+8), which is 15:59 UTC, and pays out 1,600 Reactor Crystals, 30,000 Ounces, 40 The Science of All Things: Volume 1, 40 Paper Bookmark of Conspiracy, 10 Instant Cache Crates, 4 Standard Polymerised Concentrate, and one each of Everburning Chainsword, Embryo in a Bottle and Twin Argent Strands. You redeem it on the official Silver Palace website, once per character, and the rewards wait in your in-game mail for 30 days.
+
+## What comes after launch
+
+A new deduction event, Curious Deduction: The Séance Mystery, is listed as coming soon, and Elementa has lined up collaborations with Anipop, the Conan Doyle Estate, UME California, CoCo Bubble Tea, Good Smile Arts and FuRyu, along with an official merch store, all marked as coming soon. The Conan Doyle Estate panel on the preview shows the Sherlock Holmes silhouette.
