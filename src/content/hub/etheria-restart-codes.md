@@ -1,60 +1,67 @@
 ---
 title: 'Etheria: Restart codes (December 2026)'
 seo_title: 'Etheria: Restart codes (December 2026)'
-summary: 'Etheria: Restart codes for December 2026: the official SS7 code ETHERIASS7 for 10 Anima Prototypes, plus ETHERIASS6, with redemption steps.'
+summary: 'Claim the official Etheria: Restart SS7 code for 10 Anima Prototypes and try ETHERIACYXKC before its reported December
+  23 deadline.'
 keyword: 'etheria: restart codes'
-published_at: '2026-11-26T22:36:00Z'
-hub_type: codes
 genres:
 - rpg
-topics:
-- gacha
 platforms:
 - ios
 - android
 titles:
 - etheria-restart
-tldr:
-- 2 codes listed, including the official SS7 code, checked December 3, 2026.
-- Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-03T13:35:00Z'
 sources:
-- title: 'XD: Etheria: Restart SS7 season preview (official)'
+- title: 'XD: SS7 season preview'
   url: https://etheria.xd.com/us/previewss7/
   primary: true
-- title: Respawndex code tracker
+- title: 'Pocket Gamer: Etheria Restart codes'
+  url: https://www.pocketgamer.com/etheria-restart/codes/
+- title: 'Mobile Codes: Etheria Restart'
+  url: https://mobile.gamesror.com/codes/etheria-restart
+- title: 'Prior tracker: Respawndex'
   url: https://respawndex.com/codes/etheria-restart
-- title: Genz Game Code tracker
+- title: 'Prior tracker: Genz Game Code'
   url: https://genzgamecode.com/games/etheria-restart/
-image: "/assets/img/etheria-restart-codes.jpg"
-image_url: "https://play-lh.googleusercontent.com/LnK9b-StB-dr3O9Q4OwcrzWS9jRJCdKkoMR1XoPuNaXBy18X4AKwojJr4zHrGgb8DmP7gW7qrc0pOdiWuzPLzw=w1920"
-image_source: "https://play.google.com/store/apps/details?id=com.xd.etheria.gp.glb"
-image_credit: "XD Entertainment"
-image_alt: "Official Etheria: Restart Phantom Pursuit artwork"
-image_status: "candidate"
+hub_type: codes
+topics:
+- gacha
+published_at: '2026-11-26T22:36:00Z'
+tldr:
+- ETHERIASS7 gives 10 Anima Prototypes.
+- ETHERIACYXKC has a reported December 23, 15:59 UTC deadline.
+- Some codes may be deactivated, used up or region-locked.
+image: /assets/img/etheria-restart-codes.jpg
+image_url: https://play-lh.googleusercontent.com/LnK9b-StB-dr3O9Q4OwcrzWS9jRJCdKkoMR1XoPuNaXBy18X4AKwojJr4zHrGgb8DmP7gW7qrc0pOdiWuzPLzw=w1920
+image_source: https://play.google.com/store/apps/details?id=com.xd.etheria.gp.glb
+image_credit: XD Entertainment
+image_alt: 'Official Etheria: Restart Phantom Pursuit artwork'
+image_status: candidate
+updated_at: '2026-12-06T18:46:44Z'
 ---
 
-XD's official SS7 season page lists a new gift code, ETHERIASS7, for 10 Anima Prototypes. Redeem it first. The older ETHERIASS6 code from last season is still reported as working on two code trackers.
+Etheria: Restart's official SS7 gift code, ETHERIASS7, gives 10 Anima Prototypes, while Pocket Gamer lists ETHERIACYXKC with a reported deadline of December 23 at 15:59 UTC.
+
+Codes may already be deactivated, used up or region-locked, so enter each one exactly as shown before moving to the next.
 
 ## Current Etheria: Restart codes
 
 | Code | Reward | Availability |
 | --- | --- | --- |
 | `ETHERIASS7` | 10 Anima Prototype | Official SS7 code; no end date listed |
-| `ETHERIASS6` | 10 Anima Prototype | Reported available; no listed end date |
+| `ETHERIACYXKC` | Gift rewards | Reported through Dec 23, 15:59 UTC |
+| `ETHERIASS6` | 10 Anima Prototype | Previously reported; no listed end date |
 
-The SS7 page gives no deadline for ETHERIASS7. The December 23 date on that page is the end of the Sol Badguy banner, not the code. Codes from earlier seasons can close without notice, so if ETHERIASS6 fails, it has most likely ended.
+Try the SS7 gift code and the December 23 code before older promotions such as ETHERIASS6, which may have closed without notice.
 
 ## How to redeem Etheria: Restart codes
 
 1. Finish the introductory tutorial if the main menu is still locked.
 2. Open the main menu and enter Settings.
-3. Go to Other and find Redeem Code.
+3. Go to Other and select Redeem Code.
 4. Enter the code exactly as listed and submit it.
-5. Check the in-game Mail section for your reward.
-
-The redemption menu may be unavailable while a new account is still in the tutorial, so finish that first. Codes are for Etheria: Restart only, not for other XD games.
+5. Open the in-game Mail section and collect the reward.
 
 ## Why a code may fail
 
-Some codes may already be deactivated, used up or region-locked. If a code is refused, check the capitalization and remove any spaces at the start or end of the string. Each code works once per account, so an account that claimed it during the original promotion gets an error. Older launch and community codes are left out because trackers disagree on whether they still work.
+If a code is refused, check the capitalization and remove any spaces at the beginning or end. Each code works once per account, so an account that claimed it during the original promotion cannot claim the same reward again.

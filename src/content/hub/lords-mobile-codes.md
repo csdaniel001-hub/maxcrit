@@ -1,10 +1,9 @@
 ---
 title: 'Lords Mobile codes (December 2026): every reported code and reward'
 seo_title: 'Lords Mobile codes: December 2026 rewards'
-summary: 11 reported Lords Mobile gift codes for December 2026, including the Transformers collab codes, with rewards, the standard bundle and how to redeem them.
+summary: The reported Lords Mobile Dune code LMDUNE2026 runs through December 31, alongside previously listed gift codes and
+  steps to claim rewards.
 keyword: Lords Mobile codes
-hub_type: codes
-published_at: '2026-11-24T19:35:00Z'
 genres:
 - strategy
 platforms:
@@ -13,32 +12,44 @@ platforms:
 - pc
 titles:
 - lords-mobile
-updated_at: '2026-12-01T20:30:00Z'
 sources:
 - title: Official IGG Exchange Center
   url: https://lordsmobile.igg.com/gifts/
-- title: pocketgamer.com
+  primary: true
+- title: 'MEmu: Lords Mobile December codes'
+  url: https://www.memuplay.com/blog/lords-mobile-codes.html
+- title: 'MrGuider: Lords Mobile codes'
+  url: https://www.mrguider.org/codes/lords-mobile-codes-redeem/
+- title: 'Pocket Gamer: Lords Mobile codes'
   url: https://www.pocketgamer.com/lords-mobile/codes/
-- title: gamedexx.com
+- title: 'Prior tracker: GameDexx'
   url: https://gamedexx.com/en/codes/lords-mobile/
+hub_type: codes
+published_at: '2026-11-24T19:35:00Z'
 tldr:
-- <b>11 codes</b> were reported as active, compared against trackers on December 1, 2026.
-- LMWCSGO and IGG20TH carry the largest rewards.
-- Redeem through IGG's Exchange Center or the in-game Redemption Code menu.
-- Some codes may already be deactivated, used up or region-locked.
-image: "/assets/img/lords-mobile-codes.jpg"
-image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/31/ab/9431ab12-5428-aca9-f620-2e52bd2b5f9e/7.jpg/2600x2600bb.jpg"
-image_source: "https://apps.apple.com/us/app/lords-mobile-kingdom-wars/id1071976327"
-image_credit: "IGG"
-image_alt: "Official App Store screenshot of Lords Mobile: Kingdom Wars"
-image_status: "candidate"
+- LMDUNE2026 is reported to run through December 31 (UTC-5).
+- Older entries from the December 1 list are retained below.
+- Codes may be deactivated, used up or region-locked.
+image: /assets/img/lords-mobile-codes.jpg
+image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/31/ab/9431ab12-5428-aca9-f620-2e52bd2b5f9e/7.jpg/2600x2600bb.jpg
+image_source: https://apps.apple.com/us/app/lords-mobile-kingdom-wars/id1071976327
+image_credit: IGG
+image_alt: 'Official App Store screenshot of Lords Mobile: Kingdom Wars'
+image_status: candidate
+updated_at: '2026-12-06T18:46:44Z'
 ---
 
-Lords Mobile is running its Transformers collaboration, and IGG has put out codes for it alongside the usual seasonal ones. The list below holds the codes public trackers still list as active, compared on December 1, 2026.
+Lords Mobile has a new reported gift code, LMDUNE2026, listed through December 31 in UTC-5 by MEmu and MrGuider. Start with this code before working through the older December promotions, whose availability may have changed since December 1.
 
-Every code here comes from public trackers. IGG codes may be deactivated early, run out of claims and be used up, or stay locked to certain regions' servers, so if the Exchange Center refuses one, try another. Several codes use lowercase letters, so match the case exactly.
+Codes may already be deactivated, used up or region-locked. Several older codes use lowercase letters, so match the case exactly when entering them.
 
 ## Latest Lords Mobile gift codes
+
+| Code | Reward | Expiry |
+| --- | --- | --- |
+| `LMDUNE2026` | Gift rewards (reported) | Dec 31 (UTC-5, reported) |
+
+The following codes appeared in our December 1 list, and older offers may close without notice even if no expiry was listed.
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
@@ -54,9 +65,7 @@ Every code here comes from public trackers. IGG codes may be deactivated early, 
 | `BARONSFANFARE` | Standard bundle | No end date listed |
 | `LMTIKTOK1M` | Standard bundle | No end date listed |
 
-The standard bundle is 200 Artifact Coins, 2,000 Energy, a 3-hour Speed Up, a 3-hour Research Speed Up and one Relocator. The Relocator is the most useful part if your guild plans to move.
-
-Start with LMWCSGO and IGG20TH, which carry the largest rewards. We left out CYBERTRON26, TFRACEWAY and IGGWC2026 because Pocket Gamer lists them as both active and expired, and lmsocialmedia because one tracker lists it as active and another as expired. PUMPKIN2026 ended on November 30 (UTC-5), and LORDSROLLOUT on October 31.
+The standard bundle includes 200 Artifact Coins, 2,000 Energy, a 3-hour Speed Up, a 3-hour Research Speed Up and a Relocator. If your guild plans to move, the Relocator can be a useful reward.
 
 ## How to redeem Lords Mobile codes
 
@@ -65,8 +74,8 @@ Start with LMWCSGO and IGG20TH, which carry the largest rewards. We left out CYB
 3. Enter a gift code and claim it.
 4. Collect the reward from your in-game mail.
 
-In the game, you can also tap the settings gear and scroll to Redemption Code.
+You can also tap the settings gear in the game and scroll to Redemption Code.
 
 ## Why might a code fail?
 
-Capitals trip up the lowercase codes most often, and an expired deadline comes next. Some offers stop at a fixed claim limit or need an updated client. The Exchange Center asks for your IGG ID or player name only, so keep your password off any outside generator.
+Check the capitalization of codes such as rainforest before trying again, as some older offers also stop at a fixed claim limit or need an updated client.
