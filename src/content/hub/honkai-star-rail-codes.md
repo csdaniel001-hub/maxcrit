@@ -1,7 +1,7 @@
 ---
-title: 'Honkai: Star Rail codes (December 2026): every reported code and reward'
+title: 'Honkai: Star Rail codes (December 2026): active codes, rewards and what expired'
 seo_title: 'Honkai: Star Rail codes: December 2026 rewards'
-summary: '10 reported Honkai: Star Rail codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+summary: 'Nine Honkai: Star Rail codes reported active on December 7, 2026, with rewards, the code that expired this month and how to redeem them.'
 keyword: 'Honkai: Star Rail codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - honkai-star-rail
-updated_at: '2026-12-01T21:10:00Z'
+updated_at: '2026-12-07T09:27:00Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/hsr/codes/
@@ -21,12 +21,10 @@ sources:
   url: https://hsraha.org/codes/
 - title: gachage.win
   url: https://gachage.win/en/hsr/codes/
-- title: pcgamer.com
-  url: https://www.pcgamer.com/honkai-star-rail-codes/
 tldr:
-- <b>10 codes</b> were reported as active on December 1, 2026.
-- Redeem through the official page (the official Star Rail redemption page) or in the game.
-- Some codes may already be deactivated, used up or region-locked.
+- <b>9 codes</b> were reported active on December 7, 2026, eight of them by at least two trackers.
+- <b>NS4DU8AAGXBP</b> was marked expired on December 2, so we have moved it out of the active list.
+- Redeem on the official Star Rail gift page or through Redemption Code in the game.
 image: "/assets/img/honkai-star-rail-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/bc/e5/48bce57e-b3d7-559c-0edf-60390e94ec37/EN-2622_U00d71206-0-4.7KV.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/honkai-star-rail/id1599719154"
@@ -35,52 +33,57 @@ image_alt: "Official App Store screenshot of Honkai: Star Rail"
 image_status: "candidate"
 ---
 
-Every extra Stellar Jade counts when you are saving for a Warp. These codes offer currency, Fuel and other Trailblazing supplies.
+Honkai: Star Rail's code list changed at the start of December: one 50 Stellar Jade code dropped out, a new one with the same reward was reported in its place, and the long-running 60 Stellar Jade codes are all still listed. HoYoverse doesn't publish a master list of active codes, so this page is built from three code trackers, each read on December 7, 2026, and it says plainly where they disagree.
 
-This list was compiled from code trackers' public lists on December 1, 2026. Any code may be deactivated, used up or region-locked by the time you try it. Copy the capitals exactly into Redemption Code or the HoYoverse gift page.
+None of the trackers gives an end date for any active code, and any code here may already have been deactivated by the time you try it. Treat every row as "reported active", enter the capitals exactly as written, and redeem early, because codes are withdrawn without notice.
 
-## Latest Honkai: Star Rail codes
+## Active Honkai: Star Rail codes
 
-| Code | Reward | Expiry |
+| Code | Reward | Listed as active by |
 | --- | --- | --- |
-| `NS4DU8AAGXBP` | 50 Stellar Jade; 10,000 Credit | No end date given |
-| `AEONAHA` | 3 Traveler’s Guide; 2 Aeon Balloon | No end date given |
-| `5S6ZHRWTDNJB` | 60 Stellar Jade | No end date given |
-| `4TKSX77Y58QK` | 30 Stellar Jade; 3 Traveler’s Guide; 5 Condensed Aether; 4 Lost Gold Fragment; 20,000 Credit | No end date given |
-| `STARRAILGIFT` | 50 Stellar Jade; 10,000 Credit; 2 Traveler’s Guide; 5 Bottled Soda | No end date given |
-| `IFYOUAREREADINGTHIS` | 60 Stellar Jade; 1 Fuel | No end date given |
-| `FAREWELL` | 60 Stellar Jade; 1 Fuel | No end date given |
-| `CREATIONNYMPH` | 60 Stellar Jade; 1 Fuel | No end date given |
-| `OMEGA` | 60 Stellar Jade; 1 Fuel | No end date given |
-| `CTK5DRQVT48F` | Not listed | No end date given |
+| `STARRAILGIFT` | 50 Stellar Jade, 10,000 Credit, 2 Traveler's Guide, 5 Bottled Soda | All three trackers |
+| `OMEGA` | 60 Stellar Jade, 1 Fuel | All three trackers |
+| `CREATIONNYMPH` | 60 Stellar Jade, 1 Fuel | All three trackers |
+| `FAREWELL` | 60 Stellar Jade, 1 Fuel | All three trackers |
+| `IFYOUAREREADINGTHIS` | 60 Stellar Jade, 1 Fuel | All three trackers |
+| `AEONAHA` | 3 Traveler's Guide, 2 Aeon Balloon | All three trackers |
+| `5S6ZHRWTDNJB` | 60 Stellar Jade | Two trackers |
+| `4TKSX77Y58QK` | 30 Stellar Jade, 3 Traveler's Guide, 5 Condensed Aether, 4 Lost Gold Fragment, 20,000 Credit | Two trackers |
+| `7B4VU9SSYEVT` | 50 Stellar Jade, 10,000 Credit | One tracker (the newest code, added December 2) |
 
-Older codes may already have been used on your Trailblazer account. The sources disagree on how many older codes remain active.
+If every code works on your account, the list is worth 430 Stellar Jade in total, which is a little under three Warps at 160 Stellar Jade each. The five codes at the top have been around the longest, some since 2025 or earlier, so a returning account may find it has already used them.
 
-## How to use this list
+## What changed in December
 
-All ten are undated, so start with the 60 Stellar Jade codes. A code goes to one account only, and a Trailblazer on a different server can't claim it twice. Rewards are sent to Mail, so collect them before you plan the next Warp.
+`NS4DU8AAGXBP` (50 Stellar Jade, 10,000 Credit) was marked expired by Gachafeed on December 2. The other two trackers still show it, one of them with a note about the disagreement, but Gachafeed's list is the most recently checked of the three, so we have moved the code to the expired list instead of leaving it among the working ones. `7B4VU9SSYEVT` appeared the same day with an identical reward. So far only Gachafeed has reported it on its own account, which is why it sits at the bottom of the table.
 
-## Expired or retired codes
+A tenth string, `CTK5DRQVT48F`, appears on two trackers without any reward attached. We have left it out of the table until someone can say what it gives.
 
-`AHABLESSYOU`, `RT4BPNA8FBS3`.
+## Expired codes
+
+`NS4DU8AAGXBP`, `AHABLESSYOU`, `NEVERGONNAGIVE`, `NEVERGONNAMAKE`, `RT4BPNA8FBS3`, `DSLSPNBREASP`, `PEARLAPPRAISE`.
+
+The three Version 4.7 broadcast codes on that list (`AHABLESSYOU`, `NEVERGONNAGIVE` and `NEVERGONNAMAKE`, 100 Stellar Jade each) ended on October 31, a day after the broadcast. That is the usual pattern for broadcast codes, and it is the reason to redeem those on the day they are shown.
 
 ## How to redeem Honkai: Star Rail codes
 
+### In the game
+
 1. Open the phone menu.
 2. Select the three-dot menu beside your Trailblazer profile.
-3. Choose Redemption Code and enter the string.
-4. Confirm and claim the reward from Mail.
+3. Choose Redemption Code and enter the code.
+4. Confirm, then collect the reward from Mail.
 
-### Redeem online
+### On the web
 
-1. Open [the official Star Rail redemption page](https://hsr.hoyoverse.com/gift).
-2. Sign in with the HoYoverse account linked to your game, choose the server and character.
-3. Submit each code separately and claim the mail.
+1. Open [the official Star Rail gift page](https://hsr.hoyoverse.com/gift).
+2. Sign in with the HoYoverse account linked to your game, then choose your server and character.
+3. Submit each code separately and collect the reward from Mail in the game.
 
 ## Why is my code not working?
 
-Retype a failed code with care: capitals, spelling and no extra spaces. If that doesn't help, it might have expired, run out of redemptions, been claimed on your account already or belong to another server. Rely only on the phone menu's Redemption Code option or the official gift page.
+Each code works once per account, so the commonest cause is that you redeemed it months ago. Otherwise, retype it with care, checking the capitals and any stray spaces. If it still fails, the code has probably expired or reached its redemption limit. Only enter codes in the game's Redemption Code menu or on the official gift page, never on a third-party site that asks for your login.
 
-## Where to find new codes
+## When to expect new codes
 
-Star Rail codes come out in official announcements, version broadcasts and community channels. Broadcast codes can end before a monthly list is updated, so redeem them right away.
+HoYoverse gives out three codes during each version broadcast, and they last roughly a day. The next scheduled reveal is the Version 5.0 character preview on December 12, which HoYoverse announced in its [Terra Innominata teaser](/news/honkai-star-rail-5-0-terra-innominata-teaser-free-astra-yao.html), although it hasn't said whether that segment will carry codes.
