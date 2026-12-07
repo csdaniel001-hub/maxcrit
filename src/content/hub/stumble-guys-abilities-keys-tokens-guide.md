@@ -1,11 +1,12 @@
 ---
-title: "Stumble Guys abilities guide: Ability Keys, Tokens and the nine-level upgrade system"
-seo_title: "Stumble Guys Abilities Guide: Keys, Tokens & Levels"
-summary: "Understand the current Stumble Guys ability progression system, where to earn Keys and Tokens, and what changed for returning players."
-keyword: "Stumble Guys abilities"
+title: "Stumble Guys Ability Tokens and Keys: what they do, how to use them and where to get them"
+seo_title: "Stumble Guys Ability Tokens: What They Do, How to Use"
+summary: "Ability Tokens upgrade abilities in Stumble Guys and Ability Keys unlock them. How to use both, where to earn them free, and what the nine levels mean."
+keyword: "Stumble Guys ability tokens"
 hub_type: guides
 tier: 2
 published_at: '2026-12-01T22:20:00Z'
+updated_at: '2026-12-07T22:58:00Z'
 review_by: '2026-12-31'
 genres:
 - arcade
@@ -37,30 +38,42 @@ image_alt: "Official App Store screenshot of Stumble Guys"
 image_status: "candidate"
 ---
 
-Ability Keys and Ability Tokens do different jobs in Stumble Guys: Keys unlock abilities, while Tokens upgrade the ones you already own. If you're back after a long break, the old 15-level upgrade guides no longer apply, because version 0.100 redesigned the whole system.
+Ability Tokens upgrade the abilities you already own in Stumble Guys, and Ability Keys unlock new ones. That is the whole difference between the two, and it is the answer to most questions about them: if an ability is locked you need Keys, and if you want it stronger you need Tokens.
 
-## How ability progression works now
+Both currencies belong to the system that version 0.100 introduced, so guides written for the old 15-level abilities no longer describe what you see in the game.
 
-Each ability now has nine levels, and upgrades spend Ability Tokens along a fixed progression path instead of letting you pick a stat yourself. The three upgradeable stats are Cooldown plus two attributes specific to the ability, and a single upgrade doesn't always improve all three.
+## What Ability Tokens do and how to use them
 
-Cat Splat, added in version 0.104, shows how that works: its three stats are Cooldown, Stumble Strength and Area of Effect, you put Tokens into the ability as a whole, and the game decides which stat each level improves. The four ability slots on the main menu are the quickest way into your loadout.
+You spend Ability Tokens on an ability to raise its level, and each ability has nine levels. Open your loadout through the four ability slots on the main menu, which is the quickest way in, pick an ability you own and put Tokens into it.
 
-| Resource | Purpose | Where to earn it |
+What you don't do is choose which stat improves. Every ability has three upgradeable stats, Cooldown plus two that are specific to it, and the upgrades follow a fixed path: you pay for the level that follows, and the game decides which stat it raises. One upgrade doesn't always improve all three.
+
+Cat Splat, added in version 0.104, shows how that plays out. Its stats are Cooldown, Stumble Strength and Area of Effect, and you invest Tokens in Cat Splat as a whole instead of in any one of them.
+
+## What Ability Keys do
+
+Ability Keys unlock abilities you don't have yet. They can't be used to upgrade, in the same way that Tokens can't be used to unlock, so a pile of one won't make up for a shortage of the other.
+
+## How to get Ability Tokens and Ability Keys
+
+Both come from the same three places.
+
+| Resource | What it does | Where to earn it |
 |---|---|---|
-| Ability Keys | Unlock abilities | Stumble Pass, Stumble Journey and Ranked opportunities |
-| Ability Tokens | Upgrade owned abilities | Stumble Pass, Stumble Journey and Ranked opportunities |
+| Ability Keys | Unlock abilities | Stumble Pass, Stumble Journey and Ranked |
+| Ability Tokens | Upgrade owned abilities | Stumble Pass, Stumble Journey and Ranked |
 | Stars | Advance the Stumble Pass | Missions and other eligible activities |
 
-Do not confuse the Stars you earn toward the pass with the currency you use to upgrade an ability. Stars move you along the pass, and the pass pays out Keys and Tokens.
+Stars are the part that confuses people, because they sit alongside the other two without being spent on abilities at all. Stars move you along the Stumble Pass, and the pass is what pays out Keys and Tokens.
 
-## Where free-to-play players should start
+## Getting them without paying
 
-The free Stumble Pass includes opportunities to obtain both Keys and Tokens. Daily missions expire when they refresh, while Seasonal Missions remain available from their release until the end of the season. That makes daily objectives the more time-sensitive task when both types are available.
+The free track of the Stumble Pass includes both Keys and Tokens, so a free-to-play account can unlock and upgrade abilities by working through missions. Daily missions expire when they refresh, while Seasonal Missions stay available from their release until the season ends, which makes the daily ones the task to finish first whenever both are on offer.
 
-The paid Regular and Deluxe options offer additional rewards and access to the seasonal ability. Under the redesigned pass they are in-app purchases; Gems no longer activate them. Focus on the free reward track if your goal is to develop your existing loadout without spending money.
+The paid Regular and Deluxe passes add more rewards and access to the seasonal ability. Under the redesigned pass they are in-app purchases, and Gems no longer activate them.
 
-## What happened to my old level 15 abilities?
+## Why your old level 15 ability now says level 9
 
-Previously maxed abilities convert to level 9. A lower displayed level after the transition is not evidence that your ability was reset. The old system was compressed, and existing progress was mapped to the new levels. Individual stat distributions can change even when overall power is intended to remain aligned.
+Nothing was taken away. When the system changed, abilities that had been maxed at level 15 were converted to level 9, the new maximum, and existing progress below that was mapped onto the new scale. The spread of individual stats can differ from before even where overall power was meant to stay in line.
 
-Some former max-level effects were also removed or incorporated into the base ability. Punch and Rake, for example, received their former extra effects from level 1 under the redesign. Do not plan upgrades around a separate level-15 bonus: that progression endpoint belongs to the old system.
+Some of the old max-level effects were removed or folded into the base ability. Punch and Rake, for example, now have their former extra effects from level 1. There is no longer a separate bonus waiting at the top, so don't plan your upgrades around one.

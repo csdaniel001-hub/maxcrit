@@ -1,11 +1,12 @@
 ---
-title: "Geometry Dash: how to save and transfer your progress without losing it"
-seo_title: "Geometry Dash Save, Load & Account Transfer Guide"
-summary: "Move Geometry Dash progress to another device, understand how cloud saves merge, and fix common save-size and login errors."
-keyword: "Geometry Dash transfer progress"
+title: "How to transfer Geometry Dash data to another device, phone to PC included"
+seo_title: "How to Transfer Geometry Dash Data to Another Device"
+summary: "Transfer Geometry Dash data to a new phone or PC in five steps: Save on the old device, Load on the new one. Plus fixes for errors -5 and -11."
+keyword: "transfer Geometry Dash data"
 hub_type: guides
 tier: 2
 published_at: '2026-12-01T22:20:00Z'
+updated_at: '2026-12-07T22:58:00Z'
 review_by: '2026-12-31'
 genres:
 - arcade
@@ -34,34 +35,40 @@ image_alt: "Official App Store screenshot of Geometry Dash"
 image_status: "candidate"
 ---
 
-Moving Geometry Dash to another phone or computer takes two separate actions: save on the device that has your progress, then load on the destination device using the same Geometry Dash account. Signing in alone is not a substitute for making a cloud backup.
+To transfer Geometry Dash data to another device, you Save on the device that has your progress and then Load on the new one, signed in to the same Geometry Dash account. It works the same way from one phone to another as it does from a phone to a PC, and it is also how you back the game up.
 
-## Transfer your progress to another device
+The step people miss is the first one. Signing in on the new device doesn't bring your progress with it, because nothing is in the cloud until you have pressed Save on the old one.
 
-1. On the original device, open the settings and enter Account.
-2. Use Save and wait for confirmation that the cloud operation succeeded.
+## Transfer your data in five steps
+
+1. On the device that has your progress, open the settings and go to Account.
+2. Choose Save and wait for the message confirming that it succeeded.
 3. On the new device, sign in to the same Geometry Dash account.
 4. Open Account and choose Load.
-5. Confirm that the progress you wanted to keep is present before deleting the original installation.
+5. Check that everything you wanted is there before you delete the game from the old device.
 
-This works between devices using the same game account. It does not move your data from one Geometry Dash account to a different account. Keep the original device available until the transfer is complete, especially if you have created levels that exist only in its local save.
+Keep the old device until that last check is done, especially if you have built levels that exist only in its local save. The transfer works between devices on one account. It can't move data from one Geometry Dash account to a different one.
+
+## How to back up Geometry Dash data
+
+A backup is simply the first half of a transfer: Account, then Save. Do it after big milestones, and always before reinstalling the game, changing devices or clearing app data, because reinstalling on a phone erases the local save.
+
+That is worth taking seriously. RobTop's FAQ says its moderator team can't recover lost data, so a backup made before something goes wrong is the only copy there will be.
 
 ## Does Load overwrite my progress?
 
-No. RobTop's account FAQ explains that loading combines existing and cloud save data. This matters when you have been playing on two devices: loading merges the two saves and leaves the destination's own data in place.
+No. RobTop's account FAQ explains that loading combines the cloud save with the data already on the device. If you've been playing on two devices, Load merges the two and leaves the destination's own progress in place.
 
-It also means that Load should not be treated as an undo button. If you are trying to reverse something that happened in your current local save, importing an older cloud backup into that same save does not simply roll everything back.
+The same behaviour means Load isn't an undo button. Importing an older cloud save into your current one won't roll back something that has already happened locally.
 
-## Fix cloud save and load errors
+## Fixing Save and Load errors
 
 | Error or symptom | What to do |
 |---|---|
-| Save fails even though the file is within the allowed size | Retry later; connection or server problems are a likely cause. |
-| Save file exceeds the size limit | Review saved Editor Levels and remove only those you can afford to lose. |
-| Error −5 or −11 | Open Account > More > Refresh Login. Sign in again. |
+| Error -5 or -11 | These are login problems. Open Account, then More, then Refresh Login, and sign in again. |
 | Refresh Login fails | Use the official Account Manager to recover your password. |
-| Load fails | Check whether a cloud save exists; refresh your login if credentials may be outdated. |
+| Save fails although the file is within the size limit | Try again later; a connection or server problem is the likely cause. |
+| Save file is over the size limit | Go through your saved Editor Levels and remove only the ones you can afford to lose. |
+| Load fails | Check that a cloud save exists, and refresh your login in case your credentials are out of date. |
 
-Refresh Login itself does not erase your progress. Deleting Editor Levels, however, removes work from your local collection. Rule out connection and login problems before you delete any levels.
-
-The most important distinction is between having a Geometry Dash account and having a successful cloud save. RobTop's FAQ says the moderator team can't recover lost data, and reinstalling on a phone erases the local save. Back up after big milestones, and always before reinstalling, changing devices or clearing app data. A backup made before the problem is much more useful than a password reset after your only copy has disappeared.
+Refresh Login doesn't erase anything, so try it first. Deleting Editor Levels does remove work from your local collection, which is why it belongs at the end of the list, after connection and login problems have been ruled out.
