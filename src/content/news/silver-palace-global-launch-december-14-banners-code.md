@@ -7,11 +7,13 @@ genres: [rpg]
 topics: [gacha]
 platforms: [ios, android]
 published_at: "2026-12-06T19:07:00Z"
+updated_at: "2026-12-07T10:15:00Z"
 titles: [silver-palace]
 tier: 2
 review_by: "2026-12-15"
 sources:
   - { title: "Silver Palace: Official Launch Special Preview Information Overview (December 5, 2026)", url: "https://silverpalace.elementagames.com/en-us/newsDetail?id=228", primary: true }
+  - { title: "Gematsu: Elementa press release, December 5, 2026", url: "https://www.gematsu.com/2026/12/silver-palace-version-1-0-burned-to-cinders-launch-trailer-details" }
   - { title: "Silver Palace on the App Store", url: "https://apps.apple.com/us/app/silver-palace/id6758292278" }
 tldr:
   - "Silver Palace launches worldwide on <b>December 14</b>, opening with Version 1.0, Burned to Cinders, until January 24, 2027."
@@ -25,7 +27,7 @@ image_alt: "Official Silver Palace key art"
 image_status: "approved"
 ---
 
-Silver Palace, Elementa's detective RPG set in the fairy-tale city of Silvernia, launches worldwide on December 14, and its official launch preview lays out the first two months in detail: Version 1.0, Burned to Cinders, runs from launch until January 24, 2027, and the next version, Of Bygone Dreams and First Snow, takes over from January 25 until February 18 (UTC+8). You play a once-celebrated detective who returns to Silvernia and reopens the agency left behind, chasing crimes and conspiracies through characters drawn from fairy tales and fables.
+Silver Palace, Elementa's detective RPG set in the fairy-tale city of Silvernia, launches worldwide on December 14, and its official launch preview lays out the first two months in detail: Version 1.0, Burned to Cinders, runs from launch until January 24, 2027, and the next version, Of Bygone Dreams and First Snow, takes over from January 25 until February 18 (UTC+8). You play a once-celebrated detective who returns to Silvernia and reopens the agency left behind, chasing crimes and conspiracies through characters drawn from fairy tales and fables. Interest ahead of launch is high: Elementa's December 5 press release puts global pre-registrations above 30 million.
 
 ## Launch banners
 

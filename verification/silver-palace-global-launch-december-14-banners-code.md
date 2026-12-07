@@ -7,3 +7,6 @@ Confirmed in the images: Version 1.0 "Burned to Cinders" 2026.12.14-2027.01.24; 
 Not stated, so not claimed: per-banner start/end times, limited-banner pity, pre-download date (Gemini's Dec 11 not confirmed), PC version. App Store: iOS release 2026-12-14, ELEMENTA GAMES PTE. LTD. Story premise from App Store description. Image: og:image of silverpalace.elementagames.com, 1920x1080, Elementa.
 
 - Image approved by Daniel in chat, 2026-12-06T19:07:00Z.
+
+## 2026-12-07 update (Claude)
+- Added: global pre-registrations above 30 million. Source: Elementa press release dated December 5, 2026, reproduced in full by Gematsu (read today); same wording in the Japanese release on AppMedia. Attributed to Elementa in the text. Everything else in the release was already covered from the official preview page.
