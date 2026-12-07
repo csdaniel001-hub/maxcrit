@@ -1032,3 +1032,10 @@ star-sailors:
   appstore: "https://apps.apple.com/us/app/star-sailors/id6749404408"
   googleplay: "https://play.google.com/store/apps/details?id=com.com2usholdings.starsailors.android.google.global.normal"
   status: "Live"
+mech-arena:
+  name: "Mech Arena"
+  publisher: "Plarium"
+  official: "https://plarium.com/en/game/mech-arena/"
+  appstore: "https://apps.apple.com/us/app/mech-arena-shooting-game/id1377591228"
+  googleplay: "https://play.google.com/store/apps/details?id=com.plarium.mechlegion"
+  status: "Live"
