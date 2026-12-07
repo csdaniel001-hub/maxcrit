@@ -3,7 +3,7 @@
 <header class="hz-sh mt-h"><h2 id="h-timers">Events Ending Soon</h2><i aria-hidden="true">//</i><span class="mt-sub">Times in UTC</span></header>
 <ol class="mt-list">{% for t in tlist %}{% set g = games[t.game] %}
 <li class="mt-it mt-{{ t.kind }}" data-end="{{ t.ends }}"><a href="{{ t.url | rel }}">
-{% if g and not g.noicon %}<img class="mt-ic" src="{{ ('/assets/img/icons/' + t.game + '.webp') | rel }}" alt="" width="40" height="40">{% endif %}
+{% if g and not g.noicon %}<img class="mt-ic" src="{{ ('/assets/img/icons/' + t.game + '.webp') | rel }}" alt="" width="40" height="40">{% else %}<span class="mt-ic mt-ph" aria-hidden="true">{{ (g.name if g else t.label) | truncate(1, true, '') }}</span>{% endif %}
 <span class="mt-tx"><b>{{ t.label }}</b><small>{{ g.name if g else '' }}{% if t.note %} · {{ t.note }}{% endif %}</small></span>
 <span class="mt-left"><span class="mt-cd" data-cd>{{ t.ends | shortDate }}</span><span class="mt-bar"><i></i></span></span>
 </a></li>{% endfor %}</ol>
