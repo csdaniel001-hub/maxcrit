@@ -1039,3 +1039,14 @@ mech-arena:
   appstore: "https://apps.apple.com/us/app/mech-arena-shooting-game/id1377591228"
   googleplay: "https://play.google.com/store/apps/details?id=com.plarium.mechlegion"
   status: "Live"
+racinfinity:
+  name: "Racinfinity"
+  publisher: "Siphon Game Studio"
+  official: "https://www.youtube.com/@Racinfinity_EN"
+  status: "Announced for PC, iOS and Android, no release date"
+mergeball-hero:
+  name: "Mergeball Hero"
+  publisher: "Gravity"
+  official: "https://mbh.gnjoy.com/en/cbt"
+  googleplay: "https://play.google.com/store/apps/details?id=com.gravity.mergeballhero.aos"
+  status: "Closed beta until December 9, 2026 (KST)"
