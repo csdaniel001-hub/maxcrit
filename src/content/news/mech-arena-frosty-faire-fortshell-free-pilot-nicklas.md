@@ -20,7 +20,7 @@ image_url: "https://strapi.plarium.rocks/uploads/Mech_Arena_Frosty_Faire_Big_2_b
 image_source: "https://company.plarium.com/en/articles/mech-arena-launches-winter-season-frosty-faire/"
 image_credit: "Plarium"
 image_alt: "Official Mech Arena Frosty Faire art showing two mechs on a snow-covered battlefield"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Mech Arena's winter season, Frosty Faire, began on December 4 and runs until March 4, 2027, and the part of it that costs nothing is the easiest to miss. Plarium is giving away Nicklas, a Legendary Pilot, to anyone who signs in on 14 days during the season, with milestone prizes and bonus rewards along the way.

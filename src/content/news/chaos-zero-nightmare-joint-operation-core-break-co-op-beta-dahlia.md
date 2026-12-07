@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/4f/81
 image_source: "https://apps.apple.com/us/app/chaos-zero-nightmare/id6502326151"
 image_credit: "Smilegate"
 image_alt: "Official Chaos Zero Nightmare App Store screenshot of a card battle"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Chaos Zero Nightmare has been a solo game since launch, and the update that closes Season 5 of Galactic Disaster is the first to change that. Smilegate added Joint Operation: Core Break on December 2, a mode in which two players work through the Chaos together, and it has been upfront that what shipped is a beta meant for early testing. A full launch is promised for a later date, once the mode has been reworked around what players report.
