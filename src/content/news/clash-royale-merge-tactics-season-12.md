@@ -31,7 +31,7 @@ Anyone with unclaimed Ruler Cards on Starsteel Road should collect them before S
 
 ## What Merge Tokens change
 
-Unlocks now cost 200 Merge Tokens for the newest Ruler and 100 for earlier ones. The newest Ruler drops to the cheaper price when another is introduced. Tokens come from Starsteel Road, and the wallet holds a maximum of 200; excess becomes Gold.
+Unlocks now cost 200 Merge Tokens for the newest Ruler and 100 for earlier ones. The newest Ruler drops to the cheaper price when another is introduced. Tokens come from Starsteel Road, and the wallet holds a maximum of 200; excess becomes Gold. Our [Merge Tokens explainer](/hub/guides/clash-royale-merge-tokens-explained.html) goes through how to earn and spend them.
 
 That cap matters if players are saving for a future release. A full wallet covers one new Ruler or two older ones, but continuing to earn Tokens at the cap cannot build a larger reserve.
 
