@@ -22,7 +22,7 @@ image: "/assets/img/clash-of-clans-town-hall-19-upgrade-priorities.jpg"
 image_source: "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
 image_credit: "Supercell"
 image_alt: "Official Town Hall 19 artwork from the Clash of Titans release notes"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 After reaching Town Hall 19, decide first which upgrades keep your attacks working while your builders are busy. The Clash of Titans update adds Squad upgrades, two new defenses and higher Hero levels, and trying to push all of it at once leaves you with several half-built armies and a long queue of expensive upgrades. The full unlock list is in our [Town Hall 19 patch notes](/hub/patch-trackers/clash-of-clans-town-hall-19-patch-notes.html); this guide is about the order.
