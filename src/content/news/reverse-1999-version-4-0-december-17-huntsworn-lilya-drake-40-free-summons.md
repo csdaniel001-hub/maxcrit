@@ -22,7 +22,7 @@ image_url: "https://i.ytimg.com/vi/CRioOGXHiSg/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=CRioOGXHiSg"
 image_credit: "Bluepoch"
 image_alt: "Official Reverse: 1999 Version 4.0 key art, Pa gur yv y porthaur?"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Reverse: 1999 goes to Camelot on December 17. Bluepoch has confirmed that Version 4.0, titled Pa gur yv y porthaur? (What Man is the Gatekeeper?), launches that day on PC, iOS and Android as part of its Mystery Box Carnival campaign, opening a new story chapter built on Arthurian legend and handing out an unusually long list of free rewards along the way.

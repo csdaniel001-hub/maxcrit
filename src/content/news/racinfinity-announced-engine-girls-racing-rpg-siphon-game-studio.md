@@ -21,7 +21,7 @@ image_url: "https://i.ytimg.com/vi/8tdEETKy_wQ/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=8tdEETKy_wQ"
 image_credit: "Siphon Game Studio"
 image_alt: "Official Racinfinity trailer art showing an Engine Girl beside the game's logo"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Racinfinity was announced on December 7 with a six-minute trailer and a separate gameplay video, and its premise takes one sentence to explain and a little longer to believe: the racers are Engine Girls, anime characters modelled on classic cars, and they race across a ruined world while fighting the machines that ruined it. The game is in development for PC, iOS and Android at Siphon Game Studio in Shanghai, which hasn't given a release date or a price.

@@ -20,7 +20,7 @@ image_url: "https://prcdn.freetls.fastly.net/release_image/71247/704/71247-704-d
 image_source: "https://prtimes.jp/main/html/rd/p/000000704.000071247.html"
 image_credit: "NetEase Games / Naked Rain Studio"
 image_alt: "Official Ananta screenshot of a character crossing a busy city street lined with cherry blossom"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Ananta has a release date, and it covers phones. NetEase Games and Naked Rain Studio will launch the urban open-world RPG on January 15, 2027, and the press release NetEase issued in Japan on December 8 lists three platforms for that day: PlayStation 5, PC and mobile. The English announcement on the PlayStation Blog talks only about PS5, so the mobile date is easy to miss.

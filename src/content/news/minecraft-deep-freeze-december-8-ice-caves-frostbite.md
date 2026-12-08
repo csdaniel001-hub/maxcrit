@@ -17,7 +17,7 @@ image_url: "https://www.minecraft.net/content/dam/minecraftnet/games/minecraft/s
 image_source: "https://www.minecraft.net/en-us/article/deep-freeze-official-release-date"
 image_credit: "Mojang Studios"
 image_alt: "Official Minecraft art for The Deep Freeze game drop"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Minecraft's winter game drop, The Deep Freeze, is due today, December 8, and it sends players underground into a new biome that is less friendly than it looks. Mojang's announcement doesn't give a release hour, so the update may not be in your store yet when you read this.

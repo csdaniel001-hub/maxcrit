@@ -17,7 +17,7 @@ image_url: "https://mmx.prnewswire.com/media/MS2044319/20261130011235EST_image_1
 image_source: "https://www.prnewswire.com/apac/news-releases/gravity-launches-global-cbt-for-its-new-mobile-merge-puzzle-rpg-mergeball-hero-302953380.html"
 image_credit: "Gravity"
 image_alt: "Official Mergeball Hero key art with four heroes and elemental orbs"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Gravity, the company behind Ragnarok Online, is testing a new mobile game called Mergeball Hero, and the test closes soon: the global closed beta opened at noon on December 2 and runs through December 9, Korea Standard Time. Korea is nine hours ahead of UTC, so players in Europe and the Americas should treat December 8 as their last safe day.

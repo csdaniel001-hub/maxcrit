@@ -20,7 +20,7 @@ image_url: "https://fire-emblem-heroes.com/ja/img/topics/detail/img_20261207_01.
 image_source: "https://fire-emblem-heroes.com/en/include/topics_detail.html"
 image_credit: "Nintendo / INTELLIGENT SYSTEMS"
 image_alt: "Official Fire Emblem Heroes Book XI key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Fire Emblem Heroes began its eleventh book on December 8, and Nintendo has made the opening unusually easy to walk into. Book XI of the main story unlocked at 07:00 UTC with the Ver. 11.0.0 update, and the official notice is explicit that you can start it even if you haven't completed Books I through X. For a game with nearly ten years of story behind it, that turns the new book into a real starting point for new and lapsed players.
