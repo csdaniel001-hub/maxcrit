@@ -1069,3 +1069,10 @@ minecraft:
   appstore: "https://apps.apple.com/us/app/minecraft-play-with-friends/id479516143"
   googleplay: "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe"
   status: "Live ($6.99 on the App Store)"
+guardian-tales:
+  name: "Guardian Tales"
+  publisher: "Kong Studios"
+  official: "https://guardiantales.com/"
+  appstore: "https://apps.apple.com/us/app/guardian-tales/id1485526957"
+  googleplay: "https://play.google.com/store/apps/details?id=com.kakaogames.gdts"
+  status: "Live"
