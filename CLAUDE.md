@@ -35,6 +35,10 @@ Articles without `image` are dropped from the build automatically. Order of pref
 ## Before every push
 `npx @11ty/eleventy && node lib/check.js` must end with `0 errors`; push only then. It also fails on broken internal links and on Hungarian text left over from the template. Warnings are prompts: when following one would make a piece worse, editorial quality wins and the reason goes in the verification record.
 
+## Search engines
+- `sitemap.xml`, `news-sitemap.xml` and `feed.xml` are rebuilt on every deploy. Google reads these on its own schedule; it has no ping endpoint.
+- IndexNow (Bing and partners, not Google): after each successful upload the deploy runs `node lib/indexnow.js <previous commit>` and submits the pages whose source changed. The key is `site.indexnowKey`, served at `/<key>.txt`; it is public by design. To submit the whole sitemap once, run the deploy workflow by hand with "indexnow_all" ticked. The step never blocks a deploy.
+
 ## Publishing workflow
 - One build, commit and push per batch. Report a batch as "pushed, live in about 8 minutes", never as "live". At the start of the next batch, check the previous deploy once (`gh run list -L 1`) and fix it if it failed. Mira and Daniel confirm live pages in the browser.
 - Tier 3 pushes wait for Daniel's approval until the delegation criteria in the standard are met.

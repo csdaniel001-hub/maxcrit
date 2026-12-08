@@ -11,6 +11,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      indexnow_all:
+        description: "Submit every sitemap URL to IndexNow (first-time setup only)"
+        type: boolean
+        default: false
 
 concurrency:
   group: deploy
@@ -22,6 +27,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
 
       - uses: actions/setup-node@v4
         with:
@@ -53,3 +60,9 @@ jobs:
           security: loose
           local-dir: ./_site/
           server-dir: ${{ secrets.FTP_SERVER_DIR || 'public_html/' }}
+
+      # Tell IndexNow (Bing and partners) which pages changed. Never blocks a deploy.
+      - name: Notify IndexNow
+        if: success()
+        continue-on-error: true
+        run: node lib/indexnow.js "${{ github.event.before }}" ${{ inputs.indexnow_all && '--all' || '' }}

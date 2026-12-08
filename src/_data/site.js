@@ -11,6 +11,8 @@ export default {
   // Official social profiles: header and footer icons, Organization sameAs.
   social: { facebook: "https://www.facebook.com/maxcritdotcom/" },
   url: "https://maxcrit.com",
+  // IndexNow key (public by design: it is served at /<key>.txt to prove we own the domain).
+  indexnowKey: "f1070469cabd0dc624020d7003357fc9",
   description: "Mobile gaming news from official sources, plus patch trackers, tier lists and guides for the iOS and Android games people actually play.",
   lang: "en",
   locale: "en_US",
