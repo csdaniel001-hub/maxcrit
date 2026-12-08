@@ -1,0 +1,9 @@
+# Verification: ananta-january-15-2027-mobile-pc-ps5-zhaozhao-no-character-gacha (Claude, 2026-12-08, Tier 1)
+Lead from the morning news desk memo; written by Claude from two primary sources read in full today.
+- PlayStation Blog, December 7, 2026, by Kun Lin (Global Publishing Lead, Naked Rain Studio): PS5 on January 15, 2027; single-player experience; Zhaozhao as female protagonist; ACD, Nova City, Taffy, "Yeet Master", Captains Chenxiu and Zhaozhao, Richie (NCCA), Seymour; Chongxiao, Lingyun and the named landmarks; kung fu combat, hidden masters, street fighting; character swapping in missions, jobs outside them; PS5 pre-orders open since December 8. VERIFIED.
+- NetEase press release, PR TIMES, December 8, 2026 11:00 JST (Japanese, read in the original): "2027年1月15日（金）にPlayStation®5、PC、モバイル向けにリリース予定" and the product summary line "対応プラットフォーム：PlayStation®5／PC／モバイル". So mobile is dated January 15 by the publisher. The memo's caution that the mobile date was unconfirmed is superseded by this. VERIFIED.
+- "本作ではキャラクターガチャシステムを採用していません。" (the game does not use a character gacha system). VERIFIED. Trailer about eight minutes; female protagonist shown for the first time; protagonists switchable mid-game; firearms, water pipe, electric fan. VERIFIED.
+- The release says "mobile" without naming iOS or Android. Front matter lists both because the site has no generic mobile platform; the text says "mobile" only.
+- Not stated by either source, and said so in the story: price or business model, mobile pre-registration.
+- English names follow the PlayStation Blog; the Japanese release uses different renderings (for example "Kick Master"), which are not used.
+- Image: official gameplay screenshot from the NetEase release (3840x2160). No icon yet (no store listing), so games.yml has noicon.

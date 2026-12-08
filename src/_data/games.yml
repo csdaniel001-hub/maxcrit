@@ -1049,3 +1049,23 @@ mergeball-hero:
   official: "https://mbh.gnjoy.com/en/cbt"
   googleplay: "https://play.google.com/store/apps/details?id=com.gravity.mergeballhero.aos"
   status: "Closed beta until December 9, 2026 (KST)"
+fire-emblem-heroes:
+  name: "Fire Emblem Heroes"
+  publisher: "Nintendo"
+  official: "https://fire-emblem-heroes.com/en/"
+  appstore: "https://apps.apple.com/us/app/fire-emblem-heroes/id1181774280"
+  googleplay: "https://play.google.com/store/apps/details?id=com.nintendo.zaba"
+  status: "Live"
+ananta:
+  name: "Ananta"
+  publisher: "NetEase Games"
+  official: "https://www.anantagame.com/"
+  status: "Launches January 15, 2027 on mobile, PC and PS5"
+  noicon: true
+minecraft:
+  name: "Minecraft"
+  publisher: "Mojang Studios"
+  official: "https://www.minecraft.net/"
+  appstore: "https://apps.apple.com/us/app/minecraft-play-with-friends/id479516143"
+  googleplay: "https://play.google.com/store/apps/details?id=com.mojang.minecraftpe"
+  status: "Live ($6.99 on the App Store)"

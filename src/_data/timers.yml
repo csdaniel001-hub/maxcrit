@@ -73,3 +73,4 @@
 - { label: "Limbus Company Schemacraft Beta survey closes", game: limbus-company, ends: "2026-12-09T14:59:00Z", url: "/hub/guides/limbus-company-schemacraft-guide.html", kind: event }
 - { label: "Summoners War Dimension Arena Beta Season 2 ends", game: summoners-war, ends: "2026-12-31T14:59:00Z", url: "/hub/patch-trackers/summoners-war-patch-notes.html", kind: event }
 - { label: "Mech Arena Fortshell Speedrun Challenge closes", game: mech-arena, ends: "2026-12-11T23:59:00Z", url: "/news/mech-arena-frosty-faire-fortshell-free-pilot-nicklas.html", kind: event }
+- { label: "Fire Emblem Heroes Book XI Begins login bonus and quests end", game: fire-emblem-heroes, ends: "2026-12-22T06:59:00Z", url: "/news/fire-emblem-heroes-book-xi-free-veronica-miklan-celebration.html", kind: event }
