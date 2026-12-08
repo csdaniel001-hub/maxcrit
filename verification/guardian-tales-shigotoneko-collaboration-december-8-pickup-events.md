@@ -7,3 +7,4 @@ Lead from the evening news desk memo; written by Claude from two official help-c
 - "Server time" deadlines are left as server time; only the UTC ones went into timers.yml (Part 1 end, pick-up end).
 - Store listings: App Store via iTunes search (free, KONG STUDIOS INC); Google Play page loads.
 - Image: official collaboration art from the advance notice (1200x1200), cropped by hand to 1200x675 because the square original would lose the character in an automatic centre crop.
+- Image changed 2026-12-08 at Daniel's choice: the game's official key art (guardiantales.com share image, 1200x630), supplied and approved by him in chat. It replaces the cropped collaboration art.

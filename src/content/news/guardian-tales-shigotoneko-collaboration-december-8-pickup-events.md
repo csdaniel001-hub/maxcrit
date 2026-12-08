@@ -17,11 +17,11 @@ tldr:
   - "ShigotoNeko and his weapon, Predecessor's Toolbox, can only be obtained during the collaboration, by summoning or for 200 Special Pick-up Tickets."
   - "The attendance event gives a Knight costume and a Little Princess appearance for free."
 image: "/assets/img/guardian-tales-shigotoneko-collaboration-december-8-pickup-events.jpg"
-image_url: "https://gdtsglobal.zendesk.com/hc/article_attachments/64280531831705"
-image_source: "https://gdtsglobal.zendesk.com/hc/en-us/articles/64280504304793"
-image_credit: "Kong Studios / kumamine"
-image_alt: "Official Guardian Tales x ShigotoNeko collaboration art of a cat in a white hard hat"
-image_status: "candidate"
+image_url: "https://www.guardiantales.com/images/open_graph_s.jpg"
+image_source: "https://www.guardiantales.com/"
+image_credit: "Kong Studios"
+image_alt: "Official Guardian Tales key art with the Knight and other heroes"
+image_status: "approved"
 ---
 
 Guardian Tales has a new hero who fights with safety cones and calls in a forklift. The game's collaboration with ShigotoNeko, the hard-hatted cat drawn by the Japanese illustrator Kumamine, went live after maintenance on December 8, and in the story he has been hired to renovate Heavenhold. The crossover is temporary, and the deadlines decide what you can still get, so they are the place to start.
