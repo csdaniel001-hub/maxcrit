@@ -14,12 +14,11 @@ tldr:
   - "Supercell: \"we should have introduced Squad upgrades more gradually.\""
   - "There is <b>no second researcher</b> to announce, because adding one is \"a big balance and economy challenge\"."
   - "Clashmas events will bring a <b>1-Gem Goblin Researcher</b>, Research Potions and Study Soups, and Lab pacing gets a review in January."
-image: "/assets/img/clash-of-clans-town-hall-19-lab-queue-squads-goblin-researcher.jpg"
-image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/20/db/c6/20dbc673-5f27-933c-ccf8-5106b39c2d0c/COC_enUS_Progression_Update2026V3_SS5_iOS_13_2732x2048_Phiture.jpg/2600x2600bb.jpg"
-image_source: "https://apps.apple.com/us/app/clash-of-clans/id529479190"
+image: "/assets/img/clash-of-clans-town-hall-19-upgrade-priorities.jpg"
+image_source: "https://supercell.com/en/games/clashofclans/blog/release-notes/the-clash-of-titans-update-is-rolling-out/"
 image_credit: "Supercell"
-image_alt: "Official Clash of Clans App Store screenshot showing troop upgrade cards"
-image_status: "candidate"
+image_alt: "Official Town Hall 19 artwork from the Clash of Titans release notes"
+image_status: "approved"
 ---
 
 Three weeks after Town Hall 19 arrived, Supercell has conceded that it asked too much of a single Laboratory. In a blog post on December 7 titled "Why is the Lab so busy at Town Hall 19?", the Clash of Clans team says it has seen the complaints about troop upgrades, Squads and the Lab queue, and it concludes that "we should have introduced Squad upgrades more gradually."

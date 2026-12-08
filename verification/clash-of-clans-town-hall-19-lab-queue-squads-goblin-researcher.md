@@ -5,3 +5,4 @@ Lead from the midday news desk memo; written by Claude from Supercell's blog pos
 - The post gives no event dates or item quantities; the story says so once, because it affects planning.
 - The closing advice (decide now which research you want boosted) is INTERPRETATION and makes no claim about how the items work.
 - Image: the post's own thumbnail is 900 px (below the 1,000 px minimum), so an official App Store screenshot of troop upgrade cards is used.
+- Image changed 2026-12-08 at Daniel's choice: the Town Hall 19 key art from Supercell's release notes (shared with the upgrade priorities guide), approved by him in chat.
