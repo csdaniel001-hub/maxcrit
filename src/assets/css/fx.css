@@ -299,3 +299,5 @@ html[data-gz] body a.hz-rbh.gx-bar h2{text-shadow:0 2px 3px rgba(6,3,20,.95),0 0
 /* Latest news sidebar is filled by site.js from latest.json: reserve its height so the layout doesn't shift */
 html[data-gz] body .ar-latest .ar-latest-list{min-height:430px}
 @media (max-width:1100px){html[data-gz] body .ar-latest .ar-latest-list{min-height:0}}
+/* Latest news panel: rows share the panel height so no empty band is left under the last story (2026-12-09) */
+@media (min-width:1361px){html[data-gz] body .cc-news:not(.ar-latest) > .nf-in{display:flex;flex-direction:column;box-sizing:border-box}html[data-gz] body .cc-news:not(.ar-latest) > .nf-in > .cc-nr{flex:1 1 auto}}
