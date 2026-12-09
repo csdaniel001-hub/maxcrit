@@ -10,3 +10,4 @@ Lead from the December 9 late memo, which had the 130-ticket figure from "specia
 - games.yml: App Store id 1630880836 (seller Major Nine Co., Ltd., iTunes search); the Google Play listing com.smilegate.outerplane.stove.google is titled "OUTERPLANE - Strategy Anime" under the developer Major9.
 - timers.yml: two exact UTC deadlines.
 - Image: official App Store screenshot; the notes' own images are narrow banners (658x200, 890x160). Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T22:11:00Z.

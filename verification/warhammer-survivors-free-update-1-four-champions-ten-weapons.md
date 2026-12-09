@@ -7,3 +7,4 @@ Lead from the December 9 late memo. Written by Claude from the developer's Steam
 - December 15 hotfix preview, including the mobile-only tap-and-release level-up change. VERIFIED.
 - Mobile: App Store listing id 6752607219, seller Auroch Digital Ltd (iTunes lookup). Steam lists Auroch Digital as developer and publisher. The memo's co-credit to poncle was not used because the sources read tonight do not state it. No Android listing was checked, so platforms are iOS and PC only.
 - Image: official screenshot from the Steam store page (1920x1080), Auroch Digital / Games Workshop. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T22:11:00Z.

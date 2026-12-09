@@ -16,7 +16,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3
 image_source: "https://store.steampowered.com/app/3669620/"
 image_credit: "Auroch Digital / Games Workshop"
 image_alt: "Official Warhammer Survivors screenshot from the Steam store page"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Warhammer Survivors received its first free content update on December 9. Free Update 1 adds four playable champions and ten weapons. Auroch Digital's announcement says it is available now "on every platform*", with an asterisk it doesn't explain. On iPhone and iPad, check for an update first: when we looked on December 9, the App Store listing still showed version 2.1.7 from November 18.

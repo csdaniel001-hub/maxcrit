@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/30/ae/d0
 image_source: "https://apps.apple.com/us/app/outerplane-strategy-anime/id1630880836"
 image_credit: "Major Nine"
 image_alt: "Official App Store screenshot of OUTERPLANE - Strategy Anime"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 OUTERPLANE's December 8 update brought a limited Christmas hero, Santa Sweetheart Luna, and enough free tickets to recruit her without spending Ether. Her Limited Recruitment guarantees the featured hero within 100 recruitments, and the update's events give away 130 Limited Recruitment Tickets, each worth one recruitment.

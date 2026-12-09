@@ -8,3 +8,4 @@ Lead from the December 9 late memo. Written by Claude from the developer's Steam
 - Not used: the memo's December 10, 10:00 PHT Philippines soft launch. It is not in the announcement, and the store listing shows December 17. The story reports the store date as a placeholder.
 - The announcement is five days old; published because we had no coverage of the game.
 - Image: official screenshot from the Steam store page (1920x1080), Masangsoft. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T22:11:00Z.

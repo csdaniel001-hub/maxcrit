@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/23/ea
 image_source: "https://apps.apple.com/us/app/clash-of-clans/id529479190"
 image_credit: "Supercell"
 image_alt: "Official App Store artwork of Clash of Clans showing Barbarian King"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Supercell has published the rules for the Clash of Clans Craft Event, the route to the game's first Legendary Equipment. It opens on December 10 at 08:00 UTC and closes on December 22 at 08:00 UTC, starting a day later and ending a day earlier than the season calendar suggested, and it is open to players at Town Hall 8 and above. The Blizzard Axe for Barbarian King sits on the free reward track at 4,500 Craft Points.

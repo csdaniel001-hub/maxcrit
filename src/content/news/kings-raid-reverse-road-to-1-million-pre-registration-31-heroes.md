@@ -18,7 +18,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3
 image_source: "https://store.steampowered.com/app/3689540/"
 image_credit: "Masangsoft"
 image_alt: "Official KING'S RAID RE:VERSE screenshot from the Steam store page"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 KING'S RAID RE:VERSE, Masangsoft's revival of the hero-collecting RPG, is running a pre-launch campaign called Road to 1 Million. If the global count reaches one million participants, the developers say players will be able to recruit all 31 heroes available at launch.

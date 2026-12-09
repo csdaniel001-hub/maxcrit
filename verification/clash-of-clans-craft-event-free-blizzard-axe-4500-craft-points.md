@@ -10,3 +10,4 @@ Lead from the December 9 late memo. Written by Claude from Supercell's "Fire Up 
 - Our events page also wrongly called the Legendary Equipment "Rune Giant's"; corrected to Barbarian King's Blizzard Axe.
 - timers.yml: December 22, 08:00 UTC added.
 - Image: the post's own art is 900x506 or a 3000x600 strip, neither usable; official App Store screenshot not used on our other Clash of Clans pages. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T22:11:00Z.
