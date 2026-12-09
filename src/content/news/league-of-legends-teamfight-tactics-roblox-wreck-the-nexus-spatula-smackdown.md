@@ -17,7 +17,7 @@ image_url: "https://www.riotgames.com/darkroom/1200/ecbbda3183b6965e02b03a525451
 image_source: "https://www.riotgames.com/en/news/league-tft-roblox-games"
 image_credit: "Riot Games"
 image_alt: "Official key art for League of Legends: Wreck the Nexus and Teamfight Tactics: Spatula Smackdown on Roblox"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Two Riot games open inside Roblox on December 9, and both are free. League of Legends: Wreck the Nexus and Teamfight Tactics: Spatula Smackdown were built for Roblox by Twin Atlas, the studio behind Creatures of Sonaria and World // Zero, with a small group of Riot staff giving creative feedback. Roblox says they run on mobile, PC and consoles, so the Roblox app on your phone is all you need.

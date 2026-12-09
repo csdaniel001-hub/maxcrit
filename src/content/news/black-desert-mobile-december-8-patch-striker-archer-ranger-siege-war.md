@@ -26,7 +26,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/e2/0d/5ee20
 image_source: "https://apps.apple.com/us/app/black-desert-mobile/id1477186880"
 image_credit: "Pearl Abyss"
 image_alt: "Official App Store screenshot of Black Desert Mobile combat at Lynch Farm Ruins"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Black Desert Mobile's December 8 patch changes how several classes fight in PvP. Striker gets a signature move back, Archer and Ranger lose much of the protection that let them shoot in safety, and Sorceress takes another round of damage tuning. The same maintenance extends Siege War and brings in the Calpheon Ball events.
