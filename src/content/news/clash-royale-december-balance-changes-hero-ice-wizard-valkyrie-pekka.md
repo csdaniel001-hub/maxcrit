@@ -20,7 +20,7 @@ image_url: "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/2T8EdowCxkHDX5C
 image_source: "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/"
 image_credit: "Supercell"
 image_alt: "Clash Royale December balance changes artwork from Supercell's release notes"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Clash Royale's December balance update went out on December 8 and touches 19 cards. The heaviest cuts land on two Heroes and three Evolutions, while a long list of neglected cards gets small stat bumps. All numbers below are at Level 11, and Supercell notes that a change to a card's base form usually carries over to its Evolution and Hero forms.

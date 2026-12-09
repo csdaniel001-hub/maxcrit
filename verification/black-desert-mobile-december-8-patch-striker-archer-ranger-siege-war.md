@@ -10,3 +10,4 @@ Lead from the December 9 morning research memo. Written by Claude from the live 
 - No "best class" judgement is made; the story reports the changes and the studio's stated reasons.
 - Image: official App Store screenshot (combat at Lynch Farm Ruins), not used on our other Black Desert Mobile pages, candidate. The patch post's own header image is 1150x260 and unusable.
 - Image approved by Daniel in chat ("go on" in reply to the approval question), 2026-12-09T09:16:00Z.
+- Approval confirmed by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T14:30:00Z.

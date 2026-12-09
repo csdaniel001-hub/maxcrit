@@ -16,7 +16,7 @@ image_url: "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/67Z4It40k1HW5IV
 image_source: "https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-12-balance-changes/"
 image_credit: "Supercell"
 image_alt: "Merge Tactics balance changes artwork from Supercell's release notes"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Merge Tactics received a Season 12 balance patch on December 8. It is small: one troop change, one Trait nerf and two bug fixes.

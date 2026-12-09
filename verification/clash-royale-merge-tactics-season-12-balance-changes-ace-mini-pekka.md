@@ -5,3 +5,4 @@ Lead from the December 9 midday memo. Written by Claude from Supercell's "Merge 
 - Grand Warden shield break effects (Lava, Rage, Slowdown) now last to the end of the round instead of 8 seconds; Undead Trait stacking fix counting only enemies defeated by you. VERIFIED.
 - Our existing Merge Tactics pages (Season 12 story, Barbarian King guide, Merge Tokens explainer) do not mention Ace, Mini P.E.K.K.A, Grand Warden or Undead values, so none needed correcting.
 - Image: the post's own og:image (1564x918), Supercell, candidate.
+- Image approved by Daniel in chat, 2026-12-09T14:30:00Z.

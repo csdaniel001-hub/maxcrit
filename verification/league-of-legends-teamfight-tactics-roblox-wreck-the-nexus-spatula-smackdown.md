@@ -9,3 +9,4 @@ Lead from the December 9 morning research memo. Written by Claude from two offic
 - games.yml: added `roblox` (App Store listing via iTunes lookup, seller Roblox Corporation; Google Play page loads; icon from the App Store artwork).
 - Image: Riot's announcement key art from the Riot post (1200x601), candidate.
 - Image approved by Daniel in chat ("go on" in reply to the approval question), 2026-12-09T09:16:00Z.
+- Approval confirmed by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T14:30:00Z.

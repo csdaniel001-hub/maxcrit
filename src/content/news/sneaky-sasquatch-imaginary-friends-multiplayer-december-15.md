@@ -16,7 +16,7 @@ image_url: "https://www.apple.com/newsroom/images/2026/12/apple-arcade-unwraps-a
 image_source: "https://www.apple.com/newsroom/2026/12/apple-arcade-unwraps-a-festive-holiday-surprise-for-sneaky-sasquatch/"
 image_credit: "Apple"
 image_alt: "Official Sneaky Sasquatch holiday key art from Apple Newsroom"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Sneaky Sasquatch is about to become something you play with other people. A holiday update on December 15 adds Imaginary Friends, which Apple describes as an all-new way to play with friends in Sasquatch Valley.

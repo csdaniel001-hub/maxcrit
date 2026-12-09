@@ -6,3 +6,4 @@ Lead from the December 9 midday memo, whose table listed 7 of the changes. Writt
 - No deck or archetype advice is given; the memo's suggestion of "affected deck archetypes" was not followed because nothing in the source supports it.
 - "more than two thirds" is our reading of the listed -69%.
 - Image: the post's own og:image (1564x918), Supercell, candidate.
+- Image approved by Daniel in chat, 2026-12-09T14:30:00Z.

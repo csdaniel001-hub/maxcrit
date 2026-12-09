@@ -9,3 +9,4 @@ Lead from the December 9 midday memo. Written by Claude from Apple Newsroom, "Ap
 - Image: Apple Newsroom key art from the announcement (1960x1103), Apple, candidate.
 - Genre: the App Store lists the game under Adventure, which is not in our genre list. Filed under simulation as the nearest existing section (it already has stories, so no new menu entry appears).
 - games.yml `official` points to Apple's Apple Arcade page, the same pattern as our other Apple Arcade entries, which use a non-store official link.
+- Image approved by Daniel in chat, 2026-12-09T14:30:00Z.
