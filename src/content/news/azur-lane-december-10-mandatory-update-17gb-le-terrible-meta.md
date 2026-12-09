@@ -21,7 +21,7 @@ image_url: "https://play-lh.googleusercontent.com/TuXk0vz8xp1k1FNg0ojXfL4HSZUVmH
 image_source: "https://play.google.com/store/apps/details?id=com.YoStarEN.AzurLane"
 image_credit: "Yostar"
 image_alt: "Official Azur Lane combat screenshot from the Google Play listing"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Azur Lane goes down for maintenance on December 10 at 07:00 UTC for about six hours, and nobody gets back in without a large download. The update is mandatory. Yostar says the new client is about 2 GB on Google Play and about 3 GB on the App Store, and that the game then pulls an extra 17 GB of assets the first time it launches.

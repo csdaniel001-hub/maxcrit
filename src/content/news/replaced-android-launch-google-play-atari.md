@@ -17,7 +17,7 @@ image_url: "https://play-lh.googleusercontent.com/k-djXSxg-ertsmdtC4Fsk3vnuW9TaL
 image_source: "https://play.google.com/store/apps/details?id=com.thunderful.replaced4mobile"
 image_credit: "Sad Cat Studios / Atari"
 image_alt: "Official REPLACED screenshot from the Google Play listing"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 REPLACED is out on Google Play. The game's developers announced the Android release on December 8 with a launch offer of 10% off for two weeks. The US listing shows $17.99 during that window, and it sits under Atari's account on the store.

@@ -9,3 +9,4 @@ Lead from the December 9 evening memo. Written by Claude from Yostar's "Maintena
 - The Veritas Academy PT period comes from our November 27 story's source, not tonight's notice.
 - timers.yml: three exact UTC deadlines added.
 - Image: the notice's only image is a 1386x231 "Patch Note" banner, too wide to use. The App Store listing has no landscape screenshot, and the first images found on the Google Play listing tonight were portrait (not an exhaustive check). The story therefore reuses the official Google Play combat screenshot from our Veritas Academy story, which is itself still a candidate. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T19:17:00Z.

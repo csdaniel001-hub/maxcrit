@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/43/7b
 image_source: "https://apps.apple.com/us/app/aniimo/id6759098797"
 image_credit: "Pawprint Interactive"
 image_alt: "Official App Store artwork of a Pathfinder running with her Aniimo"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Aniimo's second season, Echoes of the Singing Sea, begins when maintenance ends on December 10. Part I brings 69 new Aniimo, four new areas in the Whisperwake Isles, three main story chapters and a Legendary Aniimo, Tempestra, who arrives eight days after everything else.

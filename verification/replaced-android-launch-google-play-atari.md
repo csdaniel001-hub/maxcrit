@@ -8,3 +8,4 @@ Lead from the December 9 evening memo. Written by Claude from two official sourc
 - Developer: Steam's app details list Sad Cat Studios as developer (and Thunderful Publishing as the Steam publisher); the Google Play listing sits under the Atari, Inc. account. The story says "under Atari's account" and does not call Atari the publisher on other platforms.
 - games.yml: added `replaced` (Google Play listing; official link is the game's Steam page; icon from the Play listing).
 - Image: official screenshot from the Google Play listing (1920x1080), credited to Sad Cat Studios / Atari. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T19:17:00Z.

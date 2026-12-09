@@ -9,3 +9,4 @@ Lead from the December 9 evening memo. Written by Claude from the developer's "S
 - Season end: Europe Jan 20 23:59 UTC+0, Americas Jan 20 19:59 UTC-4, APAC Jan 21 07:59 UTC+8, which are the same instant, January 20, 2027 23:59 UTC. Applies to Season 2 Part I, Companion Handbook, Home season, Overture of Singing Sea and the end of Starfrost Wishes. VERIFIED.
 - Not covered in the story: Home updates in detail, Holo-Battle Sim and Interlink, controller and mobile improvements. The memo's "new Operation: Egg Heist cycle" is covered as the rank reset.
 - Image: official App Store artwork (index 6), not used on our other Aniimo pages. The first pick carried a Season 1 caption and was rejected. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-09T19:17:00Z.
