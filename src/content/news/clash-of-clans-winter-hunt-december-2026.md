@@ -12,6 +12,7 @@ platforms:
 titles:
 - clash-of-clans
 published_at: '2026-12-01T21:55:00Z'
+updated_at: '2026-12-09T22:03:00Z'
 sources:
 - title: 'Supercell: The Winter Hunt Has Begun (December 1)'
   url: https://supercell.com/en/games/clashofclans/blog/news/the-winter-hunt-has-begun/
@@ -24,6 +25,8 @@ image_credit: "Supercell"
 image_alt: "Clash of Clans Winter Hunt season artwork from Supercell's announcement"
 image_status: "candidate"
 ---
+
+*Update, December 9: Supercell's Craft Event notice sets the event for December 10, 08:00 UTC to December 22, 08:00 UTC, not the December 9–23 window from the season calendar below. Details are in our [Craft Event story](/news/clash-of-clans-craft-event-free-blizzard-axe-4500-craft-points.html).*
 
 Clash of Clans opened the Winter Hunt season on December 1, with a December 9–23 crafting event that gives players a route toward new Legendary Equipment. The month is divided between Clan competitions, temporary troops and a holiday campaign in which players directly control their Heroes.
 

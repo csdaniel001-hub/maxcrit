@@ -5,7 +5,7 @@ summary: 'Every Clash of Clans event in the December 2026 Winter Hunt season: Cl
 keyword: Clash of Clans events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-02T10:05:00Z'
+updated_at: '2026-12-09T22:03:00Z'
 genres:
 - strategy
 platforms:
@@ -21,7 +21,7 @@ sources:
   url: https://supercell.com/en/games/clashofclans/blog/news/meet-your-clan-war-league-rivals-in-global-chat/
 tldr:
 - 'December Clan War League runs December 1 to 11.'
-- 'The Craft Event and Battle Options run December 9 to 23.'
+- 'The Craft Event runs from December 10, 08:00 UTC to December 22, 08:00 UTC.'
 - 'December Clan Games run December 22 to 28.'
 - 'The Gold Pass and Clashmas Tree run until January 1.'
 image: "/assets/img/clash-of-clans-events.jpg"
@@ -32,7 +32,7 @@ image_alt: "Official App Store screenshot of Clash of Clans"
 image_status: "candidate"
 ---
 
-Clash of Clans' Winter Hunt season fills December from the first day to the last. The two events that ask the most of you are the Craft Event (December 9 to 23), which feeds Rune Giant's new Legendary Equipment, and the December Clan Games (December 22 to 28).
+Clash of Clans' Winter Hunt season fills December from the first day to the last. The two events that ask the most of you are the Craft Event (December 10 to 22), which leads to Barbarian King's Blizzard Axe, the first Legendary Equipment, and the December Clan Games (December 22 to 28).
 
 Supercell publishes dates without start times, so events usually switch over at the daily reset.
 
@@ -47,7 +47,7 @@ Supercell publishes dates without start times, so events usually switch over at 
 | Mass Troop Event (Frost Yeti) | 2026-12-04 | 2026-12-05 | Dates only | Frost Yeti in regular armies |
 | Wolf King skin (Barbarian King) | 2026-12-05 | 2027-01-01 | Dates only | Hero skin |
 | Jingle Prince skin (Minion Prince) | 2026-12-07 | 2027-01-01 | Dates only | Hero skin |
-| Craft Event | 2026-12-09 | 2026-12-23 | Dates only | Materials, Orders and an event track toward new Legendary Equipment |
+| Craft Event | 2026-12-10 08:00 | 2026-12-22 08:00 | UTC | Town Hall 8+; Orders for Craft Points; free Blizzard Axe at 4,500 Craft Points |
 | Battle Options | 2026-12-09 | 2026-12-23 | Dates only | Clashmas unit help or extra resources, including Craft Event resources |
 | Wild Champion skin (Royal Champion) | 2026-12-09 | 2027-01-01 | Dates only | Hero skin |
 | Dark Wood Queen skin (Archer Queen) | 2026-12-11 | 2027-01-01 | Dates only | Hero skin |
@@ -58,4 +58,4 @@ Supercell publishes dates without start times, so events usually switch over at 
 
 ## Before the events end
 
-Use Battle Options during the Craft Event, since attacks can top up Craft Event resources while both run. The Frost Yeti weekend (December 4 to 5) is a separate army experiment and doesn't help the Craft Event. The [Winter Hunt overview](/news/clash-of-clans-winter-hunt-december-2026.html) covers the season in more detail.
+Use Battle Options during the Craft Event, since attacks can top up Craft Event resources while both run. Supercell's Craft Event notice gives December 10 to 22 for the event itself; the Battle Options dates above come from the earlier season calendar. Our [Craft Event story](/news/clash-of-clans-craft-event-free-blizzard-axe-4500-craft-points.html) explains Orders, materials and the reward track. The Frost Yeti weekend (December 4 to 5) is a separate army experiment and doesn't help the Craft Event. The [Winter Hunt overview](/news/clash-of-clans-winter-hunt-december-2026.html) covers the season in more detail.

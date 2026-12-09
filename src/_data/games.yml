@@ -1102,3 +1102,22 @@ architect-land-of-exiles:
   appstore: "https://apps.apple.com/ph/app/architect-land-of-exiles/id6698862298"
   googleplay: "https://play.google.com/store/apps/details?id=com.hybeim.architect"
   status: "Live in selected regions"
+warhammer-survivors:
+  name: "Warhammer Survivors"
+  publisher: "Auroch Digital"
+  official: "https://store.steampowered.com/app/3669620/"
+  appstore: "https://apps.apple.com/us/app/warhammer-survivors/id6752607219"
+  status: "Live"
+outerplane:
+  name: "OUTERPLANE"
+  publisher: "Major Nine"
+  official: "https://annoucements.outerplane.major7.kr/"
+  appstore: "https://apps.apple.com/us/app/outerplane-strategy-anime/id1630880836"
+  googleplay: "https://play.google.com/store/apps/details?id=com.smilegate.outerplane.stove.google"
+  status: "Live"
+kings-raid-reverse:
+  name: "KING'S RAID RE:VERSE"
+  publisher: "Masangsoft"
+  official: "https://store.steampowered.com/app/3689540/"
+  appstore: "https://apps.apple.com/ph/app/kings-raid-re-verse/id6743420318"
+  status: "Pre-registration open"

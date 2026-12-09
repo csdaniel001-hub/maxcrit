@@ -82,3 +82,6 @@
 - { label: "Aniimo Season 2 Part I and Starfrost Wishes", game: aniimo, ends: "2027-01-20T23:59:00Z", url: "/hub/events/aniimo-events.html", note: "all servers", kind: event }
 - { label: "Architect Winter Dice Festival and Saikarad's Blessing", game: architect-land-of-exiles, ends: "2026-12-22T18:59:00Z", url: "/news/architect-land-of-exiles-hyper-boost-server-rules-transfer-deletion.html", kind: event }
 - { label: "Architect Hyper Boost Launch Special Missions", game: architect-land-of-exiles, ends: "2026-12-29T18:59:00Z", url: "/news/architect-land-of-exiles-hyper-boost-server-rules-transfer-deletion.html", note: "Hyper Boost Server", kind: event }
+- { label: "Clash of Clans Craft Event (free Blizzard Axe)", game: clash-of-clans, ends: "2026-12-22T08:00:00Z", url: "/news/clash-of-clans-craft-event-free-blizzard-axe-4500-craft-points.html", kind: event }
+- { label: "OUTERPLANE Critical Christmas Special! and check-ins", game: outerplane, ends: "2026-12-22T00:00:00Z", url: "/news/outerplane-santa-sweetheart-luna-christmas-update-130-free-tickets.html", kind: event }
+- { label: "OUTERPLANE Santa Sweetheart Luna Limited Recruitment", game: outerplane, ends: "2027-01-05T00:00:00Z", url: "/news/outerplane-santa-sweetheart-luna-christmas-update-130-free-tickets.html", kind: banner }

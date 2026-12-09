@@ -1,0 +1,9 @@
+# Verification: warhammer-survivors-free-update-1-four-champions-ten-weapons (Claude, 2026-12-09, Tier 1, short)
+Lead from the December 9 late memo. Written by Claude from the developer's Steam announcement "FREE UPDATE 1 AVAILABLE NOW" (2026-12-09 10:02 UTC), full text via Steam's news API, read tonight.
+- Four champions (Brother Vesparin, Space Marine Apothecary Biologis; Inquisitor Greyfax, psyker; Kyrae, Blood Stalker of the Daughters of Khaine, archer; Lugash, duardin Doomseeker), five standard weapons and five evolutions as listed. VERIFIED.
+- Weapon pairs: the text states two evolutions (War-Iron into Runic Power, Heartseeker Bow into Blood Arrows). It names Condemnor and Vortex Grenade as Greyfax's and Narthecium as Vesparin's without stating evolutions. The story lists standard weapons and evolutions separately and pairs only the two stated ones; no pairing is inferred from list order.
+- Weapon behaviours (Narthecium protects and heals, vertical strikes, bow charges when stationary). VERIFIED.
+- Availability: the announcement says "available right now on every platform*"; the raw text contains no footnote for the asterisk. iTunes lookup on December 9 showed the iOS app at version 2.1.7, released 2026-11-18, with release notes "Bug fixes, Balancing". The story quotes the claim with its asterisk and reports the App Store version, without saying whether the content is delivered another way.
+- December 15 hotfix preview, including the mobile-only tap-and-release level-up change. VERIFIED.
+- Mobile: App Store listing id 6752607219, seller Auroch Digital Ltd (iTunes lookup). Steam lists Auroch Digital as developer and publisher. The memo's co-credit to poncle was not used because the sources read tonight do not state it. No Android listing was checked, so platforms are iOS and PC only.
+- Image: official screenshot from the Steam store page (1920x1080), Auroch Digital / Games Workshop. Candidate.
