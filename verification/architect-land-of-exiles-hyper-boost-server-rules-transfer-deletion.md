@@ -11,3 +11,4 @@ Lead from Daniel (screenshot of the official news list, December 9). Written by 
 - Not used: the 11-week figure and "100 Summon Coupons" from press-release coverage elsewhere, which were not in the posts read.
 - timers.yml: two exact UTC deadlines added. games.yml: new entry with the Philippines App Store link, since no US listing exists.
 - Image: the Hyper Boost artwork inside the official update notice (1999x1125), DRIMAGE. Candidate.
+- Image approved by Daniel in chat ("ok ok" to two direct questions: this image and the news layout push), 2026-12-09T20:22:00Z.

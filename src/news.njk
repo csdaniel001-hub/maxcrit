@@ -20,7 +20,7 @@ summary: The latest mobile gaming news, newest first. Updates, betas, launches a
 {% endif %}
 <section class="hz-all lr-list" aria-label="All news">
 <header class="hz-sh"><div class="hz-tabs"><button type="button" class="on" data-f="all">All</button>{% for g in genreNav %}{% if (all | byGenre(g.slug)).length %}<button type="button" data-f="{{ g.slug }}">{{ g.name }}</button>{% endif %}{% endfor %}</div></header>
-<ol id="gzAll">{% for n in all %}{% if not loop.first %}{{ allrow(n, pre) }}{% endif %}{% endfor %}</ol>
+<ol id="gzAll" class="rv">{% for n in all %}{% if not loop.first %}{{ allrow(n, pre) }}{% endif %}{% endfor %}</ol>
 <div class="hz-all-f"><button type="button" class="hz-moreb" id="gzMoreB" hidden>Load more <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v16M6 14l6 6 6-6"/></svg></button></div>
 </section>
 </div>
@@ -33,3 +33,6 @@ function paint(){var n=0,tot=0;al.forEach(function(li){var ok=flt==='all'||li.da
 tabs.forEach(function(b){b.addEventListener('click',function(){tabs.forEach(function(x){x.classList.toggle('on',x===b)});flt=b.dataset.f;vis=12;paint()})});
 if(mb)mb.addEventListener('click',function(){vis+=12;paint()});paint();})();
 </script>
+<script>(function(){var ts=document.querySelectorAll('time[data-rel]'),now=Date.now();[].forEach.call(ts,function(t){var d=(now-new Date(t.getAttribute('datetime')).getTime())/6e4;if(isNaN(d)||d<0)return;if(d<60)t.textContent=Math.max(1,Math.round(d))+' min ago';else if(d<1440)t.textContent=Math.round(d/60)+' h ago';else if(d<2880)t.textContent='Yesterday';});
+var box=document.querySelector('.hz-all .hz-tabs');if(!box)return;var bs=[].slice.call(box.querySelectorAll('button[data-f]')).filter(function(b){return b.dataset.f!=='all'}),cnt={};[].forEach.call(document.querySelectorAll('#gzAll li'),function(li){cnt[li.dataset.s]=(cnt[li.dataset.s]||0)+1});
+if(bs.length>6){var keep=bs.slice().sort(function(a,b){return (cnt[b.dataset.f]||0)-(cnt[a.dataset.f]||0)}).slice(0,6);bs.forEach(function(b){if(keep.indexOf(b)<0)b.classList.add('rv-x')});var m=document.createElement('button');m.type='button';m.className='rv-more';m.textContent='More +';m.addEventListener('click',function(){box.classList.toggle('rv-open');m.textContent=box.classList.contains('rv-open')?'Less':'More +'});box.appendChild(m);}})();</script>

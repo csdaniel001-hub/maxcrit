@@ -25,7 +25,7 @@ image_url: "https://d1blk5vyk1w9fz.cloudfront.net/editor/3ee9bf1055c74ca4bb8fd00
 image_source: "https://architectgb.drimage.com/en/news/update/7307"
 image_credit: "DRIMAGE"
 image_alt: "Official Hyper Boost Server artwork from Architect's December 9 update notice"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Architect: Land of Exiles opened its Hyper Boost Server on December 9 at 18:00 (UTC+8), which is 10:00 UTC. It is a temporary server with faster progression, aimed at new and returning players, and it closes with the maintenance on February 24, 2027. The part to read before you start is what happens to your character at the end, because not every character survives.
