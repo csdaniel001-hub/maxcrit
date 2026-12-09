@@ -1083,3 +1083,9 @@ roblox:
   appstore: "https://apps.apple.com/us/app/roblox/id431946152"
   googleplay: "https://play.google.com/store/apps/details?id=com.roblox.client"
   status: "Live"
+sneaky-sasquatch:
+  name: "Sneaky Sasquatch"
+  publisher: "Apple"
+  official: "https://www.apple.com/apple-arcade/"
+  appstore: "https://apps.apple.com/us/app/sneaky-sasquatch/id1098342019"
+  status: "Live on Apple Arcade"

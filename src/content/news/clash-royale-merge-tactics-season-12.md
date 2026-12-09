@@ -12,6 +12,7 @@ platforms:
 titles:
 - clash-royale
 published_at: '2026-11-30T22:15:00Z'
+updated_at: '2026-12-09T14:04:00Z'
 sources:
 - title: Supercell Season 12 release notes
   url: https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-12/
@@ -46,3 +47,5 @@ December 1 is the last time everyone goes back to zero. At subsequent season cha
 The troop rotation removes Baby Dragon, Hog Rider and Goblin Cage while introducing Executioner, Goblin and P.E.K.K.A. Super Troops are absent for this season, and the Rider and Boss Traits are also out of rotation.
 
 With a new troop pool, returning two-Trait troops and quest rewards you choose, Season 11 lineups are unlikely to carry over as they are.
+
+Supercell patched the mode on December 8: the Ace Trait's bonuses were cut and Mini P.E.K.K.A's pancakes moved to a timer. The details are in our [Season 12 balance changes story](/news/clash-royale-merge-tactics-season-12-balance-changes-ace-mini-pekka.html).
