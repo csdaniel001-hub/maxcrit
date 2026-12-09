@@ -1095,3 +1095,10 @@ replaced:
   official: "https://store.steampowered.com/app/1663850/"
   googleplay: "https://play.google.com/store/apps/details?id=com.thunderful.replaced4mobile"
   status: "Live on Android"
+architect-land-of-exiles:
+  name: "Architect: Land of Exiles"
+  publisher: "DRIMAGE"
+  official: "https://architectgb.drimage.com/en/main"
+  appstore: "https://apps.apple.com/ph/app/architect-land-of-exiles/id6698862298"
+  googleplay: "https://play.google.com/store/apps/details?id=com.hybeim.architect"
+  status: "Live in selected regions"
