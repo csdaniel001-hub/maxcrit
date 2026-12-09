@@ -1089,3 +1089,9 @@ sneaky-sasquatch:
   official: "https://www.apple.com/apple-arcade/"
   appstore: "https://apps.apple.com/us/app/sneaky-sasquatch/id1098342019"
   status: "Live on Apple Arcade"
+replaced:
+  name: "REPLACED"
+  publisher: "Atari"
+  official: "https://store.steampowered.com/app/1663850/"
+  googleplay: "https://play.google.com/store/apps/details?id=com.thunderful.replaced4mobile"
+  status: "Live on Android"

@@ -1,20 +1,23 @@
 ---
-title: "Aniimo patch tracker: November 2026 updates"
-seo_title: "Aniimo Patch Notes Tracker: November 2026 Updates"
-summary: "Follow Aniimo update dates, progression requirements, map level changes, Egg Heist adjustments and mobile fixes in one maintained patch history."
+title: "Aniimo patch tracker: Season 2 and earlier updates"
+seo_title: "Aniimo Patch Notes Tracker: Season 2 Update"
+summary: "Follow Aniimo updates in one patch history: the December 10 Season 2 patch, item and balance changes, progression requirements and mobile fixes."
 keyword: "Aniimo patch notes"
 published_at: 2026-11-26T20:28:00Z
+updated_at: '2026-12-09T19:05:00Z'
 hub_type: patch-trackers
 tier: 2
-review_by: 2026-12-10
+review_by: 2026-12-23
 genres: [rpg]
 platforms: [ios, android, pc]
 titles: [aniimo]
 tldr:
+  - "December 10 starts Season 2 and changes what the <b>Aniipod Ultra</b> guarantees."
   - "November 26 lowers the Whisperwake Isles story gate to <b>Lv. 50 and Wayfarer III</b>."
   - "November 17 adds an Egg Emperor reward and weekly Blind Box purchases in Operation: Egg Heist."
   - "November 26 fixes stuttering on the Galaxy S25 Ultra and speeds up Android downloads."
 sources:
+  - { title: "Aniimo: Season 2: Echoes of the Singing Sea, Part I, December 10 Update Notice", url: "https://store.steampowered.com/news/app/4126040/view/1851095567591655" }
   - { title: "Aniimo: November 26 update notice", url: "https://aniimo.com/newslist/detail/100312", primary: true }
   - { title: "Aniimo: Known Issues & Fixes", url: "https://aniimo.com/newslist/detail/100275" }
 image: "/assets/img/aniimo-patch-notes.jpg"
@@ -25,15 +28,31 @@ image_alt: "Official App Store screenshot of Aniimo"
 image_status: "candidate"
 ---
 
-Aniimo's November 26 update changes the midgame progression curve. This tracker keeps the key requirements and earlier fixes together so players returning after a patch can quickly identify changed systems.
+Aniimo's December 10 update starts Season 2, Echoes of the Singing Sea. This tracker keeps each patch's key changes together, with the November 26 progression requirements below, so players returning after a patch can quickly identify changed systems.
 
 ## Patch history
 
 | Date | Key change | Reference |
 |---|---|---|
+| Dec 10 | Season 2 Part I: 69 new Aniimo, four areas, Aniipod Ultra change, Egg Heist reset | [Update notice](https://store.steampowered.com/news/app/4126040/view/1851095567591655) |
 | Nov 26 | Lower island entry thresholds, map and boss levels, progression reset and mobile fixes | [Update notice](https://aniimo.com/newslist/detail/100312) |
 | Nov 17 | Egg Heist rewards and Giga-Egg movement | [Fix log](https://aniimo.com/newslist/detail/100275) |
 | Nov 13 | Premium Gemstone Dust quest turn-in fix | [Fix log](https://aniimo.com/newslist/detail/100275) |
+
+## December 10 changes to existing systems
+
+| System | Change |
+|---|---|
+| Aniipod Ultra | Guarantees a catch with at least 7 points of Innate Potential in the recommended attributes, instead of at least Elite Potential |
+| Gachapus | Bubble Barrage now gets its temporary interruption resistance (bug fix) |
+| Jeburst | Gains temporary interruption resistance during Jet Flight |
+| Prismana Ekrim and Hypnyto | Both have Lv. 3 flight |
+| Support skills | In Holo-Battle Interlink and Operation: Egg Heist, the main Aniimo's skill can be used right after a support skill |
+| Agave Syrup | Requires Natural Mineral Spring instead of Plain Fresh Water |
+| Home Load limit | Doubled |
+| Limited-edition Aniimo | Marked as favourites automatically |
+
+The new content is in our [Season 2 overview](/news/aniimo-season-2-echoes-of-the-singing-sea-tempestra-69-new-aniimo.html).
 
 ## November 26 progression reference
 

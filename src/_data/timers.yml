@@ -76,3 +76,7 @@
 - { label: "Fire Emblem Heroes Book XI Begins login bonus and quests end", game: fire-emblem-heroes, ends: "2026-12-22T06:59:00Z", url: "/news/fire-emblem-heroes-book-xi-free-veronica-miklan-celebration.html", kind: event }
 - { label: "Guardian Tales x ShigotoNeko Part 1 and Giant Gacha Machine end", game: guardian-tales, ends: "2026-12-22T05:00:00Z", url: "/news/guardian-tales-shigotoneko-collaboration-december-8-pickup-events.html", kind: event }
 - { label: "Guardian Tales ShigotoNeko pick-up summon ends", game: guardian-tales, ends: "2027-01-05T05:00:00Z", url: "/news/guardian-tales-shigotoneko-collaboration-december-8-pickup-events.html", kind: banner }
+- { label: "Azur Lane Prelude of the Entombed (Orb of the Black Sun)", game: azur-lane, ends: "2027-01-07T06:59:00Z", url: "/news/azur-lane-december-10-mandatory-update-17gb-le-terrible-meta.html", kind: event }
+- { label: "Azur Lane Call to Arms: Black Sun", game: azur-lane, ends: "2027-01-14T06:59:00Z", url: "/news/azur-lane-december-10-mandatory-update-17gb-le-terrible-meta.html", kind: event }
+- { label: "Azur Lane Le Terrible META in META Showdown", game: azur-lane, ends: "2027-03-11T06:59:00Z", url: "/news/azur-lane-december-10-mandatory-update-17gb-le-terrible-meta.html", kind: event }
+- { label: "Aniimo Season 2 Part I and Starfrost Wishes", game: aniimo, ends: "2027-01-20T23:59:00Z", url: "/hub/events/aniimo-events.html", note: "all servers", kind: event }
