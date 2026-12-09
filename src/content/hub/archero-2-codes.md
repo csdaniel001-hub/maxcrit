@@ -1,8 +1,8 @@
 ---
-title: 'Archero 2 codes (December 2026): claim the latest Gems'
+title: 'Archero 2 codes (December 2026): which ones still work'
 seo_title: 'Archero 2 codes: December 2026 rewards'
-summary: Three reported Archero 2 codes grant 200 Gems each and run through December 8, plus a reported Energy and Gold code
-  and redemption instructions.
+summary: Three reported Archero 2 Gem codes passed their listed December 8 expiry; a reported Energy and Gold code has no expiry
+  listed. How to redeem.
 keyword: Archero 2 codes
 genres:
 - action
@@ -10,6 +10,7 @@ platforms:
 - ios
 - android
 published_at: "2026-12-06T18:57:24Z"
+updated_at: "2026-12-09T09:07:00Z"
 titles:
 - archero-2
 sources:
@@ -23,7 +24,7 @@ sources:
 hub_type: codes
 tldr:
 - Arsenal2, SlySly3 and SONY are reported to grant 200 Gems each.
-- Their reported expiry is December 8.
+- Their reported expiry, December 8, has passed, so they may no longer work.
 - Codes may be deactivated, used up or region-locked.
 image: "/assets/img/archero-2-codes.jpg"
 image_url: "https://i.ytimg.com/vi/_f-mu5Zm0nw/maxresdefault.jpg"
@@ -33,7 +34,7 @@ image_alt: "Archero 2 key art from the official trailer on Google Play"
 image_status: "approved"
 ---
 
-Archero 2 has three Gem codes that, according to Pocket Gamer and MEmu, stop working on December 8, and between them Arsenal2, SlySly3 and SONY are worth 600 Gems, 200 apiece, if they still work for your account. A fourth code, lucky2026, adds 20 Energy and 200 Gold with no expiry listed, so redeem the three Gem codes first and keep that one for afterwards.
+Archero 2's three Gem codes, Arsenal2, SlySly3 and SONY, were listed by Pocket Gamer and MEmu as running until December 8, and that date has now passed. They were worth 200 Gems apiece, and they may no longer work, though trying them costs nothing. A fourth code, lucky2026, adds 20 Energy and 200 Gold with no expiry listed, so that is the one to redeem first.
 
 Codes may already be deactivated, used up or region-locked.
 
@@ -41,9 +42,9 @@ Codes may already be deactivated, used up or region-locked.
 
 | Code | Reported reward | Reported expiry |
 | --- | --- | --- |
-| `Arsenal2` | 200 Gems | Dec 8 |
-| `SlySly3` | 200 Gems | Dec 8 |
-| `SONY` | 200 Gems | Dec 8 |
+| `Arsenal2` | 200 Gems | Dec 8 (passed) |
+| `SlySly3` | 200 Gems | Dec 8 (passed) |
+| `SONY` | 200 Gems | Dec 8 (passed) |
 | `lucky2026` | 20 Energy, 200 Gold | No expiry listed |
 
 ## How to redeem Archero 2 codes

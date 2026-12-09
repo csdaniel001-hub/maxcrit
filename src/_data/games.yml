@@ -1076,3 +1076,10 @@ guardian-tales:
   appstore: "https://apps.apple.com/us/app/guardian-tales/id1485526957"
   googleplay: "https://play.google.com/store/apps/details?id=com.kakaogames.gdts"
   status: "Live"
+roblox:
+  name: "Roblox"
+  publisher: "Roblox Corporation"
+  official: "https://www.roblox.com/"
+  appstore: "https://apps.apple.com/us/app/roblox/id431946152"
+  googleplay: "https://play.google.com/store/apps/details?id=com.roblox.client"
+  status: "Live"
