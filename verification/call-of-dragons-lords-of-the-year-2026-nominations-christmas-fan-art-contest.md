@@ -6,3 +6,4 @@ Lead from Daniel's research memo, which suggested waiting for the voting announc
 - The nomination form is a Google Forms short link in the post. It is described, not linked, because we did not open it.
 - Post permalinks were not captured; the page URL is the source link.
 - Image: official App Store screenshot not used on our other Call of Dragons pages. Candidate.
+- Image approved by Daniel in chat, 2026-12-09T20:49:00Z.

@@ -16,7 +16,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f5/d7/39
 image_source: "https://apps.apple.com/us/app/call-of-dragons/id1605558677"
 image_credit: "Farlight Games"
 image_alt: "Official App Store screenshot of Call of Dragons"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Call of Dragons has two community events open at once, and one of them closes on December 10. Nominations for the game's first Lords of the Year awards run from December 1 to December 10, and a Christmas fan art contest is open until December 27. Both were announced on the game's official Facebook page.
