@@ -20,7 +20,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3
 image_source: "https://store.steampowered.com/app/3689540/"
 image_credit: "Masangsoft"
 image_alt: "Official KING'S RAID RE:VERSE screenshot from the Steam store page"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 KING'S RAID RE:VERSE has started its mobile soft launch. Masangsoft opened it in the Philippines on December 10, 2026 at 10:00 a.m. Philippine time (02:00 UTC), and says more Southeast Asian markets will follow in phases.

@@ -10,3 +10,4 @@ Lead from the second December 10 memo, which had no primary source. Written by C
 - Left out: the X follow-and-repost lottery (Japan, signed novel).
 - Image: frame from the official teaser on Imagica Infos' YouTube channel (maxresdefault, 1280x720): logo, "2027年春リリース" and the key visual with chibi Maomao and Jinshi. Candidate.
 - New game entry "maomaji" in games.yml with icon from the App Store artwork.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-10T21:23:00Z.

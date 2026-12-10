@@ -18,7 +18,7 @@ image_url: "https://i.ytimg.com/vi/llq_WJHmbk4/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=llq_WJHmbk4"
 image_credit: "Imagica Infos / The Apothecary Diaries Production Committee"
 image_alt: "Frame from the official Maomaji teaser movie"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Apothecary Diaries has its first official app game on the way. Imagica Infos, the publisher of the original novels, has announced 薬屋のひとりごと 猫猫のマージパズル【まおまじ】 for iOS, Android and PC through DMM GAMES, due in spring 2027.
