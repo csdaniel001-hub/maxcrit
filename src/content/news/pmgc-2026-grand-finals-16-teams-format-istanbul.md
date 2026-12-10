@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/af/27/0d
 image_source: "https://apps.apple.com/us/app/pubg-mobile/id1330123889"
 image_credit: "Tencent / KRAFTON"
 image_alt: "Version 4.7 art from the official PUBG MOBILE App Store listing"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Thirty-nine teams arrived in Istanbul two weeks ago, and 16 are left. The 2026 PUBG MOBILE Global Championship Grand Finals run from December 11 to 13 at the Turkcell Basketbol Gelişim Merkezi, with the Champion title and the largest share of a $3,000,000 prize pool at stake.

@@ -8,3 +8,4 @@ Lead from the second December 10 memo. Written by Claude from two official relea
 - Not used: daily start times. Neither release gives them; third-party sites do, in IST. The story says to check the official channels.
 - The showmatch time is not a deadline, so no timer.
 - Image: the official team list graphic is 1080x1350 portrait and would be cropped by the 16:9 article frame, so the image is an unused official App Store screenshot (index 8, version 4.7 art). Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-10T21:23:00Z.
