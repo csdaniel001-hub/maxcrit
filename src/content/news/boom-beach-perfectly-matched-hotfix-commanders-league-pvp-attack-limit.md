@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/da/00/51/da005
 image_source: "https://apps.apple.com/us/app/boom-beach-war-strategy-game/id672150402"
 image_credit: "Supercell"
 image_alt: "Official App Store screenshot of Boom Beach: War Strategy Game"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Supercell shipped a Boom Beach hotfix on December 10 that tunes the matchmaking system from its Perfectly Matched update, and used the same post to announce what comes next: a separate league for the game's top players. The two halves are worth keeping apart, because one is in your game today and the other isn't.

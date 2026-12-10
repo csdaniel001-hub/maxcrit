@@ -6,3 +6,4 @@ Lead from the December 10 news desk memo. Written by Claude from Riot's "Wild Ri
 - "at max rank its cooldown drops from 8.5 to 5 seconds" reads the last values of Rending Wave's listed cooldowns.
 - Tracker updated with the 7.3h row and section. The January 6, 2027 date for Patch 8.0 comes from Riot's support patch schedule (read December 9).
 - Image: the patch notes' own key art (1920x1080), Riot Games. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-10T20:25:00Z.

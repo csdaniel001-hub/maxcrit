@@ -21,7 +21,7 @@ image_url: "https://cdn-mainsite-aka.vnggames.com/upload/ovensmash/source/News2/
 image_source: "https://cookierunovensmash.vnggames.com/en/news/news/patch-update-1012.html"
 image_credit: "Devsisters / VNGGames"
 image_alt: "Official artwork for CookieRun: OvenSmash's December 10 update"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 CookieRun: OvenSmash's December 10 update adds Sugar Globe Cookie, an Epic Magic-type Cookie, and gives players a way to get it without summoning. A launch event pays rewards at 5, 10, 20, 30 and 50 battle victories, and the patch notes say you can unlock the Cookie just by playing.

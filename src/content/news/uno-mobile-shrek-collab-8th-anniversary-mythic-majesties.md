@@ -16,7 +16,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3c/da/67
 image_source: "https://apps.apple.com/us/app/uno/id1344700142"
 image_credit: "Mattel"
 image_alt: "Official App Store screenshot of UNO!™"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 UNO! Mobile updated on December 10, and the official notes line up the next two months: a DreamWorks Shrek collaboration from December 14, a holiday puzzle, and the game's 8th anniversary alongside a new season on December 28.

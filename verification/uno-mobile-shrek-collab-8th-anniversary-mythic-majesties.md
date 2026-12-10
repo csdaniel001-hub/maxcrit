@@ -4,3 +4,4 @@ Lead from the December 10 news desk memo. Written by Claude from "UNO! App Serve
 - No times of day are given for the event dates, so nothing went into timers.yml.
 - "The notes don't say which characters appear or what the bundles cost": kept as one sentence because it is what a Shrek fan will look for.
 - Image: official App Store artwork not used on our other UNO page. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-10T20:25:00Z.

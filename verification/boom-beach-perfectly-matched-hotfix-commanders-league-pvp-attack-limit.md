@@ -6,3 +6,4 @@ Lead from the December 10 news desk memo. Written by Claude from Supercell's "Pe
 - "going quiet no longer hides your base" is our reading of the stated inactivity rule.
 - The earlier Perfectly Matched update is linked to our November 24 story; no claim is made about when that system went live.
 - Image: the post's thumbnail is 900x493, too small. Official App Store screenshot not used on our other Boom Beach pages. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-10T20:25:00Z.

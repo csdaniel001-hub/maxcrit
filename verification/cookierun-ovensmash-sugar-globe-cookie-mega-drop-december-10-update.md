@@ -9,3 +9,4 @@ Lead from the December 10 news desk memo. Written by Claude from "[Notice] Decem
 - games.yml: Google Play id com.devsisters.cos confirmed by page title ("CookieRun: OvenSmash"). A first guess, com.devsisters.cba, turned out to be Tower of Adventures and was not used.
 - timers.yml: none. The deadlines are confirmed only for VNG's version; no Devsisters notice with times was found (the App Store seller URL is devsisters.com, which is used as the official link). The story says where the times come from and tells players of Devsisters' version to check in-game timers.
 - Image: the notice's own artwork (1920x1080), credited Devsisters / VNGGames as both logos appear on it. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-10T20:25:00Z.

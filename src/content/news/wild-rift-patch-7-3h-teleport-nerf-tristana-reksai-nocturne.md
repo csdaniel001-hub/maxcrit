@@ -20,7 +20,7 @@ image_url: "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/1c89669c
 image_source: "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/"
 image_credit: "Riot Games"
 image_alt: "Wild Rift Patch 7.3h key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Wild Rift's 7.3h patch notes went up on December 9. The change that touches the most games is a small one on paper: Teleport's cooldown rises from 150 to 180 seconds. Riot's reasoning is that since Teleport became a summoner spell, the losing side in Baron lane could use it repeatedly to relieve pressure and avoid tower dives, which made winning lane matter less.
