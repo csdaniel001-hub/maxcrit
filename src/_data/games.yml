@@ -1120,7 +1120,8 @@ kings-raid-reverse:
   publisher: "Masangsoft"
   official: "https://store.steampowered.com/app/3689540/"
   appstore: "https://apps.apple.com/ph/app/kings-raid-re-verse/id6743420318"
-  status: "Pre-registration open"
+  googleplay: "https://play.google.com/store/apps/details?id=com.masang.kingsraid"
+  status: "Soft launch in the Philippines since December 10, 2026"
 cookierun-ovensmash:
   name: "CookieRun: OvenSmash"
   publisher: "Devsisters"
@@ -1128,3 +1129,9 @@ cookierun-ovensmash:
   appstore: "https://apps.apple.com/us/app/cookierun-ovensmash/id6550902247"
   googleplay: "https://play.google.com/store/apps/details?id=com.devsisters.cos"
   status: "Live"
+maomaji:
+  name: "Maomaji (The Apothecary Diaries)"
+  publisher: "Imagica Infos"
+  official: "https://x.com/kusuriya_mm"
+  appstore: "https://apps.apple.com/jp/app/id6828252851"
+  status: "Pre-order open in Japan; due spring 2027"
