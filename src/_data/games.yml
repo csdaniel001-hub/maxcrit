@@ -1048,7 +1048,7 @@ mergeball-hero:
   publisher: "Gravity"
   official: "https://mbh.gnjoy.com/en/cbt"
   googleplay: "https://play.google.com/store/apps/details?id=com.gravity.mergeballhero.aos"
-  status: "Closed beta until December 9, 2026 (KST)"
+  status: "Closed beta ended December 9, 2026 (KST)"
 fire-emblem-heroes:
   name: "Fire Emblem Heroes"
   publisher: "Nintendo"
@@ -1121,3 +1121,10 @@ kings-raid-reverse:
   official: "https://store.steampowered.com/app/3689540/"
   appstore: "https://apps.apple.com/ph/app/kings-raid-re-verse/id6743420318"
   status: "Pre-registration open"
+cookierun-ovensmash:
+  name: "CookieRun: OvenSmash"
+  publisher: "Devsisters"
+  official: "https://www.devsisters.com/"
+  appstore: "https://apps.apple.com/us/app/cookierun-ovensmash/id6550902247"
+  googleplay: "https://play.google.com/store/apps/details?id=com.devsisters.cos"
+  status: "Live"

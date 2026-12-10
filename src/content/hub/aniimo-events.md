@@ -4,7 +4,7 @@ seo_title: "Aniimo Events Calendar: December 2026"
 summary: "Aniimo events for Season 2 in December 2026: Tempestra, Starfrost Wishes, Vein Abundance and the season end date, with Europe, Americas and APAC times."
 keyword: "Aniimo events"
 published_at: 2026-11-26T20:28:00Z
-updated_at: '2026-12-09T19:05:00Z'
+updated_at: '2026-12-10T20:05:00Z'
 hub_type: events
 tier: 2
 review_by: 2026-12-18
@@ -14,7 +14,7 @@ titles: [aniimo]
 tldr:
   - "Season 2 Part I ends on every server at once: <b>January 20, 2027, 23:59 UTC</b>."
   - "Tempestra and Starfrost Wishes both open on December 18 at 10:00 server time."
-  - "The Gracewing reset still closes on December 10 at 20:00 UTC."
+  - "The Gracewing reset closed on December 10 at 20:00 UTC."
   - "Fantasy Resonance runs until December 17 at 03:59 server time."
 sources:
   - { title: "Aniimo: Season 2: Echoes of the Singing Sea, Part I, December 10 Update Notice", url: "https://store.steampowered.com/news/app/4126040/view/1851095567591655", primary: true }
@@ -27,7 +27,7 @@ image_alt: "Official App Store screenshot of Aniimo"
 image_status: "candidate"
 ---
 
-This calendar covers Season 2, Echoes of the Singing Sea, Part I, which starts when maintenance ends on December 10 at 07:00 UTC, plus the two November events still running. Aniimo runs three servers on their own clocks: Europe on UTC+0, Americas on UTC-4 and APAC on UTC+8. "Server time" below means the same displayed hour on each, which is three different moments. Where an end time is the same moment everywhere, it is given in UTC.
+This calendar covers Season 2, Echoes of the Singing Sea, Part I, which starts when maintenance ends on December 10 at 07:00 UTC, plus the November event still running. Aniimo runs three servers on their own clocks: Europe on UTC+0, Americas on UTC-4 and APAC on UTC+8. "Server time" below means the same displayed hour on each, which is three different moments. Where an end time is the same moment everywhere, it is given in UTC.
 
 ## Event calendar
 
@@ -40,7 +40,6 @@ This calendar covers Season 2, Echoes of the Singing Sea, Part I, which starts w
 | Legendary Journey: Echoes of the Singing Sea (Tempestra) | Dec 18, 10:00 server time | Mar 4, 2027, 07:59 server time | Student I; Legendary Aniipod: Tempestra and Gift of Blessings |
 | Starfrost Wishes | Dec 18, 10:00 server time | Jan 20, 2027, 23:59 UTC | Student I; Starfrost Flowers for the Starfrost Shop |
 | Fantasy Resonance | After the Nov 26 update | Dec 17, 03:59 server time | Student I; Jaguaraun tasks, Offering Recipe and Fantasy Token |
-| Gracewing reset | After the Nov 26 update | Dec 10, 20:00 UTC | Eligible pre-update Gracewing forms; EXP and materials refunded |
 
 Legendary Journey: A Legendary Reunion and Field Research: Investigate the Anomaly also start with the update, and both are permanent.
 
@@ -76,6 +75,6 @@ From December 18, new ways to earn Echoes of the Sea open, up to a weekly limit,
 
 ## Still running from November
 
-Fantasy Resonance spawns Jaguaraun daily at 04:00 until December 17. The Gracewing reset ends on December 10 at 20:00 UTC, which is 16:00 on the Americas server and 04:00 on December 11 for APAC. It reverses your investment, so decide whether to keep your existing Gracewing before using it. The Egg Heist drop bonus is listed until December 9 at 23:59 server time, but maintenance starts at 23:00 UTC, so on the Europe and Americas servers it stops when the servers go down.
+Fantasy Resonance spawns Jaguaraun daily at 04:00 until December 17. The Gracewing reset closed on December 10 at 20:00 UTC. The Egg Heist drop bonus is listed until December 9 at 23:59 server time, but maintenance starts at 23:00 UTC, so on the Europe and Americas servers it stops when the servers go down.
 
 Related: [Season 2 overview](/news/aniimo-season-2-echoes-of-the-singing-sea-tempestra-69-new-aniimo.html), [Aniimo patch tracker](/hub/patch-trackers/aniimo-patch-notes.html) and [Aniimo codes](/hub/codes/aniimo-codes.html).

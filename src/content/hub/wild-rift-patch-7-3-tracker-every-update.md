@@ -1,11 +1,11 @@
 ---
-title: "Wild Rift Patch 7.3 tracker: every update from 7.3 to 7.3g"
-seo_title: "Wild Rift Patch 7.3 tracker: all updates 7.3 to 7.3g"
-summary: "All eight Wild Rift 7.3 patches, from the marksman overhaul to 7.3g's Irelia buffs, marksman item nerfs and AAA ARAM changes."
+title: "Wild Rift Patch 7.3 tracker: every update from 7.3 to 7.3h"
+seo_title: "Wild Rift Patch 7.3 tracker: all updates 7.3 to 7.3h"
+summary: "All nine Wild Rift 7.3 patches, from the marksman overhaul to 7.3h's Teleport nerf, Rek'Sai buffs and bounty changes, in one place."
 keyword: "Wild Rift patch 7.3"
 hub_type: patch-trackers
 published_at: 2026-11-24T06:30:00Z
-updated_at: 2026-11-25T21:56:00Z
+updated_at: 2026-12-10T20:05:00Z
 genres: [moba]
 platforms: [ios, android]
 titles: [wild-rift]
@@ -18,10 +18,12 @@ sources:
   - { title: "Wild Rift Patch Notes 7.3e (November 4, 2026)", url: "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3e" }
   - { title: "Wild Rift Patch Notes 7.3f (November 11, 2026)", url: "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3f" }
   - { title: "Wild Rift Patch Notes 7.3g (November 25, 2026)", url: "https://wildrift.leagueoflegends.com/en-sg/news/game-updates/wild-rift-patch-notes-7-3g/" }
+  - { title: "Wild Rift Patch Notes 7.3h (December 9, 2026)", url: "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-notes-7-3h/" }
+  - { title: "Riot Games Support: Wild Rift Patch Schedule", url: "https://support.riotgames.com/en-us/wild-rift/events/wild-rift-patch-schedule" }
 tldr:
   - "Patch 7.3 raised base Critical Strike Damage <b>from 175% to 200%</b> and the Attack Speed cap from 2.5 to 3 attacks per second."
   - "Ranked Season S23 started on <b>September 23</b> and is expected to end in January 2027."
-  - "The latest patch is <b>7.3g</b> from November 25, with Irelia buffs, weaker marksman items and separate AAA ARAM changes."
+  - "The latest patch is <b>7.3h</b> from December 9, with a longer Teleport cooldown, Rek'Sai buffs and smaller comeback bounties."
 image: "/assets/img/wild-rift-patch-7-3-tracker-every-update.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5e/be/12/5ebe124d-0516-c8b0-9537-9e23a4bac4f9/6D_ASO_Screenshots-Rank_Millo-2208-1242.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/league-of-legends-wild-rift/id1480616990"
@@ -44,6 +46,7 @@ image_status: "candidate"
 | 7.3e | November 4 | K/DA and Star Guardian content, Minion Augments in AAA ARAM |
 | 7.3f | November 11 | Sylas, champion buffs and nerfs, jungle pacing, mage items |
 | 7.3g | November 25 | Irelia, Vayne, Garen and Sylas adjustments, Smolder nerfs, marksman item changes and AAA ARAM balance |
+| 7.3h | December 9 | Teleport cooldown 150s to 180s, seven champion buffs, Hwei, Vladimir and Nocturne nerfs, bounty changes |
 
 ## Patch 7.3: the system changes
 
@@ -101,6 +104,12 @@ Irelia gets more base AD, more healing and a shorter Bladesurge cooldown. Vayne'
 The standard item and rune changes hit marksmen hardest: Berserker's and Gunmetal Greaves lose attack speed and on-hit healing, Ardent Censer and Guinsoo's Rageblade lose attack speed, Harmonic Echo loses AP and Absolute Focus gets weaker. Immortal Shieldbow gains shielding, most of all for melee users.
 
 In AAA ARAM, new season-only Bard and Irelia mechanics open up new builds. Warmog's Armor gains 300 health and its passive cooldown drops by 5 seconds in that mode, and Original Heartsteel's charge damage goes up. Our [7.3g news story](/news/wild-rift-patch-7-3g-irelia-marksman-nerfs.html) has the exact numbers.
+
+## Patch 7.3h
+
+7.3h raised Teleport's cooldown from 150 to 180 seconds so that winning Baron lane counts for more. It buffed Tryndamere, Fizz, Viego, Lulu, Yunara, Nasus and Rek'Sai, nerfed Hwei, Vladimir and Nocturne, and gave Tristana more range in exchange for slower Attack Damage growth. Blade of the Ruined King got stronger on melee champions, Fated Ashes lost 10 Ability Power, and the bounty system now gives less to the team that is behind. Our [7.3h news story](/news/wild-rift-patch-7-3h-teleport-nerf-tristana-reksai-nocturne.html) has every number.
+
+Riot's patch schedule lists Patch 8.0 for January 6, 2027.
 
 ## Other 7.3 patches and events
 
