@@ -85,3 +85,4 @@
 - { label: "Clash of Clans Craft Event (free Blizzard Axe)", game: clash-of-clans, ends: "2026-12-22T08:00:00Z", url: "/news/clash-of-clans-craft-event-free-blizzard-axe-4500-craft-points.html", kind: event }
 - { label: "OUTERPLANE Critical Christmas Special! and check-ins", game: outerplane, ends: "2026-12-22T00:00:00Z", url: "/news/outerplane-santa-sweetheart-luna-christmas-update-130-free-tickets.html", kind: event }
 - { label: "OUTERPLANE Santa Sweetheart Luna Limited Recruitment", game: outerplane, ends: "2027-01-05T00:00:00Z", url: "/news/outerplane-santa-sweetheart-luna-christmas-update-130-free-tickets.html", kind: banner }
+- { label: "Monster Hunter Now Season 11 Climax boosted monsters and effects", game: monster-hunter-now, ends: "2026-12-16T23:59:00Z", url: "/hub/events/monster-hunter-now-events.html", kind: event }
