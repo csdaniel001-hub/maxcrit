@@ -1,58 +1,55 @@
 ---
-title: "Zenless Zone Zero banners: current Signal Searches and Version 3.4"
-seo_title: "Zenless Zone Zero Banners: Current and Version 3.4"
-summary: "Current Zenless Zone Zero Signal Searches for Severian and Norma, their December 1 end, and what Version 3.4 brings: Sunbringer, a free Robin and Kafka."
+title: "Zenless Zone Zero banners: Version 3.4 Signal Searches"
+seo_title: "Zenless Zone Zero Banners: Version 3.4 Signal Searches"
+summary: "Zenless Zone Zero 3.4 Signal Searches: Sunbringer and Robin with their W-Engines, Robin free by login, and Kafka's crossover channel after January 1."
 keyword: "Zenless Zone Zero banners"
 published_at: 2026-11-26T21:02:00Z
+updated_at: 2026-12-11T23:23:35Z
 hub_type: banners
 tier: 2
-review_by: 2026-12-02
+review_by: 2026-12-23
 genres: [rpg]
 topics: [gacha]
 platforms: [ios, android, pc]
 titles: [zenless-zone-zero]
 tldr:
-  - "Severian and Norma's Signal Searches end <b>December 1, 14:59 server time</b>."
-  - "Version 3.4 launches December 2 with Sunbringer, a new Void Hunter and the first Enchainer Agent."
-  - "Crossover S-Rank Robin is a free login reward in 3.4; Kafka joins the limited Signal Search after January 1."
+  - "<b>Sunbringer</b> is on the Burning Night Into Day Signal Search; Robin is on Radiant Timbre."
+  - "Robin is also free from the Special Visitor login event, open until February 24, 2027 (UTC+8)."
+  - "Kafka's channel, Final Act's Nocturne, comes after January 1; Version 3.4 ends on January 13 (UTC+8)."
 sources:
-  - { title: "Zenless Zone Zero: V3.3 Limited-Time Channels (Phase II) (November 9, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167269", primary: true }
+  - { title: "Zenless Zone Zero: Version 3.4 \"The Finality of the Day\" Update Announcement (December 2, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167559", primary: true }
+  - { title: "Zenless Zone Zero: The Finality of the Day, Version 3.4 Content Preview (Phase I)", url: "https://zenless.hoyoverse.com/en-us/news/167562" }
+  - { title: "Zenless Zone Zero: V3.3 Limited-Time Channels (Phase II) (November 9, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167269" }
   - { title: "Zenless Zone Zero: Version 3.4 \"The Finality of the Day\" Benefits Express (November 20, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167400" }
 image: "/assets/img/zenless-zone-zero-banners.jpg"
-image_url: "https://fastcdn.hoyoverse.com/content-v2/nap/167269/44c9ea3560f44afdcf59473f320ce742_9020086426817348204.png"
-image_source: "https://zenless.hoyoverse.com/en-us/news/167269"
+image_url: "https://fastcdn.hoyoverse.com/content-v2/nap/167562/29e2b9c71f5513b2999c8d7580bf26ff_7315239606106262983.jpg"
+image_source: "https://zenless.hoyoverse.com/en-us/news/167562"
 image_credit: "HoYoverse"
-image_alt: "Official Zenless Zone Zero Version 3.3 Phase II Signal Search artwork"
+image_alt: "Official Zenless Zone Zero Version 3.4 Phase I artwork"
 image_status: "candidate"
 ---
+Zenless Zone Zero Version 3.4 went live on December 2 with two new limited S-Rank Agents on Signal Search: Sunbringer, the new Void Hunter and first Enchainer Agent, and Robin from the Honkai: Star Rail crossover. Robin is also free from a login event, so if she is the one you want, you don't need to pull for her.
 
-Zenless Zone Zero's Version 3.3 Phase II Signal Searches run until December 1 at 14:59 server time, the day before Version 3.4 launches. If you're deciding between pulling now and saving, 3.4 brings a new Agent, a free crossover S-Rank and, from January, a second crossover Agent on a limited channel.
-
-## Current Signal Searches
-
-November 11, 12:00 to December 1, 14:59 (server time).
+## Version 3.4 Signal Searches
 
 | Channel | Featured S-Rank |
 |---|---|
-| Answers in the Wind | Severian (Wind, Attack) |
-| Outlier of Prodigies | Norma (Fire, Stun) |
-| Incarcerating Grip | Incarcerating Grip (Attack W-Engine) |
-| Chief Sidekick | Chief Sidekick (Stun W-Engine) |
+| Burning Night Into Day | Sunbringer (Genesis Flare, Armorer) |
+| Radiant Timbre | Robin (Ether, Defense) |
+| Dragonfire Mirage | Dragonfire Mirage (Armorer W-Engine) |
+| Iridescent Starsong | Iridescent Starsong (Defense W-Engine) |
+| An Outstanding Partner | Sleepwalkerboo (S-Rank Bangboo) |
 
-In the Exclusive and W-Engine channels, A-Rank Rate Up lets you pick 2 A-Rank Agents or W-Engines as the boosted ones; if you don't choose, the channel's defaults apply.
+HoYoverse's Phase I preview lists Sunbringer, Robin and their two W-Engines as available now; the Version 3.4 announcement names each channel. Kafka (Electric, Anomaly) follows on her own channel, Final Act's Nocturne, with her W-Engine Requiem Araneae, after January 1.
 
-The Final Callback trial stages let you try Severian and Norma until the banners close, with rewards for the first clear. You need Inter-Knot Lv. 8 and the Event feature unlocked in the Main Story Prologue Intermission.
+## Robin for free
 
-## Version 3.4, from December 2
+The Special Visitor event gives you the limited S-Rank Agent Robin just for logging in, along with upgrade supplies to take her to Lv. 40, the two-piece Drive Disc set Yunkui Tales and the four-piece set Bunny in Wonderland. It runs from the 3.4 update until February 24, 2027, 05:59 (UTC+8), and needs Inter-Knot Lv. 5 with the Event feature unlocked.
 
-| When | Agent | How you get her |
-|---|---|---|
-| From December 2 | Sunbringer | New Void Hunter and the first Enchainer Agent |
-| 3.4 login event | Robin | Free limited-time crossover S-Rank, with upgrade materials and a set of custom Drive Discs |
-| After January 1 | Kafka | Limited-time Signal Search (Zenless Zone Zero × Honkai: Star Rail crossover) |
+Because Robin is free, Radiant Timbre only matters if you want her Mindscapes, and the Iridescent Starsong channel if you want her signature W-Engine.
 
-Robin comes free just for logging in during the event, so she costs no Polychrome. Kafka is a Signal Search Agent, so she's the one to budget for if you want her.
+## Planning around Kafka
 
-The 3.4 check-in events also give Polychrome: 480 from "The Final Battle Before Dawn" and 1,840 from the version check-in, which also adds Encrypted Master Tape x10 and Boopon x10.
+Version 3.4 runs for 42 days and ends on January 13, 2027, 06:00 (UTC+8). Polychrome from the 3.4 events adds up: the update compensation is 2 x 300 by mail for accounts at Inter-Knot Lv. 4 before December 2, and the Surprises Are on the Way login event from January 1 gives 1,600. The [events tracker](/hub/events/zenless-zone-zero-events.html) lists the rest with their dates.
 
 See our [Version 3.4 news](/news/zenless-zone-zero-3-4-december-2-honkai-star-rail-crossover.html) and the [Agent and W-Engine investment guide](/hub/guides/zenless-zone-zero-agent-w-engine-investment-guide.html).

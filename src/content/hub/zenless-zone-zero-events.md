@@ -5,7 +5,7 @@ summary: 'Every Zenless Zone Zero Version 3.4 event from December 2 to January 1
 keyword: Zenless Zone Zero events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-02T10:05:00Z'
+updated_at: '2026-12-11T23:24:02Z'
 genres:
 - rpg
 platforms:
@@ -46,7 +46,7 @@ Most events run on your server's local time; a few use UTC+8, and the table keep
 | Potential Hypothesis: Thundering Feather | After the 3.4 update | 2027-01-13 05:59 | UTC+8 | Trial stage rewards on first clear |
 | Enigma of the Labyrinth: Auction Tycoon | After the 3.4 update | 2027-01-13 05:59 | UTC+8 | New 4-player auction mode (Inter-Knot Lv. 40) |
 | Speak Your Mind Tea Party! | 2026-12-09 10:00 | 2027-01-04 03:59 | Server time | Namecard "Tea Party Master", Polychromes, materials |
-| Advanced Bounty: Area Patrol | 2026-12-14 04:00 | 2026-12-19 03:59 | Server time | Double Area Patrol rewards |
+| Advanced Bounty: Area Patrol | 2026-12-14 04:00 | 2026-12-19 03:59 | Server time | Double Area Patrol rewards; 2 challenges buffed each day |
 | Unbelievable Heart! | 2026-12-16 10:00 | 2027-01-04 03:59 | Server time | Polychromes, Boopons, materials |
 | Starbound Rendezvous (7 logins) | 2026-12-23 10:00 | 2027-01-12 03:59 | Server time | 240 Polychromes, Pom-Pom Plush accessory |
 | "En-Nah" Into Your Lap (7 logins) | 2026-12-23 10:00 | 2027-01-12 03:59 | Server time | 10 Boopons |
