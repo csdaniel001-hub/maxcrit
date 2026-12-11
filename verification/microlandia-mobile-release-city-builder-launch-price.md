@@ -7,3 +7,4 @@ Lead from the December 11 midday memo. Written by Claude.
 - Freshness: four days old; published because the discount deadline is useful and we are thin on simulation.
 - New game entry "microlandia" with icon from the App Store artwork.
 - Image: press kit key art (civic center), Information Superhighway Games. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T12:16:00Z.

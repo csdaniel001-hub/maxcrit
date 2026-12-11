@@ -18,7 +18,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/10/300e5b
 image_source: "https://www.hoyolab.com/article/47753871"
 image_credit: "HoYoverse / Square Enix"
 image_alt: "Official key art for the Honkai: Star Rail and Final Fantasy VII Remake Series collaboration"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Honkai: Star Rail's next crossover is with Final Fantasy VII. HoYoverse revealed a trailer at The Game Awards on December 10, 2026, and followed it with an official post that reads "The Astral Express crew welcomes aboard Tifa!"

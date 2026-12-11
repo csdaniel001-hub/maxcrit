@@ -18,7 +18,7 @@ image_url: "https://microlandia.tubatuba.net/assets/press/keyart/microlandia_key
 image_source: "https://microlandia.tubatuba.net/presskit"
 image_credit: "Information Superhighway Games"
 image_alt: "Official Microlandia key art of a civic center"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Microlandia arrived on iPhone, iPad and Android on December 7, 2026. Berlin studio Information Superhighway Games says it is the full game, with the same simulation as the PC and Mac version, rebuilt for touch.
