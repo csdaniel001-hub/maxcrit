@@ -1153,3 +1153,10 @@ lost-order:
   publisher: "Cygames"
   official: "https://lostorder.global/en/"
   status: "Announced for 2027"
+microlandia:
+  name: "Microlandia"
+  publisher: "Information Superhighway Games"
+  official: "https://microlandia.city"
+  appstore: "https://apps.apple.com/app/microlandia/id6778278525"
+  googleplay: "https://play.google.com/store/apps/details?id=games.informationsuperhighway.microlandia"
+  status: "Live on iOS and Android since December 7, 2026"
