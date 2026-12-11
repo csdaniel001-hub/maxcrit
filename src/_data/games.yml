@@ -1135,3 +1135,16 @@ maomaji:
   official: "https://x.com/kusuriya_mm"
   appstore: "https://apps.apple.com/jp/app/id6828252851"
   status: "Pre-order open in Japan; due spring 2027"
+gothic-2-complete-classic:
+  name: "Gothic II Complete Classic"
+  publisher: "THQ Nordic Mobile"
+  official: "https://www.thqnordicmobile.com/"
+  appstore: "https://apps.apple.com/us/app/gothic-ii-complete-classic/id6754279858"
+  status: "Live on iOS since December 8, 2026"
+dead-account-two-blue-flames:
+  name: "Dead Account : Two Blue Flames"
+  publisher: "Smilegate"
+  official: "https://deadaccount.onstove.com/en/event/pre-registration"
+  appstore: "https://apps.apple.com/us/app/dead-account-two-blue-flames/id6759781273"
+  googleplay: "https://play.google.com/store/apps/details?id=com.smilegate.deadaccount.stove.google"
+  status: "Pre-registration open; early release in four Southeast Asian countries"

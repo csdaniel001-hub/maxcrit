@@ -1,5 +1,5 @@
 ---
-title: "Where Winds Meet wins Best Mobile Game at The Game Awards 2026, and every player gets a gift"
+title: "Where Winds Meet wins Best Mobile Game at The Game Awards 2026 and sends players a thank-you gift"
 seo_title: "Where Winds Meet Wins Best Mobile Game at Game Awards"
 summary: "Where Winds Meet won Best Mobile Game at The Game Awards 2026, ahead of Arknights: Endfield and Pokémon Champions. A free gift is coming by in-game mail."
 keyword: "Where Winds Meet Best Mobile Game"

@@ -5,7 +5,7 @@ summary: 'Monster Hunter Now events in December 2026: the Season 11 Climax and i
 keyword: Monster Hunter Now events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-10T20:06:00Z'
+updated_at: '2026-12-11T08:55:00Z'
 genres:
 - action
 platforms:
@@ -49,6 +49,7 @@ Niantic mixes UTC and local time, so each row keeps the basis from the announcem
 | Season 11 Wave 3 Base Defense | 2026-12-07 | 2026-12-15 | Local time | Riftcharged Tobi-Kadachi |
 | Season 11 Wave 3 Exchange Token acquisition | 2026-11-23 09:00 | 2026-12-15 23:59 | Local time | Exchange Tokens for Season 11 rewards |
 | Season 12 Wave 1 | 2026-12-17 00:00 | 2027-01-17 14:59 | UTC | Violet Mizutsune, Daimyo Hermitaur, Acidic Glavenus debut |
+| Season 12 Kickoff Event | 2026-12-17 00:00 | 2026-12-22 14:59 | UTC | Season 12 monsters appear more often, Hunt-a-thons only, double materials in the first two basic reward slots, guaranteed Mysterious Driftstone O or P from featured monsters |
 | 50% Expanded Access Range | 2026-12-17 00:00 UTC | 2027-01-17 23:59 local | UTC / local | 50% larger range, 2x materials from small monsters and gathering |
 | Endless Paintballing Tickets daily | 2026-12-17 00:00 | 2027-01-17 21:59 | Local time | Daily Paintball tickets |
 | A Happy Hunting New Year 2027 | 2026-12-23 09:00 | 2027-01-10 23:59 | Local time | Event-exclusive equipment and layered equipment |
