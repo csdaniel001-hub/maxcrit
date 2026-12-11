@@ -636,3 +636,988 @@ limbus-company:
   checked: "2026-12-11"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/limbus-company/id6444112366" }
+
+honkai-nexus-anima:
+  about: >-
+    Honkai: Nexus Anima is HoYoverse's open-world creature-catching adventure RPG and the newest game in the Honkai series. You play a traveller crossing between planes after escaping captivity, bonding with the creatures of a new world, fighting alongside them and uncovering your own past.
+  rows:
+    - { k: "Publisher on the App Store", v: "COGNOSPHERE PTE. LTD." }
+    - { k: "Status", v: "Not released yet; pre-order on the App Store" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/honkai-nexus-anima/id6745814650" }
+
+honor-of-kings:
+  about: >-
+    Honor of Kings is a 5v5 MOBA developed by Tencent TiMi Studio and published internationally by Level Infinite. Two teams of five pick heroes and fight across a lane-based map to destroy the enemy base, with a large hero roster and several battle modes.
+  rows:
+    - { k: "Publisher on the App Store", v: "PROXIMA BETA PTE.LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "12.1.1.1 (updated September 22, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Japanese, Korean, Malay, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/honor-of-kings/id1619254071" }
+
+candy-crush-saga:
+  about: >-
+    Candy Crush Saga is King's match-3 puzzle game. You swap candies to make matches and clear the goals of thousands of levels, such as jelly, toffee and jam, with special candies and extra modes adding twists.
+  rows:
+    - { k: "Publisher on the App Store", v: "King.com Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.342.2.4 (updated December 9, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Catalan, Chinese, Croatian, Czech, Danish, Dutch, Finnish, French, German, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swedish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/candy-crush-saga/id553834731" }
+
+royal-match:
+  about: >-
+    Royal Match is Dream Games' match-3 puzzle game. You beat levels by breaking obstacles and combining power-ups, helping King Robert restore Royal Castle and unlocking new areas as you go.
+  rows:
+    - { k: "Publisher on the App Store", v: "Dream Games Dijital Teknolojiler A.S." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "41304 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Swedish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/royal-match/id1482155847" }
+
+subway-surfers-city:
+  about: >-
+    Subway Surfers City is SYBO's new take on the Subway Surfers endless runner. You run, jump and dodge as Jake, Tricky, Fresh, Yutani and others, switching between endless running and new kinds of challenges, and collect new characters.
+  rows:
+    - { k: "Publisher on the App Store", v: "Sybo Games ApS" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.7.0 (updated November 23, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/subway-surfers-city/id6504188939" }
+
+township:
+  about: >-
+    Township is Playrix's town-building and farming game. As mayor you build houses, factories and community buildings, grow crops, decorate your town and take part in events and regattas, with match-3 puzzles as a side activity.
+  rows:
+    - { k: "Publisher on the App Store", v: "PLR Worldwide Sales Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "41.0.0 (updated December 9, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/township/id638689075" }
+
+monopoly-go:
+  about: >-
+    MONOPOLY GO! is Scopely's free-to-play take on the Monopoly board game. You roll dice to move around the board, build up your boards and play socially with friends, with themed seasons such as the current one featuring Marvel heroes and villains.
+  rows:
+    - { k: "Publisher on the App Store", v: "Scopely, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.83.0 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Spanish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/monopoly-go/id1621328561" }
+
+destiny-rising:
+  about: >-
+    Destiny: Rising is NetEase's sci-fi shooter and the first mobile game in the Destiny series. You play as characters with their own skills, in first-person or third-person view, defending a future Earth.
+  rows:
+    - { k: "Publisher on the App Store", v: "NETEASE INTERACTIVE ENTERTAINMENT PTE. LTD" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.13 (updated August 27, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/destiny-rising/id1593326563" }
+
+dragon-ball-legends:
+  about: >-
+    DRAGON BALL LEGENDS is Bandai Namco's anime action RPG. You collect and train more than 400 characters from the Dragon Ball series, including Goku, Vegeta, Frieza and Broly, and build them into a team for 3D battles.
+  rows:
+    - { k: "Publisher on the App Store", v: "Bandai Namco Entertainment Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "6.34.0 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/dragon-ball-legends/id1358222641" }
+
+madden-nfl-mobile:
+  about: >-
+    Madden NFL 27 Mobile Football is EA SPORTS' NFL game for phones. You build and manage a team of real NFL players and play matches and events that follow the real-world NFL season.
+  rows:
+    - { k: "Publisher on the App Store", v: "EA Swiss Sarl" }
+    - { k: "Price", v: "Free to download; includes optional purchases, including random items" }
+    - { k: "App Store version", v: "13.1.4 (updated December 7, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/madden-nfl-27-mobile-football/id1512265589" }
+
+nba-2k-mobile:
+  about: >-
+    NBA 2K Mobile is 2K's basketball game. You build a team of NBA players and play live events that follow the real NBA season, real-time PvP and challenges based on famous moments, and join a Crew with other players.
+  rows:
+    - { k: "Publisher on the App Store", v: "2K Sports" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "10.23.12862379 (updated November 23, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/nba-2k-mobile-basketball-game/id1252850847" }
+
+hill-climb-racing-2:
+  about: >-
+    Hill Climb Racing 2 is Fingersoft's 2D physics racing game. You drive and upgrade custom vehicles over hilly tracks, race other players online in real time and build your own tracks.
+  rows:
+    - { k: "Publisher on the App Store", v: "Fingersoft" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.77.1 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/hill-climb-racing-2/id1146465836" }
+
+afk-journey:
+  about: >-
+    AFK Journey is Farlight's fantasy RPG set in the storybook world of Esperia. You play the mage Merlin, recruit heroes and adapt their formations for strategic battles.
+  rows:
+    - { k: "Publisher on the App Store", v: "FARLIGHT PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.8.3.1 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/afk-journey/id1628970855" }
+
+arena-breakout:
+  about: >-
+    Arena Breakout is a tactical extraction shooter. You pick a faction, go into a map with your team to complete missions and grab loot in firefights, and only keep what you carry out.
+  rows:
+    - { k: "Publisher on the App Store", v: "PROXIMA BETA PTE.LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.516(516) (updated November 2, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/arena-breakout-realistic-fps/id1560765304" }
+
+marvel-contest-of-champions:
+  about: >-
+    Marvel Contest of Champions is Kabam's fighting RPG. You collect more than 350 Marvel heroes and villains and use them in fast one-on-one fights built on dodges and combos, through quests and against other players.
+  rows:
+    - { k: "Publisher on the App Store", v: "Kabam Games, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "60.0.0 (updated December 7, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Norwegian, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/marvel-contest-of-champions/id896112560" }
+
+rise-of-kingdoms:
+  about: >-
+    Rise of Kingdoms is Lilith Games' real-time strategy game. You lead one of several historical civilisations, grow a city, and fight on a huge shared map against thousands of other players, with famous commanders such as Julius Caesar and Cao Cao.
+  rows:
+    - { k: "Publisher on the App Store", v: "LilithGame Co., Ltd" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.1.14.23 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/rise-of-kingdoms/id1354260888" }
+
+mlb-9-innings-rivals:
+  about: >-
+    MLB 9 Innings Rivals 26 is Com2uS's officially licensed baseball game. You build a team from player cards, including live cards that follow the 2026 MLB season and Hall of Fame legends, and play through the season to the World Series.
+  rows:
+    - { k: "Publisher on the App Store", v: "Com2uS Corp." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "4.08.10 (updated November 25, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/mlb-9-innings-rivals-26/id1580691683" }
+
+pubg-mobile-flash:
+  about: >-
+    PUBG MOBILE FLASH is the official lightweight version of PUBG MOBILE. It has a smaller download and optimised performance, with the Classic Battle Royale on Erangel installed from the start.
+  rows:
+    - { k: "Publisher on the App Store", v: "Tencent Mobile International Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "4.7.0 (updated November 13, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Burmese, Chinese, French, German, Hindi, Indonesian, Malay, Portuguese, Russian, Spanish, Thai, Turkish, Urdu, Uzbek" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pubg-mobile-flash/id6740521489" }
+
+cookierun-kingdom:
+  about: >-
+    CookieRun: Kingdom is Devsisters' RPG and kingdom builder. You collect voiced Cookie heroes, fight with them across the world of Earthbread with GingerBrave and his friends, and build up your own Cookie kingdom.
+  rows:
+    - { k: "Publisher on the App Store", v: "Devsisters Corp." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "7.11.201 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/cookierun-kingdom/id1509450845" }
+
+solo-leveling-arise:
+  about: >-
+    Solo Leveling: Arise is Netmarble's action RPG based on Solo Leveling. You play Sung Jinwoo and other hunters, building up weapons, artifacts and a team of hunters for its battles.
+  rows:
+    - { k: "Publisher on the App Store", v: "Netmarble Corporation" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.5.26 (updated November 20, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277" }
+
+seven-deadly-sins-grand-cross:
+  about: >-
+    The Seven Deadly Sins: Grand Cross is Netmarble's anime RPG based on The Seven Deadly Sins. It retells the story and battles of the original anime with collectible characters, and Netmarble says it has passed 77 million downloads.
+  rows:
+    - { k: "Publisher on the App Store", v: "Netmarble Corporation" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.119.1 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/the-seven-deadly-sins/id1475440231" }
+
+homescapes:
+  about: >-
+    Homescapes: Cafe Makeover is Playrix's match-3 puzzle game from its Scapes series. You solve puzzles to turn an old cafe into the cosiest spot in town, renovating and decorating it area by area while following Katherine's story.
+  rows:
+    - { k: "Publisher on the App Store", v: "PLR Worldwide Sales Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "9.3.601 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/homescapes-cafe-makeover/id1195621598" }
+
+gardenscapes:
+  about: >-
+    Gardenscapes is Playrix's match-3 puzzle game and the first in its Scapes series. You solve puzzles to restore and decorate a garden area by area, following the butler Austin and the story that unfolds around him.
+  rows:
+    - { k: "Publisher on the App Store", v: "PLR Worldwide Sales Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "10.1.0 (updated November 26, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Dutch, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/gardenscapes/id1105855019" }
+
+merge-mansion:
+  about: >-
+    Merge Mansion is Metacore's merge puzzle game with a mystery story. You merge items to complete tasks, use them to restore a forgotten mansion and its garden room by room, and uncover the secrets of Grandma and the Boulton family.
+  rows:
+    - { k: "Publisher on the App Store", v: "Metacore Games Oy" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "26.09.01 (updated November 3, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/merge-mansion-mystery-story/id1484442152" }
+
+top-eleven:
+  about: >-
+    Top Eleven is Nordeus's soccer management game. You run your own club, sign players, plan training, build your facilities and watch matches play out in a 3D engine against other managers in real time.
+  rows:
+    - { k: "Publisher on the App Store", v: "Nordeus Ltd" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "27.16 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Czech, Danish, Dutch, Finnish, French, German, Greek, Hebrew, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Romanian, Russian, Serbian, Spanish, Swedish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/top-eleven-be-a-soccer-manager/id459035295" }
+
+love-and-deepspace:
+  about: >-
+    Love and Deepspace is Infold's sci-fi romance game and the newest in the Mr. Love series. You build relationships with its male leads through immersive 3D story scenes and interactions.
+  rows:
+    - { k: "Publisher on the App Store", v: "INFOLD PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "6.5.0 (updated November 5, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/love-and-deepspace/id6443467666" }
+
+kingshot:
+  about: >-
+    Kingshot is Century Games' idle medieval survival strategy game. After a rebellion plunges the land into war, you govern a town, gather resources, defend against rebel invasions and keep your people alive.
+  rows:
+    - { k: "Publisher on the App Store", v: "Century Games Pte. Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.14.28 (updated November 16, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/kingshot/id6739554056" }
+
+subway-surfers:
+  about: >-
+    Subway Surfers is SYBO's endless runner. You swipe to dash along the train tracks as Jake, Tricky or Fresh, dodging trains and using hoverboards and jetpacks to escape the Guard and his dog.
+  rows:
+    - { k: "Publisher on the App Store", v: "Sybo Games ApS" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.72.20 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/subway-surfers/id512939461" }
+
+mobile-legends-bang-bang:
+  about: >-
+    Mobile Legends: Bang Bang is a 5v5 MOBA built for phones. You pick a hero and fight with four teammates through lanes and jungle to push down the enemy towers and base, in matches that last about ten minutes.
+  rows:
+    - { k: "Publisher on the App Store", v: "YOUNGJOY TECHNOLOGY LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.2.23.1235.1 (updated November 11, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Burmese, Chinese, French, German, Indonesian, Italian, Japanese, Khmer, Korean, Malay, Portuguese, Romanian, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/gb/app/mobile-legends-bang-bang/id1160056295" }
+
+tree-of-savior-m:
+  about: >-
+    Tree of Savior M is IMC Games' mobile RPG in the Tree of Savior world, with hack-and-slash combat across a range of classes and goddesses who guide your journey. It is not released yet.
+  rows:
+    - { k: "Publisher on the App Store", v: "IMC GAMES CO., LTD." }
+    - { k: "Status", v: "Not released yet; pre-order on the App Store" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/tree-of-savior-m/id6475395335" }
+
+pokemon-unite:
+  about: >-
+    Pokémon UNITE is a 5-on-5 strategic team battle game from The Pokémon Company. Teams defeat wild Pokémon to level and evolve their own, and score points in the opposing goals within a time limit.
+  rows:
+    - { k: "Publisher on the App Store", v: "The Pokemon Company" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.26.1.1 (updated December 1, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pok%C3%A9mon-unite/id1512321575" }
+
+the-sims-freeplay:
+  about: >-
+    The Sims FreePlay is EA's mobile version of The Sims. You create Sims, give them homes, jobs and relationships, complete goals to earn Simoleons and grow SimTown into your own community.
+  rows:
+    - { k: "Publisher on the App Store", v: "Electronic Arts Inc." }
+    - { k: "Price", v: "Free to download; includes optional purchases, including random items" }
+    - { k: "App Store version", v: "119.0.286149 (updated November 24, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Dutch, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/the-sims-freeplay/id466965151" }
+
+honkai-impact-3rd:
+  about: >-
+    Honkai Impact 3rd is HoYoverse's sci-fi action game. It uses 3D cel-shaded graphics and real-time combat with free jumping and long combos, and tells an original story that spans the game and other media.
+  rows:
+    - { k: "Publisher on the App Store", v: "COGNOSPHERE PTE. LTD." }
+    - { k: "Price", v: "Free to download; includes optional purchases, including random items" }
+    - { k: "App Store version", v: "9.1.0 (updated October 22, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/honkai-impact-3rd/id1336342304" }
+
+neverness-to-everness:
+  about: >-
+    Neverness to Everness is Hotta Studio's supernatural open-world RPG set in the city of Hethereau. You play the city's first unlicensed Anomaly Hunter, working out of Eibon, a rundown antique shop that takes Anomaly commissions, and explore the city with a cast of companions.
+  rows:
+    - { k: "Publisher on the App Store", v: "N2E ENTERTAINMENT PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.5.0 (updated November 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/nte-neverness-to-everness/id6754593077" }
+
+girls-frontline-2-exilium:
+  about: >-
+    GIRLS' FRONTLINE 2: EXILIUM is Sunborn's tactical RPG and sequel to Girls' Frontline. After leaving G&K, the Commander travels into the contamination zones with a growing team of Tactical Dolls.
+  rows:
+    - { k: "Publisher on the App Store", v: "Sunborn Network Technology Co., Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.0 (updated October 28, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/girls-frontline-2-exilium/id6502505286" }
+
+survivor-io:
+  about: >-
+    Survivor!.io is Habby's action survival game. As a lone warrior, you fight off zombie hordes that far outnumber you, trying to survive long enough to save the city.
+  rows:
+    - { k: "Publisher on the App Store", v: "HABBY PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "5.4.1 (updated November 25, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/survivor-io/id1528941310" }
+
+epic-seven:
+  about: >-
+    Epic Seven is Smilegate's RPG with fully animated 2D characters and skills. It is set in the 7th World, where you play the Heir of the Covenant, and has more than 1,000 stories.
+  rows:
+    - { k: "Publisher on the App Store", v: "Smilegate, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.1053 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/epic-seven/id1322399438" }
+
+toram-online:
+  about: >-
+    Toram Online is Asobimo's online RPG without fixed classes. You create your own character from a huge number of combinations, choose any weapon, from sword and staff to bow and halberd, and build your fighting style through skill trees.
+  rows:
+    - { k: "Publisher on the App Store", v: "ASOBIMO,Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "4.2.10 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Indonesian, Japanese, Korean, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/toram-online/id988683886" }
+
+once-human:
+  about: >-
+    Once Human is NetEase's survival game set in a strange, apocalyptic world where everyday objects have turned hostile. You gather resources with friends, build a home territory and fight the unknown while uncovering what caused the fall of the world.
+  rows:
+    - { k: "Publisher on the App Store", v: "NETEASE INTERACTIVE ENTERTAINMENT PTE. LTD" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.46 (updated November 19, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/once-human/id1573906210" }
+
+arknights:
+  about: >-
+    Arknights is a tower defence RPG published by Yostar. As a key member of Rhodes Island, a pharmaceutical company fighting both a deadly infection and the unrest around it, you recruit and train Operators with Amiya and assign them to operations.
+  rows:
+    - { k: "Publisher on the App Store", v: "YOSTAR (HONG KONG) LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "37.7.41 (updated October 14, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/arknights/id1464872022" }
+
+sword-of-convallaria:
+  about: >-
+    Sword of Convallaria is a turn-based tactics RPG with pixel art, published by XD. Its story follows your journey through a world of conflict, with strategic battles and a soundtrack and visuals in the style of classic Japanese tactics games.
+  rows:
+    - { k: "Publisher on the App Store", v: "XD Entertainment Pte Ltd" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.10.0 (updated July 29, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/sword-of-convallaria/id6451019582" }
+
+path-to-nowhere:
+  about: >-
+    Path to Nowhere is a strategy RPG set in a city after a mysterious apocalypse. You are the Chief of the Minos Bureau of Crisis Control, tasked with shackling and controlling dangerous outlaws called Sinners and using them to protect the city.
+  rows:
+    - { k: "Publisher on the App Store", v: "ZIYI Group HK LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.9.54 (updated October 27, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/path-to-nowhere/id1606685106" }
+
+efootball:
+  about: >-
+    eFootball is Konami's football game and the successor to PES. You sign and train current and legendary players from clubs and national teams worldwide, build your own team and play matches, with updates that follow the real football season.
+  rows:
+    - { k: "Publisher on the App Store", v: "Konami Digital Entertainment Co., Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "11.2.0 (updated December 3, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Malay, Portuguese, Russian, Spanish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/efootball/id1117270703" }
+
+fc-mobile:
+  about: >-
+    EA SPORTS FC Mobile is EA's football game for phones. You build a team of real players, play quick matches and modes, and follow live events tied to the 2026/2027 football season.
+  rows:
+    - { k: "Publisher on the App Store", v: "EA Swiss Sarl" }
+    - { k: "Price", v: "Free to download; includes optional purchases, including random items" }
+    - { k: "App Store version", v: "28.1.01 (updated November 30, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Czech, Danish, Dutch, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/ea-sports-fc-soccer-mobile-27/id1094930513" }
+
+afk-arena:
+  about: >-
+    AFK Arena is Lilith Games' fantasy hero-collection RPG. You summon heroes, build teams and progress through campaign stages and modes, and the newer Companions update adds co-op modes and borrowing heroes from friends.
+  rows:
+    - { k: "Publisher on the App Store", v: "LilithGame Co., Ltd" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.208.01 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/afk-arena/id1375425432" }
+
+state-of-survival:
+  about: >-
+    State of Survival is FunPlus's zombie survival strategy game. You build and run a shelter, gather resources, join forces with allies and fight off the infected in a world overrun by zombies.
+  rows:
+    - { k: "Publisher on the App Store", v: "FunPlus International AG" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.25.550 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/state-of-survival-zombie-war/id1452474937" }
+
+tower-of-god-new-world:
+  about: >-
+    Tower of God: NEW WORLD is Netmarble's RPG based on the Tower of God webtoon. You meet Bam, Khun, Rak and the rest of the cast, and follow both the webtoon's story and original stories written for the game as you climb the Tower.
+  rows:
+    - { k: "Publisher on the App Store", v: "Netmarble Corporation" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "4.05.00 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/tower-of-god-new-world/id1599435437" }
+
+bleach-soul-resonance:
+  about: >-
+    BLEACH: Soul Resonance is the officially authorised BLEACH action game, published by Crunchyroll Games. You fight with Zanpakuto and Bankai in blade-clash combat and follow a story faithful to BLEACH in the Soul Society.
+  rows:
+    - { k: "Publisher on the App Store", v: "Crunchyroll Games, LLC" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.5 (updated November 26, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/bleach-soul-resonance/id6751220183" }
+
+vampire-therapist:
+  about: >-
+    Vampire Therapist is a narrative adventure and therapy simulator. You play a reformed vampire helping other vampires find inner peace, in a comedy that has won the Games for Change Prize and the German Games Prize and was BAFTA-nominated.
+  rows:
+    - { k: "Publisher on the App Store", v: "Little Bat Games UG (haftungsbeschrankt)" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.2 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/vampire-therapist/id6742189122" }
+
+mir4:
+  about: >-
+    MIR4 is Wemade's open-world fantasy MMORPG. You train your character through battles and growth systems, and clans fight wars in which the winners become kings.
+  rows:
+    - { k: "Publisher on the App Store", v: "Wemade Co., Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.138.1 (updated December 7, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/mir4/id1566500955" }
+
+mabinogi-mobile:
+  about: >-
+    Mabinogi Mobile is NEXON's mobile RPG based on the Mabinogi series. It retells the world of Erinn with its own story, offers flexible combat styles and easy character growth, and has life content such as fishing, cooking and gathering, plus campfire music and dancing with friends. The listing we checked is the Japanese App Store's.
+  rows:
+    - { k: "Publisher on the App Store", v: "NEXON Co., Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.2.110111 (updated November 24, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Japanese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/jp/app/%E3%83%9E%E3%83%93%E3%83%8E%E3%82%AE%E3%83%A2%E3%83%90%E3%82%A4%E3%83%AB/id6775403879" }
+
+terraria:
+  about: >-
+    Terraria is a 2D sandbox action-adventure published on mobile by 505 Games. You dig, explore, fight and build in a world with more than 5,000 items, over 25 NPCs and more than 400 enemies.
+  rows:
+    - { k: "Publisher on the App Store", v: "505 Games (US), Inc." }
+    - { k: "Price", v: "$4.99" }
+    - { k: "App Store version", v: "1.4.6.2 (updated December 1, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, French, German, Italian, Portuguese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/terraria/id640364616" }
+
+sky-children-of-the-light:
+  about: >-
+    Sky: Children of the Light is thatgamecompany's peaceful social adventure. You explore a beautiful forgotten kingdom alongside other real players, who can take your hand and guide you, and build friendships through small gestures.
+  rows:
+    - { k: "Publisher on the App Store", v: "thatgamecompany" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "0.35.6 (updated November 26, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/sky-children-of-the-light/id1462117269" }
+
+azur-promilia:
+  about: >-
+    Azur Promilia is a fantasy world RPG from Manjuu Games and Yostar. You arrive on the continent of Promilia as the prophesied hero, bond with creatures called Kibo, run a farm with them and fight the forces threatening the world. The listing we checked is the Japanese App Store's.
+  rows:
+    - { k: "Publisher on the App Store", v: "YOSTAR (HONG KONG) LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.1 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "Japanese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/jp/app/%E3%82%A2%E3%82%BA%E3%83%BC%E3%83%AB%E3%83%97%E3%83%AD%E3%83%9F%E3%83%AA%E3%82%A2/id6787982572" }
+
+no-mans-sky:
+  about: >-
+    No Man's Sky is Hello Games' space exploration game. On iPhone and iPad you can play the beginning for free, and one purchase unlocks the full game with ten years of updates.
+  rows:
+    - { k: "Publisher on the App Store", v: "Hello Games Ltd" }
+    - { k: "Price", v: "Free to start; one purchase unlocks the full game" }
+    - { k: "App Store version", v: "7.16 (updated December 3, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/no-mans-sky/id1615755735" }
+
+free-fire:
+  about: >-
+    Free Fire is Garena's battle royale shooter. Players parachute onto an island, gather weapons and fight to be the last one standing; the current version runs a NARUTO SHIPPUDEN collaboration.
+  rows:
+    - { k: "Publisher on the App Store", v: "GARENA INTERNATIONAL I PRIVATE LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.132.1 (updated September 16, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Bengali, Burmese, Chinese, French, Hindi, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish, Urdu, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/free-fire-x-naruto-shippuden/id1300146617" }
+
+digimon-alysion:
+  about: >-
+    DIGIMON ALYSION is Bandai's Digimon card game for mobile. It has an original story and cast, including new Digimon, and detailed guides to help newcomers learn the card game.
+  rows:
+    - { k: "Publisher on the App Store", v: "BANDAI Co., Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.0 (updated November 25, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/digimon-alysion/id6745321429" }
+
+fishing-inc:
+  about: >-
+    Fishing Inc is Snapbreak's incremental fishing game. You travel to new spots, catch a wide range of fish, earn cash and upgrade your skills and gear to land bigger and rarer species.
+  rows:
+    - { k: "Publisher on the App Store", v: "Snapbreak Games AB" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.9 (updated December 3, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Czech, Dutch, French, German, Hungarian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Turkish, Ukrainian" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/fishing-inc-legendary-catch/id6770534658" }
+
+hitman-world-of-assassination:
+  about: >-
+    HITMAN World of Assassination is IO Interactive's stealth game. You play Agent 47, completing contracts in large sandbox locations such as Paris and an Italian coastal town; the tutorial and some missions are free, with more unlocked in the app.
+  rows:
+    - { k: "Publisher on the App Store", v: "IO Interactive A/S" }
+    - { k: "Price", v: "Free to start; more content unlocked in the app" }
+    - { k: "App Store version", v: "3.300.0 (updated November 26, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/hitman-world-of-assassination/id6742786366" }
+
+monster-hunter-rise:
+  about: >-
+    Monster Hunter Rise on Netflix is the mobile version of the multiplayer action RPG, available with a Netflix membership. You head out from a Japanese-style village to hunt monsters and craft weapons and armour from what you collect.
+  rows:
+    - { k: "Publisher on the App Store", v: "Netflix, Inc." }
+    - { k: "Price", v: "Requires a Netflix membership" }
+    - { k: "App Store version", v: "1.0.1 (updated November 24, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/monster-hunter-rise-netflix/id6740350229" }
+
+pokemon-sleep:
+  about: >-
+    Pokémon Sleep turns your sleep into a game. You place your device by your pillow to track your sleep, and Pokémon with the same sleep type gather around, so you can complete a dex of their sleep styles.
+  rows:
+    - { k: "Publisher on the App Store", v: "The Pokemon Company" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.10.0 (updated December 3, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pok%C3%A9mon-sleep/id1579464667" }
+
+dicevaders:
+  about: >-
+    Dicevaders is a dice-based roguelike deckbuilder published by Playstack. You command an invading army and use dice and tactics to beat humanity's defences; the mobile version is free to try, with one purchase unlocking the full game.
+  rows:
+    - { k: "Publisher on the App Store", v: "Playstack Ltd" }
+    - { k: "Price", v: "Free to start; one purchase unlocks the full game" }
+    - { k: "App Store version", v: "1.1.2 (updated December 4, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/dicevaders-try-buy/id6795440707" }
+
+marvel-strike-force:
+  about: >-
+    MARVEL Strike Force is Scopely's squad RPG. You collect Marvel heroes and villains from across the multiverse, such as Spider-Man, Loki and Venom, and build teams to defend Earth.
+  rows:
+    - { k: "Publisher on the App Store", v: "Scopely, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "10.8.1 (updated December 1, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Norwegian, Portuguese, Russian, Spanish, Swedish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/marvel-strike-force-squad-rpg/id1292952049" }
+
+azur-lane:
+  about: >-
+    Azur Lane is a naval warfare game published by Yostar that mixes RPG, side-scrolling 2D shooter and tactics. You organise up to six ships into a fleet and fight through enemy fire, in battles you can control yourself or leave to the AI.
+  rows:
+    - { k: "Publisher on the App Store", v: "YOSTAR (HONG KONG) LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.19.0 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/azur-lane/id1411126549" }
+
+torerowa:
+  about: >-
+    TOREROWA is Asobimo's extraction dungeon RPG. You enter a dungeon in a party of three alongside four rival parties, collect treasure, avoid monsters and traps, and try to escape through the exit portals with more loot than anyone else.
+  rows:
+    - { k: "Publisher on the App Store", v: "ASOBIMO,Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.11 (updated November 25, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Indonesian, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/torerowa/id6474421736" }
+
+heartopia:
+  about: >-
+    Heartopia is XD's open life simulation game. You fill your days with hobbies such as fishing, cooking, caring for pets and playing music, decorate a small house and spend time with friends.
+  rows:
+    - { k: "Publisher on the App Store", v: "XD (HK) Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "0.6.1 (updated November 11, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, German, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/heartopia/id6746151928" }
+
+lumi-master:
+  about: >-
+    Lumi Master is a cosy creature-collecting adventure published by bilibili. You explore a hand-drawn world of rainforests, deserts and volcanoes, catching hundreds of creatures called Lumis with one-handed controls built for five-minute sessions.
+  rows:
+    - { k: "Publisher on the App Store", v: "BILIBILI HK LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.0.0 (updated November 26, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/lumi-master/id6754979232" }
+
+sol-cesto:
+  about: >-
+    Sol Cesto is Snapbreak's roguelike descent through a randomly generated underground world in search of the lost sun. On each grid you pick one of four rows and land on a random tile in it, which might hold a monster or something better. It will be free to try, with the full game unlocked by one purchase.
+  rows:
+    - { k: "Publisher on the App Store", v: "Snapbreak Games AB" }
+    - { k: "Status", v: "Not released yet; pre-order on the App Store" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/sol-cesto/id6753793164" }
+
+brave-frontier-legion:
+  about: >-
+    BRAVE FRONTIER LEGION is a co-op competitive RPG in the Brave Frontier series. As a Summoner you call heroes and gods from other realms, build a Legion from countless Units and take part in Legion Battles.
+  rows:
+    - { k: "Publisher on the App Store", v: "ALPSE PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.1 (updated December 9, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "Chinese, French, Japanese, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/brave-frontier-legion/id6790776425" }
+
+ember-outpost:
+  about: >-
+    Ember Outpost is a colony sim for iPhone and iPad. You plan rooms and fields for a handful of colonists, each with a past, traits, skills, needs and a visible mood. It is a one-time purchase with no ads or in-app purchases, and it plays offline.
+  rows:
+    - { k: "Publisher on the App Store", v: "Denys Dertwinkel" }
+    - { k: "Price", v: "$4.99, one purchase; no ads or in-app purchases" }
+    - { k: "App Store version", v: "1.3.2 (updated December 11, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Hindi, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish, Ukrainian" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/ember-outpost-colony-sim/id6825995553" }
+
+pokemon-tcg-pocket:
+  about: >-
+    Pokémon TCG Pocket is The Pokémon Company's mobile version of the Pokémon Trading Card Game. You open two free booster packs every day to collect cards, including ones with nostalgic illustrations, and battle with them.
+  rows:
+    - { k: "Publisher on the App Store", v: "The Pokemon Company" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.8.1 (updated October 29, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Portuguese, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pok%C3%A9mon-tcg-pocket/id6479970832" }
+
+pushup-rpg-fitness-quest:
+  about: >-
+    Pushup RPG is a fitness role-playing game where your body is the controller. The phone's camera counts your push-ups and squats, and each rep deals damage to a monster or to a friend in a live duel.
+  rows:
+    - { k: "Publisher on the App Store", v: "Yerasyl Amanbek" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.7.7 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Czech, French, German, Japanese, Polish, Portuguese, Russian, Spanish, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pushup-rpg-fitness-quest-game/id6782316565" }
+
+dispatch:
+  about: >-
+    Dispatch is AdHoc Studio's superhero workplace comedy from the writers and directors of Tales from the Borderlands and The Wolf Among Us. You play Robert Robertson, a former hero now working as a dispatcher; the first four episodes are free on mobile.
+  rows:
+    - { k: "Publisher on the App Store", v: "AdHoc Studio, Inc." }
+    - { k: "Price", v: "Free to start; the first four episodes are free" }
+    - { k: "App Store version", v: "1.0.5 (updated December 9, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/dispatch/id6803199638" }
+
+solitaire-ish:
+  about: >-
+    solitaire(ish) is a solitaire roguelike published by Playstack. You build stacks of cards to beat a rising score target, collect Perk cards that change your deck, and take on the King's challenges, with more than 130 cards to collect.
+  rows:
+    - { k: "Publisher on the App Store", v: "Playstack Ltd" }
+    - { k: "Price", v: "Free to start; one purchase unlocks the full game" }
+    - { k: "App Store version", v: "1.1.1 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/solitaire-ish/id6746262752" }
+
+dungeon-clawler:
+  about: >-
+    Dungeon Clawler is Stray Fawn's roguelike deckbuilder with a claw machine. You fight enemies by grabbing weapons, shields and items from a real-time claw machine, building your deck and finding artefacts as you go.
+  rows:
+    - { k: "Publisher on the App Store", v: "Stray Fawn GmbH" }
+    - { k: "Price", v: "$6.99" }
+    - { k: "App Store version", v: "1.2.2 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/dungeon-clawler/id6508165149" }
+
+tokyo-revengers-unlimited:
+  about: >-
+    Tokyo Revengers UNLIMITED is Good Smile Company's official Tokyo Revengers game. It reunites the anime's team, with animation by LIDENFILMS, music by Hiroaki Tsutsumi and original stories by writers from the TV series.
+  rows:
+    - { k: "Publisher on the App Store", v: "GOOD SMILE COMPANY, INC." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.5.0 (updated November 30, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Japanese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/tokyo-revengers-unlimited/id6698853161" }
