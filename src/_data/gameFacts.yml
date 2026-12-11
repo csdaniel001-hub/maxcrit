@@ -168,3 +168,133 @@ aniimo:
   checked: "2026-12-11"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/aniimo/id6759098797" }
+
+call-of-duty-mobile:
+  about: >-
+    Call of Duty: Mobile is Activision's free-to-play first-person shooter for phones. It combines classic Call of Duty multiplayer, played on series maps such as Nuketown, Shipment and Rust in modes like Team Deathmatch and Domination, with large battle royale matches that use squads and vehicles, plus ranked play.
+  rows:
+    - { k: "Publisher on the App Store", v: "Activision Publishing, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.59 (updated November 9, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, French, German, Italian, Japanese, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/call-of-duty-mobile/id1287282214" }
+
+black-desert-mobile:
+  about: >-
+    Black Desert Mobile is Pearl Abyss's open-world fantasy MMORPG. You choose from 14 classes with fast, action-based combat, shape your character with a detailed customisation tool, and spend time on life content such as fishing and taming alongside the fighting.
+  rows:
+    - { k: "Publisher on the App Store", v: "Pearl Abyss Corp." }
+    - { k: "Price", v: "Free to download; includes random-item purchases" }
+    - { k: "App Store version", v: "4.17.44 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/black-desert-mobile/id1477186880" }
+
+summoners-war:
+  about: >-
+    Summoners War: Sky Arena is Com2uS's turn-based strategy RPG built around collecting monsters. More than 1,000 Monsters across five attributes (Fire, Water, Wind, Light and Dark) can be summoned and grown, and much of the strategy comes from equipping them with 23 types of Rune Sets.
+  rows:
+    - { k: "Publisher on the App Store", v: "Com2uS Corp." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "9.4.2 (updated December 3, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/summoners-war/id852912420" }
+
+delta-force:
+  about: >-
+    Delta Force is an operator-based extraction shooter. You pick an Operator with their own gadgets, go into a map with your squad to loot valuables while fighting armed bosses and rival squads, and only keep what you carry out, through exits that range from rocket extraction to a wingsuit jump.
+  rows:
+    - { k: "Publisher on the App Store", v: "PROXIMA BETA PTE.LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.202.37119 (updated November 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Japanese, Korean, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/delta-force/id6451399876" }
+
+diablo-immortal:
+  about: >-
+    Diablo Immortal is Blizzard's free-to-play dark fantasy action MMORPG set in Sanctuary, the world of the Diablo series. You pick a class, fight through demons in real-time combat and collect loot to improve your build, either solo or with others in co-op dungeons, raids, PvP and Clans. It runs on mobile and PC.
+  rows:
+    - { k: "Publisher on the App Store", v: "Blizzard Entertainment, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "5.1.5 (updated November 30, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/diablo-immortal/id1492005122" }
+
+starsavior:
+  about: >-
+    StarSavior is Studio B Side's training RPG. You are the Captain of a party of star-powered girls called Saviors, guiding them through the Journey, a trial to inherit the power of the legendary Star Savior, and leading them in turn-based battles with cinematic skill animations.
+  rows:
+    - { k: "Publisher on the App Store", v: "Studio B Side Co., Ltd" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.8.0 (updated December 3, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/starsavior/id6443597557" }
+
+marvel-snap:
+  about: >-
+    MARVEL SNAP is Second Dinner's collectible card game with MARVEL heroes and villains. Matches last about three minutes, every player starts with a free deck, and the SNAP mechanic lets you raise the stakes mid-match to double the rewards if you think you are winning. It supports cross-platform play between mobile and PC.
+  rows:
+    - { k: "Publisher on the App Store", v: "Second Dinner Studios Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "59.15.1 (updated November 17, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/marvel-snap-hero-card-game/id1592081003" }
+
+asphalt-legends:
+  about: >-
+    Asphalt Legends is Gameloft's arcade racing game. You collect licensed cars and race up to seven other players online, across platforms, with drifting and stunts at the centre of the driving, and you can join racing Clubs and private lobbies with friends.
+  rows:
+    - { k: "Publisher on the App Store", v: "Gameloft" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "54.0.5 (updated December 9, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/asphalt-legends-racing-game/id805603214" }
+
+reverse-1999:
+  about: >-
+    Reverse: 1999 is Bluepoch's time-travel strategy RPG. On the last day of 1999 a phenomenon called the Storm reverses time, and as the Timekeeper you travel back through the 20th century with the Arcanist Sonetto to rescue other Arcanists before they are removed from the timeline. Its art mixes pop art, oil painting and other period styles.
+  rows:
+    - { k: "Publisher on the App Store", v: "BLUEPOCH GAMES CO., LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.9 (updated November 5, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/reverse-1999/id1672933190" }
+
+monster-hunter-now:
+  about: >-
+    Monster Hunter Now brings Monster Hunter's monsters into the real world as a location-based game. Monsters appear around you by habitat (forest, desert or swamp), hunts use simplified tap controls and last up to 75 seconds, and you forge weapons and armour from what you carve, alone or with other hunters.
+  rows:
+    - { k: "Publisher on the App Store", v: "Scopely Explore, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "132.0 (updated November 16, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Portuguese, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/monster-hunter-now/id6445906110" }
