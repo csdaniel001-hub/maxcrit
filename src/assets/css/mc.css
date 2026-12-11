@@ -545,3 +545,18 @@ section[aria-labelledby="h-hub"] .hz-in{background:linear-gradient(135deg,#142a6
 .mc-feat .hz-card-tx b{font-size:18px;line-height:1.25}
 .mc-feat .hz-card-tx small{font:400 14px/1.45 var(--cnd);color:var(--ink2);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media (max-width:900px){.mc-feat .hz-cards.mc-n3{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}.mc-feat .hz-card{scroll-snap-align:start}}
+
+/* Game page fact sheet and "Right now" panel (2026-12-11, mock for Daniel) */
+.gp-about > .nf-in{display:block!important;padding:18px 22px 20px!important;min-height:0!important}
+.gp-about-p{margin:10px 0 14px;font:400 16px/1.6 var(--sans,inherit);color:#e6ecff;max-width:70ch}
+.gp-sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px 18px;margin:0 0 12px}
+.gp-sheet > div{border-top:1px solid rgba(225,232,255,.22);padding-top:8px}
+.gp-sheet dt{font:600 11px/1.2 var(--cnd,inherit);letter-spacing:.04em;color:#9aa6d6;margin:0 0 3px}
+.gp-sheet dd{margin:0;font:600 14px/1.35 var(--cnd,inherit);color:#fff}
+.gp-src{margin:0;font-size:13px;color:#9aa6d6}
+.gp-src a{color:#00f0fc}
+.gp-now-t{list-style:none;margin:8px 0 6px;padding:0}
+.gp-now-t li a,.gp-now-h{display:block;padding:8px 0;border-top:1px solid rgba(225,232,255,.22);text-decoration:none;color:#fff}
+.gp-now-t b,.gp-now-h b{display:block;font:600 14px/1.25 var(--cnd,inherit)}
+.gp-now-t small,.gp-now-h small{display:block;margin-top:3px;font-size:12px;color:#9aa6d6}
+.gp-now-t [data-cd]{color:#fb2186;font-weight:600}

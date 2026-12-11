@@ -1,0 +1,40 @@
+# Fact sheets for game pages (games/<slug>.html). Every line must come from an official source listed under `sources`.
+# `about` is written in our own words from the publisher's description; no opinions, no rankings.
+# `checked` is the date the facts were last compared with the sources (UTC).
+
+honkai-star-rail:
+  about: >-
+    Honkai: Star Rail is HoYoverse's space fantasy RPG. You travel from world to world aboard the Astral Express,
+    following a crew pulled into the mystery of the Stellarons, and fight in turn-based battles where your team's
+    make-up and the enemy's weaknesses decide most encounters. Between story chapters there are management modes,
+    mini-games and puzzle exploration.
+  rows:
+    - { k: "Developer and publisher", v: "HoYoverse (sold on the App Store by COGNOSPHERE PTE. LTD.)" }
+    - { k: "Released", v: "April 26, 2023" }
+    - { k: "Combat", v: "Turn-based" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "Current version", v: "4.7 (Version 4.8 announced)" }
+    - { k: "Age rating", v: "12+ on the App Store; PEGI 12 and ESRB Teen at launch" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/honkai-star-rail/id1599719154" }
+    - { title: "HoYoverse launch announcement (Epic Games Store)", url: "https://store.epicgames.com/news/honkai-star-rail-officially-launches" }
+
+lost-order:
+  about: >-
+    Lost Order is a free-to-play cinematic RPG from Cygames with turn-based battles. It is set in Goldhaven, a city
+    the developer describes as consumed by wealth, pleasure and power, and follows four adoptive siblings, Roz,
+    Chelsea, Blaise and Sean. Yasumi Matsuno leads the writing and Akihiko Yoshida the art direction.
+  rows:
+    - { k: "Developer", v: "Cygames, Inc. and CyDesignation, Inc." }
+    - { k: "Release", v: "2027 (no month announced)" }
+    - { k: "Combat", v: "Turn-based" }
+    - { k: "Price", v: "Free to play, per its Steam page" }
+    - { k: "Players", v: "1" }
+    - { k: "Voice languages", v: "Japanese and English" }
+    - { k: "Text languages", v: "Japanese, English, French, German, Spanish, Simplified Chinese, Traditional Chinese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "Official website", url: "https://lostorder.global/en/" }
+    - { title: "Steam store page", url: "https://store.steampowered.com/app/2467240/Lost_Order/" }
