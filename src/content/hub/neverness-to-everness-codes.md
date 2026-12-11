@@ -1,11 +1,11 @@
 ---
-title: 'Neverness to Everness codes (December 2026): active and expired codes'
+title: 'Neverness to Everness codes (December 2026): three Version 1.6 codes to redeem by December 13'
 seo_title: 'Neverness to Everness codes: December 2026 rewards'
-summary: 'Neverness to Everness codes for December 2026: CALLELYMS has ended, one disputed code remains, plus how to redeem the next one.'
+summary: 'Three Neverness to Everness codes from the Version 1.6 preview are valid through December 13, each with 100 Annulith. Plus how to redeem them.'
 keyword: Neverness to Everness codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-01T21:55:00Z'
+updated_at: '2026-12-11T20:06:00Z'
 genres:
 - rpg
 platforms:
@@ -15,6 +15,8 @@ platforms:
 titles:
 - neverness-to-everness
 sources:
+- title: 'Perfect World Games Version 1.6 overview, as carried by Gematsu (lists the three codes, valid through December 13)'
+  url: https://www.gematsu.com/2026/12/neverness-to-everness-version-1-6-update-crimson-vows-and-final-bows-launches-december-23
 - title: gachafeed.moe
   url: https://gachafeed.moe/nte/codes/
 - title: prydwen.gg
@@ -22,7 +24,7 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/nte/codes/
 tldr:
-- No code is confirmed by more than one tracker as of December 1, 2026.
+- <b>CRAZYPUKALAND</b>, <b>RVRomance</b> and <b>FINALE1223</b> are valid through December 13, 2026, with 100 Annulith each.
 - CALLELYMS ended on November 30.
 - COMEBACK (1 Fabricated Dice) is disputed between trackers.
 - Some codes may already be deactivated, used up or region-locked.
@@ -34,13 +36,21 @@ image_alt: "Official App Store screenshot of NTE: Neverness to Everness"
 image_status: "candidate"
 ---
 
-CALLELYMS, the last dated gift for Hethereau, ended on November 30. As of December 1, 2026, no Neverness to Everness code is confirmed by more than one tracker, so this page keeps the redemption steps ready for the next one.
+Three new codes came with the Version 1.6 preview on December 9, 2026, and Perfect World Games lists all three as valid through December 13. Redeem them now; the older gifts further down have ended.
 
 New codes may be deactivated early, used up or region-locked: China-server and Global codes are not interchangeable. Enter each one in Redeem Code with the capitals unchanged.
 
 ## Latest Neverness to Everness codes
 
-No confirmed codes right now. One is worth a quick try: `COMEBACK` (1 Fabricated Dice, no end date) is listed as working by GachaFeed on December 1, while gachage.win notes that another tracker marks it expired.
+| Code | Reward, as listed by GachaFeed | Valid through |
+| --- | --- | --- |
+| `CRAZYPUKALAND` | 100 Annulith, 5 Rising Hunter Guide, 5 Light Dye, 4,000 Beetle Coins | December 13, 2026 |
+| `RVRomance` | 100 Annulith, 5 Senior Hunter Guide, 5 Colorless Dye, 6,000 Beetle Coins | December 13, 2026 |
+| `FINALE1223` | 100 Annulith, 2 Elite Hunter Guide, 2 Chaotic Dye, 12,000 Beetle Coins | December 13, 2026 |
+
+The codes and the December 13 date come from Perfect World Games' Version 1.6 overview. It gives no clock time, so do not count on the last hours of the day. Copy the capitals exactly: `RVRomance` is mixed case.
+
+One older code is still worth a quick try: `COMEBACK` (1 Fabricated Dice, no end date) is listed as working by GachaFeed on December 1, while gachage.win notes that another tracker marks it expired.
 
 ## How to use this list
 
