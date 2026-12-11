@@ -92,3 +92,4 @@
 - { label: "Blue Archive maintenance compensation (600 Pyroxene)", game: blue-archive, ends: "2026-12-15T14:59:00Z", url: "/news/blue-archive-kokoro-kotone-odyssey-dive-into-ocean-600-pyroxene.html", kind: claim }
 - { label: "Blue Archive Kokoro and Kotone Pick-Ups", game: blue-archive, ends: "2026-12-22T01:59:00Z", url: "/news/blue-archive-kokoro-kotone-odyssey-dive-into-ocean-600-pyroxene.html", kind: banner }
 - { label: "Seven Deadly Sins: Origin winter events (Snowtown, Giant Snowman hunt)", game: seven-deadly-sins-origin, ends: "2027-01-06T06:59:00Z", url: "/news/seven-deadly-sins-origin-version-2-5-seranox-pet-fusion-winter-events.html", kind: event }
+- { label: "MARVEL Future Fight 15% Agent Supplies coupon", game: marvel-future-fight, ends: "2026-12-15T14:59:00Z", url: "/news/marvel-future-fight-december-8-patch-black-bolt-karnak-new-agent-buffs.html", kind: claim }
