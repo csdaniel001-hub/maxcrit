@@ -9,3 +9,4 @@ Follow-up to The Game Awards; held in the morning until HoYoverse's own post cou
 - Image: the official post's key art (1920x1080), marked ©COGNOSPHERE and ©SQUARE ENIX; illustrated character. Candidate.
 - A search after the 4.8 broadcast found no recap adding collaboration details; the story's "goes no further" is limited to the official post. Saving advice removed from the draft (would be a recommendation). (2026-12-11T12:15:00Z)
 - Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T12:16:00Z.
+- Codes sentence updated 2026-12-11T14:07:00Z: official expiry December 13, 16:00 UTC (HoYoLAB 47758481).

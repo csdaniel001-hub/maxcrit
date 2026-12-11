@@ -38,4 +38,4 @@ The official post goes no further than that and promises more details later. It 
 
 The last point is the one that matters for planning, because the post does not describe Tifa as a Warp character, a free unit or anything else. On the English trailer's window, the collaboration cannot start before July 2027.
 
-In the meantime, three codes worth 300 Stellar Jade in total are being reported from the Version 4.8 broadcast on December 11, with a reported expiry of December 12. Our [Honkai: Star Rail codes page](/hub/codes/honkai-star-rail-codes.html) has them.
+In the meantime, the Version 4.8 broadcast on December 11 came with three codes worth 300 Stellar Jade in total, which HoYoverse says expire on December 13 at 16:00 UTC. Our [Honkai: Star Rail codes page](/hub/codes/honkai-star-rail-codes.html) has them.

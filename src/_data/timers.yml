@@ -87,3 +87,4 @@
 - { label: "OUTERPLANE Santa Sweetheart Luna Limited Recruitment", game: outerplane, ends: "2027-01-05T00:00:00Z", url: "/news/outerplane-santa-sweetheart-luna-christmas-update-130-free-tickets.html", kind: banner }
 - { label: "Monster Hunter Now Season 11 Climax boosted monsters and effects", game: monster-hunter-now, ends: "2026-12-16T23:59:00Z", url: "/hub/events/monster-hunter-now-events.html", kind: event }
 - { label: "Monster Hunter Now Season 12 Kickoff Event", game: monster-hunter-now, ends: "2026-12-22T14:59:00Z", url: "/hub/events/monster-hunter-now-events.html", kind: event }
+- { label: "Honkai: Star Rail 4.8 broadcast codes (300 Stellar Jade)", game: honkai-star-rail, ends: "2026-12-13T16:00:00Z", url: "/hub/codes/honkai-star-rail-codes.html", kind: claim }

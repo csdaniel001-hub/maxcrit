@@ -1,7 +1,7 @@
 ---
 title: 'Honkai: Star Rail codes (December 2026): active codes, rewards and what expired'
 seo_title: 'Honkai: Star Rail codes: December 2026 rewards'
-summary: 'Three Honkai: Star Rail 4.8 broadcast codes worth 300 Stellar Jade are reported to expire on December 12. Plus nine older codes and how to redeem.'
+summary: 'Three official Honkai: Star Rail 4.8 broadcast codes worth 300 Stellar Jade expire on December 13 at 16:00 UTC. Plus nine older codes and how to redeem.'
 keyword: 'Honkai: Star Rail codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,10 +13,10 @@ platforms:
 - pc
 titles:
 - honkai-star-rail
-updated_at: '2026-12-11T12:15:00Z'
+updated_at: '2026-12-11T14:07:00Z'
 sources:
-- title: 'HoYoLAB: Honkai: Star Rail Version 4.8 "Traveler from the Film Reel" Special Program (official announcement)'
-  url: https://www.hoyolab.com/article/47713469
+- title: 'HoYoLAB: A Brief on the Version 4.8 Special Program (official, with the three codes and their expiry)'
+  url: https://www.hoyolab.com/article/47758481
 - title: 'Game8: Honkai: Star Rail redeem codes'
   url: https://game8.co/games/Honkai-Star-Rail/archives/410296
 - title: 'Sportskeeda: HSR 4.8 livestream codes'
@@ -28,7 +28,7 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/hsr/codes/
 tldr:
-- The Version 4.8 broadcast on December 11 added <b>three codes worth 100 Stellar Jade each</b>, reported to expire on December 12 at 15:59 UTC.
+- The Version 4.8 broadcast on December 11 added <b>three codes worth 100 Stellar Jade each</b>. HoYoverse says they expire on December 13 at 16:00 UTC.
 - <b>9 older codes</b> were reported active on December 7, 2026, eight of them by at least two trackers.
 - <b>NS4DU8AAGXBP</b> was marked expired on December 2, so we have moved it out of the active list.
 - Redeem on the official Star Rail gift page or through Redemption Code in the game.
@@ -46,15 +46,15 @@ Apart from the three Version 4.8 broadcast codes below, none of the trackers giv
 
 ## Version 4.8 broadcast codes: redeem these first
 
-The Version 4.8 "Traveler from the Film Reel" Special Program aired on December 11, 2026, and three codes are being reported from it. Each is listed at 100 Stellar Jade plus a small extra.
+The Version 4.8 "Traveler from the Film Reel" Special Program aired on December 11, 2026, and HoYoverse published its three codes afterwards. The rewards are as the code trackers list them, 100 Stellar Jade each plus a small extra.
 
-| Code | Reported reward | Reported by |
+| Code | Reward | Source |
 | --- | --- | --- |
-| `HT4DV8SBYFTB` | 100 Stellar Jade, 50,000 Credit | Gachafeed, Game8, Sportskeeda |
-| `7SLDDQTSZESF` | 100 Stellar Jade, 5 Traveler's Guide | Gachafeed, Sportskeeda |
-| `4A5DU8BBHXT3` | 100 Stellar Jade, 4 Refined Aether | Gachafeed, Sportskeeda |
+| `HT4DV8SBYFTB` | 100 Stellar Jade, 50,000 Credit | HoYoverse (code); Gachafeed, Game8, Sportskeeda (reward) |
+| `7SLDDQTSZESF` | 100 Stellar Jade, 5 Traveler's Guide | HoYoverse (code); Gachafeed, Sportskeeda (reward) |
+| `4A5DU8BBHXT3` | 100 Stellar Jade, 4 Refined Aether | HoYoverse (code); Gachafeed, Sportskeeda (reward) |
 
-The trackers differ on the deadline. Game8 gives the expiry as December 12, 2026 at 10:59 AM (UTC-5), which is 15:59 UTC, while Gachafeed shows the codes expiring in two days. We found no written post from HoYoverse with the codes or a deadline, so go by the earlier time and do not leave it to the last hour. The Version 4.7 broadcast codes lasted about a day as well.
+HoYoverse gives the expiry as 2026/12/14 00:00:00 (UTC+8), which is December 13 at 16:00 UTC. Some trackers show an earlier time, December 12; the official post is the one to go by, but there is nothing to gain from waiting.
 
 Together the three are worth 300 Stellar Jade, close to two Warps.
 

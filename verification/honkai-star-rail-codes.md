@@ -12,3 +12,9 @@ Version 4.8 Special Program codes, added the hour after the broadcast (aired 202
 - Expiry: Game8 "December 12, 2026 at 10:59 AM (UTC-5)" = 15:59 UTC. Gachafeed says "Expires in 2 days"; a HoYoLAB user post claimed December 13 23:59 (UTC+8). Not consistent, so the page gives Game8's time as reported and no timer was added.
 - The official HoYoLAB account's post list (read via HoYoLAB's public API) had no post with the codes at the time of writing; the page says "we found no written post".
 - Codes were not tested: Claude cannot redeem them.
+
+## Update 2026-12-11T14:07:00Z (Claude): official confirmation, expiry corrected
+- HoYoverse's "A Brief on the Version 4.8 Special Program" (HoYoLAB 47758481, posted 2026-12-11 12:20 UTC, read through the public API) lists HT4DV8SBYFTB, 7SLDDQTSZESF and 4A5DU8BBHXT3 and says they "expire on 2026/12/14 00:00:00 (UTC+8)" = 2026-12-13 16:00 UTC. The post existed when the 12:15 UTC update said "we found no written post"; it was published five minutes after that check's post list and missed. Corrected.
+- The page's earlier advice to go by Game8's December 12 time was the cautious reading and cost readers nothing, but it was wrong as a deadline; replaced with the official time. Timer added for 2026-12-13T16:00Z.
+- Rewards are still tracker-sourced (the official post lists codes only); the table says which part comes from where.
+- Tifa story's codes sentence updated to match.
