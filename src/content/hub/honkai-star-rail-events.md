@@ -5,7 +5,7 @@ summary: 'Every live Honkai: Star Rail event in December 2026, with end dates fr
 keyword: 'Honkai: Star Rail events'
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-02T10:05:00Z'
+updated_at: '2026-12-11T14:09:00Z'
 genres:
 - rpg
 platforms:
@@ -46,6 +46,7 @@ Phase II of the Version 4.7 Event Warps started on December 2: Acheron, Dan Heng
 
 | Event | Starts | Ends | Time basis | Status |
 |---|---|---|---|---|
+| Realm of the Strange (double Cavern Relic rewards) | 2026-12-11 04:00 server time | 2026-12-23 03:59 | UTC+8 | Live; limited number of double runs, no reset |
 | The Fluffy Movie: Overheated | 2026-11-11 after version update | 2026-12-23 03:59 | UTC+8 | Live window |
 | Relic Recon | 2026-11-11 after version update | 2026-12-23 03:59 | UTC+8 | Live window |
 | Cosmic Aesthetics: Phantasia Showstage | 2026-11-11 after version update | 2026-12-23 03:59 | UTC+8 | Live window |
