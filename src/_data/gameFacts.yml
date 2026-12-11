@@ -298,3 +298,159 @@ monster-hunter-now:
   checked: "2026-12-11"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/monster-hunter-now/id6445906110" }
+
+albion-online:
+  about: >-
+    Albion Online is Sandbox Interactive's cross-platform sandbox MMORPG set in a medieval fantasy world. There are no fixed classes: what you wear and wield decides what you can do. Almost every item is crafted by players from resources other players gathered, and one account plays on both PC and mobile.
+  rows:
+    - { k: "Publisher on the App Store", v: "Sandbox Interactive GmbH" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "32.050 (updated November 26, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/albion-online/id1202788573" }
+
+where-winds-meet:
+  about: >-
+    Where Winds Meet is NetEase's open-world wuxia action-adventure RPG set in ancient China. You rise from a village wanderer to a sword master in the imperial capital, learning martial arts and more than 30 mystic arts along the way. It runs on PS5, PC and mobile with cross-play and cross-progression, and NetEase says monetisation is limited to cosmetic items.
+  rows:
+    - { k: "Publisher on the App Store", v: "NETEASE INTERACTIVE ENTERTAINMENT PTE. LTD" }
+    - { k: "Price", v: "Free to play; NetEase says paid items are cosmetic only" }
+    - { k: "App Store version", v: "1.0.30 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Spanish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/where-winds-meet/id6472396866" }
+
+petit-planet:
+  about: >-
+    Petit Planet is HoYoverse's cosy life sim. You build a home on your own small planet, reshape its land, coast and sky, and invite Neighbors you meet while exploring the Starsea to live there, getting to know them through favours, gifts and shared meals.
+  rows:
+    - { k: "Publisher on the App Store", v: "COGNOSPHERE PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.0 (updated November 30, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/petit-planet/id6776621908" }
+
+raid-shadow-legends:
+  about: >-
+    RAID: Shadow Legends is Plarium's turn-based dark fantasy RPG. You summon Champions from 16 factions, equip and level them with Gear and Masteries, and lead your team to free the world of Teleria from the Dark Lord Siroth.
+  rows:
+    - { k: "Publisher on the App Store", v: "Plarium Global Ltd" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "12.00.0 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish, Ukrainian" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/raid-shadow-legends/id1371565796" }
+
+wild-rift:
+  about: >-
+    League of Legends: Wild Rift is Riot Games' version of League of Legends built for mobile. Two teams of players each pick a champion and fight to destroy the other side's base in fast PvP matches, where champions, objectives and items shape every decision.
+  rows:
+    - { k: "Publisher on the App Store", v: "Riot Games" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2814 (updated November 2, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Greek, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/league-of-legends-wild-rift/id1480616990" }
+
+nikke:
+  about: >-
+    GODDESS OF VICTORY: NIKKE is a shooter RPG. Humanity has fled underground after an alien invasion, and as commander you lead the NIKKE, artificially created soldiers, back to the surface, aiming and firing with simple controls while combining each NIKKE's skills and weapons.
+  rows:
+    - { k: "Publisher on the App Store", v: "PROXIMA BETA PTE.LIMITED" }
+    - { k: "Price", v: "Free to download; includes in-game purchases, including random items" }
+    - { k: "App Store version", v: "154.8(6) (updated December 3, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/goddess-of-victory-nikke/id1585915174" }
+
+boom-beach:
+  about: >-
+    Boom Beach is Supercell's war strategy game set on a tropical archipelago. You build a base, scout and attack bases held by the Blackguard to free captured islanders, and team up with other players in a Task Force for multiplayer operations.
+  rows:
+    - { k: "Publisher on the App Store", v: "Supercell Oy" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "64.109 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, Finnish, French, German, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/boom-beach-war-strategy-game/id672150402" }
+
+brawl-stars:
+  about: >-
+    Brawl Stars is Supercell's fast multiplayer game of short matches, mostly under three minutes. You unlock and upgrade Brawlers, each with super abilities, star powers and gadgets, and play modes such as 3v3 and 5v5 Gem Grab and Battle Royale, solo or with friends.
+  rows:
+    - { k: "Publisher on the App Store", v: "Supercell Oy" }
+    - { k: "Price", v: "Free to download; some items can be bought for real money, including random items" }
+    - { k: "App Store version", v: "70.888 (updated November 24, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, Finnish, French, German, Hebrew, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/brawl-stars/id1229016807" }
+
+hearthstone:
+  about: >-
+    Hearthstone is Blizzard's free-to-play strategy card game set in the Warcraft universe. You build decks from a growing card collection and play as Warcraft heroes against other players or in solo adventures, on mobile and PC with the same account.
+  rows:
+    - { k: "Publisher on the App Store", v: "Blizzard Entertainment, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "37.2.258741 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/hearthstone/id625257520" }
+
+chaos-zero-nightmare:
+  about: >-
+    Chaos Zero Nightmare is Smilegate's dark fantasy RPG built around cards and runs. As Captain of the SS Nightmare, you lead agents against Chaos, a black fog that consumes planets, choosing cards and branching paths in runs that change every time, with progress kept in evolving Save Data.
+  rows:
+    - { k: "Publisher on the App Store", v: "Smilegate, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.885 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/chaos-zero-nightmare/id6502326151" }
+
+infinity-nikki:
+  about: >-
+    Infinity Nikki is Infold Games' open-world game and the fifth entry in the Nikki series. You play Nikki, travelling with Momo, collecting and creating outfits, some of which give abilities used to explore and solve the world's puzzles.
+  rows:
+    - { k: "Publisher on the App Store", v: "INFOLD PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.0.1 (updated November 26, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/infinity-nikki/id6502622570" }
+
+teamfight-tactics:
+  about: >-
+    Teamfight Tactics is Riot Games' auto battler set in the League of Legends world. Eight players draft champions from a shared pool, position them on a board and watch them fight round after round until one player is left, and each new set changes the theme and mechanics.
+  rows:
+    - { k: "Publisher on the App Store", v: "Riot Games" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "19.1.6086653 (updated December 7, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/tft-teamfight-tactics/id1480616748" }
