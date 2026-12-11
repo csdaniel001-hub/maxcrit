@@ -454,3 +454,185 @@ teamfight-tactics:
   checked: "2026-12-11"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/tft-teamfight-tactics/id1480616748" }
+
+blue-archive:
+  about: >-
+    Blue Archive is an anime RPG published by NEXON. You play Sensei, a teacher arriving in the academy city of Kivotos, leading squads of students in strategic battles and getting to know each student's own story, told through 2D and 3D animated scenes.
+  rows:
+    - { k: "Publisher on the App Store", v: "NEXON Korea Corporation" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.96.482275 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, Japanese, Korean, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/blue-archive/id1571873795" }
+
+csr2:
+  about: >-
+    CSR 2 is Zynga's drag racing game. You build and tune licensed supercars, race live players around the world, and team up with friends in a crew for global crew events, with classic cars such as the McLaren F1 to restore along the way.
+  rows:
+    - { k: "Publisher on the App Store", v: "Zynga Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "6.9.0 (updated November 28, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Czech, Danish, Dutch, Finnish, French, German, Greek, Hebrew, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Romanian, Russian, Serbian, Spanish, Swedish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/csr-2-realistic-drag-racing/id887947640" }
+
+marvel-future-fight:
+  about: >-
+    MARVEL Future Fight is Netmarble's action RPG with more than 200 playable heroes and villains from the Marvel Universe. Warned by Nick Fury of a convergence that threatens the world, you recruit characters, level them and their gear up, build teams and take on missions and other players.
+  rows:
+    - { k: "Publisher on the App Store", v: "Netmarble Corporation" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "12.4.1 (updated November 23, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/marvel-future-fight/id955705796" }
+
+whiteout-survival:
+  about: >-
+    Whiteout Survival is Century Games' survival strategy game set in a world frozen by a blizzard. You lead a group of survivors, keep the furnace burning, manage your people and resources to grow a town, and send heroes out on idle tasks that bring back materials.
+  rows:
+    - { k: "Publisher on the App Store", v: "Century Games Pte. Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.34.16 (updated October 20, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/whiteout-survival/id6443575749" }
+
+etheria-restart:
+  about: >-
+    Etheria: Restart is a hero-collection RPG published by XD. After a global freeze, humanity has moved its consciousness into Etheria, a virtual world, and you collect and build up characters called Anima to fight within it.
+  rows:
+    - { k: "Publisher on the App Store", v: "XD Entertainment Pte Ltd" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.0.2 (updated September 2, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/etheria-restart/id6737684676" }
+
+call-of-dragons:
+  about: >-
+    Call of Dragons is Farlight's fantasy strategy game. You lead fantasy armies across a huge map with real 3D terrain, command flying legions, capture and train War Pets, and join allies to take on and summon giant Behemoths.
+  rows:
+    - { k: "Publisher on the App Store", v: "FARLIGHT PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.5518 (updated November 25, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/call-of-dragons/id1605558677" }
+
+stumble-guys:
+  about: >-
+    Stumble Guys is a multiplayer party royale game. Up to 32 players race through obstacle courses and elimination rounds on more than 60 maps, and the last one standing wins.
+  rows:
+    - { k: "Publisher on the App Store", v: "Scopely, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "0.105.5 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Albanian, Arabic, Chinese, Czech, Danish, Dutch, Finnish, French, Georgian, German, Hebrew, Hungarian, Indonesian, Italian, Japanese, Korean, Norwegian, Persian, Polish, Portuguese, Romanian, Russian, Serbian, Slovak, Spanish, Swedish, Thai, Turkish, Ukrainian, Vietnamese, Xhosa, Zulu" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/stumble-guys/id1541153375" }
+
+brown-dust-2:
+  about: >-
+    BrownDust2 is NEOWIZ's adventure RPG with detailed 2D art and Live2D characters. It can be played in landscape or portrait mode, and you explore illustrated fields while collecting characters.
+  rows:
+    - { k: "Publisher on the App Store", v: "NEOWIZ Corporation" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.40.15 (updated December 2, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Korean" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/browndust2-full-burst-rpg/id6450099588" }
+
+old-school-runescape:
+  about: >-
+    Old School RuneScape is Jagex's fantasy MMORPG based on the 2007 version of RuneScape. Its players vote on new content before it is added, and you train across 24 skills in the world of Gielinor, including the newer Sailing skill.
+  rows:
+    - { k: "Publisher on the App Store", v: "Jagex" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "243.2 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/old-school-runescape/id1269648762" }
+
+puzzle-and-dragons:
+  about: >-
+    Puzzle & Dragons is GungHo's mix of match-3 puzzles and monster collecting. You build a team of monsters and fight through dungeons by matching orbs of the same colour, where each colour triggers attacks from matching monsters and combos raise the damage.
+  rows:
+    - { k: "Publisher on the App Store", v: "GungHo Online Entertainment, INC." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "23.6.0 (updated December 3, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/puzzle-dragons-english/id563474464" }
+
+uno:
+  about: >-
+    UNO! is Mattel's mobile version of the classic family card game. You play the standard rules or pick house rules in real-time matches, team up with a partner in 2v2, and take part in tournaments and events.
+  rows:
+    - { k: "Publisher on the App Store", v: "Mattel Game Studios HK Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.1.7 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/uno/id1344700142" }
+
+lords-mobile:
+  about: >-
+    Lords Mobile is IGG's kingdom strategy game. You recruit heroes from many races, build an army and an empire, and fight other players, with guild-against-guild battles to expand your territory.
+  rows:
+    - { k: "Publisher on the App Store", v: "IGG SINGAPORE PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.211 (updated November 25, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Ukrainian, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/lords-mobile-kingdom-wars/id1071976327" }
+
+punishing-gray-raven:
+  about: >-
+    Punishing: Gray Raven is Kuro Games' fast-paced sci-fi action RPG. Earth has been overrun by the Corrupted, machines twisted by the Punishing virus, and as Commandant of the Gray Raven squad you lead Construct soldiers back to the surface from the orbital station Babylonia.
+  rows:
+    - { k: "Publisher on the App Store", v: "KURO TECHNOLOGY HONG KONG CO. LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "4.9 (updated November 5, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/punishing-gray-raven/id1571685286" }
+
+limbus-company:
+  about: >-
+    Limbus Company is Project Moon's RPG that mixes turn-based planning with real-time brawls. Both sides act at once in each combat phase, opposing skills can Clash, and you chain skills of the same colour across a grid to deal more damage with your Sinners.
+  rows:
+    - { k: "Publisher on the App Store", v: "Project Moon Co., Ltd." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.121.0 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/limbus-company/id6444112366" }
