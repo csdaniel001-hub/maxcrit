@@ -38,3 +38,133 @@ lost-order:
   sources:
     - { title: "Official website", url: "https://lostorder.global/en/" }
     - { title: "Steam store page", url: "https://store.steampowered.com/app/2467240/Lost_Order/" }
+
+genshin-impact:
+  about: >-
+    Genshin Impact is HoYoverse's open-world action RPG set in Teyvat. You play a traveller separated from their sibling by an unknown god, searching for answers from the Seven, the gods of each element. Combat is built on seven elements and the reactions between them, and the world is open for climbing, swimming and gliding.
+  rows:
+    - { k: "Publisher on the App Store", v: "COGNOSPHERE PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "7.2.0 (updated November 3, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/genshin-impact/id1517783697" }
+
+pokemon-go:
+  about: >-
+    Pokémon GO is a location-based game: you find and catch Pokémon by moving around the real world. Beyond catching, it has Gym battles, Raid Battles with other Trainers and a Buddy Pokémon that travels with you to earn rewards. It needs GPS and a network connection to work properly.
+  rows:
+    - { k: "Publisher on the App Store", v: "Scopely Explore, Inc." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "0.441.1 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pok%C3%A9mon-go/id1094591345" }
+
+wuthering-waves:
+  about: >-
+    Wuthering Waves is Kuro Games' open-world action RPG. You play Rover, waking without memories in a world stilled by a disaster called the Lament, and travel with Resonators to recover them. Combat is fast and built around evasion, dodge counters, Echo skills and quick-time sequences.
+  rows:
+    - { k: "Publisher on the App Store", v: "HK KURO GAMES LIMITED" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.8.1 (updated December 4, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/wuthering-waves/id6475033368" }
+
+zenless-zone-zero:
+  about: >-
+    Zenless Zone Zero is HoYoverse's 3D action game set in New Eridu, a near-future city living beside the Hollows, zones full of monsters and valuable Ether. You play a Proxy, one of the few who can guide people through them. Battles use squads of up to three, with dodges, parries and combos once an enemy is stunned.
+  rows:
+    - { k: "Publisher on the App Store", v: "COGNOSPHERE PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.4.0 (updated December 1, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/zenless-zone-zero/id1606356401" }
+
+clash-royale:
+  about: >-
+    Clash Royale is Supercell's real-time multiplayer battle game with characters from the Clash series. You build a deck of cards and play them into an arena to knock down your opponent's towers in short matches against players from around the world.
+  rows:
+    - { k: "Publisher on the App Store", v: "Supercell Oy" }
+    - { k: "Price", v: "Free to download; some items can be bought for real money, including random items" }
+    - { k: "App Store version", v: "17.456.261206 (updated December 1, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, Finnish, French, German, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Persian, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/clash-royale/id1053012308" }
+
+clash-of-clans:
+  about: >-
+    Clash of Clans is Supercell's village-building strategy game. You build and defend a village, put together an army of troops, spells and Heroes, and attack other players, on your own or with a Clan in Clan Wars.
+  rows:
+    - { k: "Publisher on the App Store", v: "Supercell Oy" }
+    - { k: "Price", v: "Free to download; some items can be bought for real money, including random items" }
+    - { k: "App Store version", v: "19.32.18 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, Dutch, Finnish, French, German, Indonesian, Italian, Japanese, Korean, Malay, Norwegian, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/clash-of-clans/id529479190" }
+
+pubg-mobile:
+  about: >-
+    PUBG MOBILE is a battle royale shooter. Its Classic Mode puts 100 players on one map to gather gear and fight until one is left standing, and it adds other modes such as Payload, 4v4 Arena and Infection Mode.
+  rows:
+    - { k: "Publisher on the App Store", v: "Tencent Mobile International Limited" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "4.7.0 (updated November 12, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Burmese, Chinese, French, German, Hindi, Indonesian, Malay, Portuguese, Russian, Spanish, Thai, Turkish, Urdu, Uzbek" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pubg-mobile/id1330123889" }
+
+arknights-endfield:
+  about: >-
+    Arknights: Endfield is GRYPHLINE's RPG set on Talos-II, a beautiful but dangerous frontier world where humanity has spent more than 150 years building a foothold. You explore its wildlands, gather resources and set up production lines with the AIC Factory, working alongside your operators.
+  rows:
+    - { k: "Publisher on the App Store", v: "GRYPH FRONTIER PTE. LTD." }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.7.2 (updated November 24, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/arknights-endfield/id6752642477" }
+
+warframe:
+  about: >-
+    Warframe is Digital Extremes' free-to-play online action game. You wear a Warframe, a bio-metal suit with its own abilities, fight across an interplanetary system alone or with friends, and build up an arsenal of weapons. Cross Platform Save carries your progress between devices.
+  rows:
+    - { k: "Publisher on the App Store", v: "Digital Extremes" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.11.0 (updated December 9, 2026)" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/warframe/id1520001008" }
+
+aniimo:
+  about: >-
+    Aniimo is a free-to-play creature-catching open-world RPG. On the continent of Idyll you catch creatures called Aniimo and use their abilities to explore, and a city floating in the sky is where you meet other players and take part in competitive battles. Teams of three can head into the Lost Isles together in real time.
+  rows:
+    - { k: "Publisher on the App Store", v: "PAWPRINT INTERACTIVE ENTERTAINMENT PTE. LTD" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.2.0 (updated December 10, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Indonesian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Vietnamese" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/aniimo/id6759098797" }
