@@ -5,8 +5,8 @@ summary: Every Wuthering Waves Version 3.8 event with start and end times, eligi
 keyword: Wuthering Waves events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-11-26T23:45:00Z'
-review_by: '2026-12-03'
+updated_at: '2026-12-11T23:06:02Z'
+review_by: '2026-12-22'
 genres:
 - rpg
 platforms:
@@ -18,6 +18,8 @@ titles:
 topics:
 - gacha
 sources:
+- title: Upcoming Events in Wuthering Waves Version 3.8 (official website, December 2)
+  url: https://wutheringwaves.kurogames.com/en/main/news/detail/5813
 - title: Patch Notes for Version 3.8 (official website)
   url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
   primary: true
@@ -26,9 +28,8 @@ sources:
 - title: animonlifeofficial.com
   url: https://www.animonlifeofficial.com/animon-hub/wuthering-waves-3-8-events-second-coming-of-solaris-battle-rush
 tldr:
-- '<b>Bountiful Crescendo</b> doubles Simulation and Forgery Challenge rewards 3 times a day until December 3, 03:59 server time.'
-- 'Lahai-Roi Blocks: Turnabout closes at the same moment.'
-- 'Dreamfield Odyssey and Lollo Campaign: Groundwork start on December 3 at 10:00 server time.'
+- <b>Chord Cleansing</b> doubles Tacet Suppression rewards from December 14 to December 21.
+- 'Lollo Campaign: Groundwork ends first, on December 17 at 03:59.'
 - Most Version 3.8 events end on December 21, the day before Version 4.0.
 image: "/assets/img/wuthering-waves-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/58/d4/6158d4be-f475-57d0-cc2c-a5109d7a4fe8/3.jpg/2600x2600bb.jpg"
@@ -37,39 +38,24 @@ image_credit: "Kuro Games"
 image_alt: "Official App Store screenshot of Wuthering Waves"
 image_status: "candidate"
 ---
+Wuthering Waves Version 3.8 has 6 events live, and Chord Cleansing, an Echo double drop, starts on December 14. Version 3.8 runs until the Version 4.0 update on December 22 (UTC+8).
 
-Bountiful Crescendo, a limited-time material double drop, is live in Wuthering Waves until December 3 at 03:59 server time. It is one of 8 events in Version 3.8, which runs until the Version 4.0 update on December 22 (UTC+8).
-
-Times below are server time unless a row says otherwise, so they follow your account's server wherever you play from. The Battle Rush contest uses Pacific time and gives a date only.
+Times below are server time, so they follow your account's server wherever you play from.
 
 ## Current event schedule
 
 | Event | Type | Starts | Ends | Status |
 |---|---|---|---|---|
-| Lahai-Roi Blocks: Turnabout | Leisure | Nov 19, 04:00 | Dec 3, 03:59 | Live |
-| Bountiful Crescendo | Material double drop | Nov 26, 04:00 | Dec 3, 03:59 | Live |
-| Wuthering Waves Battle Rush | Community contest | Nov 12 | Dec 10 (PT, date only) | Live |
+| Lollo Campaign: Groundwork | Featured Commission | Dec 3, 10:00 | Dec 17, 03:59 | Live |
+| Dreamfield Odyssey | Combat | Dec 3, 10:00 | Dec 21, 03:59 | Live |
+| Whither the Wind | Login | Dec 7, 04:00 | Dec 21, 03:59 | Live |
 | Gifts of Bygone Dreams | 7-day login | Version 3.8 update | Dec 21, 03:59 | Live |
 | Second Coming of Solaris: Unwritten Dreams | Leisure | Version 3.8 update | Dec 21, 11:59 | Live |
-| Lollo Campaign: Groundwork | Featured Commission | Dec 3, 10:00 | Dec 17, 03:59 | Upcoming |
-| Dreamfield Odyssey | Combat | Dec 3, 10:00 | Dec 21, 03:59 | Upcoming |
-| Whither the Wind | Login | Dec 7, 04:00 | Dec 21, 03:59 | Upcoming |
+| Chord Cleansing | Echo double drop | Dec 14, 04:00 | Dec 21, 03:59 | Upcoming |
 
-The second Endstate Matrix cycle, Adversity Vanguard, also ends with Version 3.8, on December 22 at 03:59 (UTC+8).
+The second Endstate Matrix cycle, Adversity Vanguard, also ends with Version 3.8, on December 22 at 03:59 (UTC+8). Lahai-Roi Blocks: Turnabout, Bountiful Crescendo and the Battle Rush video contest have ended.
 
 ## Event details
-
-### Bountiful Crescendo
-
-- **Eligibility**: Union Level 14.
-- **How it works**: spend Waveplates on Simulation Challenge or Forgery Challenge to receive double rewards.
-- **Limit**: 3 double claims per day, shared between the two challenge types. The remaining count shows on the event page, and it refreshes daily at 04:00 server time.
-
-Because the 2 challenge types draw on one allowance, spend the 3 daily claims on whichever material is holding back your next Resonator or weapon upgrade.
-
-### Lahai-Roi Blocks: Turnabout
-
-A Leisure Event update to Lahai-Roi Blocks that adds a rotate feature, along with new mechanics. It shares Bountiful Crescendo's end time, December 3 at 03:59.
 
 ### Second Coming of Solaris: Unwritten Dreams
 
@@ -79,7 +65,16 @@ A school-life simulation in the Second Coming of Solaris series. You plan a year
 
 ### Dreamfield Odyssey
 
-A Combat Event set in the Desolate Dreamfield, a new region of the Somnoire. Taking part awards the Title Beyond the Dreamfield.
+A Combat Event set in the Desolate Dreamfield, a new region of the Somnoire. You pick 1 Primary and 2 Secondary Resonators and clear a series of Marchstones, each made of several Nodes. A timer runs during each challenge; defeating enemies adds time, and the more time you have left at the end, the higher your Rating. Rewards include Astrite and the Title Beyond the Dreamfield.
+
+- **Eligibility**: Union Level 14.
+
+### Chord Cleansing
+
+A limited-time Echo double drop: spend Waveplates after a Tacet Suppression challenge to claim double rewards.
+
+- **Eligibility**: Union Level 19.
+- **When**: December 14, 04:00 to December 21, 03:59.
 
 ### Lollo Campaign: Groundwork
 
@@ -87,11 +82,7 @@ Complete campaigns to earn Lollo Stamps, which you exchange for Lollo Helper spe
 
 ### Login events
 
-Gifts of Bygone Dreams is a 7-day login event open since the Version 3.8 update. Whither the Wind is a second login event from December 7. Both end on December 21 at 03:59, so start Gifts of Bygone Dreams by December 14 to collect all 7 days.
-
-### Wuthering Waves Battle Rush
-
-A community contest for combat videos, with submissions closing on December 10 (PT). Contest rewards are not guaranteed.
+Gifts of Bygone Dreams is a 7-day login event open since the Version 3.8 update. Whither the Wind is a second login event from December 7. Both end on December 21 at 03:59, so start Gifts of Bygone Dreams by December 14 to collect all 7 days. Whither the Wind needs Union Level 8 and pays Astrite, Premium Tuners, Premium Sealed Tubes, Modifiers and Shell Credits.
 
 ## Before Version 4.0
 

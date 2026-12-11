@@ -5,7 +5,7 @@ summary: 'Current Wuthering Waves banners: Yangyang: Xuanling, Suisui and Hiyuki
 keyword: Wuthering Waves banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-02T14:05:00Z'
+updated_at: '2026-12-11T23:06:12Z'
 review_by: '2026-12-21'
 genres:
 - rpg
@@ -18,6 +18,8 @@ titles:
 topics:
 - gacha
 sources:
+- title: 'Wuthering Waves Version Preview: Version 4.0 (official website, December 11)'
+  url: https://wutheringwaves.kurogames.com/en/main/news/detail/5881
 - title: 'Kuro Games: Version 3.8 Featured Resonator/Weapon Convene: Phase II'
   url: https://wutheringwaves.kurogames.com/en/main/news/detail/5830
   primary: true
@@ -64,3 +66,7 @@ Wuthering Waves runs three featured Resonator banners at once in the second half
 All Featured Resonator Convenes share one pity count, and it carries over until you get a 5-star, so you can move between the three Resonator banners without losing progress. The weapon banners share a separate count the same way, and on a weapon banner the 5-star is guaranteed to be that banner's featured weapon. Every featured Resonator and weapon is exclusive to its banner and can't be obtained another way once Phase II ends.
 
 The [Phase II news](/news/wuthering-waves-3-8-phase-2-yangyang-xuanling-suisui-hiyuki.html) has more on the lineup, and the [Version 4.0 preview](/news/wuthering-waves-4-0-embers-of-the-everbright-preview.html) covers what arrives on December 22.
+
+## Next: the Version 4.0 banners
+
+Version 4.0 arrives on December 22 (UTC+8) with two new 5-star Resonators, Anna and Lucielle. Kuro's preview lists three Featured Resonator Convenes per phase: Night Drowned in Crimson, Take Flight in Spring and Distant May the Starlights Be in Phase I; Aubade of Sands and Tears, Wind of Transcendence and False Promise for Tomorrow in Phase II. The new weapons are Nightmare's Desire and Meow, and the Cyberpunk: Edgerunners collab convene returns. The [Version 4.0 preview](/news/wuthering-waves-4-0-embers-of-the-everbright-preview.html) has the free rewards, including 800 Astrite from the Dream in the Shell login event.
