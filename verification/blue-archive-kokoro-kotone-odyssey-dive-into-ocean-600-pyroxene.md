@@ -7,3 +7,4 @@ Lead from the December 11 afternoon memo. The memo's press-release link did not 
 - allow_phrases "dive into": official event name.
 - Timers: compensation 2026-12-15T14:59Z; Pick-Ups 2026-12-22T01:59Z.
 - Image: official Kokoro introduction card from the patch notes (1920x1080), ©NEXON. Candidate.
+- Review fixes 2026-12-11T14:14:00Z: the notes were read to the end (Student Aides not in Mock Total Assault; campaigns table added; Google Play Games support not used).

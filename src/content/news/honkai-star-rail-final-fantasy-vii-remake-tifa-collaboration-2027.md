@@ -10,6 +10,7 @@ titles: [honkai-star-rail]
 topics: [gacha]
 tier: 1
 published_at: "2026-12-11T12:15:00Z"
+updated_at: "2026-12-11T14:14:00Z"
 sources:
   - { title: "Honkai: Star Rail on HoYoLAB: A Brief on the Version 4.8 Special Program (collaboration preview slide)", url: "https://www.hoyolab.com/article/47758481" }
   - { title: "Honkai: Star Rail on HoYoLAB: The Astral Express crew welcomes aboard Tifa! (December 11, 2026)", url: "https://www.hoyolab.com/article/47753871", primary: true }

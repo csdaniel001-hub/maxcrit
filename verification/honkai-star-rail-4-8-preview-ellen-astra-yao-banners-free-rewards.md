@@ -6,3 +6,4 @@ Lead from the December 11 afternoon memo; also the 4.8 preview promised to Danie
 - Realm of the Strange: official notice 47743977 (2026/12/11 04:00 server time to 2026/12/23 03:59 UTC+8; limited double runs, no reset). Added to the events tracker; timer 2026-12-22T19:59Z.
 - Tifa story updated in the same batch: Q3 2027 is now sourced to the official slide.
 - Image: slide 1 of the official summary (1920x1080 key art). Candidate.
+- Review fix 2026-12-11T14:14:00Z: Yao Guang's outfit is not labelled as a Store item on the slide; wording changed.

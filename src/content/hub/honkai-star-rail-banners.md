@@ -29,7 +29,7 @@ sources:
   url: https://www.hoyolab.com/article/47394097?reply=1
   primary: true
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-07T09:11:53Z'
+updated_at: '2026-12-11T14:14:00Z'
 image: "/assets/img/honkai-star-rail-banners.jpg"
 image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/991dadd2cc3eadfd9828ae1d95fcf76a_3895432378860662253.png"
 image_source: "https://www.hoyolab.com/article/47618004"
@@ -52,6 +52,19 @@ Aeon ★ Aha shares the December banner lineup with Acheron, Dan Heng • Imbibi
 Every character banner features Asta, Lynx and Yukong at boosted 4-star rates. All four Light Cone banners share the same boosted 4-star selection: Trend of the Universal Market, Geniuses' Repose and Shadowed by Night.
 
 The published closing time is local to each game server, so 15:00 lands at a different moment in Europe, America and Asia, and the countdown on your own Warp screen is the one to trust.
+
+## Next: the Version 4.8 banners
+
+HoYoverse's summary of the Version 4.8 Special Program on December 11 lists four character Warps. It gives no dates and no 4-star line-up yet.
+
+| 5-star character | Warp name | Featured 5-star Light Cone | When |
+| --- | --- | --- | --- |
+| Ellen | Let Sleeping Sharks Lie | No Shifts on Rainy Days | All of Version 4.8 |
+| Astra Yao | The Greatest Glow | Shine Bright Like Her | All of Version 4.8 |
+| Robin • Summeretto | Summer Chorus | Rise and Sing | Phase 1 |
+| Aventurine • Waveflair | Over the Gilded Tides | Summer Rides the Surf | Phase 2 |
+
+Astra Yao (Harmony: Quantum) can also be claimed for free by logging in between the start of Version 4.8 and the end of Version 5.0. Our [Version 4.8 preview](/news/honkai-star-rail-4-8-preview-ellen-astra-yao-banners-free-rewards.html) has the rest.
 
 ## Claim the free rewards before using your pity
 

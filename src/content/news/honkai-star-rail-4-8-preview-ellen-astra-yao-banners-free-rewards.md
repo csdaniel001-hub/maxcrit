@@ -8,7 +8,7 @@ platforms: [ios, android, pc]
 titles: [honkai-star-rail]
 topics: [gacha]
 tier: 1
-published_at: "2026-12-11T14:12:00Z"
+published_at: "2026-12-11T14:14:00Z"
 tldr:
   - "Ellen and Astra Yao are the two new 5-star characters, each with a Warp that runs through all of Version 4.8."
   - "Astra Yao (Harmony: Quantum) is also <b>free</b>: log in between the start of 4.8 and the end of 5.0 to claim her."
@@ -54,7 +54,7 @@ Her Warp matters only if you want extra copies for Eidolons. No free offer has b
 | Ready to Move Out | Listed without details |
 | Planar Fissure | Listed without details |
 
-The free cosmetic of the version is the headwear "Awesome Jawsome", a shark hat earned from an event. Three other items are sold in the Store: the back accessory "Idol Energy", the "Bangboo Incoming" Giftbox and a new outfit for Yao Guang called "Fleeting Glow".
+The free cosmetic of the version is the headwear "Awesome Jawsome", a shark hat earned from an event. Two other items are sold in the Store, the back accessory "Idol Energy" and the "Bangboo Incoming" Giftbox, and Yao Guang gets a new outfit called "Fleeting Glow", shown without a price or source.
 
 ## Story and map
 
