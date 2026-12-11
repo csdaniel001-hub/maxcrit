@@ -43,6 +43,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("longDate", (d) => { const p = parts(d); return `${MONTHS[p.m]} ${p.d}, ${p.y}`; });
   eleventyConfig.addFilter("shortDate", (d) => { const p = parts(d); return `${MON[p.m]} ${p.d}`; });
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
+  // true when the date is within `days` of build time (the site rebuilds on every push)
+  eleventyConfig.addFilter("checkedWithin", (d, days) => d && (Date.now() - new Date(d).getTime()) <= days * 864e5);
   eleventyConfig.addFilter("rfc822", (d) => new Date(d).toUTCString());
   eleventyConfig.addFilter("utcTime", (d) => { const p = parts(d); return `${p.hh}:${p.mm}`; });
   eleventyConfig.addFilter("dayLabel", (d, today) => {
