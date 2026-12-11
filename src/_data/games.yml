@@ -1160,3 +1160,9 @@ microlandia:
   appstore: "https://apps.apple.com/app/microlandia/id6778278525"
   googleplay: "https://play.google.com/store/apps/details?id=games.informationsuperhighway.microlandia"
   status: "Live on iOS and Android since December 7, 2026"
+seven-deadly-sins-origin:
+  name: "The Seven Deadly Sins: Origin"
+  publisher: "Netmarble"
+  official: "https://store.steampowered.com/app/3679080/"
+  appstore: "https://apps.apple.com/us/app/the-seven-deadly-sins-origin/id6744205088"
+  status: "Live; Version 2.5 since December 9, 2026"

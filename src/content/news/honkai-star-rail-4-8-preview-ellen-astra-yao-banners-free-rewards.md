@@ -8,7 +8,7 @@ platforms: [ios, android, pc]
 titles: [honkai-star-rail]
 topics: [gacha]
 tier: 1
-published_at: "2026-12-11T15:00:00Z"
+published_at: "2026-12-11T14:12:00Z"
 tldr:
   - "Ellen and Astra Yao are the two new 5-star characters, each with a Warp that runs through all of Version 4.8."
   - "Astra Yao (Harmony: Quantum) is also <b>free</b>: log in between the start of 4.8 and the end of 5.0 to claim her."
