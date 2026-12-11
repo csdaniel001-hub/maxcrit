@@ -8,3 +8,8 @@ Follow-up to The Game Awards (promised to Daniel on December 10). Written by Cla
 - New game entry "lost-order" without store links (none verified). Icon cropped from the official Steam screenshot.
 - Image: official Steam screenshot (1920x1080), illustrated characters. Candidate.
 - Image approved by Daniel in chat ("yes" to a direct question naming this image, after it was shown to him), 2026-12-11T09:08:00Z.
+
+## Update 2026-12-11T22:19:00Z (Claude)
+Lead from the December 11 late-night memo.
+- PlatinumGames official blog, article 19293, dated 2026.12.11 (published 04:31 UTC), read in full in Japanese: the development contract for the cinematic RPG LOST ORDER "has already ended"; after it ended the project moved to a development structure led by Cygames and continues. VERIFIED. Added as one paragraph.
+- Still not used: "announced in 2016" and "worldwide simultaneous release". The PlatinumGames post does not mention 2016, and Cygames' news page returned 403, so neither has a primary source read by Claude.

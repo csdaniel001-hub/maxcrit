@@ -9,9 +9,11 @@ platforms: [ios, android, pc]
 titles: [lost-order]
 tier: 1
 published_at: "2026-12-11T09:02:00Z"
+updated_at: "2026-12-11T22:19:00Z"
 sources:
   - { title: "Lost Order official website (Cygames)", url: "https://lostorder.global/en/", primary: true }
   - { title: "Lost Order on Steam (Cygames, Inc.)", url: "https://store.steampowered.com/app/2467240/Lost_Order/" }
+  - { title: "PlatinumGames official blog: on the end of the LOST ORDER development contract (December 11, 2026)", url: "https://www.platinumgames.co.jp/official-blog/article/19293" }
 image: "/assets/img/lost-order-cygames-2027-ios-android-steam-game-awards-trailer.jpg"
 image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2467240/001b5574eacd693ee01cb33774df2ed5792383f2/ss_001b5574eacd693ee01cb33774df2ed5792383f2.1920x1080.jpg"
 image_source: "https://store.steampowered.com/app/2467240/Lost_Order/"
@@ -46,6 +48,8 @@ The creator credits are the reason this one deserves attention from RPG players:
 - **Akihiko Yoshida** is the executive art director, responsible for the artwork, art direction and character designs.
 
 Cygames presents the game as coming from the creators of Granblue Fantasy and Umamusume: Pretty Derby.
+
+The studio line-up has changed along the way. PlatinumGames, which had been under contract to develop Lost Order, said on its official blog on December 11 that the contract has already ended and that the project continues with Cygames leading development.
 
 ## What you can do now
 
