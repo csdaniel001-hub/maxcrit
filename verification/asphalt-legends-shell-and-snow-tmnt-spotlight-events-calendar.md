@@ -8,3 +8,4 @@ Lead from the December 11 morning memo. Written by Claude from the official patc
 - No clock times in the notes, so no timers were added.
 - allow_phrases "unleash": official event name "Battista Edizione Nino Farina Unleashed".
 - Image: the notes' own header (1910x1080), Gameloft. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T09:01:00Z.

@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/70/ad
 image_source: "https://apps.apple.com/us/app/where-winds-meet/id6472396866"
 image_credit: "NetEase Games"
 image_alt: "Official App Store screenshot of the Where Winds Meet open world"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Where Winds Meet is the Best Mobile Game of 2026, according to The Game Awards. The wuxia open-world RPG from Everstone Studio and NetEase Games took the category at the December 10 show, ahead of four other nominees.

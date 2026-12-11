@@ -20,7 +20,7 @@ image_url: "https://static-pubcomm.onstove.com/live/template_event/event/images/
 image_source: "https://deadaccount.onstove.com/en/event/pre-registration"
 image_credit: "Smilegate / IAN GAMES / Kodansha"
 image_alt: "Official Dead Account : Two Blue Flames pre-registration art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Smilegate announced on December 10, 2026 that global pre-registration is open for Dead Account : Two Blue Flames, a team roguelite action RPG developed by IAN GAMES and based on Kodansha's manga Dead Account. Sign-ups run until the official launch on Google Play, the App Store and the game's official page.

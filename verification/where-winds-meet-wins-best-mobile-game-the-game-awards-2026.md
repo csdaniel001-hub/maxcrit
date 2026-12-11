@@ -8,3 +8,4 @@ Lead from the December 11 morning memo. Written by Claude.
 - Left out, because only outlets carry them and no NetEase source was found: 100 million cumulative players, "first NetEase-developed winner", the Gamescom award.
 - Image: official App Store screenshot (index 2, open-world art), unused on our other Where Winds Meet pages. Index 0 was rejected because it carries an anniversary rewards caption. Candidate.
 - Headline changed after publication from "every player gets a gift" to "sends players a thank-you gift": the post names no eligibility (Claude, 2026-12-11T08:58Z).
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T09:01:00Z.

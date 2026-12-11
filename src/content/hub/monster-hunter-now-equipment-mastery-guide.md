@@ -31,7 +31,7 @@ image_url: "https://lh3.googleusercontent.com/ERo37SZuSwFVcIAbLQ4-snb40xXr5-zfDK
 image_source: "https://monsterhunternow.com/news/devletter-120126"
 image_credit: "Scopely / Capcom"
 image_alt: "Official Monster Hunter Now Equipment Mastery art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Equipment Mastery is the new system arriving with Monster Hunter Now's Season 12 update on Thursday, December 17, 2026 at 00:00 UTC. It turns the weapons you have forged into a collection sorted by weapon type, and it gives you a mastery level for each of the 14 types that rises as you upgrade.

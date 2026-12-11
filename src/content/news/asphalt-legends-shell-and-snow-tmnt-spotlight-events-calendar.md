@@ -20,7 +20,7 @@ image_url: "https://asphalt9.assets.gameloft.com/assets/snowshellpatchnotes_c0b0
 image_source: "https://asphaltlegends.com/news/shell-and-snow"
 image_credit: "Gameloft"
 image_alt: "Official Asphalt Legends Shell and Snow season header"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Asphalt Legends has swapped Ferraris for pizza. Gameloft's Shell & Snow season started on December 10, 2026 and runs to January 7, 2027, and its Spotlight for the whole stretch is a Teenage Mutant Ninja Turtles crossover in which you help the Turtles escape the Foot Clan and defeat Shredder.

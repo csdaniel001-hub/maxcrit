@@ -7,3 +7,4 @@ Lead from the December 11 morning memo. The memo's Season 12 news and tracker it
 - "Development team" is used instead of a company name. The post's art is marked "©Scopely Explore. Characters / Artwork / Music: ©CAPCOM", so the image credit is Scopely / Capcom. Older Monster Hunter Now pages credit "Niantic / Capcom"; to be raised with Daniel in the batch report.
 - Events tracker: Kickoff Event row added; timer added for 2026-12-22T14:59Z.
 - Image: header art of the development letter (1920x1080). Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T09:01:00Z.

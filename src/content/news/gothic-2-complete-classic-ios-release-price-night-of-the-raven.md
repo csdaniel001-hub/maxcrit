@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/84/5e/91
 image_source: "https://apps.apple.com/us/app/gothic-ii-complete-classic/id6754279858"
 image_credit: "THQ Nordic Mobile"
 image_alt: "Official App Store screenshot of Gothic II Complete Classic"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Gothic II Complete Classic arrived on the App Store on December 8, 2026. THQ Nordic Mobile sells the open-world fantasy RPG for $10.99 or €9.99, and the package includes the Night of the Raven expansion.

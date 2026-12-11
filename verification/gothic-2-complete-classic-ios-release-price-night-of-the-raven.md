@@ -7,3 +7,4 @@ Lead from the December 11 morning memo. Written by Claude.
 - Freshness: three days old; published because we had no coverage and paid premium RPGs are rare for us.
 - New game entry "gothic-2-complete-classic" with icon from the App Store artwork.
 - Image: official App Store screenshot (index 0). Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T09:01:00Z.

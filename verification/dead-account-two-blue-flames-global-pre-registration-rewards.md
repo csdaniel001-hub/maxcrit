@@ -6,3 +6,4 @@ Lead from the December 11 morning memo. Written by Claude.
 - Character name spelled as on the official page (Kiyomi Urusugawa).
 - New game entry "dead-account-two-blue-flames" with icon from the App Store artwork.
 - Image: the official pre-registration page's own share image (1200x630), illustrated characters only. Candidate.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T09:01:00Z.
