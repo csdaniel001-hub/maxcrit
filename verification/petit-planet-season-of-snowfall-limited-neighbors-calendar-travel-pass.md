@@ -9,3 +9,4 @@ Lead from the December 11 evening memo. The memo's planet.hoyoverse.com link is 
 - Prices are not in the posts; the story points to where the game shows them.
 - Starsea Call page updated with the next three selections from the same calendar.
 - Image: the official Travel Pass post's header art (1200x675). Candidate.
+- Image approved by Daniel in chat ("yes" to a direct question naming this image, after it was shown to him), 2026-12-11T20:15:00Z.

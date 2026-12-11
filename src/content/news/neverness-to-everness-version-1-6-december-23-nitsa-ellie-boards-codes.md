@@ -22,7 +22,7 @@ image_url: "https://i.ytimg.com/vi/SMde0BzN9SE/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=SMde0BzN9SE"
 image_credit: "Hotta Studio / Perfect World Games"
 image_alt: "Frame from the official Neverness to Everness Version 1.6 trailer"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Neverness to Everness moves to Version 1.6, "Crimson Vows and Final Bows", on December 23, 2026. Perfect World Games and Hotta Studio laid out the update in a preview program on December 9, and the overview that followed is specific enough to plan around.

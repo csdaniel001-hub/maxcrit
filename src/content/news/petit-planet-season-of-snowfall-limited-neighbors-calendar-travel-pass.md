@@ -22,7 +22,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/09/ff736ed2ad1c542a
 image_source: "https://www.hoyolab.com/article/47743406"
 image_credit: "HoYoverse"
 image_alt: "Official Petit Planet Season of Snowfall art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Petit Planet's new season began on December 11, 2026 at 06:00 (UTC+8). "Season of Snowfall: A Leisurely Winter Day" opens a new Starsea zone, Hexia H84, with 12 limited-time Islets, 14 Wandering Stars, 48 seasonal creatures and three new Neighbors: Heyu, Medowlyn and Rebella.

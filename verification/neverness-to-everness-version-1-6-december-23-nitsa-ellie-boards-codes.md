@@ -7,3 +7,4 @@ Lead from the December 11 evening memo. Written by Claude.
 - No timers: the overview gives dates without clock times.
 - Characters' classes and kits (from wikis and guides) are not in the story.
 - Image: frame of the official Version 1.6 trailer (1280x720), marked ©Hotta Studio, a Perfect World Company. Candidate.
+- Image approved by Daniel in chat ("yes" to a direct question naming this image, after it was shown to him), 2026-12-11T20:15:00Z.
