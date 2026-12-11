@@ -1,10 +1,11 @@
 ---
 title: Wuthering Waves 4.0 reveals Anna, Lucielle and the Strider Mechsuit
 seo_title: Wuthering Waves 4.0 release date and new Resonators
-summary: Wuthering Waves 4.0 opens the New Federation on December 22, introducing Anna, Lucielle and mech-based exploration in the first Chapter of the Year.
+summary: Wuthering Waves 4.0 opens the New Federation on December 22 with Anna, Lucielle, the Strider Mechsuit, 800 free Astrite and three codes due December 13.
 keyword: Wuthering Waves 4.0
 tier: 1
 published_at: '2026-11-26T23:50:00Z'
+updated_at: '2026-12-11T23:04:09Z'
 review_by: '2026-12-22'
 genres:
 - rpg
@@ -17,6 +18,10 @@ titles:
 topics:
 - gacha
 sources:
+- title: 'Wuthering Waves Version Preview: Version 4.0 "Homebound, Into Twilight, Scars and All" (official website, December 11)'
+  url: https://wutheringwaves.kurogames.com/en/main/news/detail/5881
+- title: 'Wuthering Waves on X: Version 4.0 Preview Special Broadcast redemption codes'
+  url: https://x.com/Wuthering_Waves/status/2131374809171087595
 - title: Beneath Promeus's Embrace, Version 4.0 trailer (official Wuthering Waves YouTube channel)
   url: https://www.youtube.com/watch?v=cChHhTZMWlI
   primary: true
@@ -30,6 +35,10 @@ sources:
   url: https://www.theouterhaven.net/wuthering-waves-gets-first-look-at-version-4-0/
 - title: Patch Notes for Version 3.8 (official website)
   url: https://wutheringwaves.kurogames.com/en/main/news/detail/5783
+tldr:
+- <b>December 22 (UTC+8)</b> is the Version 4.0 launch date, with Anna and Lucielle as the new Resonators.
+- <b>800 Astrite</b> and a Mechsuit Livery come from the Dream in the Shell login event.
+- <b>Three livestream codes</b> expire on December 13 at 16:00 UTC.
 image: "/assets/img/wuthering-waves-4-0-embers-of-the-everbright-preview.jpg"
 image_url: "https://i.ytimg.com/vi/cChHhTZMWlI/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=cChHhTZMWlI"
@@ -60,8 +69,21 @@ The Strider Mechsuit is a wearable mech with full 360-degree mobility. You can f
 
 In combat, Anna and Lucielle each bring their own abilities and ultimate attacks, and Kuro points to coordinated attacks between the Resonators and the mech as a new option. The footage comes from a test build, so visuals and performance can still change before launch.
 
+## What the December 11 broadcast confirmed
+
+Kuro's Version 4.0 Preview Special Broadcast aired on December 11, and the official preview post names the update "Homebound, Into Twilight, Scars and All". Three livestream codes, NEWFEDERATION, CHAPTEROFTHEYEAR and MECHREADY, are valid until December 13, 08:00 PT (16:00 UTC); our [codes page](/hub/codes/wuthering-waves-codes.html) has the redemption steps.
+
+The free rewards in the preview:
+
+- Logging in after 4.0 goes live: 10 Radiant Tides and 10 Crystal Solvents by in-game mail.
+- Dream in the Shell, a limited-time login event: 800 Astrite and the Mechsuit Livery: Silence, among other rewards, for cumulative login days.
+
+The new region is New Federation: Sierra Buffalo, with the main quest Chapter V Act I, Rustbone's Plaint, and the Tales quest Dust on the Old Trail. Square Up: Game of Fate is a new permanent event. The preview lists three Featured Resonator Convenes in each phase: Night Drowned in Crimson, Take Flight in Spring and Distant May the Starlights Be in Phase I, then Aubade of Sands and Tears, Wind of Transcendence and False Promise for Tomorrow in Phase II. The new weapons are Nightmare's Desire and Meow. The Cyberpunk: Edgerunners collab convene returns in 4.0 as well.
+
+On the technical side, iOS gets a beta frame generation option that raises the frame cap to 120 FPS, mobile shader compilation now runs during downloads, and PlayStation, Xbox and Mac clients get resource compression to save storage.
+
 ## What to do before December 22
 
 Chapter IV Act V, A Bouquet for Tomorrow, is the main quest added in Version 3.8, and it introduces a man from the New Federation. Finishing it sets up the story.
 
-If you're saving Astrite for Anna or Lucielle, their full kits and Convene details aren't out yet, and Kuro hasn't said in which 4.x update the other five arrive. Version 3.8 compensation of 600 Astrite, for accounts set up before the 3.8 update, stays claimable in your mail until the 4.0 maintenance, so collect it before December 22. Our [Wuthering Waves banner tracker](/hub/banners/wuthering-waves-banners.html) covers the current rotation, and the [events page](/hub/events/wuthering-waves-events.html) lists what's left in 3.8.
+If you're saving Astrite for Anna or Lucielle, both arrive in 4.0. Kuro hasn't said in which 4.x update the other five Resonators arrive. Version 3.8 compensation of 600 Astrite, for accounts set up before the 3.8 update, stays claimable in your mail until the 4.0 maintenance, so collect it before December 22. Our [Wuthering Waves banner tracker](/hub/banners/wuthering-waves-banners.html) covers the current rotation, and the [events page](/hub/events/wuthering-waves-events.html) lists what's left in 3.8.
