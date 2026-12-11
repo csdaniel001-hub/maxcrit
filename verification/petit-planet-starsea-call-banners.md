@@ -7,3 +7,6 @@ Confirmed: Miracle Parade Station unlocks Starsea Call; Dreamseeker with Curio S
 Added: the 10-call guarantees and carry-over. Timer: Floradise 2027-02-23T21:29:59Z (the only UTC-offset deadline). Image: HoYoverse's official Dreamseeker Starsea Call art from notice 47645566, 1200x675 (replaces the generic store screenshot).
 
 - Image approved by Daniel in chat, 2026-12-05T20:42:24Z.
+
+## Update 2026-12-11T20:09:00Z (Claude)
+- Added the next three selections (Wildbloom, Everbliss and Everjoy, Everfortune) from the official Season of Snowfall calendar (HoYoLAB 47753609, read as an image); dates in UTC+8 without clock times.

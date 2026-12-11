@@ -5,7 +5,7 @@ summary: 'Three Neverness to Everness codes from the Version 1.6 preview are val
 keyword: Neverness to Everness codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-11T20:06:00Z'
+updated_at: '2026-12-11T20:11:00Z'
 genres:
 - rpg
 platforms:
@@ -50,7 +50,7 @@ New codes may be deactivated early, used up or region-locked: China-server and G
 
 The codes and the December 13 date come from Perfect World Games' Version 1.6 overview. It gives no clock time, so do not count on the last hours of the day. Copy the capitals exactly: `RVRomance` is mixed case.
 
-One older code is still worth a quick try: `COMEBACK` (1 Fabricated Dice, no end date) is listed as working by GachaFeed on December 1, while gachage.win notes that another tracker marks it expired.
+One older code is still worth a quick try: `COMEBACK` (1 Fabricated Dice). GachaFeed listed it as working on December 11 and now shows it expiring in two days, while gachage.win has noted that another tracker marks it expired.
 
 ## How to use this list
 

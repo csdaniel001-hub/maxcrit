@@ -32,6 +32,14 @@ Finish the “Miracle Parade Station” story memo to unlock Starsea Call. Check
 | Cloud Waltz and Unfallen Rain outfits | Yarn from regular Sea Whistles | January 5, 2027 at 05:59:59 server time |
 | Sprouting Star furniture | Seasonal Pick redemption | January 5, 2027 at 05:59:59 server time |
 
+HoYoverse's Season of Snowfall calendar, published on December 11, dates the next selections (UTC+8, no clock times given):
+
+| Next selection | Dates |
+|---|---|
+| Wildbloom Promenade and Wildbloom Saunter outfits | January 13 to February 24, 2027 |
+| Everbliss and Everjoy outfits | January 25 to February 22, 2027 |
+| Everfortune furniture set | January 25 to February 22, 2027 |
+
 The two Dreamseeker outfits track their Starsea’s Grace counts separately. Calls on Astral don't advance Galactic's count. Completing either outfit unlocks its corresponding Enchantment.
 
 Both Curio draws have a 10-call guarantee: at least one Dreamseeker clothing item, or one Miracle- or Stellar-quality Floradise furniture item, within every 10 calls. Duplicates turn into Curio Cloth or Curio Blocks, and like Yarn, they don't expire when the season ends, so leftovers carry over to next season's items.
