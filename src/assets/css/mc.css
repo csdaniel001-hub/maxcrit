@@ -560,3 +560,5 @@ section[aria-labelledby="h-hub"] .hz-in{background:linear-gradient(135deg,#142a6
 .gp-now-t b,.gp-now-h b{display:block;font:600 14px/1.25 var(--cnd,inherit)}
 .gp-now-t small,.gp-now-h small{display:block;margin-top:3px;font-size:12px;color:#9aa6d6}
 .gp-now-t [data-cd]{color:#fb2186;font-weight:600}
+html[data-gz] body .gp-now.gp-now-m{display:none!important}
+@media (max-width:1100px){html[data-gz] body .gp-now.gp-now-m{display:block!important}html[data-gz] body .gp-now.gp-now-d{display:none!important}}
