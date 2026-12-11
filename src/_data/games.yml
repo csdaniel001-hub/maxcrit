@@ -1148,3 +1148,8 @@ dead-account-two-blue-flames:
   appstore: "https://apps.apple.com/us/app/dead-account-two-blue-flames/id6759781273"
   googleplay: "https://play.google.com/store/apps/details?id=com.smilegate.deadaccount.stove.google"
   status: "Pre-registration open; early release in four Southeast Asian countries"
+lost-order:
+  name: "Lost Order"
+  publisher: "Cygames"
+  official: "https://lostorder.global/en/"
+  status: "Announced for 2027"
