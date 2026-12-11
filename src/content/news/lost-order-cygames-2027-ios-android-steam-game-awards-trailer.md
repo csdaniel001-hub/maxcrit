@@ -17,7 +17,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2
 image_source: "https://store.steampowered.com/app/2467240/Lost_Order/"
 image_credit: "Cygames"
 image_alt: "Official Lost Order screenshot from the Steam store page"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Lost Order has a release window. Cygames showed an announcement trailer for the game at The Game Awards on December 10, 2026, and its official website now lists a 2027 release on iOS, Android and Steam.

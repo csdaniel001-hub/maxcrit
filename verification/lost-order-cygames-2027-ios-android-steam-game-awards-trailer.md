@@ -7,3 +7,4 @@ Follow-up to The Game Awards (promised to Daniel on December 10). Written by Cla
 - Pre-registration: the site's button is script-driven and its targets could not be read; no App Store listing turned up in a US search. The story says only that the button exists.
 - New game entry "lost-order" without store links (none verified). Icon cropped from the official Steam screenshot.
 - Image: official Steam screenshot (1920x1080), illustrated characters. Candidate.
+- Image approved by Daniel in chat ("yes" to a direct question naming this image, after it was shown to him), 2026-12-11T09:08:00Z.
