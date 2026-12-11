@@ -7,3 +7,4 @@ Lead from the December 11 afternoon memo; also the 4.8 preview promised to Danie
 - Tifa story updated in the same batch: Q3 2027 is now sourced to the official slide.
 - Image: slide 1 of the official summary (1920x1080 key art). Candidate.
 - Review fix 2026-12-11T14:14:00Z: Yao Guang's outfit is not labelled as a Store item on the slide; wording changed.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T14:17:00Z.

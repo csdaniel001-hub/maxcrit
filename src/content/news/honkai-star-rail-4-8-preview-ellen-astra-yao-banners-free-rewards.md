@@ -22,7 +22,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/de4eaa
 image_source: "https://www.hoyolab.com/article/47758481"
 image_credit: "HoYoverse"
 image_alt: "Official Version 4.8 Special Program art with Astra Yao and Ellen"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Version 4.8 of Honkai: Star Rail is called "Traveler from the Film Reel", and its travelers come from another HoYoverse game. The Special Program on December 11, 2026 confirmed Ellen and Astra Yao from Zenless Zone Zero as the update's two new 5-star characters, and HoYoverse's written summary of the broadcast lays out what comes with them.

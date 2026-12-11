@@ -9,3 +9,4 @@ Lead from the December 11 afternoon memo. First coverage of this game. Written b
 - Not covered: shop bundles, bug-fix list, balance details further down the notes.
 - Image: official Steam store screenshot (1920x1080), generic world art. Candidate.
 - Review fixes 2026-12-11T14:14:00Z: Google Play listing com.netmarble.nanaori verified by title and added; maintenance notice linked directly; hunt window taken from the edited table. Memo's notes URL confirmed to open the 2.5 notes.
+- Image approved by Daniel in chat ("ok" to a direct question naming this image, after it was shown to him), 2026-12-11T14:17:00Z.

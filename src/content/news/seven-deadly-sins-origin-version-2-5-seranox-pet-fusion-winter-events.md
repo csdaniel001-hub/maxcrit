@@ -22,7 +22,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3
 image_source: "https://store.steampowered.com/app/3679080/"
 image_credit: "Netmarble"
 image_alt: "Official The Seven Deadly Sins: Origin screenshot from the Steam store page"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Seven Deadly Sins: Origin moved to Version 2.5 on December 9, 2026, after a maintenance that finished earlier than scheduled. Netmarble's notes run long, so here are the parts that change what you do this month.

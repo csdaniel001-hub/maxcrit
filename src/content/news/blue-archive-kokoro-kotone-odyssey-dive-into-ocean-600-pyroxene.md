@@ -19,7 +19,7 @@ image_url: "https://dszw1qtcnsa5e.cloudfront.net/community/20261204/1a343f45-3aa
 image_source: "https://forum.nexon.com/bluearchive-en/board_view?board=3217&thread=3596101"
 image_credit: "NEXON"
 image_alt: "Official Blue Archive art introducing Kokoro"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Blue Archive's December 8, 2026 update brought two new 3-star students, Kokoro and Kotone, and opened the next volume of the main story. It also left 600 Pyroxene in every mailbox, with a short deadline.
