@@ -23,7 +23,7 @@ image_url: "https://play-lh.googleusercontent.com/ifl5bQgQDpAdxnpK9OrGxU27_3Zea3
 image_source: "https://play.google.com/store/apps/details?id=com.netmarble.mherosgb"
 image_credit: "Netmarble / MARVEL"
 image_alt: "Official MARVEL Future Fight store art reading Four Powerful Heroes for New Agents"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 MARVEL Future Fight's War of Kings theme has reached the Inhuman Royal Family. The patch that finished rolling out on December 9, 2026 at 02:56 UTC gives Black Bolt and Karnak new uniforms, and a notice Netmarble posted on December 11 changes the advice for anyone about to start a new account.

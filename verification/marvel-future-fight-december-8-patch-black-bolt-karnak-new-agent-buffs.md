@@ -9,3 +9,4 @@ Daniel asked in chat for MARVEL Future Fight topics and said "ok" to this combin
 - The story states outright that the December 8 patch is not the December update; Netmarble's example dates are labelled as an example.
 - Not covered: the Black Friday event's own deadlines (official event posts not read).
 - Image: the patch post's own images are 730 to 740 px wide, under our minimum. Used the official Google Play store graphic "Four Powerful Heroes for New Agents!" (1600x900), different from the two images on our earlier pages. The graphic carries the caption "Four Powerful Heroes for New Agents!", an offer the story does not cover, and a "© 2026 MARVEL" mark; both put to Daniel in the approval question. Credit set to Netmarble / MARVEL. Candidate.
+- Image approved by Daniel in chat ("yes" to a direct question naming this image and its caption, after it was shown to him), 2026-12-11T15:57:00Z.
