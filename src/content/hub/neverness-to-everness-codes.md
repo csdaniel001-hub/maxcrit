@@ -24,7 +24,7 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/nte/codes/
 tldr:
-- <b>CRAZYPUKALAND</b>, <b>RVRomance</b> and <b>FINALE1223</b> are valid through December 13, 2026, with 100 Annulith each.
+- CRAZYPUKALAND, RVRomance and FINALE1223 are valid through <b>December 13, 2026</b>, with 100 Annulith each.
 - CALLELYMS ended on November 30.
 - COMEBACK (1 Fabricated Dice) is disputed between trackers.
 - Some codes may already be deactivated, used up or region-locked.
