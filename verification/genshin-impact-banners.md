@@ -52,3 +52,4 @@ Checked by Claude, 2026-12-01 ~20:00 UTC. Every official source was opened in fu
 ## 2026-12-05 update (Claude)
 - Replaced the outdated "no rarity, banner or date yet" section with the official 7.3 lineup from HoYoverse's Dec 4 press release: Dec 16 launch, Anastasya (5-star Cryo Bow) and Danica (5-star Electro Claymore) in phase 1, Nicole and Varka rerun in phase 2. Kit lines match verification/genshin-impact-7-3-the-world-she-loves-anastasya-danica.md.
 - Not added: phase dates, weapon banner, boosted 4-stars (no wish notice yet). Removed the "16 December is our estimate" line, now official.
+- 2026-12-12: added the two 7.3 signature weapons (Silverdawn, Torrents of Spring; wish-only, event-exclusive, not in Wanderlust Invocation) and the free 4-star Blazing Lionfang from HoYoLAB 47722989 (image text OCR'd and checked). Weapon-to-character fit stated only through the reactions each boosts. review_by moved to Dec 16 for the wish notices.

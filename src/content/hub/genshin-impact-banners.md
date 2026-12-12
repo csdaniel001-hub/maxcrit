@@ -5,7 +5,7 @@ summary: "Genshin Impact 7.3 banners: Anastasya and Danica from December 16, the
 keyword: Genshin Impact next banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-05T21:00:00Z'
+updated_at: '2026-12-12T20:13:49Z'
 genres:
 - rpg
 platforms:
@@ -17,8 +17,10 @@ titles:
 topics:
 - gacha
 tier: 3
-review_by: '2026-12-12'
+review_by: '2026-12-16'
 sources:
+- title: 'HoYoLAB: Version 7.3 "The World She Loves" New Weapon Overview'
+  url: https://www.hoyolab.com/article/47722989
 - title: Version 7.2 Event Wishes Notice - Phase II
   url: https://www.hoyolab.com/article/47494924
   primary: true
@@ -137,7 +139,9 @@ HoYoverse has confirmed the Version 7.3 lineup. Anastasya (5-star Cryo, Bow) and
 
 Both new characters are built around Stellar-Conduct reactions, so they're meant to share a team. Anastasya can support from off-field or play as a burst damage dealer. Danica lowers enemies' Cryo and Electro RES, then either shields the active character or deals damage herself. Our [Version 7.3 recap](/news/genshin-impact-7-3-the-world-she-loves-anastasya-danica.html) covers both kits.
 
-Phase end dates, the weapon banner and boosted 4-stars come with HoYoverse's 7.3 wish notices, and we'll add them to the tracker as soon as they're out.
+Two new 5-star weapons arrive through wishes in 7.3. Silverdawn, a bow, raises ATK and Stellar Glimmer reaction CRIT DMG and restores Energy on Stellar Glimmer reactions, the reaction Anastasya's Burst boosts. Torrents of Spring, a claymore, raises ATK and Stellar-Conduct reaction DMG for the active party member, the reaction Danica's Skill deals. Both are event-exclusive and never join the standard Wanderlust Invocation. Claymore users who don't want to pull also get Blazing Lionfang, a free 4-star from the "The Wind's Refrain, the Flower's Name" event.
+
+Phase end dates, which weapons share the first Epitome Invocation and the boosted 4-stars come with HoYoverse's 7.3 wish notices on December 16, and the tracker gets them the same day.
 
 ## Version 7.2 weapon and Chronicled Wish pools
 
