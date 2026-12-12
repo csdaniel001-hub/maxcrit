@@ -75,4 +75,4 @@ Blue Slushy Cookie, Melon Soda Cookie and Jerky Cookie each get a Power Core tha
 
 Matchmaking between 3-player parties and solo players now checks both sides' wait times, so a solo player who has just queued is less likely to land against a party that has waited a long time.
 
-The game runs as two versions, Devsisters' own and VNG's in Southeast Asia. The detailed notes come from VNG's site, and Devsisters' App Store release notes list the same headline features under the same version number, 1.13.01. We couldn't find a Devsisters notice with event times for its own version, so check the in-game event timers if you play that one.
+The game runs as two versions, Devsisters' own and VNG's in Southeast Asia. Both run version 1.13.01 with the same headline features. The event times above are for VNG's version; on Devsisters' version, go by the in-game event timers.

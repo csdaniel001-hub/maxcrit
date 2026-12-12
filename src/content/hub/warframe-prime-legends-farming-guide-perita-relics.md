@@ -34,7 +34,7 @@ image_status: "approved"
 ---
 Every part of the 10 Warframes in Prime Legends can be farmed without spending Platinum or Regal Aya. Digital Extremes' official drop tables put each of the 40 parts (main blueprint, Neuroptics, Chassis and Systems for Nova, Mesa, Ember, Frost, Nyx, Loki, Mag, Ash, Rhino and Volt Prime) in a Void Relic that drops on one of five missions on Perita, the destination added with Tau. This guide lists each part, its relic, its chance in an Intact relic and the mission to run. For what Prime Legends is and what you can buy instead, see our [Prime Legends news story](/news/warframe-prime-legends-10-vaulted-primes-permanent-perita-relics.html).
 
-The part tables below cover the Warframes. The Tau patch notes list the Prime weapons that return with each of them:
+Each Warframe returns with its Prime weapons:
 
 | Warframe | Prime weapons in Prime Legends |
 |---|---|
@@ -63,7 +63,7 @@ In Ooid, Coral and Basalt, every reward rotation can drop one of that mission's 
 
 ## Unlocking Perita
 
-The Tau patch notes set the route. You need every main quest up to and including the Prologue to Tau chapters (Lua, Vessel and Eris Mortem), then you start Tau from your Codex. After the quest, Olivine is the only open node on Perita. Clearing it unlocks the World-Seeder Oasis hub, and visiting the Oasis opens Ooid. The rest follow in order: Coral, Silica, Basalt and finally Garnet, an Assassination against the Ancient Thumper. Garnet doesn't drop Prime Legends relics.
+To reach Perita you need every main quest up to and including the Prologue to Tau chapters (Lua, Vessel and Eris Mortem), then you start Tau from your Codex. After the quest, Olivine is the only open node on Perita. Clearing it unlocks the World-Seeder Oasis hub, and visiting the Oasis opens Ooid. The rest follow in order: Coral, Silica, Basalt and finally Garnet, an Assassination against the Ancient Thumper. Garnet doesn't drop Prime Legends relics.
 
 ## Shortest routes per Warframe
 
@@ -79,7 +79,7 @@ Because each relic drops on only one mission, some Warframes need fewer missions
 
 ## Buying relics from Catulast
 
-Catulast, Chief Neressh's son at the World-Seeder Oasis, sells Prime Legends relics among his Clan Treasures in exchange for Cleaving Glaive Standing. The patch notes describe Standing coming from Rare Specimens: larvae with a blue glow that you find in Perita missions and turn in to Catulast, worth 500 to 5,000 Standing each depending on the type. The Ancient Thumper in Garnet always drops one, Sandstorm Commanders and Sump Cataphracts can drop them, and any Perita mission has a chance to reward one. Other players can also trade relics to you.
+Catulast, Chief Neressh's son at the World-Seeder Oasis, sells Prime Legends relics among his Clan Treasures in exchange for Cleaving Glaive Standing. Standing comes from Rare Specimens: larvae with a blue glow that you find in Perita missions and turn in to Catulast, worth 500 to 5,000 Standing each depending on the type. The Ancient Thumper in Garnet always drops one, Sandstorm Commanders and Sump Cataphracts can drop them, and any Perita mission has a chance to reward one. Other players can also trade relics to you.
 
 ## Part-by-part list
 
@@ -123,7 +123,7 @@ The chance is for an Intact relic. Each relic holds six rewards: one at 2%, two 
 
 ### Nyx Prime
 
-Nyx Prime has a second route: Meso N11 (Neuroptics), Lith C7 (Systems), Axi S8 (Chassis) and Neo V9 (main blueprint) also drop from Caches missions elsewhere in the Origin System, according to the same tables.
+Nyx Prime has a second route: Meso N11 (Neuroptics), Lith C7 (Systems), Axi S8 (Chassis) and Neo V9 (main blueprint) also drop from Caches missions elsewhere in the Origin System.
 
 | Part | Relic | Chance in an Intact relic | Perita mission |
 |---|---|---|---|
@@ -179,7 +179,7 @@ Nyx Prime has a second route: Meso N11 (Neuroptics), Lith C7 (Systems), Axi S8 (
 
 ## Getting better odds on the 2% parts
 
-Ten of the 40 parts are the 2% reward in their relic: Nova's Chassis, Mesa's Neuroptics, Ember's and Frost's main blueprints, Nyx's Neuroptics, Loki's Systems, Mag's and Rhino's main blueprints, Ash's Systems and Volt's Neuroptics. Refining a relic in the Void Relic Segment on your Orbiter raises that chance: 4% at Exceptional, 6% at Flawless and 10% at Radiant, according to the drop tables. The other rewards shift too: the 11% parts rise to 20% and the 25.33% parts fall to 16.67% at Radiant.
+Ten of the 40 parts are the 2% reward in their relic: Nova's Chassis, Mesa's Neuroptics, Ember's and Frost's main blueprints, Nyx's Neuroptics, Loki's Systems, Mag's and Rhino's main blueprints, Ash's Systems and Volt's Neuroptics. Refining a relic in the Void Relic Segment on your Orbiter raises that chance: 4% at Exceptional, 6% at Flawless and 10% at Radiant. The other rewards shift too: the 11% parts rise to 20% and the 25.33% parts fall to 16.67% at Radiant.
 
 That matters because relics are shared. Neo A26, for example, holds Ash Prime's Systems (2%), Frost Prime's Chassis (25.33%) and Loki Prime's main blueprint (25.33%). Refining it to Radiant makes Ash's Systems five times as likely, but lowers the odds for the Frost and Loki parts. So refine when you need the rare part, and open relics Intact when you need one of the common ones.
 

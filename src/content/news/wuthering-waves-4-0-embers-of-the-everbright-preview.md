@@ -71,14 +71,14 @@ In combat, Anna and Lucielle each bring their own abilities and ultimate attacks
 
 ## What the December 11 broadcast confirmed
 
-Kuro's Version 4.0 Preview Special Broadcast aired on December 11, and the official preview post names the update "Homebound, Into Twilight, Scars and All". Three livestream codes, NEWFEDERATION, CHAPTEROFTHEYEAR and MECHREADY, are valid until December 13, 08:00 PT (16:00 UTC); our [codes page](/hub/codes/wuthering-waves-codes.html) has the redemption steps.
+Kuro's Version 4.0 Preview Special Broadcast aired on December 11, and the update is called "Homebound, Into Twilight, Scars and All". Three livestream codes, NEWFEDERATION, CHAPTEROFTHEYEAR and MECHREADY, are valid until December 13, 08:00 PT (16:00 UTC); our [codes page](/hub/codes/wuthering-waves-codes.html) has the redemption steps.
 
-The free rewards in the preview:
+The free rewards:
 
 - Logging in after 4.0 goes live: 10 Radiant Tides and 10 Crystal Solvents by in-game mail.
 - Dream in the Shell, a limited-time login event: 800 Astrite and the Mechsuit Livery: Silence, among other rewards, for cumulative login days.
 
-The new region is New Federation: Sierra Buffalo, with the main quest Chapter V Act I, Rustbone's Plaint, and the Tales quest Dust on the Old Trail. Square Up: Game of Fate is a new permanent event. The preview lists three Featured Resonator Convenes in each phase: Night Drowned in Crimson, Take Flight in Spring and Distant May the Starlights Be in Phase I, then Aubade of Sands and Tears, Wind of Transcendence and False Promise for Tomorrow in Phase II. The new weapons are Nightmare's Desire and Meow. The Cyberpunk: Edgerunners collab convene returns in 4.0 as well.
+The new region is New Federation: Sierra Buffalo, with the main quest Chapter V Act I, Rustbone's Plaint, and the Tales quest Dust on the Old Trail. Square Up: Game of Fate is a new permanent event. Each phase has three Featured Resonator Convenes: Night Drowned in Crimson, Take Flight in Spring and Distant May the Starlights Be in Phase I, then Aubade of Sands and Tears, Wind of Transcendence and False Promise for Tomorrow in Phase II. The new weapons are Nightmare's Desire and Meow. The Cyberpunk: Edgerunners collab convene returns in 4.0 as well.
 
 On the technical side, iOS gets a beta frame generation option that raises the frame cap to 120 FPS, mobile shader compilation now runs during downloads, and PlayStation, Xbox and Mac clients get resource compression to save storage.
 

@@ -28,13 +28,13 @@ image_credit: "Digital Extremes"
 image_alt: "Official Warframe Prime Legends key art with several Prime Warframes"
 image_status: "approved"
 ---
-Since December 9, Warframe's Prime Legends program has made 10 retired Prime Warframes permanently available, with their signature Prime weapons. They are Nova, Mesa, Ember, Frost, Nyx, Loki, Mag, Ash, Rhino and Volt Prime. Digital Extremes calls it permanent access, unlike Prime Resurgence, which brings vaulted Primes back on a rotating schedule.
+Since December 9, Warframe's Prime Legends program has made 10 retired Prime Warframes permanently available, with their signature Prime weapons. They are Nova, Mesa, Ember, Frost, Nyx, Loki, Mag, Ash, Rhino and Volt Prime. The access is permanent, unlike Prime Resurgence, which brings vaulted Primes back on a rotating schedule.
 
 For mobile players this matters because none of it needs Platinum. The Warframes and weapons drop from Void Relics you can farm on Perita, one of the two destinations added with [Tau](/news/warframe-tau-december-9-kullervo-prime.html). Only the Prime Accessories, the cosmetic armour, sigils and glyphs, are limited to Regal Aya.
 
 ## How to earn them for free
 
-Digital Extremes lists four steps:
+The free route has four steps:
 
 1. Get Void Relics. They are a possible reward for missions on Perita, Catulast sells them for Standing, and you can trade for them with other players in Maroo's Bazaar or a Clan Dojo.
 2. Crack the relics. Take a relic into a Void Fissure mission and collect 10 Reactant to open it. Refining a relic first in the Void Relic Segment on your Orbiter improves your odds of rare and uncommon rewards, and in a squad each player can pick from everyone's rewards.
@@ -45,10 +45,10 @@ Crafted Primes don't come with the extras of bought ones: no inventory slot, no 
 
 ## Buying instead
 
-Varzia in Maroo's Bazaar sells the items one at a time for Regal Aya, and each Warframe also comes in packs. For Nova Prime, the one the shop lists in full, the Strike Pack costs 4 Regal Aya and includes Nova Prime, Soma Prime, Vasto Prime and 5,000 Endo. The Complete Pack costs 6 Regal Aya and adds the Edo Prime armour and Velorum Prime Sigil with 10,000 Endo. The Accessories Pack, at 3 Regal Aya, has only the cosmetics. Items bought with Regal Aya include an inventory slot and a preinstalled Orokin Reactor or Catalyst, and skip the Mastery requirement.
+Varzia in Maroo's Bazaar sells the items one at a time for Regal Aya, and each Warframe also comes in packs. For Nova Prime, the Strike Pack costs 4 Regal Aya and includes Nova Prime, Soma Prime, Vasto Prime and 5,000 Endo. The Complete Pack costs 6 Regal Aya and adds the Edo Prime armour and Velorum Prime Sigil with 10,000 Endo. The Accessories Pack, at 3 Regal Aya, has only the cosmetics. Items bought with Regal Aya include an inventory slot and a preinstalled Orokin Reactor or Catalyst, and skip the Mastery requirement.
 
 Regal Aya can't be gifted or traded, coupons don't apply, and Prime Legends packs have no upgrade tiers. Excalibur Prime, Skana Prime and Lato Prime aren't part of it.
 
 ## A free code while you're at it
 
-The Tau events page also lists the promo code KULLERVO-PRIME, valid until December 31, for a Brothers In Arms Prime Display and the Kullervo's Hold Captura Scene. Our [Warframe codes page](/hub/codes/warframe-codes.html) has the redemption steps, and the [mobile patch tracker](/hub/patch-trackers/warframe-mobile-patch-notes.html) covers the Tau hotfixes.
+The promo code KULLERVO-PRIME, valid until December 31, gives a Brothers In Arms Prime Display and the Kullervo's Hold Captura Scene. Our [Warframe codes page](/hub/codes/warframe-codes.html) has the redemption steps, and the [mobile patch tracker](/hub/patch-trackers/warframe-mobile-patch-notes.html) covers the Tau hotfixes.

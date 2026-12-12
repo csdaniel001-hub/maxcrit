@@ -30,7 +30,7 @@ There is no official English title, but the name translates roughly as "The Apot
 Maomaji is a merge puzzle with a decorating side, set in a teahouse inside Maomao's dream.
 
 - You stack matching items to turn them into new ones.
-- The App Store listing says those items go toward requests from the series' characters.
+- Those items go toward requests from the series' characters.
 - Progress earns furniture and decorations for a room you arrange yourself.
 - Miniature versions of Maomao, Jinshi and others can walk around the furniture you place and react to it.
 
@@ -46,6 +46,6 @@ For readers outside Japan, the limits are clear for now:
 
 - The listing is in Japanese only.
 - It did not appear in the US, UK or Philippines App Store when we checked on December 10.
-- The announcement says nothing about a release outside Japan or an English version.
+- No release outside Japan or English version has been announced.
 
 The timing follows the anime, with season 3 airing in Japan and a film arriving in Japanese cinemas on December 11.

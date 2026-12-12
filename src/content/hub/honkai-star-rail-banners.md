@@ -55,7 +55,7 @@ The published closing time is local to each game server, so 15:00 lands at a dif
 
 ## Next: the Version 4.8 banners
 
-HoYoverse's summary of the Version 4.8 Special Program on December 11 lists four character Warps. It gives no dates and no 4-star line-up yet.
+Version 4.8 has four character Warps; HoYoverse hasn't given their dates or 4-star line-ups yet.
 
 | 5-star character | Warp name | Featured 5-star Light Cone | When |
 | --- | --- | --- | --- |

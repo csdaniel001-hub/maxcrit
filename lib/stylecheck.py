@@ -41,7 +41,7 @@ STOCK = [
 # or quoted claims only (codes pages are exempt: trackers are the point there).
 ATTR_SRC = re.compile(r"\b(?:the|its|their|this|that|[A-Z][\w']+'s)\s+(?:official\s+|\[)?(?:[\w-]+\s+){0,3}?(?:notice|notes|letter|announcement|post|preview|blog|statement|press release|feature|recap|listing|overview|FAQ|tweet|article|feed|guide)\b", re.I)
 ATTR_VERB = re.compile(r"\b(?:says|said|states|stated|lists|listed|confirms|confirmed|describes|described|outlines|puts|explains|introduces|credits|warns|announces|announced|documents|mentions|specifies)\b", re.I)
-ATTR_ACC = re.compile(r"\baccording to\b", re.I)
+ATTR_ACC = re.compile(r"\baccording to\b|\bintroduces (?:himself|herself|themselves)\b|\bin (?:his|her|their|its) (?:preview|post|profile|trailer)\b", re.I)
 
 # Stiff, report-like register (warnings, Daniel 2026-11-30). These make a piece read like a research memo.
 # Rewrite in the way a player would say it; see section 3 of docs/maxcrit-editorial-standard.md.
@@ -328,7 +328,8 @@ def check_file(path):
                 add("WARN", f'{label}: "...{ctx}..."', ln)
     # Attribution is fine when it establishes origin or credibility (Daniel, 2026-11-26);
     # only repetition is flagged.
-    if len(attr_lines) >= 3:
+    # Tightened 2026-12-12 after Daniel flagged narrated sourcing again: two is already a pattern.
+    if len(attr_lines) >= 2:
         add("WARN", f"{len(attr_lines)} attribution sentences (lines {', '.join(map(str, attr_lines))}): keep the ones that establish where a claim comes from or how far to trust it, state the rest plainly")
     if len(colon_heads) > 1:
         add("ERROR", f"{len(colon_heads)} colon-built subheadings (maximum 1), lines {', '.join(map(str, colon_heads))}")

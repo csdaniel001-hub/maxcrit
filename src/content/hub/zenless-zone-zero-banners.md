@@ -40,7 +40,7 @@ Zenless Zone Zero Version 3.4 went live on December 2 with two new limited S-Ran
 | Iridescent Starsong | Iridescent Starsong (Defense W-Engine) |
 | An Outstanding Partner | Sleepwalkerboo (S-Rank Bangboo) |
 
-HoYoverse's Phase I preview lists Sunbringer, Robin and their two W-Engines as available now; the Version 3.4 announcement names each channel. Kafka (Electric, Anomaly) follows on her own channel, Final Act's Nocturne, with her W-Engine Requiem Araneae, after January 1.
+Sunbringer, Robin and their two W-Engines are available now. Kafka (Electric, Anomaly) follows on her own channel, Final Act's Nocturne, with her W-Engine Requiem Araneae, after January 1.
 
 ## Robin for free
 

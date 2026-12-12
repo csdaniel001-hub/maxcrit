@@ -39,4 +39,4 @@ The event runs from Tuesday, December 29, 2026, at 10:00 a.m. to Monday, January
 - **2 km Eggs:** 18 baby Pokémon, including Pichu, Togepi, Riolu and Toxel.
 - **Free avatar items:** the New Year's 2027 Suit Top and New Year's 2027 Jacket Top in the in-game shop.
 
-The event page lists no paid items. December's other dates are in our [Community Day calendar](/news/pokemon-go-community-day-dates-december-2026-february-2027.html).
+No paid items are part of the event. December's other dates are in our [Community Day calendar](/news/pokemon-go-community-day-dates-december-2026-february-2027.html).

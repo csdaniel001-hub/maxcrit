@@ -35,7 +35,7 @@ image_alt: "Official Warframe announcement artwork"
 image_status: "candidate"
 ---
 
-Digital Extremes' Tau events page lists a new code, KULLERVO-PRIME, which gives a free Brothers In Arms Prime Display by community artist Kirdy and the Kullervo's Hold Captura Scene. Redeem it before December 31; the page gives no exact time. CARRYTHEFIRE is a permanent glyph code, and SPECIALEFFECT is reported as available by a specialist tracker. Some codes may already be deactivated, used up or region-locked.
+The newest code, KULLERVO-PRIME, gives a free Brothers In Arms Prime Display by community artist Kirdy and the Kullervo's Hold Captura Scene. Redeem it before December 31; no exact end time has been given. CARRYTHEFIRE is a permanent glyph code, and SPECIALEFFECT is reported as available by a specialist tracker. Some codes may already be deactivated, used up or region-locked.
 
 ## Current Warframe codes
 

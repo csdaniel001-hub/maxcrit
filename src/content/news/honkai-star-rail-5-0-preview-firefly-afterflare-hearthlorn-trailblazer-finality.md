@@ -45,15 +45,15 @@ HoYoverse has published the Version 5.0 character previews it promised for Honka
 
 ## Firefly • Afterflare
 
-Firefly comes back in a new form. In her preview she says she has claimed the Glamoth legacy from Terra Innominata and can finally meet the Trailblazer "in the sunlight". She also says she wants to write her story on her own terms, as neither a Stellaron Hunter nor the Glamoth Empress.
+Firefly returns in a new form. Having claimed the Glamoth legacy from Terra Innominata, she can finally meet the Trailblazer "in the sunlight", and this time she wants to write her story on her own terms, as neither a Stellaron Hunter nor the Glamoth Empress.
 
 ## Hearthlorn
 
-Hearthlorn is a new name. He introduces himself by his titles, Captain, Watchmaker and Governor of Trailhead Harbor, and says the name Hearthlorn suits a universe full of wayfarers cut off from their homelands. The preview text says he sets sail again to take revenge on traitors.
+Hearthlorn is a new character with three titles: Captain, Watchmaker and Governor of Trailhead Harbor. His name fits Terra Innominata, a universe full of wayfarers cut off from their homelands, and he sets sail again to take revenge on traitors.
 
 ## Trailblazer: Finality
 
-The third preview is a new Trailblazer form, Trailblazer: Finality. Its card shows five stars; HoYoverse's post has the art only, with no text.
+The third preview is a new five-star Trailblazer form, Trailblazer: Finality, so far shown only in art.
 
 ## The Innominate Negative teasers
 

@@ -46,7 +46,7 @@ Kuro Games posted three codes from the Version 4.0 Preview Special Broadcast on 
 | `MECHREADY` | December 13, 2026, 08:00 PT (16:00 UTC) |
 | `WUTHERINGGIFT` | No end date given |
 
-Kuro's post lists the codes and the deadline, not the rewards; each reward arrives as a mail attachment once you redeem. Trackers list WUTHERINGGIFT as 50 Astrite, 2 Premium Resonance Potions, 2 Medium Revival Inhalers, 2 Medium Energy Bags and Shell Credits.
+Kuro hasn't published the rewards for these three; each one arrives as a mail attachment once you redeem. Trackers list WUTHERINGGIFT as 50 Astrite, 2 Premium Resonance Potions, 2 Medium Revival Inhalers, 2 Medium Energy Bags and Shell Credits.
 
 ## How to use this list
 
