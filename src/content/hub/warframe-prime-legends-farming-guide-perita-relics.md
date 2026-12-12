@@ -6,7 +6,7 @@ keyword: "Warframe Prime Legends farming"
 hub_type: guides
 tier: 2
 published_at: '2026-12-12T16:04:28Z'
-updated_at: '2026-12-12T16:12:18Z'
+updated_at: '2026-12-12T16:15:47Z'
 review_by: '2027-01-09'
 genres: [shooter]
 platforms: [ios, android, pc]
@@ -34,7 +34,20 @@ image_status: "approved"
 ---
 Every part of the 10 Warframes in Prime Legends can be farmed without spending Platinum or Regal Aya. Digital Extremes' official drop tables put each of the 40 parts (main blueprint, Neuroptics, Chassis and Systems for Nova, Mesa, Ember, Frost, Nyx, Loki, Mag, Ash, Rhino and Volt Prime) in a Void Relic that drops on one of five missions on Perita, the destination added with Tau. This guide lists each part, its relic, its chance in an Intact relic and the mission to run. For what Prime Legends is and what you can buy instead, see our [Prime Legends news story](/news/warframe-prime-legends-10-vaulted-primes-permanent-perita-relics.html).
 
-The tables below are for the Warframes only. Digital Extremes says each comes with its signature Prime weapons, but it names them only for Nova Prime (Soma Prime and Vasto Prime), so this guide doesn't map the weapons.
+The part tables below cover the Warframes. The Tau patch notes list the Prime weapons that return with each of them:
+
+| Warframe | Prime weapons in Prime Legends |
+|---|---|
+| Ash Prime | Vectis Prime, Carrier Prime |
+| Ember Prime | Sicarus Prime, Glaive Prime |
+| Frost Prime | Latron Prime, Reaper Prime |
+| Loki Prime | Bo Prime, Wyrm Prime |
+| Mag Prime | Boar Prime, Dakra Prime |
+| Mesa Prime | Akjagara Prime, Redeemer Prime |
+| Nova Prime | Soma Prime, Vasto Prime |
+| Nyx Prime | Hikou Prime, Scindo Prime |
+| Rhino Prime | Boltor Prime, Ankyros Prime |
+| Volt Prime | Odonata Prime |
 
 ## Where the relics drop
 
@@ -70,7 +83,7 @@ Catulast, Chief Neressh's son at the World-Seeder Oasis, sells Prime Legends rel
 
 ## Part-by-part list
 
-The chance is for an Intact relic. Each relic holds six rewards: one at 2%, two at 11% and three at 25.33%.
+The chance is for an Intact relic. Each relic holds six rewards: one at 2%, two at 11% and three at 25.33%. The main blueprint is the one that assembles the finished Warframe once you have the other three parts built.
 
 ### Nova Prime
 
@@ -170,6 +183,6 @@ Ten of the 40 parts are the 2% reward in their relic: Nova's Chassis, Mesa's Neu
 
 That matters because relics are shared. Neo A26, for example, holds Ash Prime's Systems (2%), Frost Prime's Chassis (25.33%) and Loki Prime's main blueprint (25.33%). Refining it to Radiant makes Ash's Systems five times as likely, but lowers the odds for the Frost and Loki parts. So refine when you need the rare part, and open relics Intact when you need one of the common ones.
 
-To open a relic, take it into a Void Fissure mission and collect 10 Reactant. Build the four parts in the Foundry, then build the Warframe. A crafted Prime doesn't come with an inventory slot or a preinstalled Orokin Reactor, and its Mastery requirement still applies.
+To open a relic, take it into a Void Fissure mission and collect 10 Reactant. In the Foundry, craft the Neuroptics, Chassis and Systems from their blueprints, then use the main blueprint to assemble the Prime Warframe. A crafted Prime doesn't come with an inventory slot or a preinstalled Orokin Reactor, and its Mastery requirement still applies.
 
 Digital Extremes' drop tables already reflect Tau Hotfix #2, which swapped Meso V20 for Meso V21. We'll check them again when the next hotfix lands.
