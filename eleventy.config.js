@@ -118,6 +118,24 @@ export default function (eleventyConfig) {
   // Date a card shows and sorts by: news keep their publish date (a later fix doesn't make an old story "new"); hub pages show when they were last checked (2026-12-12)
   const shown = (d) => (d && d.hub_type ? (d.updated_at || d.published_at) : (d && d.published_at) || d.updated_at);
   eleventyConfig.addFilter("pd", shown);
+  // News bodies: link the first plain-text mention of the story's game to its game page, so every story links into the site (2026-12-12)
+  eleventyConfig.addTransform("gameLink", function (html) {
+    const inp = (this.page && this.page.inputPath) || "", out = (this.page && this.page.outputPath) || "";
+    if (!out.endsWith(".html") || !inp.includes("/content/news/")) return html;
+    const g = html.match(/<a class="gz-rtitle kx-gt" href="([^"]*games\/[a-z0-9-]+(?:\.html)?)">[\s\S]*?<span>([^<]+)<\/span>/);
+    const start = html.indexOf('<div class="gz-prose">'); if (!g || start < 0) return html;
+    const href = g[1], name = g[2].replace(/&amp;/g, "&"), esc = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/&/g, "&(?:amp;)?").replace(/'/g, "(?:'|&#39;)");
+    const end = html.indexOf("</div>", start); let body = html.slice(start, end);
+    if (body.includes(href.replace(/^.*games\//, "games/").replace(/\.html$/, ""))) return html;
+    let done = false;
+    body = body.replace(/<p>([\s\S]*?)<\/p>/g, (pm, inner) => {
+      if (done) return pm;
+      const parts = inner.split(/(<a\b[\s\S]*?<\/a>|<[^>]+>)/);
+      for (let i = 0; i < parts.length; i++) { if (i % 2) continue; const re = new RegExp("(^|[^\\w])(" + esc + ")(?![\\w])"); const mm = parts[i].match(re); if (mm) { parts[i] = parts[i].replace(re, (x, pre, nm) => `${pre}<a href="${href}">${nm}</a>`); done = true; break; } }
+      return "<p>" + parts.join("") + "</p>";
+    });
+    return html.slice(0, start) + body + html.slice(end);
+  });
   eleventyConfig.addFilter("gameDesc", (d, name) => { if (d.length >= 110) return d; for (const x of [` The latest ${name} news, codes, guides and patch notes in one place.`, ` The latest ${name} news, codes and guides.`, " News, codes and guides on MaxCrit."]) if ((d + x).length <= 160) return d + x; return d; });
   // Meta description from longer text: whole sentences up to 160 characters, never a cut word or an ellipsis (2026-12-12)
   eleventyConfig.addFilter("sentences160", (t) => { const ss = String(t || "").replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]; let out = ""; for (const x of ss) { if ((out + x).trim().length > 160) break; out += x; } out = out.trim(); if (out) return out; const w = String(t).slice(0, 158); return w.slice(0, w.lastIndexOf(" ")).replace(/[,;:]$/, "") + "."; });
