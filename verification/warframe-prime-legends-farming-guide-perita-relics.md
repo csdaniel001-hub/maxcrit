@@ -20,3 +20,9 @@ Lead: Mira's guide memo (Dec 12). Tier 2 (facts from official tables, no recomme
 ## Correction 2026-12-12 (reported by Mira)
 - Wrong: "Digital Extremes names the signature weapons only for Nova Prime." The Update 45 patch notes (ios/45-0-0, Prime Legends section, expandable list) name the Prime weapons for all ten. I had only read the shop and news pages. Replaced with a weapons table from the patch notes; Ankyros spelled as in the drop tables (the patch notes print "Ankryos"); Volt Prime's entry lists Odonata Prime only. Cosmetics and extractors left out (Regal Aya only).
 - Wrong: "Build the four parts in the Foundry, then build the Warframe." Three components are crafted and the main blueprint assembles the Warframe. Fixed.
+
+## Update 2026-12-12: weapon and companion parts
+- Parsed the same drop tables for the 19 items in the patch notes' Prime Legends list: every part of each has an Intact relic among the 22 Perita relics (other non-Perita relics also hold them; not listed). 72 rows added, chances as printed for Intact.
+- Corrected my own earlier label: Carrier Prime and Wyrm Prime are Sentinels (parts Carapace, Cerebrum, Systems) and Odonata Prime is an Archwing (Harness, Wings, Systems), so the table now says "weapons and companions".
+- Weapon crafting line from the official Prime Legends page ("most Prime Weapon parts need no crafting").
+- Originality unchanged: 0 flags against Mira's draft; only the ten-name list matches the official pages.
