@@ -5,3 +5,4 @@ Lead: Mira's December 12 sweep (suggested as an evergreen guide). Written as a t
 - warframe.com/en/tau/events: start December 9, 2026; "signature Prime Weapons"; Prime Accessories through Regal Aya only; KULLERVO-PRIME code until December 31.
 - Image: Prime Legends og:image (1920x1080), credit Digital Extremes, candidate.
 - Originality (2026-12-12): 0 flags against warframe.com news/prime-legends, shop/prime/legends and tau/events.
+- 2026-12-12: image approved by Daniel in chat ("ok" to a direct question naming it).

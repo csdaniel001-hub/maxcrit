@@ -26,7 +26,7 @@ image_url: "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainfram
 image_source: "https://www.warframe.com/en/news/prime-legends"
 image_credit: "Digital Extremes"
 image_alt: "Official Warframe Prime Legends key art with several Prime Warframes"
-image_status: "candidate"
+image_status: "approved"
 ---
 Since December 9, Warframe's Prime Legends program has made 10 retired Prime Warframes permanently available, with their signature Prime weapons. They are Nova, Mesa, Ember, Frost, Nyx, Loki, Mag, Ash, Rhino and Volt Prime. Digital Extremes calls it permanent access, unlike Prime Resurgence, which brings vaulted Primes back on a rotating schedule.
 

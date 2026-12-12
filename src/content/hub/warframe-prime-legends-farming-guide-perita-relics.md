@@ -27,7 +27,7 @@ image_url: "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainfram
 image_source: "https://www.warframe.com/en/news/prime-legends"
 image_credit: "Digital Extremes"
 image_alt: "Official Warframe Prime Legends artwork of a gold Prime Warframe"
-image_status: "candidate"
+image_status: "approved"
 ---
 Every part of the 10 Warframes in Prime Legends can be farmed without spending Platinum or Regal Aya. Digital Extremes' official drop tables put each of the 40 parts (main blueprint, Neuroptics, Chassis and Systems for Nova, Mesa, Ember, Frost, Nyx, Loki, Mag, Ash, Rhino and Volt Prime) in a Void Relic that drops on one of five missions on Perita, the destination added with Tau. This guide lists each part, its relic, its chance in an Intact relic and the mission to run. For what Prime Legends is and what you can buy instead, see our [Prime Legends news story](/news/warframe-prime-legends-10-vaulted-primes-permanent-perita-relics.html).
 
