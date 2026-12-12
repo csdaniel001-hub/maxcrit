@@ -25,7 +25,7 @@ image_url: "https://r.res.easebar.com/pic/20261201/bb303746-77b0-4e2c-a252-085b0
 image_source: "https://www.blood-strike.com/news/update/20261201/39377_1321623.html"
 image_credit: "NetEase Games; Tokyo Ghoul © Sui Ishida/Shueisha, Tokyo Ghoul Production Committee"
 image_alt: "Official Blood Strike x Tokyo Ghoul patch notes artwork with Ken Kaneki and Touka Kirishima"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 December 15 is the busiest day of Blood Strike's month. Blood Tide, the co-op zombie mode that arrived on December 8, unlocks its Endless Mode and a leaderboard event that day. The new Crimson Crystal Night Strike Pass starts at the same time, and the Battle Royale (TPS) Vanguard Season comes to an end. The Tokyo Ghoul collab keeps running underneath all of it until December 31.

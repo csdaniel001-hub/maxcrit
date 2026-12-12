@@ -6,3 +6,5 @@
 - No times are given for event ends, so no timers were added to timers.yml.
 - Draw Ticket Gift tickets are tied to the Silent Beginning draw in the notice; the page does not claim they work on the Vlinder draw.
 - Image replaced with the Cozy Winter announcement banner from the December 11 notice (1920x1080). Candidate until Daniel looks.
+
+- Image approved by Daniel in chat on 2026-12-12 ("Yes, approve all three" to the direct question naming the three shooter images).

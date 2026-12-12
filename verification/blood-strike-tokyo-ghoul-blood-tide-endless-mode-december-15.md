@@ -6,3 +6,5 @@
 - Platforms limited to iOS and Android: the notice doesn't mention PC.
 - New game: blood-strike added to games.yml (App Store id1637059453, Google Play com.netease.newspike, verified), icon from the App Store listing (currently the Tokyo Ghoul collab icon).
 - Image: the notice's 1920x1080 header art (Kaneki, Touka, Blood Strike Strikers), credited to NetEase Games with the Tokyo Ghoul rights line printed on the image. Candidate until Daniel looks.
+
+- Image approved by Daniel in chat on 2026-12-12 ("Yes, approve all three" to the direct question naming the three shooter images).

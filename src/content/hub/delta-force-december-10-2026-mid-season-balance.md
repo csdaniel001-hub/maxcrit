@@ -27,7 +27,7 @@ image_url: "https://sg-deltaforce.playerinfinite.com/cms/nrft/feeds/pic/_93d730b
 image_source: "https://www.playdeltaforce.com/en/detail.html?content_id=50cde2d1aea99a4bb2a8b6ea3fb2b820036b&father_content_id=50cde2d1aea99a4bb2a8b6ea3fb2b820036b"
 image_credit: "Level Infinite"
 image_alt: "Official Delta Force Cozy Winter artwork of an operator working in a workshop"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Delta Force's mid-season balance pass went out on December 10 with no downtime, alongside the Cozy Winter events. Most of the weapon changes land in Detonation, where two strong assault rifles come down and two older ones come up, while Martelo gets enough buffs to change how he plays and Stinger loses most of her burst healing in that mode.

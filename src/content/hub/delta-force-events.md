@@ -25,7 +25,7 @@ image_url: "https://sg-deltaforce.playerinfinite.com/cms/nrft/feeds/pic/_5ca37ad
 image_source: "https://www.playdeltaforce.com/en/detail.html?content_id=50cde2d1aea99a4bb2a8b6ea3fb2b820036b&father_content_id=50cde2d1aea99a4bb2a8b6ea3fb2b820036b"
 image_credit: "Level Infinite"
 image_alt: "Official Delta Force Cozy Winter update announcement artwork"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Delta Force's December now runs on three tracks at once. The METAL GEAR SOLID Δ collab has its last deadlines between December 17 and 31, the Cozy Winter events started on December 11, and Polaris Patrol is in its final weeks before the mode closes on January 25, 2027. Dates are as Level Infinite publishes them, without times, so plan to finish each one a day early in case the cutoff falls in your morning.

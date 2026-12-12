@@ -6,3 +6,5 @@
 - Polaris Patrol close date (January 25, 2027) is from the "Polaris Patrol: Final Call" event in the same notice.
 - Detonation Arena D0 half-season end: December 11 02:00 UTC, as stated.
 - Image: workshop artwork embedded in the notice (3534x1964), credited to Level Infinite. Status candidate until Daniel looks.
+
+- Image approved by Daniel in chat on 2026-12-12 ("Yes, approve all three" to the direct question naming the three shooter images).
