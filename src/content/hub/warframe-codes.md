@@ -1,7 +1,7 @@
 ---
 title: Warframe codes (December 2026)
 seo_title: Warframe promo codes (December 2026)
-summary: Find Warframe glyph promo codes for December 2026, including the permanent Carry The Fire glyph, and learn how to redeem them on mobile.
+summary: "Warframe promo codes for December 2026: KULLERVO-PRIME for a Prime display and Captura Scene until December 31, plus two glyph codes and how to redeem."
 keyword: warframe codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -13,10 +13,13 @@ platforms:
 titles:
 - warframe
 tldr:
-- 2 codes listed, checked December 1, 2026.
+- '<b>KULLERVO-PRIME</b> gives a Prime display and a Captura Scene until December 31.'
+- 3 codes listed, checked December 12, 2026.
 - Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-12T16:01:24Z'
 sources:
+- title: 'Warframe: Tau events and promotions'
+  url: https://www.warframe.com/en/tau/events
 - title: Digital Extremes Quest to Conquer Cancer
   url: https://www.warframe.com/en/qtcc
   primary: true
@@ -32,16 +35,17 @@ image_alt: "Official Warframe announcement artwork"
 image_status: "candidate"
 ---
 
-Warframe has a publisher-listed permanent promo code for its Carry The Fire with Sprite Glyph. CARRYTHEFIRE is the strongest option in this shortlist because Digital Extremes explicitly describes its availability as permanent. SPECIALEFFECT is also reported as available by a specialist tracker. Some codes may already be deactivated, used up or region-locked.
+Digital Extremes' Tau events page lists a new code, KULLERVO-PRIME, which gives a free Brothers In Arms Prime Display by community artist Kirdy and the Kullervo's Hold Captura Scene. Redeem it before December 31; the page gives no exact time. CARRYTHEFIRE is a permanent glyph code, and SPECIALEFFECT is reported as available by a specialist tracker. Some codes may already be deactivated, used up or region-locked.
 
 ## Current Warframe codes
 
 | Code | Reward | Availability |
 | --- | --- | --- |
+| `KULLERVO-PRIME` | Brothers In Arms Prime Display and Kullervo's Hold Captura Scene | Until December 31, 2026, publisher-listed |
 | `CARRYTHEFIRE` | Carry The Fire with Sprite Glyph | Permanent, publisher-listed |
 | `SPECIALEFFECT` | Glyph | Reported available |
 
-These offers are for cosmetics, and the listed glyphs do not provide combat power, Platinum or equipment upgrades. There are many creator glyph codes in circulation; this shortlist focuses on charity-related offers.
+All three codes give cosmetics only: no combat power, Platinum or equipment upgrades. There are many creator glyph codes in circulation; this shortlist sticks to codes Digital Extremes lists and charity-related offers.
 
 ## How to redeem Warframe promo codes
 
