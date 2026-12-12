@@ -8,3 +8,4 @@ Lead: Mira afternoon memo (Firefly and Hearthlorn only). Primary sources: offici
 - No 5.0 release date or kit details in any official post; said so once because it affects planning.
 - Not used: YouTube trailers (not needed for facts), the $25 gift-card HoYoLAB discussion event (HoYoLAB-only, minor).
 - Image: Firefly • Afterflare art from 47766117, 1920x1080, credit HoYoverse / COGNOSPHERE, candidate.
+- 2026-12-12: image approved by Daniel in chat ("yes" to a direct question naming it).

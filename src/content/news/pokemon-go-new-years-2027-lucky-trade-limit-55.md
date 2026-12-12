@@ -22,7 +22,7 @@ image_url: "https://lh3.googleusercontent.com/lrsq_PTmEK_r1yH9-VGIE6V844HtNyec7u
 image_source: "https://pokemongo.com/news/new-years-2027"
 image_credit: "Niantic / The Pokémon Company"
 image_alt: "Official Pokémon GO New Year's 2027 event artwork"
-image_status: "candidate"
+image_status: "approved"
 ---
 Pokémon GO is raising its guaranteed Lucky trade limit from 45 to 55 per Trainer, starting Tuesday, December 29, 2026, at 10:00 a.m. PST (18:00 UTC). A Pokémon that has been in storage since 2021 or earlier is guaranteed to become Lucky when traded, until a Trainer reaches the new limit. Niantic announced the change with its New Year's 2027 event and doesn't say whether the higher limit is permanent.
 

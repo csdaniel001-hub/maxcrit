@@ -26,7 +26,7 @@ image_url: "https://fastcdn.hoyoverse.com/content-v2/nap/167562/29e2b9c71f5513b2
 image_source: "https://zenless.hoyoverse.com/en-us/news/167562"
 image_credit: "HoYoverse"
 image_alt: "Official Zenless Zone Zero Version 3.4 Phase I artwork"
-image_status: "candidate"
+image_status: "approved"
 ---
 Zenless Zone Zero Version 3.4 went live on December 2 with two new limited S-Rank Agents on Signal Search: Sunbringer, the new Void Hunter and first Enchainer Agent, and Robin from the Honkai: Star Rail crossover. Robin is also free from a login event, so if she is the one you want, you don't need to pull for her.
 

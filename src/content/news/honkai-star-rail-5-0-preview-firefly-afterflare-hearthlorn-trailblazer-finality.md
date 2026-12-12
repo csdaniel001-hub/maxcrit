@@ -39,7 +39,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/c3f606
 image_source: "https://www.hoyolab.com/article/47766117"
 image_credit: "HoYoverse / COGNOSPHERE"
 image_alt: "Official Honkai: Star Rail character art for Firefly • Afterflare"
-image_status: "candidate"
+image_status: "approved"
 ---
 HoYoverse has published the Version 5.0 character previews it promised for Honkai: Star Rail, and the first three names for Terra Innominata are Firefly • Afterflare, Hearthlorn and Trailblazer: Finality. The previews went up on HoYoLAB on December 12, following the [Terra Innominata teaser](/news/honkai-star-rail-5-0-terra-innominata-teaser-free-astra-yao.html) from December 7.
 
