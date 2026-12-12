@@ -22,7 +22,7 @@ image_url: "https://hedwig-cf.netmarble.com/forum-common/monster2/stardive_gl/ff
 image_source: "https://forum.netmarble.com/stardive_gl/view/4/848"
 image_credit: "Netmarble"
 image_alt: "Development-build screenshot of Battlefield of Unity in MONGIL: STAR DIVE, with Korean on-screen text"
-image_status: "candidate"
+image_status: "approved"
 ---
 MONGIL: STAR DIVE's December update, Version 1.6 "Snowflakes Blooming in Winter", brings a new team mode and the game's first seasonal alternate character, but not the Affinity system many players were waiting for. Producer Lee Dongjo set out the plans in Dev Note #11 on December 11, ahead of a developer livestream on Wednesday, December 16.
 

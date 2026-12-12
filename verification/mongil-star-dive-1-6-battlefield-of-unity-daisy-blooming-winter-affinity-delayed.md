@@ -9,3 +9,4 @@ Lead: Mira's evening sweep. Primary source: Dev Note #11 by PD Lee Dongjo, offic
 - QoL: Honor Rankings tier revamp, Episode Early Access, Recommended Equip and filters, Equipment Presets.
 - Image: Dev Note screenshot (2560x1440, development build, Korean UI), credit Netmarble, candidate; alt says it is a development build with Korean text.
 - Not covered from the memo: nothing missing; Mira's points all match.
+- 2026-12-12: image approved by Daniel in chat ("ok" to a direct question naming it), as a stand-in until official 1.6 key art is published.
