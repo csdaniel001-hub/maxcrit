@@ -12,7 +12,7 @@ platforms:
 - android
 titles:
 - clash-royale
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-12T20:10:35Z'
 sources:
 - title: dexerto.com
   url: https://www.dexerto.com/gaming/clash-royale-codes-3287010/
@@ -32,7 +32,7 @@ image_status: "candidate"
 
 Store promotions can unlock emotes and banner cosmetics without requiring a new deck or a purchase.
 
-Code trackers reported this batch, and our list is dated December 1, 2026. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
+We checked this batch against several trackers again on December 12, 2026, and all eight codes are still listed as working. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
 
 ## Latest Clash Royale reward codes
 

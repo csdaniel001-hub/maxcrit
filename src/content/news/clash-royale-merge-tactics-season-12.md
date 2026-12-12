@@ -12,7 +12,11 @@ platforms:
 titles:
 - clash-royale
 published_at: '2026-11-30T22:15:00Z'
-updated_at: '2026-12-09T14:04:00Z'
+updated_at: '2026-12-12T20:10:35Z'
+tldr:
+- '<b>Merge Tokens</b> replace Ruler Cards and let you pick which Rulers to unlock.'
+- One-month seasons and troops with two Traits are back from Season 12.
+- Starsteel no longer resets to zero after the season.
 sources:
 - title: Supercell Season 12 release notes
   url: https://supercell.com/en/games/clashroyale/blog/release-notes/merge-tactics-season-12/
@@ -25,6 +29,8 @@ image_credit: "Supercell"
 image_alt: "Merge Tactics Season 12 artwork with Barbarian King, from Supercell's release notes"
 image_status: "candidate"
 ---
+
+For how Merge Tokens work now that the season is live, what they buy and how to earn them, see our [Merge Tokens guide](/hub/guides/clash-royale-merge-tokens-explained.html).
 
 Clash Royale's Merge Tactics enters its twelfth season on December 1 with a new currency, Merge Tokens, that lets players pick which Rulers to unlock. Supercell calls it the biggest Merge Tactics update since launch: one-month seasons return, troops with two Traits are back, and Starsteel no longer resets to zero after this season.
 

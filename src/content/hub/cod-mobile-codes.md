@@ -1,7 +1,7 @@
 ---
 title: 'Call of Duty: Mobile codes (December 2026): every reported code and reward'
 seo_title: 'Call of Duty: Mobile codes: December 2026 rewards'
-summary: '17 reported Call of Duty: Mobile codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+summary: 'Call of Duty: Mobile redeem codes for December 2026: six seasonal codes with known rewards like 500 Credits and an Epic Secret Cache, plus 17 more.'
 keyword: 'Call of Duty: Mobile codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,14 +12,17 @@ platforms:
 - android
 titles:
 - call-of-duty-mobile
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-12T20:10:11Z'
 sources:
+- title: 'games.gg: Call of Duty Mobile redeem codes October 2026'
+  url: https://games.gg/call-of-duty-mobile/guides/call-of-duty-mobile-redeem-codes-october-2026/
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/call-of-duty-mobile/codes/
 - title: callofduty.com
   url: https://www.callofduty.com/redemption
 tldr:
-- <b>17 codes</b> were reported as active on December 1, 2026.
+- <b>6 seasonal codes</b> have known rewards, including 500 Credits, 50 CP and an Epic Secret Cache.
+- 17 more codes were reported active on December 12, 2026, without listed rewards.
 - Redeem through the official page (Activision Redemption Center) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/cod-mobile-codes.jpg"
@@ -32,7 +35,20 @@ image_status: "candidate"
 
 Whether you play ranked Multiplayer or Battle Royale, promotional drops may add cosmetics or other items to your CODM account.
 
-Both lists come from public trackers, last rounded up on December 1, 2026. A promotion may be tied to a single region's edition, may be deactivated when its campaign closes, or can be used up after a set number of claims. Enter each string with the capitals shown.
+These lists come from public trackers, checked again on December 12, 2026. A promotion may be tied to a single region's edition, may be deactivated when its campaign closes, or can be used up after a set number of claims. Enter each string with the capitals shown.
+
+## Seasonal codes with known rewards
+
+These six have stayed on tracker lists since October, and unlike most CODM codes, they come with a known reward:
+
+| Code | Reward |
+| --- | --- |
+| `BTONZBZCK5` | Epic Secret Cache |
+| `BTOFZBZBNU` | 500 Credits |
+| `BTOCZBZNHX` | 50 CP |
+| `BTORZBZPW6` | Optional Weapon Bundle |
+| `BTOJZBZSWW` | Optional Weapon Bundle |
+| `BTPAZBZDSX` | Weapon XP |
 
 ## Latest Call of Duty: Mobile reward codes
 
@@ -60,11 +76,11 @@ Global and Garena editions use different promotions.
 
 ### Garena edition: reported codes
 
-`CTPBZBZMCS`, `CVRMZCZAJ8`, `CVQTZBZJGK`, `CVRNZCZK4S`, `CRDQZBZ5QG`, `CVROZCZ7M3`, `CVNAZBZEV7`. These are separately reported for Garena; follow your regional publisher’s instructions and leave the global portal aside.
+`CTPBZBZMCS`, `CVRMZCZAJ8`, `CVQTZBZJGK`, `CVRNZCZK4S`, `CRDQZBZ5QG`, `CVROZCZ7M3`, `CVNAZBZEV7`, `CVMUZBZXK6`, `CVHGZBZG65`. These are separately reported for Garena; follow your regional publisher’s instructions and leave the global portal aside.
 
 ## How to use this list
 
-None of the global codes lists a reward or an end date, so work down the table in order. A reward normally reaches one UID only, so claiming it there won't open it for a second UID. Once the form accepts a code, the item waits in the mailbox in the game.
+Start with the six seasonal codes, since their rewards are known, then work down the main table, where no code lists a reward or an end date. A reward normally reaches one UID only, so claiming it there won't open it for a second UID. Once the form accepts a code, the item waits in the mailbox in the game.
 
 ## How to redeem Call of Duty: Mobile rewards
 

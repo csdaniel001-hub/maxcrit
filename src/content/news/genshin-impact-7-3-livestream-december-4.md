@@ -14,6 +14,7 @@ sources:
   url: https://genshin.hoyoverse.com/en/news/detail/167569
   primary: true
 published_at: '2026-12-02T09:19:00Z'
+updated_at: '2026-12-12T20:10:35Z'
 image: "/assets/img/genshin-impact-7-3-livestream-december-4.jpg"
 image_url: "https://fastcdn.hoyoverse.com/content-v2/hk4e/167569/11a2083eed6c98ba458eb94b4223f5a9_5060988342880025940.jpg"
 image_source: "https://genshin.hoyoverse.com/en/news/detail/167569"
@@ -21,6 +22,8 @@ image_credit: "HoYoverse"
 image_alt: "Official Genshin Impact Version 7.3 special program announcement art"
 image_status: "candidate"
 ---
+
+The broadcast has aired, and its three codes expired on December 7. Version 7.3 arrives on December 16: the [next Genshin banners](/hub/banners/genshin-impact-banners.html) and the [current Genshin codes](/hub/codes/genshin-impact-codes.html) are kept up to date on their own pages.
 
 HoYoverse's special program for Genshin Impact Version 7.3 premieres on December 4, 2026 at 07:00 (UTC-5). That is 12:00 UTC and 13:00 in Central Europe. It airs on the official Twitch and YouTube channels.
 

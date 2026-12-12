@@ -4,7 +4,7 @@ seo_title: "Limbus Company Nov 26 Update: Schemacraft and New IDs"
 summary: "Limbus Company's November 26 update adds Schemacraft Beta, Haute Couture Gregor and Yi Sang, 4th Match Flame Synergies and 1,300 Lunacy in compensation."
 keyword: "Limbus Company November 26 update"
 published_at: 2026-11-25T23:45:00Z
-updated_at: 2026-11-29T23:45:00Z
+updated_at: '2026-12-12T20:10:35Z'
 genres: [rpg]
 topics: [gacha]
 platforms: [ios, android, pc]
@@ -26,6 +26,8 @@ image_credit: "Project Moon"
 image_alt: "Official Limbus Company App Store screenshot of the 4th Match Flame E.G.O screen"
 image_status: "candidate"
 ---
+
+Playing Schemacraft now? Our [Schemacraft guide](/hub/guides/limbus-company-schemacraft-guide.html) covers unlocking it, teams, dice rolls and Schema Deformation, and the rewards.
 
 Limbus Company's November 26 update adds Schemacraft Beta, a new mode where you draft a roster of Identities and send it through automated battles, plus two new 3★ Identities from the Haute Couture line. Maintenance runs on November 26 from 01:00 to 03:00 UTC, and every account created before December 3 gets 300 Lunacy for it, plus another 1,000 Lunacy for the errors that followed.
 

@@ -1,7 +1,7 @@
 ---
 title: Summoners War codes (December 2026)
 seo_title: Summoners War codes (December 2026)
-summary: The December Summoners War coupon, reported valid until December 31, with Android and iOS redemption steps and what to do if it fails.
+summary: Two December Summoners War coupons, DEC26REWARDS and DECSW2026Y5P, with Energy, scrolls and Crystals, plus Android and iOS redemption steps.
 keyword: summoners war codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -17,7 +17,7 @@ titles:
 tldr:
 - 1 code listed, checked December 1, 2026.
 - Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-12T20:09:41Z'
 sources:
 - title: SWGT game code tracker
   url: https://swgt.io/gamecodes/
@@ -34,15 +34,16 @@ image_alt: "Official Summoners War App Store screenshot"
 image_status: "candidate"
 ---
 
-December's monthly coupon, DECSW2026Y5P, appeared on November 30 and is listed by SWGT, UCN Game and GachaFeed; UCN Game reports it valid until December 31. November's NOVSW2026T3V reached its reported November 30 end date and has dropped off SWGT's list, so it is retired here. Some codes may already be deactivated, used up or region-locked.
+A second December coupon, DEC26REWARDS, appeared on December 11 with 200 Energy and 5 Mystical Scrolls. December's monthly coupon, DECSW2026Y5P, appeared on November 30 and is listed by SWGT, UCN Game and GachaFeed; UCN Game reports it valid until December 31. November's NOVSW2026T3V reached its reported November 30 end date and has dropped off SWGT's list, so it is retired here. Some codes may already be deactivated, used up or region-locked.
 
 ## Current Summoners War codes
 
 | Code | Reward | Availability |
 | --- | --- | --- |
-| `DECSW2026Y5P` | In-game coupon rewards; quantities not confirmed here | Reported through Dec 31, 2026 |
+| `DEC26REWARDS` | 200 Energy, 5 Mystical Scrolls, 1 Rune | New on December 11; no end date given |
+| `DECSW2026Y5P` | 100 Energy, 100 Crystals, 1 each of Water, Fire and Wind Scrolls | Reported through Dec 31, 2026 |
 
-Check the reward notification for the item quantities. Check the actual reward notification when the game accepts the coupon. No exact expiry hour is established in the sources, and the reported date should not be treated as a guarantee that the offer will remain available until midnight in your timezone.
+Reward amounts are as players reported them on SWGT; the game's own notification shows the final quantities. No exact expiry hour is established in the sources, and the reported date should not be treated as a guarantee that the offer will remain available until midnight in your timezone.
 
 ## How to redeem on Android
 

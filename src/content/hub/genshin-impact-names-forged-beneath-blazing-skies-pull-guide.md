@@ -7,6 +7,7 @@ hub_type: guides
 tier: 3
 review_by: '2026-12-15'
 published_at: '2026-11-25T10:30:00Z'
+updated_at: '2026-12-12T20:10:35Z'
 genres:
 - rpg
 platforms:
@@ -49,6 +50,8 @@ image_credit: "HoYoverse"
 image_alt: "Official Names Forged Beneath Blazing Skies Chronicled Wish banner"
 image_status: "candidate"
 ---
+
+These banners end on December 15. For the Version 7.3 line-up that follows on December 16, see the [next Genshin banners](/hub/banners/genshin-impact-banners.html).
 
 Phase II of Genshin Impact 7.2 runs three event wishes at once, all from November 24, 18:00 to December 15, 14:59 server time. That is a lot of 5-star choice for one stack of Intertwined Fates. Raw strength is a poor guide here; what matters is what each option adds to the account you already have.
 
