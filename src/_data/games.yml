@@ -241,6 +241,13 @@ delta-force:
   appstore: "https://apps.apple.com/us/app/delta-force/id6451399876"
   googleplay: "https://play.google.com/store/apps/details?id=com.proxima.dfm"
   status: "Live"
+blood-strike:
+  name: "Blood Strike"
+  publisher: "NetEase Games"
+  official: "https://www.blood-strike.com/"
+  appstore: "https://apps.apple.com/us/app/blood-strike/id1637059453"
+  googleplay: "https://play.google.com/store/apps/details?id=com.netease.newspike"
+  status: "Live"
 arena-breakout:
   name: "Arena Breakout"
   publisher: "Level Infinite"
