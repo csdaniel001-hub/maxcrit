@@ -115,7 +115,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("notHub", (arr) => (arr || []).filter((n) => !n.data.hub_type));
   eleventyConfig.addFilter("byHubType", (arr, t) => (arr || []).filter((n) => n.data.hub_type === t));
   // Hub type listings (2026-12-05, Daniel): most recently updated first, so refreshed trackers rise to the top
-  eleventyConfig.addFilter("byUpdated", (arr) => [...(arr || [])].sort((x, y) => new Date(y.data.updated_at || y.data.published_at) - new Date(x.data.updated_at || x.data.published_at)));
+  // Date a card shows and sorts by: news keep their publish date (a later fix doesn't make an old story "new"); hub pages show when they were last checked (2026-12-12)
+  const shown = (d) => (d && d.hub_type ? (d.updated_at || d.published_at) : (d && d.published_at) || d.updated_at);
+  eleventyConfig.addFilter("pd", shown);
+  eleventyConfig.addFilter("byUpdated", (arr) => [...(arr || [])].sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
   // Lead slider: the newest five items that have a real image
   eleventyConfig.addFilter("featured", (arr) => (arr || []).filter((x) => x.data.image).slice(0, 5));
   eleventyConfig.addFilter("find", (arr, key, val) => (arr || []).find((x) => x[key] === val) || {});
@@ -132,7 +135,7 @@ export default function (eleventyConfig) {
 
   // Ties (same timestamp, common in batches) are broken by URL so the order never depends on file-system order (2026-11-26).
   const tie = (a, b) => (a.url < b.url ? -1 : a.url > b.url ? 1 : 0);
-  const newest = (a, b) => (new Date(b.data.updated_at || b.data.published_at) - new Date(a.data.updated_at || a.data.published_at)) || tie(a, b);
+  const newest = (a, b) => (new Date(shown(b.data)) - new Date(shown(a.data))) || tie(a, b);
   eleventyConfig.addCollection("news", (api) => api.getFilteredByGlob("src/content/news/*.md").sort((a, b) => (new Date(b.data.published_at) - new Date(a.data.published_at)) || tie(a, b)));
   eleventyConfig.addCollection("hub", (api) => api.getFilteredByGlob("src/content/hub/*.md").sort(newest));
   eleventyConfig.addCollection("everything", (api) => api.getFilteredByGlob("src/content/{news,hub}/*.md").sort(newest));

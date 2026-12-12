@@ -25,11 +25,11 @@ summary: Every mobile game we cover, with its news, patch trackers and guides in
 
 <div class="ga-grid" id="gaGrid">
 {% for slug in gl | sort %}{% set g = games[slug] %}{% set items = all | byGame(slug) %}{% set n = (all | ownByGame(slug))[0] or items[0] %}{% set gen = all | gameGenre(slug) %}{% set gn = genreNav | find('slug', gen) %}{% set plats = all | gamePlatforms(slug) %}{% set gacha = all | gameGacha(slug) %}{% set pic = n.data.image %}
-<a class="ga-card nf" href="{{ ('/games/' + slug + '.html') | rel }}" data-name="{{ g.name | lower }} {{ (g.publisher or '') | lower }}" data-g="{{ gen }}" data-p="{{ plats | join(' ') }}" data-gacha="{{ 'y' if gacha else '' }}" data-t="{{ (n.data.updated_at or n.data.published_at) | isoDate }}" data-az="{{ g.name | lower }}"><span class="nf-in">
+<a class="ga-card nf" href="{{ ('/games/' + slug + '.html') | rel }}" data-name="{{ g.name | lower }} {{ (g.publisher or '') | lower }}" data-g="{{ gen }}" data-p="{{ plats | join(' ') }}" data-gacha="{{ 'y' if gacha else '' }}" data-t="{{ (n.data | pd) | isoDate }}" data-az="{{ g.name | lower }}"><span class="nf-in">
 <span class="ga-art"><img src="{{ pic | wsrc(480) | rel }}" alt="" width="480" height="270" loading="lazy" decoding="async"></span>
 <span class="ga-id">{% if not g.noicon %}<img class="ga-ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="64" height="64" loading="lazy">{% endif %}<span class="ga-nm"><b>{{ g.name }}</b><small>{{ g.publisher }}</small></span></span>
 <span class="ga-tags">{% if gn.name %}<i class="hz-chip">{{ gn.name }}</i>{% endif %}{% if gacha %}<i class="hz-chip hz-gacha">Gacha</i>{% endif %}{% for p in plats %}<i class="ga-pl">{{ (platformNav | find('slug', p)).name }}</i>{% endfor %}</span>
-<span class="ga-last"><em>Latest</em>{{ n.data.title }}<time datetime="{{ (n.data.updated_at or n.data.published_at) | isoDate }}">{{ (n.data.updated_at or n.data.published_at) | longDate }}</time></span>
+<span class="ga-last"><em>Latest</em>{{ n.data.title }}<time datetime="{{ (n.data | pd) | isoDate }}">{{ (n.data | pd) | longDate }}</time></span>
 </span></a>
 {% endfor %}
 </div>
