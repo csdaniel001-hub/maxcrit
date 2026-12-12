@@ -1621,3 +1621,61 @@ tokyo-revengers-unlimited:
   checked: "2026-12-11"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/tokyo-revengers-unlimited/id6698853161" }
+
+guardian-tales:
+  about: >-
+    Guardian Tales is Kong Studios' pixel-art adventure RPG. You explore a large world full of twists, collect more than 150 heroes with their own fighting styles, and mix real-time action with puzzles like lifting boulders and throwing bombs, alongside idle roguelite modes and real-time PvP.
+  rows:
+    - { k: "Publisher on the App Store", v: "KONG STUDIOS INC" }
+    - { k: "Price", v: "Free to download; includes optional purchases, including random items" }
+    - { k: "App Store version", v: "3.58.0 (updated December 8, 2026)" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, German, Indonesian, Italian, Portuguese, Russian, Spanish, Thai" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/guardian-tales/id1485526957" }
+
+fantasy-online-2:
+  about: >-
+    Fantasy Online 2 is a cross-platform pixel MMORPG from Pixel Games. You create a character, leave Noob Island for hand-built zones with hundreds of quests and bosses, and play solo or with others, crafting gear and trading in a player-run economy.
+  rows:
+    - { k: "Publisher on the App Store", v: "Pixel Games LLC" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.39 (updated December 6, 2026)" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Text languages", v: "English" }
+  checked: "2026-12-11"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/fantasy-online-2/id6744559109" }
+squad-busters:
+  about: >-
+    Squad Busters is a Supercell game that is closing down. It left the App Store and Google Play on December 1, 2026, players who still have it installed can keep playing until the servers shut down on December 14, 2026, and its events end with the servers.
+  rows:
+    - { k: "Developer", v: "Supercell" }
+    - { k: "Status", v: "Removed from stores December 1, 2026; servers close December 14, 2026" }
+  checked: "2026-12-12"
+  sources:
+    - { title: "Supercell: Squad Busters FAQ", url: "https://supercell.com/en/news/squad-busters-faq/" }
+ananta:
+  about: >-
+    Ananta is an urban open-world RPG from NetEase Games and Naked Rain Studio. You play a newly appointed Captain of the Anti-Chaos Directorate in Nova City, taking missions, resolving Chaos incidents and recruiting companions, and you can switch between the male and female protagonists mid-game. NetEase says it has no character gacha.
+  rows:
+    - { k: "Developer", v: "Naked Rain Studio (NetEase Games)" }
+    - { k: "Release", v: "January 15, 2027" }
+    - { k: "Platforms", v: "PlayStation 5, PC and mobile" }
+    - { k: "Character gacha", v: "None, according to NetEase" }
+  checked: "2026-12-12"
+  sources:
+    - { title: "PlayStation Blog: Ananta launches on PS5 January 15, 2027", url: "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/" }
+    - { title: "NetEase press release, December 8, 2026 (Japanese)", url: "https://prtimes.jp/main/html/rd/p/000000704.000071247.html" }
+racinfinity:
+  about: >-
+    Racinfinity is a racing RPG from Siphon Game Studio in Shanghai, founded by developers who worked on Girls' Frontline. Its racers are Engine Girls, anime characters modelled on classic cars, who race in teams of three through ruined zones while fighting mechanical creatures called Husks.
+  rows:
+    - { k: "Developer", v: "Siphon Game Studio" }
+    - { k: "Platforms", v: "PC, iOS and Android" }
+    - { k: "Status", v: "Announced December 7, 2026; no release date or price yet" }
+  checked: "2026-12-12"
+  sources:
+    - { title: "Racinfinity official YouTube channel: announcement trailer", url: "https://www.youtube.com/watch?v=8tdEETKy_wQ" }
+    - { title: "4Gamer: announcement report (Japanese)", url: "https://www.4gamer.net/games/063/G106374/20261204019/" }
