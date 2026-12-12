@@ -8,3 +8,4 @@ Lead: Mira's guide memo (Dec 12). Tier 2 (facts from official tables, no recomme
 - Acquisition steps, crafted-vs-bought differences and the weapon caveat from warframe.com/en/news/prime-legends. Catulast and trading from the same page.
 - Not included: weapon parts (Digital Extremes names signature weapons only for Nova), Catulast's relic list (not in the tables), squad reward-sharing (official wording unclear), Void Traces and fissure tier matching (not on the official pages).
 - Image: Prime Legends rotation art (2880x1620) from the official page, credit Digital Extremes, candidate. Alt doesn't name the Warframe.
+- Originality (2026-12-12): lib/originality.py against warframe.com news/prime-legends, shop/prime/legends and tau/events. The news story has 0 flags. The guide's only matches are the list of the ten Warframe names (unavoidable). The drop tables are data; the guide puts them into our own tables.
