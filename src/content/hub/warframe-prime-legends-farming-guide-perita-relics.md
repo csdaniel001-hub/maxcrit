@@ -79,7 +79,7 @@ Because each relic drops on only one mission, some Warframes need fewer missions
 
 ## Buying relics from Catulast
 
-Catulast, Chief Neressh's son at the World-Seeder Oasis, sells Prime Legends relics among his Clan Treasures in exchange for Cleaving Glaive Standing. Standing comes from Rare Specimens: larvae with a blue glow that you find in Perita missions and turn in to Catulast, worth 500 to 5,000 Standing each depending on the type. The Ancient Thumper in Garnet always drops one, Sandstorm Commanders and Sump Cataphracts can drop them, and any Perita mission has a chance to reward one. Other players can also trade relics to you.
+Catulast, Chief Neressh's son at the World-Seeder Oasis, sells Prime Legends relics among his Clan Treasures in exchange for Cleaving Glaive Standing. Standing comes from Rare Specimens: larvae with a blue glow that you find in Perita missions and turn in to Catulast, worth 500 to 5,000 Standing each depending on the type. The Ancient Thumper in Garnet always drops one, Sandstorm Commanders and Sump Cataphracts can drop them, and any Perita mission has a chance to reward one; our [Cleaving Glaive guide](/hub/guides/warframe-cleaving-glaive-standing-rare-specimens-guide.html) lists which missions and rotations drop each specimen. Other players can also trade relics to you.
 
 ## Warframe parts
 

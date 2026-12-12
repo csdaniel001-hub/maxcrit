@@ -14,7 +14,7 @@ Lead: Mira's guide memo (Dec 12). Tier 2 (facts from official tables, no recomme
 ## Update 2026-12-12: Mira's draft reviewed and merged
 - Mira's version checked cell by cell against the drop tables: 40 of 40 relic/chance pairs correct.
 - Adopted, after checking each against the Update 45: Tau iOS patch notes (warframe.com/en/patch-notes/ios/45-0-0): official mission modes (Ooid Sandstorm Survival, Coral Harvest, Silica Engineer Defense; ours had used the drop-table labels), quest prerequisites and unlock order, World-Seeder Oasis, Catulast / Cleaving Glaive / Clan Treasures, Rare Specimens (blue glow, 500 to 5,000 Standing, guaranteed from the Ancient Thumper, Sandstorm Commander and Sump Cataphract drops, chance from missions), Garnet has no relic drop. Shortest-route table and the Neo A26 refining example recomputed from our own parse (Mesa needs all four relic missions).
-- Not adopted (no official source): the "soft chitter" sound cue, "Nyx in Corpus Railjack missions" (the tables list Caches on Earth, Neptune, Pluto and Veil Proxima, not only Railjack), "Volt Prime relics in Baro Ki'Teer's rotation", Catulast selling Aya bundles for Distilled Lashali (patch notes only say he converts Distilled Lashali), the squad reward-choice advice and the 34.39% squad calculation (Tier 3 calculation; sharing mechanics not stated officially).
+- Not adopted (no official source): the "soft chitter" sound cue, "Nyx in Corpus Railjack missions" (the tables list Caches on Earth, Neptune, Pluto and Veil Proxima, not only Railjack), "Volt Prime relics in Baro Ki'Teer's rotation", the squad reward-choice advice and the 34.39% squad calculation (Tier 3 calculation; sharing mechanics not stated officially).
 - Written in our own words: originality.py against Mira's draft gives 0 flags; against the official pages, only the ten-name list matches.
 
 ## Correction 2026-12-12 (reported by Mira)
@@ -26,3 +26,4 @@ Lead: Mira's guide memo (Dec 12). Tier 2 (facts from official tables, no recomme
 - Corrected my own earlier label: Carrier Prime and Wyrm Prime are Sentinels (parts Carapace, Cerebrum, Systems) and Odonata Prime is an Archwing (Harness, Wings, Systems), so the table now says "weapons and companions".
 - Weapon crafting line from the official Prime Legends page ("most Prime Weapon parts need no crafting").
 - Originality unchanged: 0 flags against Mira's draft; only the ten-name list matches the official pages.
+- Correction 2026-12-12: Mira was right that Catulast trades Distilled Lashali for Aya bundles (patch notes: three a week, 5 / 10 / 15 Aya). Covered in the Cleaving Glaive guide.
