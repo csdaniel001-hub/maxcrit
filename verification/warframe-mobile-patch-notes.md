@@ -9,3 +9,6 @@ Lead from the second December 10 memo (Tau hotfix). The forum post is behind a C
 - Dates: the Android page for Update 45 is dated Dec 10 and the iOS page Dec 9; the page says so. Table uses December 9, the launch date in our Tau story.
 - "Clear space and use Wi-Fi" is our advice, drawn from the download-size note.
 - Title, seo_title, summary, tldr, sources and review_by moved from Iceblade of Narin to Tau; published_at kept, updated_at set. Older sections kept as history under "Iceblade of Narin" headings. Image unchanged.
+
+## Update 2026-12-12: Tau Hotfix #2 + 2.1
+- Sources: warframe.com patch notes android/45-0-2 and ios/45-0-2, both Dec 10. Mobile-exclusive fixes identical on both (3GB RAM iPad mini pop-up, zipline Bullet Jump touch, touch UI over quest text, voice chat icon on vehicles). 2.1: Spy Vault symbols, Höllvania Central Mall to Backrooms (The Hex). Cross-platform lines picked: Meso V21 replacing V20, Tau quest start after Eris Mortem, Chip restoration. Choppy-prose warning accepted: the new section is mostly a table.

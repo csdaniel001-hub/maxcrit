@@ -16,7 +16,10 @@ sources:
 - title: "Niantic: Check Out the Season 12 Wave 1 Lineup"
   url: https://monsterhunternow.com/news/season12-1
   primary: true
+- title: "Niantic: Violet Mizutsune Debuts in the Season 12 Kickoff Event!"
+  url: https://monsterhunternow.com/news/season12kickoff
 published_at: '2026-12-02T09:19:00Z'
+updated_at: '2026-12-12T15:55:43Z'
 image: "/assets/img/monster-hunter-now-season-12-wave-1-december-17.jpg"
 image_url: "https://lh3.googleusercontent.com/Ax5HnSEbLFXm32y5PjUAK3o5SRBfmk33V5oLqfBGwbRGYxDqT3bQDHkdGWdS0dpskOwwyRfpuqegxOZdyLQhuopWqhrbIq41rybDyt6nWsU=s0"
 image_source: "https://monsterhunternow.com/news/season12-1"
@@ -36,9 +39,16 @@ Riftborne Espinas, an 8★ hunt, takes the wave's Riftborne slot, and Riftcharge
 | What | When |
 |---|---|
 | 50% Expanded Access Range, with 2x materials from small monsters and gathering points | Dec 17, 00:00 UTC to Jan 17, 23:59 local time |
+| Season 12 Kickoff Event | Dec 17, 00:00 to Dec 22, 14:59 UTC |
 | Endless Paintballing Tickets daily | Dec 17, 00:00 to Jan 17, 21:59 local time |
 | A Happy Hunting New Year 2027 | Dec 23, 09:00 to Jan 10, 23:59 local time |
 | Superhero Pack on sale | Dec 17, 00:00 to Jan 17, 23:59 UTC |
+
+## The Kickoff Event
+
+The Season 12 Kickoff Event, announced on December 11, makes the four featured monsters appear more often, including more chances at the elusive Violet Mizutsune. For its six days, only Hunt-a-thons run at spots that normally host Hunt-a-thons or Elder Dragon Interceptions, and Hunt-a-thon basic rewards give two of each material in the first two slots. Group hunts guarantee a second monster-material slot.
+
+The featured monsters always drop Mysterious Driftstone O or P, which return with skills such as Critical Boost and Special Partbreaker, and the driftsmelting distance for driftstones from the event drops to 1 km. Niantic pairs Driftstone O with Violet Mizutsune weapons and Driftstone P with Espinas weapons, the Wave 1 featured defense weapons for Base Defense. Forest, desert and volcano habitats come up more often, and two sets of limited-time quests pay featured-monster materials, Fire Herbs and Earth Crystals.
 
 The Superhero Pack bundles a 5-part Superhero Layered Equipment set with two stickers, a pose and a background.
 
