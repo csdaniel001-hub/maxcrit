@@ -32,7 +32,7 @@ Monster Hunter Now's Season 12 update lands on Thursday, December 17, 2026 at 00
 
 ## New monsters
 
-Riftborne Espinas, an 8★ hunt, takes the wave's Riftborne slot, and Riftcharged Khezu steps in as the Base Defense monster for the last week, from January 11 to 17, 2027, local time.
+Riftborne Espinas, an 8★ hunt, takes the wave's Riftborne slot, and Riftcharged Khezu steps in as the Base Defense monster for the last week, from January 11 to 17, 2027, local time. Niantic's announcement says Riftcharged Khezu is weak to fire, and the featured defense weapons are made from Violet Mizutsune and Espinas materials.
 
 ## Campaigns and events
 
