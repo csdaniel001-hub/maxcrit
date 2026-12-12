@@ -39,7 +39,7 @@ Digital Extremes lists four steps:
 1. Get Void Relics. They are a possible reward for missions on Perita, Catulast sells them for Standing, and you can trade for them with other players in Maroo's Bazaar or a Clan Dojo.
 2. Crack the relics. Take a relic into a Void Fissure mission and collect 10 Reactant to open it. Refining a relic first in the Void Relic Segment on your Orbiter improves your odds of rare and uncommon rewards, and in a squad each player can pick from everyone's rewards.
 3. Craft the parts. Build the components in your Orbiter's Foundry. Most Prime weapon parts, such as blades and barrels, need no crafting.
-4. Assemble the Prime in the Foundry. Leftover relic rewards can be traded at the Ducat Kiosks on Relays for Ducats, which buy items from Baro Ki'Teer.
+4. Assemble the Prime in the Foundry. Our [Prime Legends farming guide](/hub/guides/warframe-prime-legends-farming-guide-perita-relics.html) lists the relic and Perita mission for every part. Leftover relic rewards can be traded at the Ducat Kiosks on Relays for Ducats, which buy items from Baro Ki'Teer.
 
 Crafted Primes don't come with the extras of bought ones: no inventory slot, no preinstalled Orokin Reactor or Catalyst, and your Mastery Rank still has to meet the item's requirement.
 

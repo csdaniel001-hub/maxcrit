@@ -1,0 +1,10 @@
+# Verification: Warframe Prime Legends farming guide (2026-12-12)
+
+Lead: Mira's guide memo (Dec 12). Tier 2 (facts from official tables, no recommendations).
+- Source: Digital Extremes' official drop tables (warframe-web-assets ... hnfvc0o3jnfvc873njb03enrf56.html), downloaded 2026-12-12 (4.67 MB). Contains Perita missions and Meso V21, so it postdates Tau Hotfix #2.
+- Parsed with a script: for each of the 40 parts (10 Warframes x 4), the Intact relics holding it (138 relics), filtered to relics in current mission reward tables. Each part has exactly one Perita relic. Perita relic sources and per-rotation chances copied from the mission tables (Olivine and Silica: 9.01% single table; Ooid, Coral, Basalt: 10% / 5.66% / 6.67% on A / B / C).
+- Nyx Prime parts also in Meso N11, Lith C7, Axi S8, Neo V9, which drop from Caches missions (Earth, Neptune, Pluto, Veil Proxima).
+- Refinement odds from Neo R8 tables: rare 2 / 4 / 6 / 10%, 11 -> 13 -> 17 -> 20%, 25.33 -> 23.33 -> 20 -> 16.67%. Count of 2% parts = 10 (checked).
+- Acquisition steps, crafted-vs-bought differences and the weapon caveat from warframe.com/en/news/prime-legends. Catulast and trading from the same page.
+- Not included: weapon parts (Digital Extremes names signature weapons only for Nova), Catulast's relic list (not in the tables), squad reward-sharing (official wording unclear), Void Traces and fissure tier matching (not on the official pages).
+- Image: Prime Legends rotation art (2880x1620) from the official page, credit Digital Extremes, candidate. Alt doesn't name the Warframe.
