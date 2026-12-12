@@ -7,3 +7,4 @@ Tier 2, facts only (no expected-Standing calculations, which would be Tier 3).
 - Not stated anywhere official, so not written: ranks 2 to 4 names, rank-up specimen counts, the Lashali cost of the Aya bundles.
 - Originality: 0 flags against the three official warframe.com pages.
 - Image: Tau events page artwork (desert landscape), 1920x1080, credit Digital Extremes, candidate. Alt describes it without naming the place.
+- 2026-12-12: image approved by Daniel in chat ("yea" to a direct question naming it).

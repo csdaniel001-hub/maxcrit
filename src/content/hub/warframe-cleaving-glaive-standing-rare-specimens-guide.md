@@ -27,7 +27,7 @@ image_url: "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainfram
 image_source: "https://www.warframe.com/en/tau/events"
 image_credit: "Digital Extremes"
 image_alt: "Official Warframe Tau artwork of a desert landscape with a large stone structure"
-image_status: "candidate"
+image_status: "approved"
 ---
 The Cleaving Glaive is the Syndicate on Perita, the destination added with Warframe's Tau update. Its Standing comes from Rare Specimens: you find these blue-glowing larvae across Perita's missions, they're identified when you extract, and you hand them to Catulast at the World-Seeder Oasis for Standing. Rarer specimens are worth more, and the same specimens are what you sacrifice to rank up, from Ancient Foe at Rank 1 to Glaive-Friend at Rank 5. Each rank-up also lets you pick one reward from a list of Syndicate offerings.
 
