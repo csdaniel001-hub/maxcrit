@@ -1,6 +1,6 @@
 ---
 title: How to Enable Virtualization for Android Emulators on Windows
-seo_title: How to Enable Virtualization for Android Emulators on Window
+seo_title: How to Enable Virtualization for Emulators on Windows
 summary: How to check whether virtualization is on, turn on Intel VT-x or AMD SVM in the BIOS, and set up Windows Hypervisor Platform and Hyper-V for Android emulators.
 keyword: How to Enable Virtualization for Android Emulators on Windows
 hub_type: guides

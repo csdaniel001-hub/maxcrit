@@ -9,7 +9,7 @@ eleventyComputed:
   noindex: "{{ '' if (collections.everything | byGame(slug)).length else 'yes' }}"
   seo_title: "{{ games[slug].name }} news, patches and guides"
   shareImage: "{{ collections.everything | gamePic(slug) }}"
-  summary: "{{ (gameFacts[slug].about | truncate(155, true, '…')) if gameFacts[slug] else (games[slug].name + ' news, patch notes and guides in one place: the latest updates from ' + games[slug].publisher + ', with links to the official store listings.') }}"
+  summary: "{{ (gameFacts[slug].about | sentences160 | gameDesc(games[slug].name)) if gameFacts[slug] else (games[slug].name + ' news, patch notes and guides in one place: the latest updates from ' + games[slug].publisher + ', with links to the official store listings.') }}"
 ---
 {% from "macros.njk" import arr, kick with context %}
 {% set g = games[slug] %}

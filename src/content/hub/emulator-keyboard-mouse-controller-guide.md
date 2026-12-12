@@ -1,6 +1,6 @@
 ---
 title: Keyboard, Mouse and Controller Setup for Mobile Game Emulators
-seo_title: Keyboard, Mouse and Controller Setup for Mobile Game Emulato
+seo_title: Keyboard, Mouse and Controller Setup for Emulators
 summary: How to set up keyboard, mouse and gamepad controls in BlueStacks, MuMuPlayer and other emulators, with layouts for shooters, MOBAs, gacha RPGs and MMORPGs.
 keyword: Keyboard, Mouse and Controller Setup for Mobile Game Emulators
 hub_type: guides
