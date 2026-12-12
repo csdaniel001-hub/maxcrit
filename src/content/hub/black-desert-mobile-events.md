@@ -5,7 +5,7 @@ summary: 'Black Desert Mobile events in December 2026: six Calpheon Ball events,
 keyword: Black Desert Mobile events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-09T09:07:00Z'
+updated_at: '2026-12-12T16:55:44Z'
 genres:
 - mmorpg
 platforms:
@@ -14,6 +14,8 @@ platforms:
 titles:
 - black-desert-mobile
 sources:
+- title: 'Pearl Abyss: Early Notice Regarding the Scheduled Update on Dec 15'
+  url: https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4919
 - title: 'Pearl Abyss: December 8 Patch Notes'
   url: https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4901
   primary: true
@@ -102,6 +104,20 @@ The December 8 patch notes list this event from December 8, but its own notice g
 ### December Check-in
 
 A day only counts after you finish the daily mission (defeat 500 enemies) and then tap Check-in in the Event Menu under the Gift Box icon. Daily missions reset between 00:00 and 01:00.
+
+### Nightmare rotation
+
+The Dark Rift leads to one Nightmare area at a time, and the area changes every four weeks, always on a Monday at 00:00:
+
+| From | Nightmare area |
+|---|---|
+| December 14, 2026 | Jade Starlight Forest |
+| January 11, 2027 | Sunken Ruins |
+| February 8, 2027 | Tshira |
+| March 8, 2027 | Jade Starlight Forest |
+| April 5, 2027 | Sunken Ruins |
+
+When the area changes, anyone inside is moved out to the Dark Rift. Nightmare Achievements reset with each rotation, but your remaining exploration time and any Brand of the Nightmare debuffs carry over, so finish the achievements you're working on in Tshira before Monday.
 
 ## Before the events end
 
