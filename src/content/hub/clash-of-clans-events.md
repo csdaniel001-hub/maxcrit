@@ -5,7 +5,7 @@ summary: 'Every Clash of Clans event in the December 2026 Winter Hunt season: Cl
 keyword: Clash of Clans events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-09T22:03:00Z'
+updated_at: '2026-12-13T21:15:00Z'
 genres:
 - strategy
 platforms:
@@ -52,6 +52,7 @@ Supercell publishes dates without start times, so events usually switch over at 
 | Wild Champion skin (Royal Champion) | 2026-12-09 | 2027-01-01 | Dates only | Hero skin |
 | Dark Wood Queen skin (Archer Queen) | 2026-12-11 | 2027-01-01 | Dates only | Hero skin |
 | Winter Warden skin (Grand Warden) | 2026-12-13 | 2027-01-01 | Dates only | Hero skin |
+| Frost Age cosmetics return to the shop | 2026-12-15 | | Dates only | Last year's December cosmetics, back for a second chance |
 | December Clan Games | 2026-12-22 | 2026-12-28 | Dates only | Shared clan rewards |
 | Controllable Hunt Challenge | 2026-12-23 | 2027-01-01 | Dates only | Hero-controlled challenge campaign |
 | Mass Troops: Mega C.O.O.K.I.E | 2026-12-28 | 2026-12-29 | Dates only | Limited reinforcements |
