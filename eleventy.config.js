@@ -188,6 +188,26 @@ export default function (eleventyConfig) {
   // A game gets its own indexable build hub only once there are builds for 2+ games and at least BUILD_HUB_MIN for that game, so no hub duplicates the main directory.
   eleventyConfig.addFilter("isFuture", (d) => !!d && new Date(d) > new Date());
   const BUILD_HUB_MIN = 5;
+  // Listing pagination (2026-12-13): long listings show PER_PAGE items; pages 2+ come from this collection
+  const PER_PAGE = 30;
+  eleventyConfig.addFilter("pageCount", (arr) => Math.max(1, Math.ceil((arr || []).length / PER_PAGE)));
+  eleventyConfig.addFilter("firstPage", (arr) => (arr || []).slice(0, PER_PAGE));
+  eleventyConfig.addCollection("listMore", (api) => {
+    const every = api.getFilteredByGlob("src/content/{news,hub}/*.md").sort(newest);
+    const hub = api.getFilteredByGlob("src/content/hub/*.md").sort(newest);
+    const g = (every[0] || {}).data || {};
+    const out = [];
+    const add = (base, kicker, heading, desc, items, skipGenre = "", art = "") => {
+      const count = Math.ceil(items.length / PER_PAGE);
+      for (let n = 2; n <= count; n++) out.push({ base, kicker, heading, desc, skipGenre, art, n, count, items: items.slice((n - 1) * PER_PAGE, n * PER_PAGE) });
+    };
+    add("/hub", "Player Hub", "Player Hub", "Patch trackers and guides that stay current, so you can check what is true in the game right now. Each page shows when it was last checked.", hub);
+    for (const h of g.hubTypes || []) if (h.slug !== "builds") add(`/hub/${h.slug}`, "Player Hub", h.name, h.desc, hub.filter((n) => n.data.hub_type === h.slug).sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
+    for (const x of g.genreNav || []) add(`/genre/${x.slug}`, "Genre", x.name, x.desc, every.filter((n) => (n.data.genres || []).includes(x.slug)), x.slug, x.art || "");
+    for (const x of g.platformNav || []) add(`/platform/${x.slug}`, "Platform", x.name, x.desc, every.filter((n) => (n.data.platforms || []).includes(x.slug)));
+    for (const x of g.topicNav || []) add(`/${x.slug}`, "Section", x.name, x.desc, every.filter((n) => (n.data.topics || []).includes(x.slug)));
+    return out;
+  });
   eleventyConfig.addCollection("buildGameHubs", (api) => {
     const all = api.getFilteredByGlob("src/content/hub/*.md").filter((n) => isBuild(n) && n.data.image);
     const m = new Map();

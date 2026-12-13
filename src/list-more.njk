@@ -1,0 +1,13 @@
+---
+layout: base.njk
+pagination: { data: collections.listMore, size: 1, alias: lp }
+permalink: "{{ lp.base }}/page/{{ lp.n }}.html"
+eleventyComputed:
+  title: "{{ lp.heading }}: page {{ lp.n }} of {{ lp.count }}"
+  seo_title: "{{ lp.heading }}, page {{ lp.n }}"
+  summary: "{{ lp.desc }}"
+  activeSection: "{{ 'hub' if lp.kicker == 'Player Hub' else ('genres' if lp.kicker == 'Genre' else '') }}"
+---
+{% from "macros.njk" import listing, pager with context %}
+{% set pg = pager(lp.base, lp.n, lp.count, pre) %}
+{{ listing(lp.items, pre, lp.kicker, lp.heading, lp.desc, 'Pages', '', lp.skipGenre, lp.art, pg) }}
