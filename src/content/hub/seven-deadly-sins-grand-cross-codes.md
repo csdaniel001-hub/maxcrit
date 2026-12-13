@@ -15,9 +15,9 @@ platforms:
 titles:
 - seven-deadly-sins-grand-cross
 tldr:
-- 4 codes listed, checked December 1, 2026.
+- 8 codes listed; their dates come from third-party trackers, not Netmarble.
 - Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-12T20:09:41Z'
+updated_at: '2026-12-13T23:50:00Z'
 sources:
 - title: Pocket Gamer Grand Cross codes
   url: https://www.pocketgamer.com/the-seven-deadly-sins-grand-cross/codes/

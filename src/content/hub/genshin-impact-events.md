@@ -1,7 +1,7 @@
 ---
 title: 'Genshin Impact events: live schedule, rewards and end dates (December 2026)'
-seo_title: 'Genshin Impact events: November 2026 schedule'
-summary: Every live Genshin Impact event on November 24, 2026, with start and end dates, rewards and what to do before each one closes.
+seo_title: 'Genshin Impact events: December 2026 schedule'
+summary: Every live Genshin Impact event in December 2026, with start and end dates, rewards and what to do before each one closes.
 keyword: Genshin Impact events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'

@@ -42,7 +42,7 @@ image_credit: Project Moon
 image_alt: Official Limbus Company App Store screenshot of a battle
 image_status: candidate
 published_at: 2026-11-25T23:50:00Z
-updated_at: '2026-12-06T22:19:44Z'
+updated_at: '2026-12-13T23:50:00Z'
 ---
 
 
@@ -136,11 +136,9 @@ Project Moon has changed its plans for Synergies since launch. Schemacraft-exclu
 
 E.G.O will also be Threadspinnable up to Tier 5 during a run, including E.G.O you don't own, so you won't need to Threadspin on your account to use the Schemacraft Synergies once they arrive. The 4th Match Flame Synergy stays as released. Project Moon plans to share its improvements after gathering feedback.
 
-## December 3 achievement hotfix and survey
+## December 3 achievement hotfix
 
 Clearing the Schema 6 Boss Encounter wasn't fulfilling the "Clear Schema 5 Boss Encounter" achievement condition, which blocked 41 achievements across Loadout (24), Cohesion (4), Crafting (12) and Obstacles (1). Project Moon scheduled a hotfix for December 3 at 09:00 UTC that applies when you restart the game, with no separate client update, and promised to clear the achievements retroactively for Managers who finished their runs before it went out, on a schedule it will announce separately.
-
-If you've played the beta, you can also submit feedback through the [Schemacraft survey](https://forms.gle/SA4LoQeaCz8RxHHL7) before December 9 at 14:59 UTC. The survey takes approximately 20 minutes, asks for your in-game UID and accepts one response per account.
 
 ## First-run checklist
 
