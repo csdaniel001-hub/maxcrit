@@ -188,7 +188,7 @@
   function go(){document.querySelectorAll('.gz-side nav > a,.gz-side .sub').forEach(function(a){if(a.querySelector(':scope > .kx-pt'))return;var f=document.createElement('i');f.className='kx-pt';f.setAttribute('aria-hidden','true');a.appendChild(f);
     a.addEventListener('mouseenter',function(){place(a);});a.addEventListener('focus',function(){place(a);});});fit();}
   // labels too long to leave room for the hand wrap onto two lines instead of being covered
-  function fit(){document.querySelectorAll('.gz-side nav > a,.gz-side .sub').forEach(function(a){a.classList.remove('kx-tight');var t=textBox(a);if(!t)return;var box=a.getBoundingClientRect();if(box.width&&box.right-t.right<38)a.classList.add('kx-tight');});}
+  function fit(){var l=[].slice.call(document.querySelectorAll('.gz-side nav > a,.gz-side .sub'));l.forEach(function(a){a.classList.remove('kx-tight');});var tight=l.filter(function(a){var t=textBox(a);if(!t)return false;var box=a.getBoundingClientRect();return box.width&&box.right-t.right<38;});tight.forEach(function(a){a.classList.add('kx-tight');});}
   window.addEventListener('resize',function(){clearTimeout(fit.t);fit.t=setTimeout(fit,150);});
   window.addEventListener('load',fit);if(document.fonts&&document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fit);
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
