@@ -17,7 +17,7 @@ image_url: "https://i.ytimg.com/vi/BQmJMrhHOK0/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=BQmJMrhHOK0"
 image_credit: "Supercell"
 image_alt: "Ruby, the Queen of Toyland, in a still from Supercell's official Brawliversary animation"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Brawl Stars celebrated its 8th Brawliversary on December 12 with a royal present: every player can now take one of the two new Mythic Brawlers, Ruby or Rey, for free from the Brawlidays calendar. Supercell announced the gift with a short animation that has the King and Queen of Toyland back from their honeymoon.

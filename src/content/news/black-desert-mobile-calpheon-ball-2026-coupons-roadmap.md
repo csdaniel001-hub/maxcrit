@@ -21,7 +21,7 @@ image_url: "https://s1.blackdesertm.com/KR/Forum/BDM/Upload/Contents/4747607829d
 image_source: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4903"
 image_credit: "Pearl Abyss"
 image_alt: "Black Desert Mobile winter key art from the Calpheon Ball 2026 recap, with adventurers in a snowy, lantern-lit town"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Pearl Abyss closed Calpheon Ball 2026 on December 13 with the usual thank-you gift and a much longer plan than usual. Six coupons went live with the recap, and the roadmap runs from a new class this week all the way to a Black Shrine revamp in April, with a fresh-start world, a 100-floor territory mode and a new weapon tier along the way.

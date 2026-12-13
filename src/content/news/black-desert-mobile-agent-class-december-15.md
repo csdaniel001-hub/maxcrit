@@ -16,7 +16,7 @@ image_url: "https://s1.blackdesertm.com/GL/NA/BDM/Upload/push/3025db8541f82692c6
 image_source: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4905"
 image_credit: "Pearl Abyss"
 image_alt: "The Agent firing a revolver in Pearl Abyss's official class art for Black Desert Mobile"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Black Desert Mobile's next class is the Agent, and he arrives with the December 15 update. Pearl Abyss describes him as a special operative from another world, a former legendary sorcerer of the Hexe Kingdom who now channels the energy of the Hexround through two revolvers and a soul-bound Wraith Scythe. He was introduced at the [Calpheon Ball](/news/black-desert-mobile-calpheon-ball-2026-coupons-roadmap.html), whose MEETAGENT coupon includes a Class Change Selection Chest.

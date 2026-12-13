@@ -1,7 +1,7 @@
 ---
 title: Black Desert Mobile codes (December 2026)
 seo_title: Black Desert Mobile codes (December 2026)
-summary: 'Black Desert Mobile coupon codes for December 2026: CRIMSONXBDM has ended, no new coupon is live yet, and here is how to redeem the next one.'
+summary: 'Black Desert Mobile coupon codes for December 2026: six Calpheon Ball coupons are live until April 20, 2027, with their rewards and how to redeem them.'
 keyword: black desert mobile codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -13,13 +13,15 @@ platforms:
 titles:
 - black-desert-mobile
 tldr:
-- <b>No codes</b> are reported as active on December 1, 2026; CRIMSONXBDM ended November 30.
-- Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-01T20:30:00Z'
+- <b>Six coupons</b> from the Calpheon Ball 2026 are live until the April 20, 2027 maintenance.
+- Each works once per Family, and the rewards must be claimed from Mail within seven days.
+updated_at: '2026-12-13T15:05:00Z'
 sources:
+- title: 'Pearl Abyss: Calpheon Ball 2026 Full Recap'
+  url: https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4903
+  primary: true
 - title: Pearl Abyss official coupon announcement
   url: https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=2311
-  primary: true
 - title: Kupon coupon redemption reference
   url: https://kupon.kr/en/games/black-desert-mobile
 image: "/assets/img/black-desert-mobile-codes.jpg"
@@ -30,11 +32,20 @@ image_alt: "Official Black Desert Mobile App Store gameplay screenshot"
 image_status: "candidate"
 ---
 
-Black Desert Mobile has no working coupon right now. The Crimson Desert collaboration coupon, CRIMSONXBDM, ended on November 30, and as of December 1, 2026 no tracker lists a newer one. Pearl Abyss usually announces coupons in its news posts and livestream recaps, so this page keeps the redemption steps ready. When a new coupon arrives, it may be deactivated early, used up or locked to one region, so redeem it quickly.
+Pearl Abyss released six coupons with its Calpheon Ball 2026 recap on December 13, and all six stay valid until the maintenance on April 20, 2027. Each works once per Family, the rewards arrive in Mail and have to be claimed within seven days, and everything is bound to the Family that redeemed it. Between them the coupons add 6,000 Black Pearls. Like any coupon, a code may be deactivated early or limited to one region, so redeem them soon rather than leaving them for later.
 
 ## Current Black Desert Mobile codes
 
-No active codes right now. Kupon.kr lists CRIMSONXBDM as ended on November 30, matching the end date in Pearl Abyss's own notice.
+| Code | Rewards | Valid until |
+|---|---|---|
+| `CALPHEON2026` | Purified Water, Citron Tea or Clockwork Selection Chest x3 Bundle, 300,000 Noble Tears of the Goddess, 7,000 Shadow Knots | Apr 20, 2027 maintenance |
+| `MEETAGENT` | Class Change Selection Chest, 2,000 Black Pearl Chest, 30 Khan/Kutum Raid Scroll Selection Chests | Apr 20, 2027 maintenance |
+| `NEWBDM2027` | 30 10-Time Calpheon Ball Lucky Shop (Fever) Tickets, Harmony Scroll x5 Chest, 30,000 Holy Vials of Light | Apr 20, 2027 maintenance |
+| `MOREADVENTURES` | Okiara's Blessing x5 Chest, 25 Fairy's Rewards, 2 Blessed Light or Fog Crystal Selection Chests | Apr 20, 2027 maintenance |
+| `BETTERBDM` | Purified Water, Citron Tea or Clockwork Selection Chest x3 Bundle, Harmony Scroll x5 Chest, Voidsent Eye x20 Chest | Apr 20, 2027 maintenance |
+| `THANKYOUALL2026` | 4,000 Black Pearl Chest, 3 Blessing of W Chests, 300,000 Restoration Scrolls, Calpheon Ball Chest of Gratitude (Day 1) | Apr 20, 2027 maintenance |
+
+The Blessing of W Chests from THANKYOUALL2026 can only be opened after the December 15 maintenance, and both the chests and the Blessing of W are deleted at the April 20, 2027 maintenance. Pearl Abyss also lists a Chest of Gratitude reward for each of seven days, with 2,000 more Black Pearls on Day 3. The [Calpheon Ball story](/news/black-desert-mobile-calpheon-ball-2026-coupons-roadmap.html) covers the roadmap announced alongside the coupons.
 
 ## Recently expired codes
 
@@ -42,7 +53,7 @@ No active codes right now. Kupon.kr lists CRIMSONXBDM as ended on November 30, m
 
 ## How to redeem on mobile
 
-Android players can open the in-game menu, go to Settings and select Redeem Coupon. Enter the code and confirm the result. For the web method, visit the [official Pearl Abyss coupon page](https://game.world.blackdesertm.com/coupon). Use your actual region and Family Name. You can find the Family Name in your account information in Settings. Then enter the coupon and submit it.
+On Android and PC, open the in-game Menu, go to Settings, then Account, and select Redeem Coupon. Enter the code and confirm the result. iOS players redeem through the website instead. For the web method, visit the [official Pearl Abyss coupon page](https://game.world.blackdesertm.com/coupon). Use your actual region and Family Name. You can find the Family Name in your account information in Settings. Then enter the coupon and submit it.
 
 The web route is useful for players who cannot find the in-game coupon option. Do not substitute the name of an individual character for the Family Name when the site requests the latter. Check the reward mail in the correct region after redemption.
 
