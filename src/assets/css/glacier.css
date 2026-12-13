@@ -380,3 +380,32 @@ html[data-gz][data-gz] body ol.rv.rv-lead:not(#a){align-items:stretch!important}
 .mc-pager .pg-step{text-transform:uppercase;padding:0 16px}
 .mc-pager .pg-gap{background:none;box-shadow:none;min-width:20px;padding:0;color:#a4b8c8}
 @media (max-width:600px){.mc-pager{gap:6px}.mc-pager .far,.mc-pager .pg-gap{display:none}.mc-pager a,.mc-pager span{min-width:38px;height:38px;padding:0 10px}}
+/* ===== genre rows on phones: one calm pattern (picture on top, then text; the rest as thumbnail rows) instead of stacked overlays ===== */
+@media (max-width:700px){
+  .gsv-mosaic{display:flex!important;flex-direction:column;gap:0;height:auto!important;background:#1f3042;box-shadow:inset 0 0 0 1px rgba(164,184,200,.11);padding:16px}
+  .gsv-tile,.gsv-tile.big,.gsv-half .gsv-lead{position:static;display:grid;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto;column-gap:12px;row-gap:4px;align-content:center;min-height:0!important;height:auto!important;padding:12px 0!important;background:none;overflow:visible;isolation:auto}
+  .gsv-tile::after{display:none!important}
+  .gsv-tile .gsv-pic{position:relative!important;inset:auto;grid-row:1/3;aspect-ratio:16/9;align-self:start}
+  .gsv-tile > b,.gsv-tile > small{grid-column:2}
+  .gsv-tile .hz-chip{display:none}
+  .gsv-tile .gs-d{display:none}
+  html[data-gz][data-gz] body .gsv-tile b,html[data-gz][data-gz] body .gsv-tile.big b{font:600 15px/1.3 var(--body)!important;text-transform:none!important;max-width:none}
+  .gsv-mosaic > .gsv-tile + .gsv-tile{border-top:1px solid rgba(164,184,200,.16)}
+  /* the first story of a mosaic or a pair gets the picture on top */
+  .gsv-tile.big,.gsv-half .gsv-lead{grid-template-columns:1fr;padding-top:0!important}
+  .gsv-tile.big .gsv-pic,.gsv-half .gsv-lead .gsv-pic{grid-row:auto;margin-bottom:8px}
+  .gsv-tile.big > b,.gsv-tile.big > small,.gsv-half .gsv-lead > b,.gsv-half .gsv-lead > small{grid-column:1}
+  .gsv-tile.big .hz-chip,.gsv-half .gsv-lead .hz-chip{display:inline-block;left:10px;top:10px}
+  html[data-gz][data-gz] body .gsv-tile.big b,html[data-gz][data-gz] body .gsv-half .gsv-lead b{font:700 21px/1.15 var(--cnd)!important;text-transform:uppercase!important}
+  .gsv-half{gap:0!important}
+  .gsv-half .gsv-lead{border-bottom:1px solid rgba(164,184,200,.16)}
+  /* cards become thumbnail rows */
+  html[data-gz] body .gsv-cards{display:flex!important;flex-direction:column;gap:0;padding:16px!important}
+  .gsv-card{display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:12px;row-gap:4px;align-content:center;padding:12px 0;background:none}
+  .gsv-card + .gsv-card{border-top:1px solid #cfd8e0}
+  .gsv-card:first-child{padding-top:0}.gsv-card:last-child{padding-bottom:0}
+  .gsv-card .gsv-pic{grid-row:1/3}
+  .gsv-card .hz-chip{display:none}
+  html[data-gz][data-gz] body .gsv-card b{font:600 15px/1.3 var(--body)!important;padding:0!important}
+  html[data-gz][data-gz] body .gsv-card small{padding:0!important;font-size:12.5px}
+}
