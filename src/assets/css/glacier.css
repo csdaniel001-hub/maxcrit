@@ -291,7 +291,7 @@ html[data-gz][data-gz][data-gz] body .axh :is(.axh-plat,.axh-meta,.axh-meta *,sm
 html[data-gz][data-gz][data-gz] body .axh :is(.axh-l > p:last-child, .axh-l > p:last-child *, .axh-l > small, .axh-l > small *):not(#a):not(#b){font-size:12.5px!important}
 html[data-gz][data-gz][data-gz] body .gz-abody :is(th,.gz-tldr h2,.gz-tldr .mono,h2.mono,.mono):not(#a):not(#b){font-size:12px!important}
 html[data-gz][data-gz][data-gz] body .gz-abody td:not(#a):not(#b){font-size:15px!important}
-html[data-gz][data-gz][data-gz] body .gz-abody :is(p,li,h2,h3):not(#a):not(#b){max-width:660px}
+html[data-gz][data-gz][data-gz] body .gz-abody :is(p,li,h2,h3):not(#a):not(#b){max-width:700px}
 @media (max-width:900px){html[data-gz][data-gz][data-gz] body .gz-abody td:not(#a):not(#b){font-size:14px!important}}
 html[data-gz][data-gz][data-gz] body .gz-arail :is(.mono,time,small):not(#a):not(#b){font-size:12.5px!important}
 @media (max-width:900px){html[data-gz][data-gz][data-gz] body .gz-main .hz-sh .kl:not(#a):not(#b){font-size:12px!important}}
@@ -309,3 +309,6 @@ html[data-gz][data-gz][data-gz] body .gz-phead.lr-head:not(#a):not(#b){border-im
 html[data-gz][data-gz][data-gz] body .gz-phead.lr-head:not(#a):not(#b)::before,html[data-gz][data-gz][data-gz] body .gz-phead.lr-head:not(#a):not(#b)::after{border-image:none!important}
 @media (min-width:721px){html[data-gz][data-gz][data-gz] body.lg-page .gz-phead.lr-head:not(#a):not(#b){margin-right:16px!important}}
 html[data-gz][data-gz][data-gz] body .gz-phead .ph-art:not(#a):not(#b){top:0!important;right:0!important;bottom:0!important}
+
+/* article pages on wide screens: the reading column stops growing at 800px and the side rail takes the extra width, so no empty band opens up to the right of the text */
+@media (min-width:1101px){html[data-gz][data-gz][data-gz] body .ar .gz-agrid:not(#a):not(#b){grid-template-columns:minmax(0,800px) minmax(340px,1fr)!important}}
