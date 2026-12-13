@@ -91,6 +91,18 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("exclude", (arr, url) => (arr || []).filter((x) => x.url !== url));
   eleventyConfig.addFilter("notIn", (arr, others) => { const u = new Set((others || []).map((x) => x.url)); return (arr || []).filter((x) => !u.has(x.url)); });
   eleventyConfig.addFilter("notGenre", (arr, g) => (arr || []).filter((n) => !(n.data.genres || []).includes(g)));
+  // homepage genre rows: rotate layouts so consecutive genres don't look the same; "duo" puts two genres side by side
+  eleventyConfig.addFilter("genreRows", (big) => {
+    const kinds = ["list", "cards", "mosaic", "duo"]; const rows = []; let i = 0, k = 0, lists = 0;
+    while (i < (big || []).length) {
+      let kind = kinds[k % kinds.length];
+      if (kind === "duo" && i + 1 >= big.length) kind = "cards";
+      if (kind === "duo") { rows.push({ kind, items: [big[i], big[i + 1]] }); i += 2; }
+      else { rows.push({ kind, items: [big[i]], flip: kind === "list" ? (lists++ % 2 === 1) : false }); i += 1; }
+      k++;
+    }
+    return rows;
+  });
   eleventyConfig.addFilter("byGenre", (arr, g) => (arr || []).filter((n) => (n.data.genres || []).includes(g)));
   eleventyConfig.addFilter("byPlatform", (arr, p) => (arr || []).filter((n) => (n.data.platforms || []).includes(p)));
   eleventyConfig.addFilter("byTopic", (arr, t) => (arr || []).filter((n) => (n.data.topics || []).includes(t)));

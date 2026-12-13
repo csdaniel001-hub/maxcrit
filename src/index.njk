@@ -93,14 +93,35 @@ bodyClass: hz-home
 {# Genre sections: a framed panel per genre with a lead story and a list (no card grids). Small genres share "More genres". #}
 {% set gbig = [] %}{% set gsmall = [] %}
 {% for g in genreNav %}{% set fi = all | byGenre(g.slug) %}{% if fi.length >= 4 %}{% set gbig = (gbig.push({g: g, items: fi}), gbig) %}{% elif fi.length %}{% set gsmall = (gsmall.push({g: g, items: fi}), gsmall) %}{% endif %}{% endfor %}
-{% for e in gbig %}{% set g = e.g %}{% set f = e.items[0] %}
-<section class="mc-sec gs" aria-labelledby="h-g-{{ g.slug }}">
-<header class="hz-sh">{% if g.sub %}<p class="kl">{{ g.sub }}</p>{% endif %}<h2 id="h-g-{{ g.slug }}">{{ g.name }}</h2><a class="hz-link" href="{{ ('/genre/' + g.slug + '.html') | rel }}">All {{ g.name }} {{ arr() }}</a></header>
-<div class="gs-box nf"><div class="nf-in gs-in{% if loop.index0 % 2 %} flip{% endif %}">
+{% macro ghead(g, short=false) %}<header class="hz-sh">{% if g.sub %}<p class="kl">{{ g.sub }}</p>{% endif %}<h2 id="h-g-{{ g.slug }}">{{ g.name }}</h2><a class="hz-link" href="{{ ('/genre/' + g.slug + '.html') | rel }}"{% if short %} aria-label="All {{ g.name }}"{% endif %}>{% if short %}See all{% else %}All {{ g.name }}{% endif %} {{ arr() }}</a></header>{% endmacro %}
+{% macro gmeta(n) %}{% if n.data.titles and n.data.titles.length %}{{ games[n.data.titles[0]].name }}{% else %}{{ kick(n) }}{% endif %} · {{ (n.data | pd) | shortDate }}{% endmacro %}
+{% for row in gbig | genreRows %}
+{% if row.kind == 'list' %}{% set e = row.items[0] %}{% set g = e.g %}{% set f = e.items[0] %}
+<section class="mc-sec gs gsk-list{% if row.flip %} gs-light{% endif %}" aria-labelledby="h-g-{{ g.slug }}">
+{{ ghead(g) }}
+<div class="gs-box nf"><div class="nf-in gs-in{% if row.flip %} flip{% endif %}">
 <a class="gs-lead" href="{{ f.url | rel }}"><span class="gs-pic">{{ pic(f.data.image, 960, '', true, f.data.image_pos or '50% 50%') }}<i class="hz-chip">{{ kick(f) }}</i></span><b>{{ f.data.title }}</b><span class="gs-d">{{ f.data.summary }}</span></a>
-<ul class="gs-list">{% for n in e.items | limit(5) %}{% if not loop.first %}<li><a href="{{ n.url | rel }}"><span class="gs-th">{{ pic(n.data.image, 480, '', true, n.data.image_pos or '50% 50%') }}</span><span class="gs-tx"><b>{{ n.data.title }}</b><small>{% if n.data.titles and n.data.titles.length %}{{ games[n.data.titles[0]].name }}{% else %}{{ kick(n) }}{% endif %} · {{ (n.data | pd) | shortDate }}</small></span></a></li>{% endif %}{% endfor %}</ul>
+<ul class="gs-list">{% for n in e.items | limit(5) %}{% if not loop.first %}<li><a href="{{ n.url | rel }}"><span class="gs-th">{{ pic(n.data.image, 480, '', true, n.data.image_pos or '50% 50%') }}</span><span class="gs-tx"><b>{{ n.data.title }}</b><small>{{ gmeta(n) }}</small></span></a></li>{% endif %}{% endfor %}</ul>
 </div></div>
 </section>
+{% elif row.kind == 'cards' %}{% set e = row.items[0] %}{% set g = e.g %}
+<section class="mc-sec gs gsk-cards gs-light" aria-labelledby="h-g-{{ g.slug }}">
+{{ ghead(g) }}
+<div class="gs-box nf"><div class="nf-in gsv-cards">{% for n in e.items | limit(4) %}<a class="gsv-card" href="{{ n.url | rel }}"><span class="gsv-pic">{{ pic(n.data.image, 480, '', true, n.data.image_pos or '50% 50%') }}<i class="hz-chip">{{ kick(n) }}</i></span><b>{{ n.data.title }}</b><small>{{ gmeta(n) }}</small></a>{% endfor %}</div></div>
+</section>
+{% elif row.kind == 'mosaic' %}{% set e = row.items[0] %}{% set g = e.g %}
+<section class="mc-sec gs gsk-mosaic" aria-labelledby="h-g-{{ g.slug }}">
+{{ ghead(g) }}
+<div class="gsv-mosaic">{% for n in e.items | limit(3) %}<a class="gsv-tile{% if loop.first %} big{% endif %}" href="{{ n.url | rel }}"><span class="gsv-pic">{{ pic(n.data.image, 960 if loop.first else 480, '', true, n.data.image_pos or '50% 50%') }}</span><i class="hz-chip">{{ kick(n) }}</i><b>{{ n.data.title }}</b>{% if loop.first %}<span class="gs-d">{{ n.data.summary }}</span>{% endif %}<small>{{ gmeta(n) }}</small></a>{% endfor %}</div>
+</section>
+{% else %}
+<div class="gsv-duo">{% for e in row.items %}{% set g = e.g %}{% set f = e.items[0] %}
+<section class="mc-sec gs gsk-duo" aria-labelledby="h-g-{{ g.slug }}">
+{{ ghead(g, true) }}
+<div class="gs-box nf"><div class="nf-in gsv-half"><a class="gsv-tile gsv-lead" href="{{ f.url | rel }}"><span class="gsv-pic">{{ pic(f.data.image, 960, '', true, f.data.image_pos or '50% 50%') }}</span><i class="hz-chip">{{ kick(f) }}</i><b>{{ f.data.title }}</b><small>{{ gmeta(f) }}</small></a>
+<ul class="gsv-rows">{% for n in e.items | limit(4) %}{% if not loop.first %}<li><a href="{{ n.url | rel }}"><b>{{ n.data.title }}</b><small>{{ gmeta(n) }}</small></a></li>{% endif %}{% endfor %}</ul></div></div>
+</section>{% endfor %}</div>
+{% endif %}
 {% endfor %}
 {% if gsmall.length %}
 <section class="mc-sec gs" aria-labelledby="h-g-more">
