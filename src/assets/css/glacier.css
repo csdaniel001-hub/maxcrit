@@ -327,3 +327,5 @@ html[data-gz][data-gz][data-gz] body .gz-side :is(nav > a,details > a).on:not(#a
 /* article text fills the reading panel on desktop; wider inner margins on large screens keep the lines comfortable */
 @media (min-width:1101px){html[data-gz][data-gz][data-gz] body .gz-abody :is(p,li,h2,h3,.gz-tldr):not(#a):not(#b):not(#c){max-width:none!important}}
 @media (min-width:1600px){html[data-gz][data-gz][data-gz] body .ar .gz-abody:not(#a):not(#b):not(#c){padding-left:48px!important;padding-right:48px!important}}
+/* Contents box: section numbers readable on the light panel */
+html[data-gz][data-gz][data-gz] body .gz-toc li:not(#a):not(#b)::before{color:#4f6273!important;font-size:12px!important;font-weight:600!important;opacity:1!important}
