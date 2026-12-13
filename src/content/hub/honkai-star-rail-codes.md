@@ -1,7 +1,7 @@
 ---
 title: 'Honkai: Star Rail codes (December 2026): active codes, rewards and what expired'
 seo_title: 'Honkai: Star Rail codes: December 2026 rewards'
-summary: 'Three official Honkai: Star Rail 4.8 broadcast codes worth 300 Stellar Jade expire on December 13 at 16:00 UTC. Plus nine older codes and how to redeem.'
+summary: 'Honkai: Star Rail codes for December 2026: nine codes reported active and worth 430 Stellar Jade, the 4.8 broadcast codes that expired, and how to redeem.'
 keyword: 'Honkai: Star Rail codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - honkai-star-rail
-updated_at: '2026-12-11T14:07:00Z'
+updated_at: '2026-12-13T16:15:00Z'
 sources:
 - title: 'HoYoLAB: A Brief on the Version 4.8 Special Program (official, with the three codes and their expiry)'
   url: https://www.hoyolab.com/article/47758481
@@ -28,7 +28,7 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/hsr/codes/
 tldr:
-- The Version 4.8 broadcast on December 11 added <b>three codes worth 100 Stellar Jade each</b>. HoYoverse says they expire on December 13 at 16:00 UTC.
+- The three Version 4.8 broadcast codes <b>expired on December 13 at 16:00 UTC</b>, as HoYoverse announced.
 - <b>9 older codes</b> were reported active on December 7, 2026, eight of them by at least two trackers.
 - <b>NS4DU8AAGXBP</b> was marked expired on December 2, so we have moved it out of the active list.
 - Redeem on the official Star Rail gift page or through Redemption Code in the game.
@@ -40,23 +40,9 @@ image_alt: "Official App Store screenshot of Honkai: Star Rail"
 image_status: "candidate"
 ---
 
-Honkai: Star Rail's code list changed at the start of December: one 50 Stellar Jade code dropped out, a new one with the same reward was reported in its place, and the long-running 60 Stellar Jade codes are all still listed. HoYoverse doesn't publish a master list of active codes, so this page is built from three code trackers, each read on December 7, 2026, and it says plainly where they disagree.
+Honkai: Star Rail's code list changed twice in December: the three Version 4.8 broadcast codes ran out on December 13, and earlier in the month one 50 Stellar Jade code dropped out, a new one with the same reward was reported in its place, and the long-running 60 Stellar Jade codes are all still listed. HoYoverse doesn't publish a master list of active codes, so this page is built from three code trackers, each read on December 7, 2026, and it says plainly where they disagree.
 
-Apart from the three Version 4.8 broadcast codes below, none of the trackers gives an end date for any active code, and any code here may already have been deactivated by the time you try it. Treat every row as "reported active", enter the capitals exactly as written, and redeem early, because codes are withdrawn without notice.
-
-## Version 4.8 broadcast codes: redeem these first
-
-The Version 4.8 "Traveler from the Film Reel" Special Program aired on December 11, 2026, and HoYoverse published its three codes afterwards. The rewards are as the code trackers list them, 100 Stellar Jade each plus a small extra.
-
-| Code | Reward | Source |
-| --- | --- | --- |
-| `HT4DV8SBYFTB` | 100 Stellar Jade, 50,000 Credit | HoYoverse (code); Gachafeed, Game8, Sportskeeda (reward) |
-| `7SLDDQTSZESF` | 100 Stellar Jade, 5 Traveler's Guide | HoYoverse (code); Gachafeed, Sportskeeda (reward) |
-| `4A5DU8BBHXT3` | 100 Stellar Jade, 4 Refined Aether | HoYoverse (code); Gachafeed, Sportskeeda (reward) |
-
-HoYoverse gives the expiry as 2026/12/14 00:00:00 (UTC+8), which is December 13 at 16:00 UTC. Some trackers show an earlier time, December 12; the official post is the one to go by, but there is nothing to gain from waiting.
-
-Together the three are worth 300 Stellar Jade, close to two Warps.
+None of the trackers gives an end date for any active code, and any code here may already have been deactivated by the time you try it. Treat every row as "reported active", enter the capitals exactly as written, and redeem early, because codes are withdrawn without notice.
 
 ## Active Honkai: Star Rail codes
 
@@ -82,9 +68,9 @@ A tenth string, `CTK5DRQVT48F`, appears on two trackers without any reward attac
 
 ## Expired codes
 
-`NS4DU8AAGXBP`, `AHABLESSYOU`, `NEVERGONNAGIVE`, `NEVERGONNAMAKE`, `RT4BPNA8FBS3`, `DSLSPNBREASP`, `PEARLAPPRAISE`.
+`HT4DV8SBYFTB`, `7SLDDQTSZESF`, `4A5DU8BBHXT3`, `NS4DU8AAGXBP`, `AHABLESSYOU`, `NEVERGONNAGIVE`, `NEVERGONNAMAKE`, `RT4BPNA8FBS3`, `DSLSPNBREASP`, `PEARLAPPRAISE`.
 
-The three Version 4.7 broadcast codes on that list (`AHABLESSYOU`, `NEVERGONNAGIVE` and `NEVERGONNAMAKE`, 100 Stellar Jade each) ended on October 31, a day after the broadcast. That is the usual pattern for broadcast codes, and it is the reason to redeem those on the day they are shown.
+The three Version 4.8 broadcast codes (`HT4DV8SBYFTB`, `7SLDDQTSZESF` and `4A5DU8BBHXT3`, 100 Stellar Jade each) aired on December 11 and expired on December 13 at 16:00 UTC, the time HoYoverse gave in its official post. The three Version 4.7 broadcast codes on that list (`AHABLESSYOU`, `NEVERGONNAGIVE` and `NEVERGONNAMAKE`, 100 Stellar Jade each) ended on October 31, a day after the broadcast. That is the usual pattern for broadcast codes, and it is the reason to redeem those on the day they are shown.
 
 ## How to redeem Honkai: Star Rail codes
 

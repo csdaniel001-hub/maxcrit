@@ -18,3 +18,7 @@ Version 4.8 Special Program codes, added the hour after the broadcast (aired 202
 - The page's earlier advice to go by Game8's December 12 time was the cautious reading and cost readers nothing, but it was wrong as a deadline; replaced with the official time. Timer added for 2026-12-13T16:00Z.
 - Rewards are still tracker-sourced (the official post lists codes only); the table says which part comes from where.
 - Tifa story's codes sentence updated to match.
+
+## Update 2026-12-13T16:15:00Z (Claude): 4.8 broadcast codes expired
+- HT4DV8SBYFTB, 7SLDDQTSZESF, 4A5DU8BBHXT3 passed their official expiry, 2026/12/14 00:00:00 (UTC+8) = 2026-12-13 16:00 UTC (HoYoLAB 47758481). Moved from the broadcast section to the expired list; the broadcast section was removed, summary, tldr and intro updated. Nothing was deleted from the page's record of codes.
+- The active list (nine codes, 430 Stellar Jade) is unchanged; its trackers were not re-read in this update.
