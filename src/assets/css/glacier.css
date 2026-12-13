@@ -409,3 +409,25 @@ html[data-gz][data-gz] body ol.rv.rv-lead:not(#a){align-items:stretch!important}
   html[data-gz][data-gz] body .gsv-card b{font:600 15px/1.3 var(--body)!important;padding:0!important}
   html[data-gz][data-gz] body .gsv-card small{padding:0!important;font-size:12.5px}
 }
+/* every page lines up with the Latest ticker: listing, game and info pages lose their old 32px/16px side insets */
+@media (min-width:721px){html[data-gz][data-gz][data-gz] body .gz-main > :not(.gz-tick):not(#a):not(#b):not(#c){margin-left:0!important;margin-right:0!important;max-width:none!important}
+html[data-gz][data-gz][data-gz] body .gz-main > :is(.gz-phead,.gz-ptabs):not(#a):not(#b):not(#c){width:auto!important}}
+/* ===== light bands on the homepage: the whole section, header included, sits on a light panel ===== */
+html[data-gz][data-gz][data-gz] body .gz-main section.mc-band:not(#a):not(#b){background:#e4eaf0!important;padding:30px 32px 32px!important;box-shadow:none!important}
+html[data-gz][data-gz][data-gz] body .gz-main section.mc-band > .hz-sh h2:not(#mc-x):not(#a):not(#b):not(#c){color:#152738!important;text-shadow:none!important}
+html[data-gz][data-gz][data-gz] body section.mc-band > .hz-sh h2 em:not(#a):not(#b){color:#4f6273!important}
+html[data-gz][data-gz][data-gz] body .gz-main section.mc-band > .hz-sh .kl:not(#a):not(#b){color:#4f6273!important}
+html[data-gz][data-gz][data-gz] body .gz-main section.mc-band > .hz-sh .kl:not(#a):not(#b)::after{background:rgba(21,39,56,.22)!important}
+html[data-gz][data-gz][data-gz] body section.mc-band > .hz-sh .hz-link:not(#a):not(#b){color:#152738!important}
+html[data-gz][data-gz][data-gz] body section.mc-band > .hz-sh .hz-link:not(#a):not(#b):hover{color:#ef4a23!important}
+/* light panels inside a band drop their own frame so there is one light surface */
+html[data-gz][data-gz][data-gz] body section.mc-band :is(.gs-box,.gs-box > .nf-in,.mc-gs,.hz-all-in):not(#a):not(#b):not(#c){background:transparent!important;box-shadow:none!important}
+html[data-gz][data-gz][data-gz] body section.mc-band.gsk-cards .gs-box > .nf-in:not(#a):not(#b):not(#c){padding:0!important}
+html[data-gz][data-gz][data-gz] body section.mc-band :is(.hz-card-in,.hz-card-tx):not(#a):not(#b):not(#c){background:#fff!important}
+/* paired genres on light: the lead keeps its picture, the headline rows turn dark-on-light */
+html[data-gz][data-gz][data-gz] body section.mc-band.gsk-duo .gs-box > .nf-in:not(#a):not(#b):not(#c){padding:0!important}
+html[data-gz][data-gz][data-gz] body section.mc-band .gsv-rows li + li:not(#a){border-color:#cfd8e0!important}
+html[data-gz][data-gz][data-gz] body section.mc-band .gsv-rows b:not(#a):not(#b){color:#152738!important}
+html[data-gz][data-gz][data-gz] body section.mc-band .gsv-rows a:hover b:not(#a):not(#b){color:#ef4a23!important}
+html[data-gz][data-gz][data-gz] body section.mc-band .gsv-rows small:not(#a):not(#b){color:#4f6273!important}
+@media (max-width:700px){html[data-gz][data-gz][data-gz] body .gz-main section.mc-band:not(#a):not(#b){padding:22px 16px 20px!important}html[data-gz][data-gz][data-gz] body section.mc-band .gsv-mosaic:not(#a){background:transparent;box-shadow:none;padding:0}html[data-gz][data-gz][data-gz] body section.mc-band .gsv-tile b:not(#a):not(#b){color:#152738!important}html[data-gz][data-gz][data-gz] body section.mc-band .gsv-tile small:not(#a):not(#b){color:#4f6273!important}html[data-gz][data-gz][data-gz] body section.mc-band .gsv-half .gsv-lead:not(#a){border-color:#cfd8e0}html[data-gz][data-gz][data-gz] body section.mc-band.gsk-cards .gsv-cards:not(#a):not(#b){padding:0!important}}
