@@ -26,3 +26,7 @@ Written by Claude from a lead and evidence file by Mira (batch 2026-12-07-hsr). 
 - "Picks don't have to match": INTERPRETATION (two separately listed selections), consistent with the approved build pages.
 - Style WARN kept on purpose: "The notes don't give the store's prices" is a limit the reader needs.
 - Originality scan vs timesaver.gg, u7buy, bittopup, showgamer: 0 flags after one sentence was reworded.
+
+## 2026-12-14 update (answer-first intro)
+- Summary and intro now open with the recommendation the guide body already gives (Acheron for fresh accounts, the Affinitive Eidolon for an existing Jing Yuan). No new factual claims; Search Console showed most impressions on "who to pick" queries.
+- Approved by Daniel on 2026-12-14 (Tier 3). updated_at not changed: not a full recheck.

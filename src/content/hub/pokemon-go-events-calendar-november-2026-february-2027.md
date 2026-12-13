@@ -16,6 +16,10 @@ sources:
   - { title: "Pokémon GO: GO Pass: November! (October 20, 2026)", url: "https://pokemongo.com/news/go-pass-november-2026", primary: true }
   - { title: "Pokémon GO: Get double the PokéCoin bonus with our Black Friday sale! (November 9, 2026)", url: "https://pokemongo.com/news/black-friday-2026", primary: true }
   - { title: "Pokémon GO: Catch a new language with Pokémon GO and Duolingo! (November 17, 2026)", url: "https://pokemongo.com/news/duolingo-2026", primary: true }
+  - { title: "Pokémon GO: Clone Special Raid Day", url: "https://pokemongo.com/news/clone-special-raid-day-2026" }
+  - { title: "Pokémon GO: Winter Holiday 2026", url: "https://pokemongo.com/news/winter-holiday-2026" }
+  - { title: "Pokémon GO: Chingling Hatch Day", url: "https://pokemongo.com/news/chingling-hatch-day-2026" }
+  - { title: "Pokémon GO: New Year's 2027", url: "https://pokemongo.com/news/new-years-2027" }
   - { title: "Pokémon GO: Twilight Trails season page", url: "https://pokemongo.com/seasons/twilight-trails" }
 tldr:
   - "<b>November 28</b> is the big day: Clefable Super Mega Raid Day, 2:00 to 5:00 p.m. local time, on the uncapped GO Points weekend."
@@ -55,9 +59,11 @@ The uncapped GO Points weekend overlaps Clefable Super Mega Raid Day, so Saturda
 | Saturday, December 5 | Max Battle Day |
 | December 12 and 13, 2:00 to 5:00 p.m. each day | December Community Day with every 2026 Community Day Pokémon |
 | November 30, 12:00 p.m. PST to December 13, 12:00 p.m. PST | Moonblast+ base power boost on Mega Clefable at Mega Level 1 or higher |
-| Saturday, December 19 | Raid Day |
+| Saturday, December 19 | Clone Special Raid Day; Armored Mewtwo 2:00 to 5:00 p.m. |
 | December 21, 11:59 p.m. | Last day to join the Duolingo quest for Pokémon GO Timed Research |
-| Saturday, December 26 | Hatch Day |
+| December 22, 10:00 a.m. to December 28, 8:00 p.m. | Winter Holiday event and its GO Pass; unlocked pass rewards claimable until December 30, 8:00 p.m. |
+| Saturday, December 26, 11:00 a.m. to 5:00 p.m. | Chingling Hatch Day |
+| December 29, 10:00 a.m. to January 4, 8:00 p.m. | New Year's 2027; guaranteed Lucky trade limit rises from 45 to 55 at 10:00 a.m. PST on December 29 |
 | December 31, 11:59 p.m. | Last day to complete the Duolingo Timed Research |
 
 For December Community Day, evolving the featured Pokémon between Saturday 9:00 a.m. and Sunday 9:00 p.m. gets you their 2026 Community Day move, so you can catch on Saturday and evolve on Sunday. [December Community Day in full]({{ '/news/pokemon-go-december-community-day-2026-featured-pokemon.html' | rel }}).

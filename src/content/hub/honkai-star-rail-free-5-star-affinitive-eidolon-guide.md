@@ -1,7 +1,7 @@
 ---
 title: 'Honkai: Star Rail 4.7 free picks: how to use Magic Invitation and Affinitive Starveil'
 seo_title: 'HSR 4.7 Free 5-Star and Affinitive Eidolon: Who to Pick'
-summary: 'Honkai: Star Rail 4.7 gives players at Trailblaze Level 4 a free 5-star and a free Affinitive Eidolon. How to pick from Acheron, Imbibitor Lunae and Jing Yuan.'
+summary: 'Who to pick with HSR 4.7''s Magic Invitation and Affinitive Starveil: Acheron for most fresh accounts, the Eidolon for Jing Yuan if you already play him.'
 keyword: 'HSR free 5-star selector'
 hub_type: guides
 tier: 3
@@ -37,6 +37,8 @@ image_status: "candidate"
 ---
 
 Version 4.7 hands Honkai: Star Rail players two free choices, and they are easy to mistake for one. Magic Invitation gives you a limited 5-star character, either Acheron, Dan Heng • Imbibitor Lunae or Jing Yuan, together with the materials to take them straight to Lv. 60. Affinitive Starveil gives you an Affinitive Eidolon for one of the same three, a new kind of upgrade that adds an ability on top of a character's regular Eidolons.
+
+The short answer: an account starting from nothing should put both picks on Acheron, and anyone with a built Jing Yuan should give him the Affinitive Eidolon, because it changes his kit more than any other upgrade here. The rest of this guide explains when the other options make more sense.
 
 Both sit inside the Grab Your Opening Gifts event and need Trailblaze Level 4. HoYoverse ties them to Version 4.7, which ends on December 22 at 22:00 UTC, so an account that hasn't opened the event yet has about two weeks left.
 
