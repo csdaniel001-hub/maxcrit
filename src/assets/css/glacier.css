@@ -322,3 +322,6 @@ html[data-gz][data-gz][data-gz] body .gz-head:not(#a):not(#b){box-shadow:inset 0
 html[data-gz][data-gz][data-gz] body .gz-tick:not(#a):not(#b){box-shadow:inset 0 0 0 1px rgba(164,184,200,.11)!important}
 /* active menu row: the orange bar sits above the menu icon */
 html[data-gz][data-gz][data-gz] body .gz-side :is(nav > a,details > a).on:not(#a):not(#b)::before{z-index:3!important;top:0!important;bottom:0!important;height:auto!important;min-height:0!important;max-height:none!important}
+/* article text fills the reading panel on desktop; wider inner margins on large screens keep the lines comfortable */
+@media (min-width:1101px){html[data-gz][data-gz][data-gz] body .gz-abody :is(p,li,h2,h3,.gz-tldr):not(#a):not(#b):not(#c){max-width:none!important}}
+@media (min-width:1600px){html[data-gz][data-gz][data-gz] body .ar .gz-abody:not(#a):not(#b):not(#c){padding-left:48px!important;padding-right:48px!important}}
