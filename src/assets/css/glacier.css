@@ -299,3 +299,13 @@ html[data-gz][data-gz][data-gz] body .axh-home:not(#a):not(#b){font-size:12.5px!
 
 /* article blocks (e.g. the Genshin banner tracker): one flat panel, no corner brackets */
 html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#mc-x):not(#a):not(#b){border-image:none!important;border:0!important;box-shadow:none!important;background:#1a2836!important;background-image:none!important}
+
+/* footer bottom strip: edge to edge in the bar colour, text lined up with the footer columns above */
+html[data-gz][data-gz][data-gz] body .gz-foot .gz-foot-bot:not(#a):not(#b){max-width:none!important;margin:0!important;background:#101820!important;border-top:1px solid rgba(164,184,200,.14)!important;padding:14px max(96px,calc((100% - 1680px)/2 + 24px)) 22px max(24px,calc((100% - 1680px)/2 + 24px))!important}
+@media (max-width:720px){html[data-gz][data-gz][data-gz] body .gz-foot .gz-foot-bot:not(#a):not(#b){padding:14px 70px 22px 16px!important}}
+
+/* page headers on info and index pages (privacy, terms, news, games A-Z...): flat panel, no corner brackets, same right edge as the content below */
+html[data-gz][data-gz][data-gz] body .gz-phead.lr-head:not(#a):not(#b){border-image:none!important;border:0!important;box-shadow:none!important}
+html[data-gz][data-gz][data-gz] body .gz-phead.lr-head:not(#a):not(#b)::before,html[data-gz][data-gz][data-gz] body .gz-phead.lr-head:not(#a):not(#b)::after{border-image:none!important}
+@media (min-width:721px){html[data-gz][data-gz][data-gz] body.lg-page .gz-phead.lr-head:not(#a):not(#b){margin-right:16px!important}}
+html[data-gz][data-gz][data-gz] body .gz-phead .ph-art:not(#a):not(#b){top:0!important;right:0!important;bottom:0!important}
