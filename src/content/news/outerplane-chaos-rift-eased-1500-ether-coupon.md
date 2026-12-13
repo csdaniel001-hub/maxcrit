@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/65/7a
 image_source: "https://apps.apple.com/us/app/outerplane-strategy-anime/id1630880836"
 image_credit: "Major Nine"
 image_alt: "Official OUTERPLANE App Store screenshot of a hero in a cat-ear beanie and her battle animation"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 OUTERPLANE's producer has admitted that the December 8 update asked too much. In a developer note on December 11, Hyun Moon-soo wrote that the team "set the difficulty and entry requirements too high" for the new Very Hard Origin Story and the Chaos Rift it unlocks, and that repeated runs had become exhausting. A rolling patch the same day made both easier, and every player gets 1,500 free Ether by way of apology.
