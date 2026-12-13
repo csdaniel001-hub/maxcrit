@@ -17,7 +17,7 @@ titles:
 tldr:
 - 8 codes listed; their dates come from third-party trackers, not Netmarble.
 - Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-13T23:50:00Z'
+updated_at: '2026-12-12T20:09:41Z'
 sources:
 - title: Pocket Gamer Grand Cross codes
   url: https://www.pocketgamer.com/the-seven-deadly-sins-grand-cross/codes/

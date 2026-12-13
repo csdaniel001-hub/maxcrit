@@ -33,8 +33,6 @@ published_at: 2026-11-26T20:28:00Z
 updated_at: '2026-12-06T22:19:44Z'
 ---
 
-Last checked: December 6, 2026.
-
 The December calendar spans updates 6.8.0 and 6.9.0, with Jerry's Vault and Noro's Tuner Pit already scheduled to be underway before the holiday races begin. Twelve announced events extend into February 2027, so the two update schedules belong together when planning garage upgrades. Dates are the publisher's date-only schedule, with January and February falling in 2027.
 
 ## Upcoming races

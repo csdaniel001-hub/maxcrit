@@ -37,8 +37,6 @@ published_at: 2026-11-26T20:47:00Z
 updated_at: '2026-12-06T22:19:44Z'
 ---
 
-Last checked: December 6, 2026.
-
 The November 27 mobile notice for Summoners War v9.4.1 adds another way to measure dungeon farming, this time using an average over 30 Repeat Battles. The patch also changes Dimension Arena's beta rules for December and adds a new Temple of Chaos reward milestone.
 
 ## v9.4.1, November 27, 2026 mobile notice

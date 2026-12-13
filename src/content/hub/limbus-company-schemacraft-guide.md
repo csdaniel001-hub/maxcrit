@@ -42,13 +42,11 @@ image_credit: Project Moon
 image_alt: Official Limbus Company App Store screenshot of a battle
 image_status: candidate
 published_at: 2026-11-25T23:50:00Z
-updated_at: '2026-12-13T23:50:00Z'
+updated_at: '2026-12-06T22:19:44Z'
 ---
 
 
 Schemacraft moves the important decisions in Limbus Company out of the fight. Combat Progression is automated, so instead of picking every Skill you draft a team, set Deployment Orders and Defense Strategy, decide when to spend E.G.O, and choose a route and rewards between battles. The beta arrived with the November 26 update and lets you field Identities you don't own, with lower upgrade caps than the ones you do.
-
-Last checked: December 6, 2026.
 
 ## How to unlock Schemacraft
 
