@@ -6,7 +6,7 @@ keyword: "Stumble Guys ability tokens"
 hub_type: guides
 tier: 2
 published_at: '2026-12-01T22:20:00Z'
-updated_at: '2026-12-07T22:58:00Z'
+updated_at: '2026-12-13T08:40:00Z'
 review_by: '2026-12-31'
 genres:
 - arcade
@@ -30,6 +30,10 @@ sources:
   url: https://stumbleguys.helpshift.com/hc/faq/163-what-are-abilities
 - title: "Stumble Guys: 0.104.0 patch notes"
   url: https://communityhub.stumbleguys.com/news/update104
+- title: "Stumble Guys: Update 0.105.0 Ho Ho Havoc patch notes"
+  url: https://www.stumbleguys.com/news/update105
+- title: "Stumble Guys: Stumbletree Challenge, Let's Decorate Together!"
+  url: https://www.stumbleguys.com/news/stumbletree-challenge26
 image: "/assets/img/stumble-guys-abilities-keys-tokens-guide.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/be/be/7abebeaa-7bbf-fa04-f27a-b72a8960e5b0/1STG-37194_CPP_Competitor_Vibe_01_C2_2732x2048_knh58xtrk5.png/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/stumble-guys/id1541153375"
@@ -69,6 +73,10 @@ Stars are the part that confuses people, because they sit alongside the other tw
 ## Getting them without paying
 
 The free track of the Stumble Pass includes both Keys and Tokens, so a free-to-play account can unlock and upgrade abilities by working through missions. Daily missions expire when they refresh, while Seasonal Missions stay available from their release until the season ends, which makes the daily ones the task to finish first whenever both are on offer.
+
+December is the richest month of the year for free currency, because two holiday events pay out on top of the pass. The Ho Ho Havoc Advent Calendar runs until December 25 and hands out one gift a day, and a player who logs in for all 25 collects 2,000 Ability Tokens and 30 Ability Keys along with 100 Gems; a day you miss stays missed, as the gifts can't be claimed later.
+
+The Stumbletree Challenge, running until December 17 at 10:00 UTC, works the other way round: every match anyone plays adds to one shared Games Played counter, and progress carries over from day to day. The whole community unlocks 10 Ability Keys at 40 million games and 750 Ability Tokens at 80 million. Once a reward unlocks, it sits in the Free section of the Shop for 48 hours, so check the Shop within two days of each milestone or the reward is gone.
 
 The paid Regular and Deluxe passes add more rewards and access to the seasonal ability. Under the redesigned pass they are in-app purchases, and Gems no longer activate them.
 
