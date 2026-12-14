@@ -24,7 +24,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/47/49/cd
 image_source: "https://apps.apple.com/us/app/pubg-mobile/id1330123889"
 image_credit: "Tencent / KRAFTON"
 image_alt: "PUBG MOBILE Version 4.7 key art from the official App Store listing, a player on a winged horse over a frozen city"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Dplus KIA are world champions again. The South Korean team won the 2026 PUBG MOBILE Global Championship Grand Finals in Istanbul on December 13 with 172 points, 20 clear of the field, adding a second PMGC title to the one they won in 2024. FAVIAN, chpz, Cyxae and NolBu took four Chicken Dinners and 102 eliminations across the 19 matches, and no other team won more than three games.
