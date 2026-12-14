@@ -5,7 +5,7 @@ summary: 'Pokémon GO events for the rest of December 2026: Clone Raid Day, Wint
 keyword: Pokémon GO events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-14T00:30:00Z'
+updated_at: '2026-12-13T23:58:00Z'
 review_by: '2026-12-21'
 genres:
 - action
