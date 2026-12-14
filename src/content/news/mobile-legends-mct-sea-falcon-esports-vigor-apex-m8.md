@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/71/91/8f
 image_source: "https://apps.apple.com/gb/app/mobile-legends-bang-bang/id1160056295"
 image_credit: "MOONTON Games"
 image_alt: "Official App Store screenshot of Mobile Legends: Bang Bang"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Falcon Esports are the first champions of the Mobile Legends: Bang Bang Southeast Asia Championship Tour. The Myanmar team swept Cambodia's Vigor Apex 4-0 in the Grand Finals at ICONSIAM in Bangkok, and both finalists earned places at the M8 World Championship Main Stage in Istanbul, Türkiye, where the M Series plays in Europe for the first time.

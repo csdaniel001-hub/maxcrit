@@ -1,7 +1,7 @@
 ---
 title: Genshin Impact next banners and December 2026 schedule
 seo_title: Genshin Impact Next Banners & Schedule (December 2026)
-summary: "Genshin Impact 7.3 banners: Anastasya and Danica from December 16, then Nicole and Varka. Plus Zibai and Linnea's end date and a rerun tracker."
+summary: "Genshin Impact 7.3 banners: Anastasya and Danica from December 16 with Alyosha, Layla and Sucrose until January 5, then Nicole and Varka. Plus a rerun tracker."
 keyword: Genshin Impact next banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
@@ -19,6 +19,8 @@ topics:
 tier: 3
 review_by: '2026-12-16'
 sources:
+- title: Version 7.3 Event Wishes Notice - Phase I
+  url: https://www.hoyolab.com/article/47788145
 - title: 'HoYoLAB: Version 7.3 "The World She Loves" New Weapon Overview'
   url: https://www.hoyolab.com/article/47722989
 - title: Version 7.2 Event Wishes Notice - Phase II
@@ -135,13 +137,13 @@ Both character banners boost the same three 4-stars: Illuga (Geo), Aino (Hydro) 
 
 ## Version 7.3 banners: Anastasya, Danica, Nicole and Varka
 
-HoYoverse has confirmed the Version 7.3 lineup. Anastasya (5-star Cryo, Bow) and Danica (5-star Electro, Claymore) share the first phase of Event Wishes when the update arrives on 16 December. Nicole and Varka rerun in the second phase.
+HoYoverse has confirmed the Version 7.3 lineup. Anastasya (5-star Cryo, Bow) and Danica (5-star Electro, Claymore) share the first phase of Event Wishes, which opens after the update on 16 December and closes on January 5, 2027 at 17:59 server time. Nicole and Varka rerun in the second phase.
 
 Both new characters are built around Stellar-Conduct reactions, so they're meant to share a team. Anastasya can support from off-field or play as a burst damage dealer. Danica lowers enemies' Cryo and Electro RES, then either shields the active character or deals damage herself. Our [Version 7.3 recap](/news/genshin-impact-7-3-the-world-she-loves-anastasya-danica.html) covers both kits.
 
 Two new 5-star weapons arrive through wishes in 7.3. Silverdawn, a bow, raises ATK and Stellar Glimmer reaction CRIT DMG and restores Energy on Stellar Glimmer reactions, the reaction Anastasya's Burst boosts. Torrents of Spring, a claymore, raises ATK and Stellar-Conduct reaction DMG for the active party member, the reaction Danica's Skill deals. Both are event-exclusive and never join the standard Wanderlust Invocation. Claymore users who don't want to pull also get Blazing Lionfang, a free 4-star from the "The Wind's Refrain, the Flower's Name" event.
 
-Phase end dates, which weapons share the first Epitome Invocation and the boosted 4-stars come with HoYoverse's 7.3 wish notices on December 16, and the tracker gets them the same day.
+The Phase I wish notice fills in the rest. Both character banners boost the same three 4-stars: Alyosha (Electro), Layla (Cryo) and Sucrose (Anemo), and they share one pity counter like every pair before them. Silverdawn and Torrents of Spring share the first Epitome Invocation, with Breezeborne Refrain (Bow) as its event-exclusive 4-star weapon alongside Lion's Roar, Rainslasher, Favonius Lance and Sacrificial Fragments. The Phase I notice lists no Chronicled Wish. The countdowns above switch to the 7.3 banners once they open on December 16.
 
 ## Version 7.2 weapon and Chronicled Wish pools
 

@@ -20,7 +20,7 @@ image_url: "https://a.storyblok.com/f/108104/1920x1080/d0da721699/3_tmisimage_sl
 image_source: "https://www.thatskygame.com/news/this-month-in-sky-december-2026-edition/"
 image_credit: "thatgamecompany"
 image_alt: "Official Sky: Children of the Light December 2026 event art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Days of Feast, Sky: Children of the Light's winter event, comes back on December 18 and runs until January 7. thatgamecompany is setting up a winter market near the Village of Dreams this year, with snowball fights, snowboarding and other snowy games, and a hot cocoa and gingerbread break between them. The new addition is a Present Wall, which gives out extra prizes throughout the event, so it is worth checking each time you visit.

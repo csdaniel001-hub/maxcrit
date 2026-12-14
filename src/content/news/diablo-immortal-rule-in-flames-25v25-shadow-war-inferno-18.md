@@ -20,7 +20,7 @@ image_url: "https://bnetcmsus-a.akamaihd.net/cms/blog_header/v3/V3UEZ42CLGZ11797
 image_source: "https://news.blizzard.com/en-gb/article/24315207/confront-the-aspects-of-pain-and-anguish-in-rule-in-flames"
 image_credit: "Blizzard Entertainment"
 image_alt: "Official Diablo Immortal Rule in Flames header art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Patch 5.2, Rule in Flames, closes Diablo Immortal's year-long Nation in Agony story in the sewers and Undercity of Lut Gholein, with Duriel and Andariel waiting at the bottom. The bigger change for most clans comes a week later, when Shadow War moves to a new format.
