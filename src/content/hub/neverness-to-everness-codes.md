@@ -26,7 +26,7 @@ sources:
 tldr:
 - CRAZYPUKALAND, RVRomance and FINALE1223 ended on <b>December 13, 2026</b>, the end date Perfect World Games gave them.
 - We have no working code to list right now.
-- COMEBACK has most likely ended too: trackers disagreed, and GachaFeed's own listing gave it until about December 13.
+- "COMEBACK has most likely ended too: trackers disagreed, and GachaFeed's own listing gave it until about December 13."
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/neverness-to-everness-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/cc/48/9fcc48a5-13f0-eba0-15d2-3cbd61a02f5d/2208x1242-04.jpg/2600x2600bb.jpg"
