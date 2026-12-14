@@ -23,7 +23,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/8320fa8820ace2
 image_source: "https://www.hoyolab.com/article/47787792"
 image_credit: "HoYoverse"
 image_alt: "Genshin Impact Version 7.3 update maintenance banner"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Genshin Impact's Version 7.3 update, "The World She Loves", raises the minimum iOS version from 14 to 15. HoYoverse says the change is required by Apple for the App Store and that every other system requirement stays the same.

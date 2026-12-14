@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/de/f6
 image_source: "https://apps.apple.com/us/app/marvel-contest-of-champions/id896112560"
 image_credit: "Kabam"
 image_alt: "Official App Store screenshot of Marvel Contest of Champions"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Kabam laid out Banquet 2026 in its December 4 livestream summary. The holiday event runs from December 21 to January 4, and this year it puts a new Doctor Doom variant at the top of the milestone track.

@@ -20,7 +20,7 @@ image_url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena
 image_source: "https://ff.garena.com/en/article/1750/"
 image_credit: "Garena"
 image_alt: "Official Free Fire Winterlands: Before Dawn event art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Garena's winter event for Free Fire, Winterlands: Before Dawn, runs from December 16 to January 5 and reshapes part of Bermuda around a castle you don't want to be standing in at the wrong moment.
