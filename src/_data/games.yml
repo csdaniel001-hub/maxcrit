@@ -1174,3 +1174,21 @@ seven-deadly-sins-origin:
   appstore: "https://apps.apple.com/us/app/the-seven-deadly-sins-origin/id6744205088"
   googleplay: "https://play.google.com/store/apps/details?id=com.netmarble.nanaori"
   status: "Live; Version 2.5 since December 9, 2026"
+umamusume-pretty-derby:
+  name: "Umamusume: Pretty Derby (Japan)"
+  publisher: "Cygames"
+  official: "https://umamusume.jp/"
+  status: "Japanese version in emergency maintenance since December 7, 2026; return planned for December 23"
+  noicon: true
+granblue-fantasy:
+  name: "Granblue Fantasy"
+  publisher: "Cygames"
+  official: "https://granbluefantasy.com/ja/"
+  status: "In emergency maintenance since December 7, 2026; return planned for December 21"
+  noicon: true
+princess-connect-re-dive:
+  name: "Princess Connect! Re:Dive (Japan)"
+  publisher: "Cygames"
+  official: "https://priconne-redive.jp/"
+  status: "Japanese version in emergency maintenance since December 7, 2026; return planned for December 24"
+  noicon: true
