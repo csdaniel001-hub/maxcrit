@@ -10,3 +10,10 @@ Not stated, so not claimed: per-banner start/end times, limited-banner pity, pre
 
 ## 2026-12-07 update (Claude)
 - Added: global pre-registrations above 30 million. Source: Elementa press release dated December 5, 2026, reproduced in full by Gematsu (read today); same wording in the Japanese release on AppMedia. Attributed to Elementa in the text. Everything else in the release was already covered from the official preview page.
+
+## 2026-12-14 update (launch day)
+Read in Chrome on elementagames.com: newsDetail 256 (The Ant's Revenge), 292 (Her Heart, the Flames Within), 316 (A Welcome Gift for Detectives).
+- Both banners: server launch to 2027/01/04 11:59:59 server time. Cinderella 0.4% base, 1.4% overall, limited 5-star within 100 Revelations (Judgement Shots); rate-up 4-stars Bentham, Argos, Firtho. Motive The Burning Stone Mystery 0.4% / 1.5%, within 80 (Deduction Shots); 4-stars The Office, The Duplicity, The Heart Rate Mystery.
+- Each banner type shares one counter across its limited banners, carries over, tracked separately from other types; limited items not added to standard pools.
+- Welcome Gift: 10 Judgement Shots Dec 15, 10 Deduction Shots Dec 16, 10 Judgement Shots Dec 17, 10:00 server time; no consecutive log-ins needed; eligibility: character + mail unlocked before 2027/01/25 05:59:59 UTC+8.
+- Red Rose banner not open at launch (news list shows only the two Cinderella banners).
