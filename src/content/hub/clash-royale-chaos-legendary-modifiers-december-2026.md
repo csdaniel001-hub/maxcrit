@@ -23,7 +23,7 @@ image_url: "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/6yuOwxGaFj9Rcc0
 image_source: "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit/"
 image_credit: "Supercell"
 image_alt: "Official key art for Clash Royale's Fight the Holiday Spirit season"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Legendary Modifiers are a new rarity in Clash Royale's C.H.A.O.S. mode, and they work automatically. Whichever card you modify first in a match gets upgraded in your 4th round of modifiers, and the upgrade stacks that card's Common, Rare and Epic modifiers into a single boost. You don't pick a Legendary Modifier; you set it up with your very first choice.
