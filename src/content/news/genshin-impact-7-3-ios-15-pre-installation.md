@@ -19,10 +19,10 @@ tldr:
   - "Maintenance starts December 15 at 22:00 UTC and should last about five hours; players at Adventure Rank 5 or higher get 300 Primogems."
   - "Pre-installation is open now: about 4 GB on mobile and 10 GB on PC with one voice-over pack."
 image: "/assets/img/genshin-impact-7-3-ios-15-pre-installation.jpg"
-image_url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/11/0/8320fa8820ace261f98ca8e2caa97cfc_5039952185956459604.jpeg"
-image_source: "https://www.hoyolab.com/article/47787792"
+image_url: "https://www.sakuraindex.jp/wp-content/uploads/2026/12/Genshin-Impact-Version-7.3-KV.jpg"
+image_source: "https://www.sakuraindex.jp/press-releases/genshin-impact-version-7-3-no-turning-back-as-teyvats-final-battle-begins/"
 image_credit: "HoYoverse"
-image_alt: "Genshin Impact Version 7.3 update maintenance banner"
+image_alt: "Official Genshin Impact Version 7.3 The World She Loves key visual"
 image_status: "approved"
 ---
 

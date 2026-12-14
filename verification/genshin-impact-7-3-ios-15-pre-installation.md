@@ -5,3 +5,4 @@ Primary: HoYoLAB "Version 7.3 Update Maintenance Preview" (article 47787792), re
 - Pre-install: PC 10 GB, mobile 4 GB, one voice-over pack. Patch notes at 07:00 UTC+8 Dec 16.
 - Device claim: MacRumors (2021) on Apple's list: iOS 15 runs on every iPhone that runs iOS 14 (iPhone 6s / SE 1st gen and later).
 - Brief (Mira) said maintenance Dec 15 22:00 UTC: confirmed.
+- 2026-12-14: image swapped to the approved 7.3 key visual (Daniel), the HoYoLAB banner cropped badly in tiles.

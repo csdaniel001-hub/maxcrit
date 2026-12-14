@@ -449,3 +449,6 @@ html[data-gz][data-gz][data-gz] body section.ph-hub .ph-top .ph-name b:not(#a):n
 html[data-gz][data-gz][data-gz] body section.ph-hub .ph-top .ph-ico:not(#a):not(#b){width:30px!important;height:30px!important}
 html[data-gz][data-gz][data-gz] body section.ph-hub .ph-cta:not(#a):not(#b){grid-column:1/-1!important}
 }
+/* Headline hover (2026-12-14): every headline inside a content link turns orange on hover, on light and image backgrounds alike */
+html[data-gz][data-gz][data-gz] body .gz-main a:not(.hz-link):not(.gz-more):not(.cc-btn):not(.hz-b1):not(.ph-all):not(.hz-moreb):not(.hz-chip) :is(b,h2,h3,strong):not(.hz-chip):not(.cc-tab):not(.mt-cd):not(#a):not(#b):not(#c){transition:color .18s ease!important}
+html[data-gz][data-gz][data-gz] body .gz-main a:not(.hz-link):not(.gz-more):not(.cc-btn):not(.hz-b1):not(.ph-all):not(.hz-moreb):not(.hz-chip):is(:hover,:focus-visible) :is(b,h2,h3,strong):not(.hz-chip):not(.cc-tab):not(.mt-cd):not(#a):not(#b):not(#c){color:#ef4a23!important}
