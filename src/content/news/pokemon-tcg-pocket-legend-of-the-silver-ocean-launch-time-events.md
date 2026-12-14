@@ -20,7 +20,7 @@ image_url: "https://mcdn.pokemon.com/pokemon-prod/image/upload/c_limit,w_1920/f_
 image_source: "https://www.pokemon.com/us/news/pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-coming-soon"
 image_credit: "The Pokémon Company"
 image_alt: "Official Pokémon TCG Pocket Legend of the Silver Ocean key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Legend of the Silver Ocean, Pokémon TCG Pocket's last expansion of 2026, opens on December 15 at 5:00 p.m. PST. For most players outside the Americas that is already December 16: 01:00 UTC, 02:00 in Central Europe and 10:00 in Japan. It is the second set of the C Series, and its packs follow an adventure across islands, oceans and undersea caves in search of Lugia.
