@@ -1066,8 +1066,8 @@ ananta:
   name: "Ananta"
   publisher: "NetEase Games"
   official: "https://www.anantagame.com/"
+  appstore: "https://apps.apple.com/us/app/ananta/id6776533126"
   status: "Launches January 15, 2027 on mobile, PC and PS5"
-  noicon: true
 minecraft:
   name: "Minecraft"
   publisher: "Mojang Studios"
@@ -1178,19 +1178,16 @@ umamusume-pretty-derby:
   publisher: "Cygames"
   official: "https://umamusume.jp/"
   status: "Japanese version in emergency maintenance since December 7, 2026; return planned for December 23"
-  noicon: true
 granblue-fantasy:
   name: "Granblue Fantasy"
   publisher: "Cygames"
   official: "https://granbluefantasy.com/ja/"
   status: "In emergency maintenance since December 7, 2026; return planned for December 21"
-  noicon: true
 princess-connect-re-dive:
   name: "Princess Connect! Re:Dive (Japan)"
   publisher: "Cygames"
   official: "https://priconne-redive.jp/"
   status: "Japanese version in emergency maintenance since December 7, 2026; return planned for December 24"
-  noicon: true
 invokers-titan-legacy:
   name: "Invokers: Titan Legacy"
   publisher: "HitZone Games"
