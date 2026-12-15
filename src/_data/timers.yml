@@ -104,3 +104,5 @@
 - { label: "War Thunder Mobile Winter Battles tasks and Event Pass end", game: war-thunder-mobile, ends: "2026-12-25T10:00:00Z", url: "/news/war-thunder-mobile-fight-club-clan-leagues-winter-battles.html", kind: event }
 - { label: "War Thunder Mobile winter store closes", game: war-thunder-mobile, ends: "2027-01-05T10:00:00Z", url: "/news/war-thunder-mobile-fight-club-clan-leagues-winter-battles.html", kind: event }
 - { label: "Modern Warships Zero-G Frost ends", game: modern-warships, ends: "2026-12-28T06:59:00Z", url: "/news/modern-warships-zero-g-frost-base-assault-hcml.html", kind: event }
+- { label: "Twisted-Wonderland Christmas Stamp Missions Round 4 end", game: disney-twisted-wonderland, ends: "2026-12-18T07:59:00Z", url: "/news/disney-twisted-wonderland-book-7-part-13-volume-2-deck-the-halls-book-4.html", kind: event }
+- { label: "Twisted-Wonderland Christmas Book 4 Missions end", game: disney-twisted-wonderland, ends: "2026-12-31T06:59:00Z", url: "/news/disney-twisted-wonderland-book-7-part-13-volume-2-deck-the-halls-book-4.html", kind: event }

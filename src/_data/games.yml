@@ -1238,3 +1238,10 @@ war-robots:
   appstore: "https://apps.apple.com/us/app/war-robots-multiplayer-battles/id806077016"
   googleplay: "https://play.google.com/store/apps/details?id=com.pixonic.wwr"
   status: "Live"
+disney-twisted-wonderland:
+  name: "Disney Twisted-Wonderland"
+  publisher: "Aniplex"
+  official: "https://disneytwistedwonderland.com/"
+  appstore: "https://apps.apple.com/us/app/disney-twisted-wonderland/id1578628213"
+  googleplay: "https://play.google.com/store/apps/details?id=com.aniplex.twst.en"
+  status: "Live"
