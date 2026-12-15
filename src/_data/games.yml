@@ -1206,3 +1206,10 @@ persona-5-the-phantom-x:
   appstore: "https://apps.apple.com/us/app/id6736754647"
   googleplay: "https://play.google.com/store/apps/details?id=com.sega.persona5.the.phantomx.en"
   status: "Live"
+star-wars-galaxy-of-heroes:
+  name: "Star Wars: Galaxy of Heroes"
+  publisher: "Electronic Arts"
+  official: "https://www.ea.com/games/starwars/galaxy-of-heroes"
+  appstore: "https://apps.apple.com/us/app/star-wars-galaxy-of-heroes/id921022358"
+  googleplay: "https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row"
+  status: "Live"
