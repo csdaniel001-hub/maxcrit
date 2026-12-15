@@ -5,3 +5,4 @@ Primary: magic.wizards.com MTG Arena Announcements, December 14, 2026 (John Scho
 - Mira's "Competitive qualification changes announced for 2027" kept at the level the page states.
 - Image: App Store screenshot #0 (illustrated planeswalker, no real person). The page's og:image is a reused 2022 meta image, not used.
 - Game entry: App Store id1496227521, Google Play com.wizards.mtga confirmed.
+- Kept the "hasn't listed entry costs or start times" line despite the check.js warning: it tells players to check the event pages before entering.

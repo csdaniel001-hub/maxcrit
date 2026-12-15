@@ -1334,3 +1334,9 @@ magic-the-gathering-arena:
   appstore: "https://apps.apple.com/us/app/magic-the-gathering-arena/id1496227521"
   googleplay: "https://play.google.com/store/apps/details?id=com.wizards.mtga"
   status: "Live"
+kards:
+  name: "KARDS - The WW2 Card Game"
+  publisher: "1939 Games"
+  official: "https://www.kards.com/"
+  appstore: "https://apps.apple.com/us/app/kards-the-ww2-card-game/id1595845063"
+  status: "Live"
