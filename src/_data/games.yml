@@ -1210,3 +1210,10 @@ star-wars-galaxy-of-heroes:
   appstore: "https://apps.apple.com/us/app/star-wars-galaxy-of-heroes/id921022358"
   googleplay: "https://play.google.com/store/apps/details?id=com.ea.game.starwarscapital_row"
   status: "Live"
+demon-slayer-mobile-kengeki:
+  name: "Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki"
+  publisher: "Aniplex"
+  official: "https://game.kimetsu.com/app/en/"
+  appstore: "https://apps.apple.com/us/app/demon-slayer-mobile-kengeki/id6802253691"
+  googleplay: "https://play.google.com/store/apps/details?id=com.aniplex.kimetsu.ww"
+  status: "Pre-registration open; launches spring 2027"
