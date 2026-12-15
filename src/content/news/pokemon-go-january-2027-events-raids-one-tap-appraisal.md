@@ -20,7 +20,7 @@ image_url: "https://lh3.googleusercontent.com/bup0wWISTZ3O0vrWPQWqhldwW4KfZ5NK5r
 image_source: "https://www.pokemongo.com/news/monthly-content-update-jan2027"
 image_credit: "Niantic"
 image_alt: "Pokémon GO January 2027 content update banner"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Niantic's January plan for Pokémon GO is out, and it opens with two changes you can use today. Since December 14, a single tap on the appraisal button, now placed above the Additional Options button on a Pokémon's summary page, shows its appraisal straight away. Weather-boosted wild Pokémon also have updated visuals on the map, so it is easier to see which spawns get the boost. Niantic gives every time below in your local time unless it says otherwise.

@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/b1/32
 image_source: "https://apps.apple.com/us/app/silver-palace/id6758292278"
 image_credit: "Elementa"
 image_alt: "Official App Store screenshot of Silver Palace"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Silver Palace has been out for a day, and Elementa has already published its first ban list. The December 15 notice names 81 accounts by partly masked UID, every one of them penalised for using third-party tools: 73 are banned permanently and eight are suspended for 30 days.
