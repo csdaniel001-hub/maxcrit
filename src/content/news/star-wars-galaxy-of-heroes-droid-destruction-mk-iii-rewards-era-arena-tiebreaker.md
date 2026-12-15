@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c9/bf/9e
 image_source: "https://apps.apple.com/us/app/star-wars-galaxy-of-heroes/id921022358"
 image_credit: "Electronic Arts / Lucasfilm"
 image_alt: "Official App Store screenshot of Star Wars™: Galaxy of Heroes"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Capital Games used its last community update before the holiday break, posted on the EA Forums on December 11, to answer a run of player complaints about Star Wars: Galaxy of Heroes. Some fixes are aimed at a release before the end of the year. The bigger calendar changes are only a proposal for now.
