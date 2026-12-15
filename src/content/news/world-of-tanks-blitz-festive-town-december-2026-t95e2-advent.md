@@ -21,7 +21,7 @@ image_url: "https://assets-global.wgcbt.net/wotb/portalbe/images/compressed/dcFm
 image_source: "https://wotblitz.com/en/news/festive-town-2026"
 image_credit: "Wargaming"
 image_alt: "Official Festive Town event art for World of Tanks Blitz"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Wargaming's holiday program for World of Tanks Blitz is in full swing. Festive Town is the main event and runs into January, while the Advent Calendar, which hands out the Tier VIII T95E2, has only ten days left.

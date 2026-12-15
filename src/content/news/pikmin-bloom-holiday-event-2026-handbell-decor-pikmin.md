@@ -20,7 +20,7 @@ image_url: "https://lh3.googleusercontent.com/gSUglfgOMqw8FW08AqPS-ozCcqIQCQifRi
 image_source: "https://pikminbloom.com/en/news/dec26-holidayevent"
 image_credit: "Nintendo / Scopely"
 image_alt: "Official Pikmin Bloom Holiday Event art with Handbell Decor Pikmin"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Pikmin Bloom's Holiday Event started on December 1 and runs until December 31 at 23:59 in your local time. Its new Decor Pikmin carry handbells, and there are eight types to collect. Here is every official way to get their seedlings.
