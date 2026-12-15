@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4c/3c/aa
 image_source: "https://apps.apple.com/us/app/war-thunder-mobile/id1577525428"
 image_credit: "Gaijin Entertainment"
 image_alt: "Official App Store screenshot of War Thunder Mobile"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Gaijin is retiring War Thunder Mobile's old rating tables. Two new activities replace them: Fight Club, a personal rating you pay to enter, and Clan Leagues, a weekly team competition that starts on December 17. Both were announced on December 10, alongside the Winter Battles holiday event.

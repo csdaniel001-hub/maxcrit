@@ -20,7 +20,7 @@ image_url: "https://s1.blackdesertm.com/GL/forum/BDM/Upload/ArchiveManager/e71cd
 image_source: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4908"
 image_credit: "Pearl Abyss"
 image_alt: "Agent with his Wraith Scythe in Pearl Abyss's official Black Desert Mobile art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Black Desert Mobile's December 15 maintenance is over, and the [Agent](/news/black-desert-mobile-agent-class-december-15.html) is now playable. The patch also changes how World Boss damage is calculated, two weeks after the [December 1 multiplier reset](/news/black-desert-mobile-december-1-world-boss-multipliers.html).
