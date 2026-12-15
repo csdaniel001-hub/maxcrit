@@ -1266,3 +1266,16 @@ pikmin-bloom:
   appstore: "https://apps.apple.com/us/app/pikmin-bloom-walking-game/id1556357398"
   googleplay: "https://play.google.com/store/apps/details?id=com.nianticlabs.pikmin"
   status: "Live"
+bullet-echo:
+  name: "Bullet Echo"
+  publisher: "ZeptoLab"
+  official: "https://www.bulletecho.game/"
+  appstore: "https://apps.apple.com/us/app/bullet-echo-cqb-pvp-shooter/id1500726361"
+  status: "Live"
+harry-potter-hogwarts-mystery:
+  name: "Harry Potter: Hogwarts Mystery"
+  publisher: "Jam City"
+  official: "https://harrypotterhogwartsmystery.com/"
+  appstore: "https://apps.apple.com/us/app/harry-potter-hogwarts-mystery/id1333256716"
+  googleplay: "https://play.google.com/store/apps/details?id=com.tinyco.potter"
+  status: "Live"
