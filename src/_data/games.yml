@@ -1192,3 +1192,17 @@ princess-connect-re-dive:
   official: "https://priconne-redive.jp/"
   status: "Japanese version in emergency maintenance since December 7, 2026; return planned for December 24"
   noicon: true
+invokers-titan-legacy:
+  name: "Invokers: Titan Legacy"
+  publisher: "HitZone Games"
+  official: "https://invokers.com/"
+  appstore: "https://apps.apple.com/us/app/invokers-titan-legacy/id6755186220"
+  googleplay: "https://play.google.com/store/apps/details?id=hitzone.anima.spirit.guardians"
+  status: "Live"
+persona-5-the-phantom-x:
+  name: "Persona5: The Phantom X"
+  publisher: "SEGA"
+  official: "https://persona5x.com/"
+  appstore: "https://apps.apple.com/us/app/id6736754647"
+  googleplay: "https://play.google.com/store/apps/details?id=com.sega.persona5.the.phantomx.en"
+  status: "Live"
