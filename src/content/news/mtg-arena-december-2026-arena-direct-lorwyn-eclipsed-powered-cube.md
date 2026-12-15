@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8a/0b/46
 image_source: "https://apps.apple.com/us/app/magic-the-gathering-arena/id1496227521"
 image_credit: "Wizards of the Coast"
 image_alt: "Official App Store screenshot of Magic: The Gathering Arena"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Wizards of the Coast's December 14 announcements for MTG Arena set out the holiday stretch, from an Arena Direct this weekend to season rewards on New Year's Eve.

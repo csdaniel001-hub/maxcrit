@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/33/c1/20/33c12
 image_source: "https://apps.apple.com/us/app/kards-the-ww2-card-game/id1595845063"
 image_credit: "1939 Games"
 image_alt: "Official App Store screenshot of KARDS - The WW2 Card Game"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 1939 Games released Call to Arms, the winter 2026 expansion for KARDS, on December 8. It's the WWII card game's 12th major expansion and brings 95 new cards: 16 for each main nation and 3 for each ally nation. Logging in gets you 2 free Call to Arms packs.
