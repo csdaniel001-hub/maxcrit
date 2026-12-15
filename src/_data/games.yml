@@ -1224,3 +1224,10 @@ war-thunder-mobile:
   appstore: "https://apps.apple.com/us/app/war-thunder-mobile/id1577525428"
   googleplay: "https://play.google.com/store/apps/details?id=com.gaijingames.wtm"
   status: "Live"
+modern-warships:
+  name: "Modern Warships: Naval Battles"
+  publisher: "Artstorm"
+  official: "https://modernwarships.com/"
+  appstore: "https://apps.apple.com/us/app/modern-warships-naval-battles/id1541751298"
+  googleplay: "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarships"
+  status: "Live"
