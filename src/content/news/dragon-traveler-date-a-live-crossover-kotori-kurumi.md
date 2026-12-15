@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/37/82/2a
 image_source: "https://apps.apple.com/us/app/dragon-traveler/id6751086804"
 image_credit: "GameTree"
 image_alt: "Official App Store screenshot of Dragon Traveler"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Dragon Traveler's crossover with Date A Live, called Operation Hot Springs, arrived with version 1.10.4 on December 9. Two Spirits from the anime join the game, and one of them is free.
