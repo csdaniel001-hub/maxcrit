@@ -1292,3 +1292,10 @@ star-trek-fleet-command:
   appstore: "https://apps.apple.com/us/app/star-trek-fleet-command/id1427744264"
   googleplay: "https://play.google.com/store/apps/details?id=com.scopely.startrek"
   status: "Live"
+doomsday-last-survivors:
+  name: "Doomsday: Last Survivors"
+  publisher: "IGG"
+  official: "http://www.igg.com"
+  appstore: "https://apps.apple.com/us/app/doomsday-ls-x-dune-part-3/id1552206075"
+  googleplay: "https://play.google.com/store/apps/details?id=com.igg.android.doomsdaylastsurvivors"
+  status: "Live"
