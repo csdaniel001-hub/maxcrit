@@ -969,7 +969,6 @@ godforge:
   publisher: "Fateless"
   official: "https://godforge.gg/"
   status: "Beta 2 from December 8, 2026 (iOS, Android, PC, Mac)"
-  noicon: true
 hidden-around-the-world:
   name: "Hidden around the World"
   publisher: "Ogre Pixel"
