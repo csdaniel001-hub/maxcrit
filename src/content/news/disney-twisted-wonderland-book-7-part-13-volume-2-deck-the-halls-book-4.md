@@ -21,7 +21,7 @@ image_url: "https://api.disneytwistedwonderland.com/assets/release/latest/web/Ba
 image_source: "https://disneytwistedwonderland.com/news/detail/index.html?id=2063"
 image_credit: "Disney / Aniplex"
 image_alt: "R Rook (Nightmare Courier's Coat) card art from Disney Twisted-Wonderland"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Aniplex's English version of Disney Twisted-Wonderland has two things going on this week. The second half of the newest main story chapter unlocked today, and the Christmas event Deck the Halls with Mayhem reached its fourth book over the weekend.

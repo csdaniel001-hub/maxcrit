@@ -16,7 +16,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/fd/94/13/fd941
 image_source: "https://apps.apple.com/us/app/westland-survival-cowboy-rpg/id1339238576"
 image_credit: "Helio Games"
 image_alt: "Official App Store screenshot of Westland Survival - Cowboy RPG"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Helio Games' update 12.7.0 for Westland Survival, released on December 10, brings the holidays to the frontier. It has two parts, a Winter Festival that runs until January 1 and the return of the Outlaw Gold mode.
