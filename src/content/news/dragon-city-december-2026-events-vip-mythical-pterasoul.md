@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/60/32/57
 image_source: "https://apps.apple.com/us/app/dragon-city-battle-adventure/id561941526"
 image_credit: "Socialpoint"
 image_alt: "Official App Store screenshot of Dragon City: Battle Adventure!"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Socialpoint's December calendar for Dragon City has its busiest stretch still ahead, with a new VIP Mythical in the middle of the month and a run of holiday events from Christmas Eve into January. Socialpoint notes that dates can change at short notice and that the in-game News pop-up has the final word.

@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b4/87/8a
 image_source: "https://apps.apple.com/us/app/disney-magic-kingdoms/id731592936"
 image_credit: "Gameloft / Disney"
 image_alt: "Official App Store screenshot of Disney Magic Kingdoms"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Gameloft's Update 113 brings Home Alone to Disney Magic Kingdoms. The event started on December 10 and runs until December 31. Its four chapters unlock the film's characters one by one, which means the two burglars only arrive in the second half of the month.

@@ -16,7 +16,7 @@ image_url: "https://drop-assets.ea.com/images/5OTHl8tUIsIaJedaa0S8Hi/800bc591005
 image_source: "https://www.ea.com/games/simcity/simcity-buildit/news/welcome-to-nordic-winter"
 image_credit: "Electronic Arts"
 image_alt: "Nordic Winter season buildings in SimCity BuildIt, from EA's announcement"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 SimCity BuildIt's Mayor's Pass season Nordic Winter started on December 9 at 06:00 UTC. EA's post gives two different end dates, January 5 and January 6, 2027, both at 06:00 UTC, so plan for the earlier one.

@@ -20,7 +20,7 @@ image_url: "https://images.ctfassets.net/qiw88dn0iais/1qiBa1t16zQyZf3BU0K3dv/ab0
 image_source: "https://playshoptitans.com/news/version-26-12-0-release-notes"
 image_credit: "Kabam"
 image_alt: "Official Shop Titans holiday key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Shop Titans' holiday Advent Login Calendar started on December 14, and logging in every day until December 28 gives 12 holiday rewards, including 3 Festive Keys. Those keys matter more than usual this year, because Kabam says Festive Chests and Keys will disappear permanently with update 27.1 in late January, although they drop at improved rates until then.
