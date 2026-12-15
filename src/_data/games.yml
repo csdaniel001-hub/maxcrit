@@ -1285,3 +1285,10 @@ dragon-traveler:
   official: "https://apps.apple.com/us/app/dragon-traveler/id6751086804"
   appstore: "https://apps.apple.com/us/app/dragon-traveler/id6751086804"
   status: "Live"
+star-trek-fleet-command:
+  name: "Star Trek Fleet Command"
+  publisher: "Scopely"
+  official: "https://startrekfleetcommand.com/"
+  appstore: "https://apps.apple.com/us/app/star-trek-fleet-command/id1427744264"
+  googleplay: "https://play.google.com/store/apps/details?id=com.scopely.startrek"
+  status: "Live"
