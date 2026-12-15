@@ -6,3 +6,4 @@ Primary: warrobots.com/news/1007 "WAR ROBOTS 12.6 Update Notes" (02.12.2026). St
 - Winter Solstice from Dec 8, no end date given; GUIDING STAR title.
 - Mira's brief said the notes include suggested equipment configurations: they don't, so none included. Story is about a Dec 2 update; framed as what the current winter update contains.
 - Game entry: App Store id806077016 (bundle com.pixonic.wwr); Google Play com.pixonic.wwr confirmed as MYGAMES MENA listing. Image: official 12.6 webshop/preloader art 1920x1080.
+- Kept the "notes don't give an end date" line despite the check.js warning: it affects when players should claim daily rewards.

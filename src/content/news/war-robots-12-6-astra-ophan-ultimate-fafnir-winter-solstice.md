@@ -20,7 +20,7 @@ image_url: "https://static-eu.prod-my.games/chronos-public-eu-wr-prod/site/news/
 image_source: "https://warrobots.com/news/1007-war-robots-12-6-update-notes"
 image_credit: "MY.GAMES"
 image_alt: "Official War Robots 12.6 update art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 War Robots 12.6 is MY.GAMES' winter update, and its Winter Solstice event has been running since December 8. The update adds a new robot, a new Titan, an Ultimate robot, three new weapon families, a drone and three pilots. Every stat below is for fully upgraded items, and the notes warn that live values in the game may differ.

@@ -20,7 +20,7 @@ image_url: "https://artstorm.com/upload/images/mw/ksnip_20261127-155821_45c1b290
 image_source: "https://modernwarships.com/news/modern-warships-zero-g-frost"
 image_credit: "Artstorm"
 image_alt: "The Basalt Cliffs map used for Base Assault, in an official Modern Warships screenshot"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Artstorm's Zero-G Frost event for Modern Warships started on December 10 and runs until December 28 at 06:59 UTC. It's an Arctic-themed event with a new mode, Base Assault, and the HCML laser-guided missile as the main prize for finishing every Event Stage.
