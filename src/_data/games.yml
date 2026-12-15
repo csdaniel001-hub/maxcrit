@@ -1245,3 +1245,10 @@ disney-twisted-wonderland:
   appstore: "https://apps.apple.com/us/app/disney-twisted-wonderland/id1578628213"
   googleplay: "https://play.google.com/store/apps/details?id=com.aniplex.twst.en"
   status: "Live"
+westland-survival:
+  name: "Westland Survival"
+  publisher: "Helio Games"
+  official: "https://heliogames.com"
+  appstore: "https://apps.apple.com/us/app/westland-survival-cowboy-rpg/id1339238576"
+  googleplay: "https://play.google.com/store/apps/details?id=com.heliogames.westland"
+  status: "Live"
