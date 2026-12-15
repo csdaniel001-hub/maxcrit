@@ -1279,3 +1279,9 @@ harry-potter-hogwarts-mystery:
   appstore: "https://apps.apple.com/us/app/harry-potter-hogwarts-mystery/id1333256716"
   googleplay: "https://play.google.com/store/apps/details?id=com.tinyco.potter"
   status: "Live"
+dragon-traveler:
+  name: "Dragon Traveler"
+  publisher: "GameTree"
+  official: "https://apps.apple.com/us/app/dragon-traveler/id6751086804"
+  appstore: "https://apps.apple.com/us/app/dragon-traveler/id6751086804"
+  status: "Live"
