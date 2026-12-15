@@ -21,7 +21,7 @@ image_url: "https://hz-cdn-portal-images.invokers.com/news/dda50c1a61594fe08403b
 image_source: "https://invokers.com/news/dupe-shop-update/"
 image_credit: "HitZone Games"
 image_alt: "Official Invokers: Titan Legacy 0.63.2169 update art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 HitZone's update 0.63.2169 for Invokers: Titan Legacy, released on December 14, finally gives duplicate Invokers a use. A new Merchant takes copies you don't need and pays out in two currencies, and it arrives together with a fatigue penalty for players who spam Arena attacks all day.

@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/62/77/6a
 image_source: "https://apps.apple.com/us/app/p5x-persona5-the-phantom-x/id6736754647"
 image_credit: "SEGA"
 image_alt: "Official App Store screenshot of P5X | Persona5: The Phantom X"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Persona5: The Phantom X moved to Version 5.0 after maintenance on December 10, and its story picks up with Main Story Chapter 5: Bring to Light, which opens a new Palace and a new Mementos area. Two deadlines in this version fall before Christmas, so the dates are worth noting now.
