@@ -1299,3 +1299,17 @@ doomsday-last-survivors:
   appstore: "https://apps.apple.com/us/app/doomsday-ls-x-dune-part-3/id1552206075"
   googleplay: "https://play.google.com/store/apps/details?id=com.igg.android.doomsdaylastsurvivors"
   status: "Live"
+dragon-city:
+  name: "Dragon City"
+  publisher: "Socialpoint"
+  official: "https://www.dragoncitygame.com/"
+  appstore: "https://apps.apple.com/us/app/dragon-city-battle-adventure/id561941526"
+  googleplay: "https://play.google.com/store/apps/details?id=es.socialpoint.DragonCity"
+  status: "Live"
+shop-titans:
+  name: "Shop Titans"
+  publisher: "Kabam"
+  official: "https://playshoptitans.com/"
+  appstore: "https://apps.apple.com/us/app/shop-titans-fantasy-crafting/id1361253233"
+  googleplay: "https://play.google.com/store/apps/details?id=com.ripostegames.shopr"
+  status: "Live"
