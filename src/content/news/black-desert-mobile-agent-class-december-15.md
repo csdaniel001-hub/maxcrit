@@ -8,6 +8,7 @@ platforms: [ios, android]
 titles: [black-desert-mobile]
 tier: 1
 published_at: "2026-12-13T15:25:00Z"
+updated_at: "2026-12-15T10:34:03Z"
 sources:
   - { title: "Pearl Abyss: Nowhere to Run, Nowhere to Hide: Agent", url: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4905", primary: true }
   - { title: "Pearl Abyss: Calpheon Ball 2026 Full Recap", url: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4903" }
@@ -19,7 +20,7 @@ image_alt: "The Agent firing a revolver in Pearl Abyss's official class art for 
 image_status: "approved"
 ---
 
-Black Desert Mobile's next class is the Agent, and he arrives with the December 15 update. Pearl Abyss describes him as a special operative from another world, a former legendary sorcerer of the Hexe Kingdom who now channels the energy of the Hexround through two revolvers and a soul-bound Wraith Scythe. He was introduced at the [Calpheon Ball](/news/black-desert-mobile-calpheon-ball-2026-coupons-roadmap.html), whose MEETAGENT coupon includes a Class Change Selection Chest.
+Black Desert Mobile's newest class is the Agent, and he has been playable since the December 15 update. The [December 15 patch notes](/news/black-desert-mobile-december-15-patch-agent-live-world-boss-cp.html) add his weapon passives and the Hexround Reaper title. Pearl Abyss describes him as a special operative from another world, a former legendary sorcerer of the Hexe Kingdom who now channels the energy of the Hexround through two revolvers and a soul-bound Wraith Scythe. He was introduced at the [Calpheon Ball](/news/black-desert-mobile-calpheon-ball-2026-coupons-roadmap.html), whose MEETAGENT coupon includes a Class Change Selection Chest.
 
 The two weapons split his kit cleanly. The revolvers handle distance and crowds, the scythe closes gaps and finishes, and three skills exist mainly to move him around the field, so he can choose his range as the fight demands.
 
