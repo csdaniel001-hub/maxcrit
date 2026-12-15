@@ -17,7 +17,7 @@ image_url: "https://harrypotterhogwartsmystery.com/wp-content/uploads/2026/12/HP
 image_source: "https://harrypotterhogwartsmystery.com/celebrate-the-holidays-at-hogwarts/"
 image_credit: "Jam City / Warner Bros. Games"
 image_alt: "Official December 2026 holiday art for Harry Potter: Hogwarts Mystery"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Jam City has filled December in Harry Potter: Hogwarts Mystery with holiday content, and daily login rewards in the countdown to Christmas started on December 14.

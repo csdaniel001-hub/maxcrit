@@ -16,7 +16,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8c/8f/58
 image_source: "https://apps.apple.com/us/app/bullet-echo-cqb-pvp-shooter/id1500726361"
 image_credit: "ZeptoLab"
 image_alt: "Official App Store screenshot of Bullet Echo: CQB PVP Shooter"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 ZeptoLab's holiday update for Bullet Echo, version 8.3.1 on the App Store since December 9, gives the game festive maps and a winter main menu, and it brings the Christmas train back as well.
