@@ -1327,3 +1327,10 @@ simcity-buildit:
   appstore: "https://apps.apple.com/us/app/simcity-buildit/id913292932"
   googleplay: "https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row"
   status: "Live"
+magic-the-gathering-arena:
+  name: "Magic: The Gathering Arena"
+  publisher: "Wizards of the Coast"
+  official: "https://magic.wizards.com/en/mtgarena"
+  appstore: "https://apps.apple.com/us/app/magic-the-gathering-arena/id1496227521"
+  googleplay: "https://play.google.com/store/apps/details?id=com.wizards.mtga"
+  status: "Live"
