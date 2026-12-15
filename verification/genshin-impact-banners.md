@@ -57,3 +57,11 @@ Checked by Claude, 2026-12-01 ~20:00 UTC. Every official source was opened in fu
 ## 2026-12-14 (Tier 3, approved by Daniel)
 - Added from HoYoLAB "Version 7.3 Event Wishes Notice - Phase I" (article 47788145), read in Chrome: both character banners and Epitome Invocation run from after the 7.3 update to 2027/01/05 17:59; boosted 4-stars Alyosha (Electro), Layla (Cryo), Sucrose (Anemo); shared pity; weapons Silverdawn and Torrents of Spring; 4-star weapons Breezeborne Refrain (event-exclusive), Lion's Roar, Rainslasher, Favonius Lance, Sacrificial Fragments; no Chronicled Wish in the notice.
 - Countdown widget not switched yet (7.2 Phase II still live); switch on December 16. updated_at not changed: not a full recheck.
+
+## 2026-12-16: switch to Version 7.3 Phase I (Claude)
+- Re-read the Version 7.3 Event Wishes Notice - Phase I on HoYoLAB (article 47788145) in the browser: "Darkest Night Turns to Dawn" (Anastasya, Cryo) and "In the Pale Star's Service" (Danica, Electro); 4-stars Alyosha (Electro), Layla (Cryo), Sucrose (Anemo); Epitome Invocation with Silverdawn (Bow) and Torrents of Spring (Claymore), event-exclusive 4-star Breezeborne Refrain (Bow) plus Lion's Roar, Rainslasher, Favonius Lance, Sacrificial Fragments; duration "After the Version 7.3 update—2027/01/05 17:59". No Chronicled Wish in the notice.
+- History: added phase 7-3-p1 (start_type update, ends 2027-01-05 17:59 server time). Weapon types for Anastasya (Bow) and Danica (Claymore) from the official 7.3 press release (see the 7.3 news record).
+- Hero art: Anastasya and Danica now have official gallery cards on their HoYoLAB wiki entry pages (Gallery "pic", 750x1800); square upper-body crops without the logo saved in genshin/s/. Silverdawn and Torrents of Spring have no wiki icons yet, so the weapon list shows names only until they do.
+- Phase II: Nicole and Varka rerun, per the 7.3 press release; the Phase II notice is not out yet, so no dates for it.
+- Timers: removed the two expired 7.2 entries; added Phase I end for the earliest server (Asia, UTC+8): 2027-01-05T09:59:00Z.
+- Removed the 7.2 pool table and 7.2 4-star text; the 7.2 phases remain in the history track with their notice links.

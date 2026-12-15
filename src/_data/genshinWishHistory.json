@@ -1,8 +1,60 @@
 {
   "coverage_start": "2026-01-14",
-  "coverage_label": "Luna IV Phase I through Version 7.2 Phase II",
-  "verified_on": "2026-12-01",
+  "coverage_label": "Luna IV Phase I through Version 7.3 Phase I",
+  "verified_on": "2026-12-16",
   "phases": [
+    {
+      "id": "7-3-p1",
+      "version": "7.3",
+      "phase": 1,
+      "start_date": "2026-12-16",
+      "start_type": "update",
+      "end_local": "2027-01-05T17:59:00",
+      "source": "https://www.hoyolab.com/article/47788145",
+      "pools": [
+        {
+          "kind": "character",
+          "name": "Darkest Night Turns to Dawn",
+          "characters": [
+            "Anastasya"
+          ],
+          "weapons": [],
+          "id": "7-3-p1-1",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "character",
+          "name": "In the Pale Star's Service",
+          "characters": [
+            "Danica"
+          ],
+          "weapons": [],
+          "id": "7-3-p1-2",
+          "label": "Character Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        },
+        {
+          "kind": "weapon",
+          "name": "Epitome Invocation",
+          "characters": [],
+          "weapons": [
+            "Silverdawn",
+            "Torrents of Spring"
+          ],
+          "id": "7-3-p1-3",
+          "label": "Weapon Event Wish",
+          "other_characters": [],
+          "other_weapons": []
+        }
+      ],
+      "end_date": "2027-01-05",
+      "end_time": "17:59",
+      "start_label": "2026-12-16 (after update)",
+      "end_label": "2027-01-05 17:59"
+    },
     {
       "id": "7-2-p2",
       "version": "7.2",

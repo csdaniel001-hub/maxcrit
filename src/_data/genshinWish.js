@@ -1,12 +1,13 @@
 // Prototype view model for the Genshin wish database (built from Mira's verified-notice archive + official HoYoLAB wiki metadata).
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { summarizeHistory } from '../assets/js/genshin-wish-archive.js';
 const H = JSON.parse(readFileSync(new URL('./genshinWishHistory.json', import.meta.url), 'utf8'));
 const M = JSON.parse(readFileSync(new URL('./genshinMeta.json', import.meta.url), 'utf8'));
 const OFF = { asia: 8, europe: 1, america: -5 };
 const inst = (local, off) => Date.parse(local + 'Z') - off * 3600e3;
-const ch = (n) => ({ name: n, ...(M.characters[n] || { slug: '', element: null }) });
-const wp = (n) => ({ name: n, ...(M.weapons[n.replace('’', "'")] || M.weapons[n] || { slug: '' }) });
+const img = (dir, slug) => Boolean(slug) && existsSync(new URL(`../assets/img/genshin/${dir}/${slug}.webp`, import.meta.url));
+const ch = (n) => { const c = { name: n, ...(M.characters[n] || { slug: '', element: null }) }; return { ...c, art: img('s', c.slug) }; };
+const wp = (n) => { const w = { name: n, ...(M.weapons[n.replace('’', "'")] || M.weapons[n] || { slug: '' }) }; return { ...w, icon: img('w', w.slug) }; };
 const phases = H.phases.slice().reverse().map((p) => ({
   ...p,
   short: p.version.replace('Luna ', 'L'),
@@ -28,4 +29,4 @@ reruns.splice(0, reruns.length, ...reruns.filter((r) => r.limited_count > 0));
 const maxDays = Math.max(...reruns.map((r) => r.days || 0));
 reruns.sort((a, b) => (b.live - a.live) || ((b.days ?? -1) - (a.days ?? -1)));
 const elements = ['Pyro', 'Hydro', 'Anemo', 'Electro', 'Dendro', 'Cryo', 'Geo'].map((e) => ({ name: e, slug: e.toLowerCase() }));
-export default { phases, cur, reruns, specialOnly, maxDays, elements, coverage: H.coverage_label, asOf: new Date(now).toISOString().slice(0, 10), next: { version: '7.3', date: '2026-12-16', intro: [ch('Anastasya'), ch('Danica')] } };
+export default { phases, cur, reruns, specialOnly, maxDays, elements, coverage: H.coverage_label, asOf: new Date(now).toISOString().slice(0, 10), next: { version: '7.3', phase: 2, reruns: [ch('Nicole'), ch('Varka')] } };

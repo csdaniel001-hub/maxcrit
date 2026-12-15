@@ -15,10 +15,10 @@
 {% set heroes = [] %}{% for p in c.pools %}{% if p.kind == 'character' %}{% set heroes = (heroes.push(p), heroes) %}{% endif %}{% endfor %}
 {% for p in heroes %}{% set x = p.chars[0] %}
 <figure class="gs-half gs-{{ 'a' if loop.first else 'b' }} gv-{{ x.element | lower }}">
-<img class="gs-art" src="{{ ('/assets/img/genshin/s/' + x.slug + '.webp') | rel }}" alt="Official art of {{ x.name }}" width="1024" height="1024" decoding="async"{% if loop.first %} fetchpriority="high"{% endif %}>
+<img class="gs-art{% if not x.art %} gs-icon{% endif %}" src="{{ ('/assets/img/genshin/' + ('s/' if x.art else 'c/') + x.slug + '.webp') | rel }}" alt="Official art of {{ x.name }}" width="1024" height="1024" decoding="async"{% if loop.first %} fetchpriority="high"{% endif %}>
 <figcaption>
 <strong>{{ x.name }}</strong>
-<span class="gs-meta"><img src="{{ ('/assets/img/genshin/el/' + (x.element | lower) + '.webp') | rel }}" alt="" width="64" height="64">{{ x.element }} {{ x.weapon | lower }}, 5-star</span>
+<span class="gs-meta"><img src="{{ ('/assets/img/genshin/el/' + (x.element | lower) + '.webp') | rel }}" alt="" width="64" height="64">{{ x.element }}{% if x.weapon %} {{ x.weapon | lower }}{% endif %}, 5-star</span>
 <em>{{ p.name }}</em>
 </figcaption>
 </figure>
@@ -30,7 +30,7 @@
 </div>
 <div class="gs-also">
 {% for p in c.pools %}{% if p.kind == 'weapon' %}
-<div class="gs-pool"><h3>Weapon banner</h3><ul class="gs-weps">{% for w in p.weps %}<li><img src="{{ ('/assets/img/genshin/w/' + w.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy"><span>{{ w.name }}<small>{{ w.type }}</small></span></li>{% endfor %}</ul></div>
+<div class="gs-pool"><h3>Weapon banner</h3><ul class="gs-weps">{% for w in p.weps %}<li>{% if w.icon %}<img src="{{ ('/assets/img/genshin/w/' + w.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy">{% endif %}<span>{{ w.name }}<small>{{ w.type }}</small></span></li>{% endfor %}</ul></div>
 {% elif p.kind != 'character' %}
 <div class="gs-pool"><h3>{{ p.label }}: choose one as your target</h3><ul class="gs-chron">{% for x in p.chars %}<li>{{ pic(x) }}<span>{{ x.name }}</span></li>{% endfor %}</ul></div>
 {% endif %}{% endfor %}
@@ -39,7 +39,7 @@
 
 <section class="gn">
 <h2>What comes next</h2>
-<p>Version {{ G.next.version }} is expected on {{ dmy(G.next.date) }}, but HoYoverse hasn't revealed its banners yet. {% for x in G.next.intro %}<span class="gn-who">{{ pic(x) }}{{ x.name }}</span>{% if loop.first %} and {% endif %}{% endfor %} have been introduced but have no banner yet.</p>
+<p>{% for x in G.next.reruns %}<span class="gn-who">{{ pic(x) }}{{ x.name }}</span>{% if loop.first %} and {% endif %}{% endfor %} rerun in Version {{ G.next.version }} Phase {{ G.next.phase }}, after the current banners close.</p>
 </section>
 
 <section class="gh">
@@ -49,8 +49,8 @@
 {% for p in G.phases | reverse %}
 <li class="gh-col{% if p.id == c.id %} gh-now{% endif %}">
 <a class="gh-h" href="{{ p.source }}" rel="noopener" title="Official wish notice"><b>{{ p.version }}</b> Phase {{ p.phase }}<small>{% if p.id == c.id %}On now, until {{ dms(p.end_local) }}{% else %}{{ dms(p.start_date) }} to {{ dms(p.end_local) }}{% endif %}</small></a>
-<div class="gh-arts">{% for x in p.pools %}{% if x.kind == 'character' %}{% for y in x.chars %}<span class="gh-art gv-{{ y.element | lower }}" data-name="{{ y.name | lower }}" data-el="{{ y.element | lower }}"><img src="{{ ('/assets/img/genshin/s/' + y.slug + '.webp') | rel }}" alt="" width="640" height="640" loading="lazy" decoding="async"><b>{{ y.name }}</b></span>{% endfor %}{% endif %}{% endfor %}</div>
-<ul class="gh-w">{% for x in p.pools %}{% if x.kind == 'weapon' %}{% for w in x.weps %}<li data-name="{{ w.name | lower }}"><img src="{{ ('/assets/img/genshin/w/' + w.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy"><span>{{ w.name }}</span></li>{% endfor %}{% endif %}{% endfor %}</ul>
+<div class="gh-arts">{% for x in p.pools %}{% if x.kind == 'character' %}{% for y in x.chars %}<span class="gh-art gv-{{ y.element | lower }}" data-name="{{ y.name | lower }}" data-el="{{ y.element | lower }}"><img src="{{ ('/assets/img/genshin/' + ('s/' if y.art else 'c/') + y.slug + '.webp') | rel }}" alt="" width="640" height="640" loading="lazy" decoding="async"><b>{{ y.name }}</b></span>{% endfor %}{% endif %}{% endfor %}</div>
+<ul class="gh-w">{% for x in p.pools %}{% if x.kind == 'weapon' %}{% for w in x.weps %}<li data-name="{{ w.name | lower }}">{% if w.icon %}<img src="{{ ('/assets/img/genshin/w/' + w.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy">{% endif %}<span>{{ w.name }}</span></li>{% endfor %}{% endif %}{% endfor %}</ul>
 {% for x in p.pools %}{% if x.kind == 'chronicled' or x.kind == 'lightrace' %}<p class="gh-sp" data-name="{{ (x.characters.concat(x.weapons, x.others) | join(' | ')) | lower }}"><span>{{ x.label }}</span><span class="gh-sp-av">{% for y in x.chars %}<img src="{{ ('/assets/img/genshin/c/' + y.slug + '.webp') | rel }}" alt="{{ y.name }}" title="{{ y.name }}" width="144" height="144" loading="lazy">{% endfor %}</span></p>{% endif %}{% endfor %}
 </li>
 {% endfor %}

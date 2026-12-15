@@ -5,7 +5,7 @@ summary: "Genshin Impact 7.3 banners: Anastasya and Danica from December 16 with
 keyword: Genshin Impact next banners
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-12T20:13:49Z'
+updated_at: '2026-12-16T01:30:00Z'
 genres:
 - rpg
 platforms:
@@ -17,15 +17,15 @@ titles:
 topics:
 - gacha
 tier: 3
-review_by: '2026-12-16'
+review_by: '2027-01-05'
 sources:
 - title: Version 7.3 Event Wishes Notice - Phase I
   url: https://www.hoyolab.com/article/47788145
+  primary: true
 - title: 'HoYoLAB: Version 7.3 "The World She Loves" New Weapon Overview'
   url: https://www.hoyolab.com/article/47722989
 - title: Version 7.2 Event Wishes Notice - Phase II
   url: https://www.hoyolab.com/article/47494924
-  primary: true
 - title: "HoYoverse press release: Genshin Impact Version 7.3, No Turning Back as Teyvat's Final Battle Begins"
   url: https://www.sakuraindex.jp/press-releases/genshin-impact-version-7-3-no-turning-back-as-teyvats-final-battle-begins/
 - title: Version 7.2 Event Wishes Notice - Phase I
@@ -127,38 +127,30 @@ banner_tracker:
 
 ## Next Genshin Impact banners
 
-The next Genshin Impact banners arrive with Version 7.3 on 16 December: Anastasya and Danica first, then Nicole and Varka. Until then, Zibai and Linnea are the ones to pull for, and the page below tracks every banner since Luna IV so you can see who is overdue a rerun.
+The current Genshin Impact banners are Anastasya and Danica, the two new 5-stars of Version 7.3. Both open after the update on December 16 and run until January 5, 2027 at 17:59 server time, and Nicole and Varka rerun after them in Phase II. The tracker below covers every banner since Luna IV, so you can see who is overdue a rerun.
 
 {% include "genshin-wish-v4.njk" %}
 
-## Boosted 4-stars and shared pity
+## Anastasya and Danica in Version 7.3 Phase I
 
-Both character banners boost the same three 4-stars: Illuga (Geo), Aino (Hydro) and Ningguang (Geo). Zibai's and Linnea's banners also share one pity counter, so every pull on either one counts towards your next guarantee. Pulls on Epitome Invocation or the Chronicled Wish don't.
-
-## Version 7.3 banners: Anastasya, Danica, Nicole and Varka
-
-HoYoverse has confirmed the Version 7.3 lineup. Anastasya (5-star Cryo, Bow) and Danica (5-star Electro, Claymore) share the first phase of Event Wishes, which opens after the update on 16 December and closes on January 5, 2027 at 17:59 server time. Nicole and Varka rerun in the second phase.
+Anastasya (5-star Cryo, Bow) leads "Darkest Night Turns to Dawn" and Danica (5-star Electro, Claymore) leads "In the Pale Star's Service", and both are event-exclusive, so neither joins the standard Wanderlust Invocation.
 
 Both new characters are built around Stellar-Conduct reactions, so they're meant to share a team. Anastasya can support from off-field or play as a burst damage dealer. Danica lowers enemies' Cryo and Electro RES, then either shields the active character or deals damage herself. Our [Version 7.3 recap](/news/genshin-impact-7-3-the-world-she-loves-anastasya-danica.html) covers both kits.
 
-Two new 5-star weapons arrive through wishes in 7.3. Silverdawn, a bow, raises ATK and Stellar Glimmer reaction CRIT DMG and restores Energy on Stellar Glimmer reactions, the reaction Anastasya's Burst boosts. Torrents of Spring, a claymore, raises ATK and Stellar-Conduct reaction DMG for the active party member, the reaction Danica's Skill deals. Both are event-exclusive and never join the standard Wanderlust Invocation. Claymore users who don't want to pull also get Blazing Lionfang, a free 4-star from the "The Wind's Refrain, the Flower's Name" event.
+## Boosted 4-stars and shared pity
 
-The Phase I wish notice fills in the rest. Both character banners boost the same three 4-stars: Alyosha (Electro), Layla (Cryo) and Sucrose (Anemo), and they share one pity counter like every pair before them. Silverdawn and Torrents of Spring share the first Epitome Invocation, with Breezeborne Refrain (Bow) as its event-exclusive 4-star weapon alongside Lion's Roar, Rainslasher, Favonius Lance and Sacrificial Fragments. The Phase I notice lists no Chronicled Wish. The countdowns above switch to the 7.3 banners once they open on December 16.
+Both character banners boost the same three 4-stars: Alyosha (Electro), Layla (Cryo) and Sucrose (Anemo). Anastasya's and Danica's banners share one pity counter, so every pull on either one counts towards your next guarantee, while pulls on Epitome Invocation don't.
 
-## Version 7.2 weapon and Chronicled Wish pools
+## Silverdawn and Torrents of Spring on the weapon banner
 
-| Pool | Featured 5-star items |
-|---|---|
-| Epitome Invocation | Lightbearing Moonshard (Sword), Golden Frostbound Oath (Bow) |
-| Chronicled Wish characters | [Varesa](/hub/builds/genshin-impact-varesa-build.html), [Chasca](/hub/builds/genshin-impact-chasca-build.html), [Xilonen](/hub/builds/genshin-impact-xilonen-build.html), [Mualani](/hub/builds/genshin-impact-mualani-build.html), [Kinich](/hub/builds/genshin-impact-kinich-build.html) |
-| Chronicled Wish weapons | Vivid Notions, Astral Vulture's Crimson Plumage, Peak Patrol Song, Surf's Up, Fang of the Mountain King |
+Silverdawn, a bow, raises ATK and Stellar Glimmer reaction CRIT DMG and restores Energy on Stellar Glimmer reactions, the reaction Anastasya's Burst boosts. Torrents of Spring, a claymore, raises ATK and Stellar-Conduct reaction DMG for the active party member, the reaction Danica's Skill deals, so pick your target with Epitomized Path before you pull.
 
-Epitome Invocation also boosts Portable Power Saw, Range Gauge, Sacrificial Sword, Favonius Lance and Eye of Perception. Select your intended 5-star weapon with Epitomized Path before committing pulls.
+Breezeborne Refrain (Bow) is the event-exclusive 4-star weapon, boosted alongside Lion's Roar, Rainslasher, Favonius Lance and Sacrificial Fragments. Claymore users who don't want to pull also get Blazing Lionfang, a free 4-star from the "The Wind's Refrain, the Flower's Name" event.
 
-The Natlan pool's 4-star characters are Ifa, Iansan, Ororon and Kachina. Its limited 4-star weapons include Sturdy Bone, Fruitful Hook, Mountain-Bracing Bolt, Waveriding Whirl and Flower-Wreathed Feathers. A separate set of guarantee rules applies: Chronicled Wish and Lightrace Wish share their counter with each other, independently of Character Event Wish and Weapon Event Wish. The [Natlan Chronicled Wish pull guide](/hub/guides/genshin-impact-names-forged-beneath-blazing-skies-pull-guide.html) compares the five featured characters for different account needs.
+The Phase I notice lists no Chronicled Wish, and the Version 7.2 pools, including Zibai, Linnea and the Natlan Chronicled Wish, stay in the history above with links to their official notices.
 
 ## Planning your next pulls
 
-The deadline that matters is your account server's, not your own time zone. All four banners end at the same server time, which means Asia and TW, HK, MO lose them 13 hours before America. Pick your server in the tracker above to see your own countdown.
+The deadline that matters is your account server's, not your own time zone. All three banners end at the same server time, which means Asia and TW, HK, MO lose them 13 hours before America. Pick your server in the tracker above to see your own countdown.
 
-Saving for Anastasya or Danica? Keep your Fates for the character banner, because weapon and Chronicled Wish pulls don't move that pity. For cost planning, use our [Genshin Impact pity and guarantee guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html). The [event calendar](/hub/events/genshin-impact-events.html) and [redeem codes tracker](/hub/codes/genshin-impact-codes.html) list the extra Primogems you can still collect before this phase ends.
+Pulling for Anastasya or Danica, or saving for Nicole and Varka? Keep your Fates for the character banner, because weapon pulls don't move that pity. For cost planning, use our [Genshin Impact pity and guarantee guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html). The [event calendar](/hub/events/genshin-impact-events.html) and [redeem codes tracker](/hub/codes/genshin-impact-codes.html) list the extra Primogems you can still collect before this phase ends.

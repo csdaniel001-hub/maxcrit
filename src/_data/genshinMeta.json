@@ -9,7 +9,7 @@
   "Anastasya": {
    "slug": "anastasya",
    "element": "Cryo",
-   "weapon": null,
+   "weapon": "Bow",
    "rarity": 5
   },
   "Arlecchino": {
@@ -51,7 +51,7 @@
   "Danica": {
    "slug": "danica",
    "element": "Electro",
-   "weapon": null,
+   "weapon": "Claymore",
    "rarity": 5
   },
   "Diluc": {
@@ -521,6 +521,16 @@
   },
   "Wolf's Gravestone": {
    "slug": "wolfs-gravestone",
+   "type": "Claymore",
+   "rarity": 5
+  },
+  "Silverdawn": {
+   "slug": "silverdawn",
+   "type": "Bow",
+   "rarity": 5
+  },
+  "Torrents of Spring": {
+   "slug": "torrents-of-spring",
    "type": "Claymore",
    "rarity": 5
   }
