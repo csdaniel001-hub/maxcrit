@@ -100,3 +100,6 @@
 - { label: "OUTERPLANE coupon OUTERLETTER26DEC (1,500 Ether)", game: outerplane, ends: "2026-12-31T14:59:00Z", url: "/news/outerplane-chaos-rift-eased-1500-ether-coupon.html", kind: code }
 - { label: "P5X Ayaka Sakai rerun and 7 Platinum Ticket login bonus", game: persona-5-the-phantom-x, ends: "2026-12-23T21:59:00Z", url: "/news/persona-5-the-phantom-x-version-5-0-bring-to-light-motoha-aran.html", kind: banner }
 - { label: "P5X Shieldmaiden Motoha banner", game: persona-5-the-phantom-x, ends: "2027-01-07T01:59:00Z", url: "/news/persona-5-the-phantom-x-version-5-0-bring-to-light-motoha-aran.html", kind: banner }
+- { label: "War Thunder Mobile Fight Club Season 1 ends", game: war-thunder-mobile, ends: "2026-12-24T09:00:00Z", url: "/news/war-thunder-mobile-fight-club-clan-leagues-winter-battles.html", kind: event }
+- { label: "War Thunder Mobile Winter Battles tasks and Event Pass end", game: war-thunder-mobile, ends: "2026-12-25T10:00:00Z", url: "/news/war-thunder-mobile-fight-club-clan-leagues-winter-battles.html", kind: event }
+- { label: "War Thunder Mobile winter store closes", game: war-thunder-mobile, ends: "2027-01-05T10:00:00Z", url: "/news/war-thunder-mobile-fight-club-clan-leagues-winter-battles.html", kind: event }

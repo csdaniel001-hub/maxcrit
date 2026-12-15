@@ -1,0 +1,7 @@
+# Verification: war-thunder-mobile-fight-club-clan-leagues-winter-battles (Tier 1)
+Sources: wtmobile.com/en/news/1440 "A New Era of Ratings" and /news/1437 "Winter Battles 2026-2027", both December 10, 2026 (Mira's links had chatgpt utm tags, removed).
+- Fight Club: S1 Dec 10 - Dec 24 09:00 GMT; 1,000 Golden Eagles per campaign, unlimited; target rank; scoring rules (min +5, up to 4x; avg -50, min 5, cap 2x; no loss below 1,500; leaving wounded/crash = death; aircraft kills in tank/naval excluded; naval most damage; +5% first daily; +5%/day; ~10% repeat penalty; event modes excluded); rewards tiers copied; bottom 50% lose stake; next season starts at 50%.
+- Clan Leagues: Dec 17 (no time), 5 clans (sometimes 4), alternating training/battle weeks starting with training, 8 members must log in in training; rewards not listed.
+- Winter Battles: tasks/pass Dec 10-25 10:00 GMT, store until Jan 5 10:00 GMT; 200 start points, 8 aircraft 0-300 points once each; airship win rule; 20 mm/bombs/rockets; 69,980 pass points and 384,000 Silver Lions; trophies + 5 Lollipops; E-100 VII, Alsace V, F11F-1 Tiger X; no auto conversion. Source names bonds inconsistently (New Year/Anniversary/Holiday); "New Year Bonds" used.
+- GMT treated as UTC for timers (three added).
+- Game entry: store links from wtmobile.com; icon from App Store. Image: App Store screenshot #2 (og:images are 800x580, below the 1000 px minimum).
