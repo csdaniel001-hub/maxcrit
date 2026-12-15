@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/4f/2c
 image_source: "https://apps.apple.com/us/app/star-trek-fleet-command/id1427744264"
 image_credit: "Scopely / Paramount"
 image_alt: "Official App Store screenshot of Star Trek Fleet Command"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Scopely's Season 1 Episode 2 for Star Trek Fleet Command, Outbreak: Zero Sum, went live on December 10. It's built around a new kind of enemy, the Polaron Solo Squadrons, along with the officers, building and research to fight them.

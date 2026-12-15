@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/db/63/61
 image_source: "https://apps.apple.com/us/app/doomsday-ls-x-dune-part-3/id1552206075"
 image_credit: "IGG"
 image_alt: "Official App Store screenshot of Doomsday: LS x Dune: Part 3"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 IGG released version 1.64.0 of Doomsday: Last Survivors on December 15. Most of the update reworks Rustwaste Conquest, the cross-server alliance battlefield, and it also overhauls automatic rallies. The update was live on the UK, Canadian, Australian and Singapore App Stores on release day, while the US listing still showed the previous version, so it may reach your store a little later.
