@@ -1259,3 +1259,10 @@ world-of-tanks-blitz:
   appstore: "https://apps.apple.com/us/app/world-of-tanks-blitz/id859204347"
   googleplay: "https://play.google.com/store/apps/details?id=net.wargaming.wot.blitz"
   status: "Live"
+pikmin-bloom:
+  name: "Pikmin Bloom"
+  publisher: "Scopely (developed with Nintendo)"
+  official: "https://pikminbloom.com/en/"
+  appstore: "https://apps.apple.com/us/app/pikmin-bloom-walking-game/id1556357398"
+  googleplay: "https://play.google.com/store/apps/details?id=com.nianticlabs.pikmin"
+  status: "Live"
