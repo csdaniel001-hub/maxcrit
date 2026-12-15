@@ -23,7 +23,7 @@ image_url: "https://game.kimetsu.com/app/assets/img/common/og-en.jpg"
 image_source: "https://game.kimetsu.com/app/en/"
 image_credit: "Koyoharu Gotoge / SHUEISHA, Aniplex, ufotable"
 image_alt: "Official key art for Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Aniplex revealed its Demon Slayer mobile game in a livestream on December 15. The game is called Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki (the store listing shortens it to Demon Slayer Mobile: Kengeki), and Aniplex calls it the first original smartphone game based on the anime. It's coming to iOS and Android in spring 2027, and pre-registration is open on the App Store and Google Play now.
