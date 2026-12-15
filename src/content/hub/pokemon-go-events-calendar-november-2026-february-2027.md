@@ -20,6 +20,7 @@ sources:
   - { title: "Pokémon GO: Winter Holiday 2026", url: "https://pokemongo.com/news/winter-holiday-2026" }
   - { title: "Pokémon GO: Chingling Hatch Day", url: "https://pokemongo.com/news/chingling-hatch-day-2026" }
   - { title: "Pokémon GO: New Year's 2027", url: "https://pokemongo.com/news/new-years-2027" }
+  - { title: "Pokémon GO: January Content Update", url: "https://www.pokemongo.com/news/monthly-content-update-jan2027" }
   - { title: "Pokémon GO: Twilight Trails season page", url: "https://pokemongo.com/seasons/twilight-trails" }
 tldr:
   - "<b>November 28</b> is the big day: Clefable Super Mega Raid Day, 2:00 to 5:00 p.m. local time, on the uncapped GO Points weekend."
@@ -72,14 +73,17 @@ For December Community Day, evolving the featured Pokémon between Saturday 9:00
 
 | Date | What happens |
 |---|---|
-| Saturday, January 2 | Community Day Classic |
+| Saturday, January 2 | Community Day Classic: Treecko |
+| January 5 to January 11 | Winter Marathon: Warming Up |
+| January 6 to February 2 | Shadow Palkia in Shadow Raids (Shadow Dialga until January 5) |
 | Saturday, January 9 | Super Mega Raid Day |
 | Saturday, January 16 | Community Day |
+| January 19 to January 25 | Gone Fishing |
 | Saturday, January 23 | Max Battle Day |
 | Saturday, January 30 | Super Mega Raid Day |
 | Saturday, February 6 | Community Day |
 
-The featured Pokémon for these days are announced closer to each event. [Next season's dates in full]({{ '/news/pokemon-go-community-day-dates-december-2026-february-2027.html' | rel }}).
+Raid bosses, Max Battles and Spotlight Hours for January are in our [January 2027 schedule]({{ '/news/pokemon-go-january-2027-events-raids-one-tap-appraisal.html' | rel }}). The featured Pokémon for the other days are announced closer to each event. [Next season's dates in full]({{ '/news/pokemon-go-community-day-dates-december-2026-february-2027.html' | rel }}).
 
 ## What costs money, and what is free
 
