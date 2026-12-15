@@ -1313,3 +1313,17 @@ shop-titans:
   appstore: "https://apps.apple.com/us/app/shop-titans-fantasy-crafting/id1361253233"
   googleplay: "https://play.google.com/store/apps/details?id=com.ripostegames.shopr"
   status: "Live"
+disney-magic-kingdoms:
+  name: "Disney Magic Kingdoms"
+  publisher: "Gameloft"
+  official: "https://www.disney-magic-kingdoms.com/"
+  appstore: "https://apps.apple.com/us/app/disney-magic-kingdoms/id731592936"
+  googleplay: "https://play.google.com/store/apps/details?id=com.gameloft.android.ANMP.GloftDYHM"
+  status: "Live"
+simcity-buildit:
+  name: "SimCity BuildIt"
+  publisher: "Electronic Arts"
+  official: "https://www.ea.com/games/simcity/simcity-buildit"
+  appstore: "https://apps.apple.com/us/app/simcity-buildit/id913292932"
+  googleplay: "https://play.google.com/store/apps/details?id=com.ea.game.simcitymobile_row"
+  status: "Live"
