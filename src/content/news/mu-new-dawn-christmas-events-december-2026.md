@@ -18,7 +18,7 @@ image_url: "https://mu-newdawn.playpark.com/wp-content/uploads/2026/12/12.17_Art
 image_source: "https://mu-newdawn.playpark.com/en-sea/patch-notes-12-16-26/"
 image_credit: "PlayPark / Webzen"
 image_alt: "Official MU New Dawn December 17 patch notes art from PlayPark"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 MU New Dawn, PlayPark's Southeast Asian release of the MU MMORPG, brings its Christmas events in on December 17. They run until December 30 in two waves, and they only appear on servers that have been open for at least 15 days.

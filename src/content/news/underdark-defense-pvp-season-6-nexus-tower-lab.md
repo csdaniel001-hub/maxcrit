@@ -18,7 +18,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4
 image_source: "https://store.steampowered.com/app/4212280"
 image_credit: "LiberalDust"
 image_alt: "Official Underdark: Defense title screen with the Eternal Flame"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Underdark: Defense, the one-handed tower defense game about keeping the Eternal Flame alive, started PvP Season 6 on December 16 at 00:00 KST (December 15, 15:00 UTC). The season runs until January 16 at 00:00 KST, which is January 15 at 15:00 UTC.
