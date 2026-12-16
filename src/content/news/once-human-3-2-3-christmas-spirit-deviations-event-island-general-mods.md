@@ -21,7 +21,7 @@ image_url: "https://r.res.easebar.com/pic/20261216/12e9356a-80eb-4b81-a690-85b5f
 image_source: "https://www.oncehuman.game/news/update/20261216/40780_1323066.html"
 image_credit: "NetEase Games / Starry Studio"
 image_alt: "The decorated Wish Tree on Event Island in Once Human's Christmas update"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Once Human's Version 3.2.3 update goes live after maintenance on December 16 at 3:00 PM PT (23:00 UTC), with about two hours of downtime on PC, Android and iOS. It is the Christmas patch: three festive Deviations, a limited deer for your Territory, a month of holiday events and a new way to pick the Mods you are missing. Everyone gets Starchrom ×1,000, Mitsuko's Mark ×100, a Stardust Secret Crate - S16 (Epic) and Mod Dust ×100 once maintenance ends.

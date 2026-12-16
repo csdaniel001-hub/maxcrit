@@ -19,7 +19,7 @@ image_url: "https://img.konami.com/games_cms/promo/eu/uploads/starleap_endcut_4k
 image_source: "https://www.konami.com/games/eu/en/topics/19390/"
 image_credit: "KONAMI"
 image_alt: "Official Suikoden STAR LEAP pre-registration key art from KONAMI"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Suikoden is coming to phones. KONAMI opened pre-registration for Suikoden STAR LEAP on the App Store and Google Play on December 15, 2026. It is the first mobile game in the series, built on pixel art and turn-based battles, and KONAMI hasn't set a launch date yet. A Steam version is also planned, with its release schedule to follow later.

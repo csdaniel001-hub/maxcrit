@@ -20,7 +20,7 @@ image_url: "https://cdn-gpd.x-plarium.com/browser/fragment-event/jaxios-zale.web
 image_source: "https://fragment.raidshadowlegends.com/"
 image_credit: "Plarium"
 image_alt: "Official Jaxios Zale key art from Plarium's Fusion Event Calendar"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 RAID: Shadow Legends has a new Legendary Champion to fuse. Jaxios Zale sits in the Portal from December 14 to December 31, and the recipe is the classic two-step one: four Verak the Torns make Jaxios, and each Verak the Torn is fused from four Pack Brigands. That is 16 Pack Brigands in total if you fuse every Verak yourself.
