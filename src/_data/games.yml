@@ -1347,3 +1347,9 @@ suikoden-star-leap:
   appstore: "https://apps.apple.com/us/app/suikoden-star-leap-fantasy-rpg/id6746180100"
   googleplay: "https://play.google.com/store/apps/details?id=jp.konami.suikoden.starleap"
   status: "Pre-registration open"
+asvald-the-unseen:
+  name: "ASVALD: THE UNSEEN"
+  publisher: "Com2uS Holdings"
+  official: "https://asvald.com2us.com/en"
+  googleplay: "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal"
+  status: "Pre-registration open"

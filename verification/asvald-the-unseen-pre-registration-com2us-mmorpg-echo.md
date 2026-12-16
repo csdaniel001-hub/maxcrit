@@ -1,0 +1,9 @@
+# ASVALD: THE UNSEEN pre-registration (verification)
+
+Written by Claude on 2026-12-16 from Mira's additional December 16 batch.
+
+Google Play listing (read in the browser): pre-registration open; Asvald under the monstrous Edax (not used, the official site says Beasts); Rose daughter of Kael; Echo AI companion, Hyper Mode auto-hunting, field and dungeon scheduling, up to 8 hours offline; manual dodge and parry in auto-battle; boss telegraphs and phase transitions; Field Bosses, World Bosses, Guild Raids with asynchronous participation; five heroes and weapons; 100-floor Tower of Challenge, Rifts, three dungeon types, crafting, player-to-player marketplace; free to play with optional purchases; English, Korean, Japanese, Simplified and Traditional Chinese; Android 12 / 8 GB minimum, Android 15 / 12 GB recommended.
+Official site asvald.com2us.com/en: story (Beasts, Kael, Karl, Rose, Leon, Crystal, Gareth) and class descriptions. Luna's weapon differs (Play: staff, site: wand), so the article gives no weapon for her.
+Not on an official page we could read: PC version and pre-registration rewards (Skin Summon Ticket, Mount Summon Ticket). Both come from Com2uS Holdings' December 16 announcement as relayed by Digital Today, MMOHuts, GNN and goha; attributed in the text (the stylecheck attribution warning is intentional). No App Store listing found via iTunes search, so games.yml has no appstore link.
+Mira's "Dark fantasy... creatures called Edax" partly kept (setting described with the official site's "Beasts"); "Android pre-registration is already accessible" confirmed. Developer name spelled three different ways in press (UTPLUS / UTPlus / Uplus), so not named.
+Image: Google Play gameplay screenshot #6 (Com2uS Holdings). The key art and other store art are near-photoreal human renders and were not used.
