@@ -18,7 +18,7 @@ sources:
   primary: true
 published_at: "2026-12-05T21:40:21Z"
 tier: 2
-review_by: '2026-12-16'
+review_by: '2026-12-31'
 tldr:
 - Hosts can now combine five event types with time or region triggers, including scheduled treasure hunts.
 - The standard Custom Server limit is 2,500 Territories, with up to 10 per member.

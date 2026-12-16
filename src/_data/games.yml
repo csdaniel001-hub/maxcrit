@@ -1340,3 +1340,10 @@ kards:
   official: "https://www.kards.com/"
   appstore: "https://apps.apple.com/us/app/kards-the-ww2-card-game/id1595845063"
   status: "Live"
+suikoden-star-leap:
+  name: "Suikoden STAR LEAP"
+  publisher: "KONAMI"
+  official: "https://www.konami.com/games/suikoden/star_leap/us/en-us/"
+  appstore: "https://apps.apple.com/us/app/suikoden-star-leap-fantasy-rpg/id6746180100"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.konami.suikoden.starleap"
+  status: "Pre-registration open"
