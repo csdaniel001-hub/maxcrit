@@ -110,3 +110,4 @@
 - { label: "Claim old Power of Calamity season rewards", game: solo-leveling-arise, ends: "2026-12-16T23:50:00Z", url: "/news/solo-leveling-arise-december-17-update-choi-jong-in-falsehoods-sacrifice.html", kind: claim }
 - { label: "Maintenance compensation (Essence Stones x500)", game: solo-leveling-arise, ends: "2026-12-18T14:59:00Z", url: "/news/solo-leveling-arise-december-17-update-choi-jong-in-falsehoods-sacrifice.html", kind: claim }
 - { label: "Code 2026_YEAR3ND", game: solo-leveling-arise, ends: "2027-01-13T23:59:00Z", url: "/news/solo-leveling-arise-december-17-update-choi-jong-in-falsehoods-sacrifice.html", kind: code }
+- { label: "PvP Season 6", game: underdark-defense, ends: "2027-01-15T15:00:00Z", url: "/news/underdark-defense-pvp-season-6-nexus-tower-lab.html", kind: event }

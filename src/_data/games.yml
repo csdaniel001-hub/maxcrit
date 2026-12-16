@@ -1353,3 +1353,15 @@ asvald-the-unseen:
   official: "https://asvald.com2us.com/en"
   googleplay: "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal"
   status: "Pre-registration open"
+underdark-defense:
+  name: "Underdark: Defense"
+  publisher: "LiberalDust"
+  official: "https://apps.apple.com/us/app/underdark-defense/id6482025287"
+  appstore: "https://apps.apple.com/us/app/underdark-defense/id6482025287"
+  status: "Live"
+mu-new-dawn:
+  name: "MU New Dawn"
+  publisher: "PlayPark"
+  official: "https://mu-newdawn.playpark.com/en-sea/"
+  appstore: "https://apps.apple.com/sg/app/mu-new-dawn/id6744737615"
+  status: "Live in Southeast Asia"

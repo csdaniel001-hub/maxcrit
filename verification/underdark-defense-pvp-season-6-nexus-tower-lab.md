@@ -1,0 +1,5 @@
+# Underdark: Defense PvP Season 6 (verification)
+
+Written by Claude on 2026-12-16 from Mira's additional December 16 batch. Source: App Store release notes for version 3.5.9 (Dec 14, 2026), read via the iTunes lookup API: Tower Lab (Inventory, Tower, spare pieces from Lv. 25 towers, several stats at once), Practice equipment and DPS comparison, smoother co-op with an option to reduce ally attack effects, PvP Season 6 2026-12-16 00:00 to 2027-01-16 00:00 KST (= 2026-12-15 15:00 to 2027-01-15 15:00 UTC), own Nexus on identical maps, drag the top half of the screen to scout. Game description (Eternal Flame, one-handed play) from the App Store listing.
+Developer: App Store seller SeungHo Chung; Google Play and Steam list the studio as LiberalDust (games.yml uses LiberalDust). Android availability from Google Play event pages; package id not verified, so no googleplay link.
+Image: App Store has portrait screenshots only; used the official Steam store screenshot (title screen, app 4212280, same game), credited to LiberalDust.
