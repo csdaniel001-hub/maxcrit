@@ -1,0 +1,6 @@
+# Azur Lane To You, My Hero (verification)
+
+Written by Claude on 2026-12-16 from Mira's press-wire batch. Source: official Maintenance Notice 12/16 12 A.M. (UTC-7), read in full in the browser.
+Confirmed: event, characters, skins 12/16 to 1/6 11:59 PM UTC-7 (= 2027-01-07 06:59 UTC); PT shop exchange (Le Fantasque, Clemenceau META) and accumulated-PT reward (Chevalier Paul) until 1/13 11:59 PM UTC-7 (= 2027-01-14 06:59 UTC); Le Fantasque "limited UR", My Inspiration (UR Voucher) sources, 2 exchanges, affinity starts at Crush; Paraclete Crystals exchange incl. Clemenceau META; Story Mode Wisdom Cube x5; rate-ups Normandie, Georges Leygues, Cassard, Clemenceau META in pool; Normandie 1.2%, extra copy per 200 builds up to 4 times, not affected by drops, no carry-over; St. Louis Retrofit permanent; side events and their rewards; rental outfits; Keepsake feature; compensation Coin/Oil x5200 for accounts created before maintenance.
+Not used: Mira's "two Ultra Rare shipgirls" for Normandie (the notice doesn't state Normandie's rarity); "Iris Libre" (only a FleetChat group name).
+Image: Google Play landscape screenshot (Yostar / Manjuu), generic gameplay; the notice has no event art, and the Play feature graphic is already used twice.

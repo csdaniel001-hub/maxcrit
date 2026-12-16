@@ -1,0 +1,6 @@
+# Roblox pre-roll ads (verification)
+
+Written by Claude on 2026-12-16 from Mira's press-wire batch. Source: Roblox Developer Forum announcement "Pre-Roll Ads: A New Way to Earn on Roblox" (read in the browser, incl. the December 14 update and FAQs): rollout from December 15 to a small percentage of mobile (iOS, Android) players in free-to-play games; monitoring over the next few weeks before expanding; more surfaces to follow; skippable after 5 seconds; Paid Access games and Roblox Plus subscribers excluded; brand content under moderation, Community Standards, Advertising Standards, age-appropriateness guidelines; 70% revenue share in Earned Robux, same as Rewarded Video; no setup; "applies the same way to every free-to-play game"; games needing join adjustments see ads from February 15, 2027; Studio playtesting via PlayerEmulator; RFY signals start after the ad.
+Not used: Mira's "developers cannot opt their experiences out" (the post has no opt-out wording either way); the FAQ's "first payouts by January 25, 2026" (year looks like a typo).
+Image: the post's own header shows a real person, so not used; official App Store screenshot (Roblox Corporation) of a game page instead.
+Genre: simulation is a stand-in; Roblox is a platform (open question with Daniel on excluding platforms from genre boxes).
