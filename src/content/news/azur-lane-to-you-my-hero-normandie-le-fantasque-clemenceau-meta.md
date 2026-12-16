@@ -22,7 +22,7 @@ image_url: "https://play-lh.googleusercontent.com/AoQnxNfAKpYOxXGK81_DBTAv4cF_os
 image_source: "https://play.google.com/store/apps/details?id=com.YoStarEN.AzurLane"
 image_credit: "Yostar / Manjuu"
 image_alt: "Official Azur Lane screenshot of a shipgirl's gear and stats screen"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Azur Lane's new event, To You, My Hero, went live after maintenance on December 16 on Android and iOS. The event, its build pool and its skins run until January 6 at 11:59 PM UTC-7, which is January 7 at 06:59 UTC, and the PT shop and accumulated-PT rewards stay open for one more week, until January 14 at 06:59 UTC.

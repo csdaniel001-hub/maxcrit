@@ -18,7 +18,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fa/87/52
 image_source: "https://apps.apple.com/us/app/roblox/id431946152"
 image_credit: "Roblox Corporation"
 image_alt: "Official App Store screenshot of Roblox"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Roblox has started playing video ads before free-to-play experiences on phones. The rollout began on December 15 for a small percentage of mobile players on iOS and Android, and Roblox says it will watch how it performs over the next few weeks before expanding it to more games and players. More surfaces than mobile are planned to follow.

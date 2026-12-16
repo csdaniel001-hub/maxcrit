@@ -1,0 +1,4 @@
+# State of Survival x Dead by Daylight (verification)
+
+Written by Claude on 2026-12-16 (found in FunPlus's newsroom while checking Mira's DC: Dark Legion lead). Source: FunPlus announcement (published Dec 15, 2026 15:00 UTC, modified Dec 16): Dwight Fairfield (Infantry), Meg Thomas (Hunter), Feng Min (Rider) as the Dawn Squad, a Special Operative squad; Stranger in The Fog (Solo and Alliance); Escape the Hospital, 3-vs-1 turn-based board game; Escape Through The Fog running challenge needing the Escape Flashlight; Bound by The Fog, Radiant upgrade at 100% progression. The page's feature list names the mini-games differently (Escape The Ward / Escape The Fog); the article uses the event section's names. No end date or killer names given, so none stated.
+Image: FunPlus's own crossover key art (1920x1080), credited FunPlus / Behaviour Interactive; realistic renders of fictional characters, approved by Daniel on Dec 16.
