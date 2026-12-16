@@ -1365,3 +1365,8 @@ mu-new-dawn:
   official: "https://mu-newdawn.playpark.com/en-sea/"
   appstore: "https://apps.apple.com/sg/app/mu-new-dawn/id6744737615"
   status: "Live in Southeast Asia"
+power-rangers-legacy-wars:
+  name: "Power Rangers: Legacy Wars"
+  publisher: "nWay"
+  official: "https://playlegacywars.com/"
+  status: "Shutting down December 31, 2026"
