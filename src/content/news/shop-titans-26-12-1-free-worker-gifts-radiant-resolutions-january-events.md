@@ -18,7 +18,7 @@ image_url: "https://images.ctfassets.net/qiw88dn0iais/7xYatTJl9kLjwUfIx9V5WT/b3c
 image_source: "https://playshoptitans.com/news/version-26-12-1-release-notes"
 image_credit: "Kabam"
 image_alt: "Radiant Resolutions rewards: Festive Key, New Year Clock and Shooting Star Bow blueprint"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Shop Titans' version 26.12.1, released on December 15, is a small update that mostly sets up the next five weeks. The part you will notice first starts on December 17: until December 28, city workers will now and then stop by your shop and offer their goods for free, and a holiday seasonal collection runs over the same days. The city and the shop lawn stay snowed in and decorated until January 26, 2027.
