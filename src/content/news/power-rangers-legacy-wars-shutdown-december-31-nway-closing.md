@@ -20,7 +20,7 @@ image_url: "https://playlegacywars.com/wp-content/uploads/2026/12/PRLW-Image.png
 image_source: "https://playlegacywars.com/official-announcement-the-sunset-of-power-rangers-legacy-wars/"
 image_credit: "nWay / Hasbro"
 image_alt: "Official Power Rangers: Legacy Wars art with Rangers and villains"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Power Rangers: Legacy Wars has two weeks left, with its gameplay servers shutting down on December 31, 2026. In a farewell post on December 12, Team nWay said the game is closing because nWay, the studio behind it, is shutting down. Legacy Wars ran for nine years and reached nearly 120 million downloads.
