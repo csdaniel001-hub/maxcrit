@@ -1,7 +1,7 @@
 ---
 title: 'Solo Leveling:Arise codes (December 2026): every reported code and reward'
 seo_title: 'Solo Leveling:Arise codes: December 2026 rewards'
-summary: 8 reported Solo Leveling:Arise codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+summary: 9 Solo Leveling:Arise codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
 keyword: Solo Leveling:Arise codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -20,6 +20,8 @@ sources:
   url: https://keygold.gg/blog/detail/solo-leveling-arise-codes
 - title: genzgamecode.com
   url: https://genzgamecode.com/games/solo-leveling-arise/
+- title: "Solo Leveling:ARISE: Developer Note: The 2026 Finale, and a New Beginning (code 2026_YEAR3ND)"
+  url: https://forum.netmarble.com/slv_en/view/13/111629
 - title: forum.netmarble.com
   url: https://forum.netmarble.com/slv_en/view/32/109972
 - title: coupon.netmarble.com
@@ -45,6 +47,7 @@ Trackers provided the coupons for this December 1, 2026 list. Coupons may be dea
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `2026_YEAR3ND` | 10 Seals of Unity; 200 Polish of Change; 300 Dungeon Entry Keys; 2 Time Crystal; 200 Mark of Time Ⅱ (official developer note) | Jan 13, 2027, 23:59 UTC |
 | `THALIACODEROSSI` | 10 Custom Draw Tickets | No end date given |
 | `NOVUDCOUP` | 10 Custom Draw Tickets | No end date given |
 | `DALUGOPLAYNOW` | 100 Dungeon Entry Keys; 200 Polish of Change | No end date given |

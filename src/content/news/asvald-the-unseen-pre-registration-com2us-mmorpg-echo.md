@@ -21,7 +21,7 @@ image_url: "https://play-lh.googleusercontent.com/pcsb/AEecpha_s1w3W4WjaXAf8QZE_
 image_source: "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal"
 image_credit: "Com2uS Holdings"
 image_alt: "Official ASVALD: THE UNSEEN gameplay screenshot from Google Play"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Com2uS Holdings has opened pre-registration for ASVALD: THE UNSEEN, a free-to-play MMORPG built for people who can't play on a fixed schedule. The Google Play listing is live and the official site is up, and there is no release date yet.

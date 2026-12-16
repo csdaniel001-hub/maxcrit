@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c3/7c/e5
 image_source: "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277"
 image_credit: "Netmarble"
 image_alt: "Official App Store screenshot of Solo Leveling:Arise"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Solo Leveling:ARISE goes down for its December update on December 16 at 23:50 UTC, and maintenance is scheduled to run until 08:00 UTC on December 17. One thing can't wait until after it: once the update is in, Power of Calamity keeps rewards for only the two previous seasons, and any unclaimed season settlement rewards from October 22, 2026 or earlier are gone. If you have old seasons sitting there, claim them before 23:50 UTC tonight.

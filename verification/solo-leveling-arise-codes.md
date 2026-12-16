@@ -1,0 +1,1 @@
+- 2026-12-16: added 2026_YEAR3ND (Daniel approved) from the official December developer note; other codes not rechecked, updated_at left as is.
