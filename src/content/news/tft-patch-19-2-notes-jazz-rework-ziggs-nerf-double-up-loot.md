@@ -19,7 +19,7 @@ image_url: "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/dc4ba94f
 image_source: "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/"
 image_credit: "Riot Games"
 image_alt: "TFT patch 19.2 highlights chart listing buffed, nerfed, adjusted and new champions, traits, items and Augments"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Patch 19.2 is the first big balance patch of Prismatic Tour, and it's a long one: Riot says this is the last patch until the new year. The goal is to let more champions carry and make vertical traits worth playing.
