@@ -19,7 +19,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a6/35/21
 image_source: "https://apps.apple.com/us/app/mobile-legends-bang-bang-us/id6741568655"
 image_credit: "Moonton"
 image_alt: "Mobile Legends: Bang Bang App Store art announcing new Mage hero Dori"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Mobile Legends: Bang Bang's 2.2.38 patch opens Season 43 with a new hero and the biggest EXP Lane rework in a while. Moonton's designers say EXP Laners were often out-levelled by Junglers, so the patch moves EXP back to the lane and changes how most EXP Lane skills scale.
