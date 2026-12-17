@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/3a/af/46
 image_source: "https://apps.apple.com/us/app/world-conqueror-4/id1258468290"
 image_credit: "EasyTech"
 image_alt: "Official App Store screenshot of World Conqueror 4"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 EasyTech's World Conqueror 4 has a new mode. Version 3.6.1, released on December 16, adds Combat Simulation, starting with a scenario called White Plan.

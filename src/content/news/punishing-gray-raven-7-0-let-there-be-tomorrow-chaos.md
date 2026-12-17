@@ -18,7 +18,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b0/e2/b0
 image_source: "https://apps.apple.com/gb/app/punishing-gray-raven/id1571685286"
 image_credit: "Kuro Games"
 image_alt: "Official App Store screenshot of Punishing: Gray Raven"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Punishing: Gray Raven's 7th anniversary version, Let There Be Tomorrow, went live on December 17 as version 7.0. Its headline is Chaos, a new character with a Memory set of the same name, alongside the new weapon Atropos' Verdict and the new CUB Tyammat. The main story continues with a new chapter of the same name.

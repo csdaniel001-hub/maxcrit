@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/86/4c
 image_source: "https://apps.apple.com/us/app/swordartonline-integralfactor/id1347075404"
 image_credit: "Bandai Namco Entertainment"
 image_alt: "Official App Store screenshot of SwordArtOnline: IntegralFactor"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Sword Art Online: Integral Factor's version 3.2.6, released on December 16, raises the player level cap to 310. It is the biggest change in the update, and the new endgame gear matches it: the Lv. 295 Dark Black Series.
