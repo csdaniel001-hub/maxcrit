@@ -1370,3 +1370,17 @@ power-rangers-legacy-wars:
   publisher: "nWay"
   official: "https://playlegacywars.com/"
   status: "Shutting down December 31, 2026"
+sword-art-online-integral-factor:
+  name: "Sword Art Online: Integral Factor"
+  publisher: "Bandai Namco Entertainment"
+  official: "https://apps.apple.com/us/app/swordartonline-integralfactor/id1347075404"
+  appstore: "https://apps.apple.com/us/app/swordartonline-integralfactor/id1347075404"
+  googleplay: "https://play.google.com/store/apps/details?id=com.bandainamcoent.saoifww"
+  status: "Live"
+world-conqueror-4:
+  name: "World Conqueror 4"
+  publisher: "EasyTech"
+  official: "https://apps.apple.com/us/app/world-conqueror-4/id1258468290"
+  appstore: "https://apps.apple.com/us/app/world-conqueror-4/id1258468290"
+  googleplay: "https://play.google.com/store/apps/details?id=com.easytech.wc4.android"
+  status: "Live"
