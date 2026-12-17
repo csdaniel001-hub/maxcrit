@@ -1384,3 +1384,9 @@ world-conqueror-4:
   appstore: "https://apps.apple.com/us/app/world-conqueror-4/id1258468290"
   googleplay: "https://play.google.com/store/apps/details?id=com.easytech.wc4.android"
   status: "Live"
+maplestory-idle-rpg:
+  name: "MapleStory: Idle RPG"
+  publisher: "NEXON"
+  official: "https://forum.nexon.com/maplestoryidle/"
+  appstore: "https://apps.apple.com/us/app/maplestory-idle-rpg/id6739616715"
+  status: "Live"
