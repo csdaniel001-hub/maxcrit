@@ -19,7 +19,7 @@ image_url: "https://fn-creator-community-cdn.qstv.on.epicgames.com/1bb2994f-1ebe
 image_source: "https://communities.epicgames.com/thread/doomsday-descends-into-fortnite-reload/6scy"
 image_credit: "Epic Games"
 image_alt: "The Cauldron glowing green on the Reload Doomsday island in Fortnite Reload"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Fortnite Reload has a new island. Reload Doomsday brings back Castle Doom, Doomstadt and the Raft, adds the new X-Mansion, and builds the mode's matches around a race to become Doctor Doom.

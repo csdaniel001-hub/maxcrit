@@ -19,7 +19,7 @@ image_url: "https://dszw1qtcnsa5e.cloudfront.net/community/20261217/64979aa0-60f
 image_source: "https://forum.nexon.com/maplestoryidle/board_view?board=6675&thread=3606802"
 image_credit: "NEXON"
 image_alt: "Boss Raid: Pink Bean Chaos difficulty screen in MapleStory: Idle RPG"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 MapleStory: Idle RPG's December 17 update adds a new Boss Raid, a new equipment slot to fill from it, a harder Pink Bean with a race for the first 100 solo clears, and six weeks of holiday events.
