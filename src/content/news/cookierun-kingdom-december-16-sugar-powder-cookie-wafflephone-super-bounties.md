@@ -19,7 +19,7 @@ image_url: "https://static-platform.aghanim.com/news/02/0d/67/13/020d6713-8031-4
 image_source: "https://hub.cookierun-kingdom.com/news-hub/updates-hub/december-16-update-notice"
 image_credit: "Devsisters"
 image_alt: "Sugar Powder Cookie on the Castle of the Waiting Dawn chapter map in CookieRun: Kingdom"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 CookieRun: Kingdom's December 16 update sends GingerBrave's party toward the Witch's Castle and brings two new Cookies, a full rework of the affection system and a harder tier of Bounties.

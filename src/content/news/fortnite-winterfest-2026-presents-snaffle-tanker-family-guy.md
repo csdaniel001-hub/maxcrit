@@ -19,7 +19,7 @@ image_url: "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize
 image_source: "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
 image_credit: "Epic Games"
 image_alt: "Crackshot's Cabin in the snow among giant candy canes, with Sprites around a campfire, for Fortnite Winterfest 2026"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Fortnite Winterfest 2026 is live. From December 17 through January 8, Crackshot's Cabin is back with presents under the tree, snow and festive decor cover more than half of the map, and a glowing Candy Cane forest and a new crew of Sprites join the island.
