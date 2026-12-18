@@ -1390,3 +1390,15 @@ maplestory-idle-rpg:
   official: "https://forum.nexon.com/maplestoryidle/"
   appstore: "https://apps.apple.com/us/app/maplestory-idle-rpg/id6739616715"
   status: "Live"
+raven2:
+  name: "RAVEN2"
+  publisher: "Netmarble"
+  official: "https://ch.netmarble.com/Eng/Newsroom"
+  appstore: "https://apps.apple.com/us/app/raven2/id6448719154"
+  status: "Live"
+konosuba-machisuba:
+  name: "KonoSuba: Machisuba"
+  publisher: "KADOKAWA"
+  official: "https://konosuba-machisuba.com/"
+  appstore: "https://apps.apple.com/jp/app/id6783591351"
+  status: "Pre-order open in Japan; launches February 18, 2027"
