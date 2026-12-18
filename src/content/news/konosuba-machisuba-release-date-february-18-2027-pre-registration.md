@@ -20,7 +20,7 @@ image_url: "https://konosuba-machisuba.com/ogp.png"
 image_source: "https://konosuba-machisuba.com/"
 image_credit: "Natsume Akatsuki, Kurone Mishima / KADOKAWA / Konosuba Game Project"
 image_alt: "Machisuba key art with Kazuma, Aqua, Megumin and Darkness in the town of Axel"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The new KonoSuba game, Machisuba (まちすば), now has a release date. Its official site announced on December 18 that it launches on Thursday, February 18, 2027, and opened a pre-registration campaign. The full Japanese title is この素晴らしい世界に祝福を！～この愛すべき街に繁栄を！～.

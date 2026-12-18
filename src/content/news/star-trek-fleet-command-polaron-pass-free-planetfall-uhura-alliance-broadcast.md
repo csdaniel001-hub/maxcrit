@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/4f/2c
 image_source: "https://apps.apple.com/us/app/star-trek-fleet-command/id1427744264"
 image_credit: "Scopely / Paramount"
 image_alt: "Official App Store screenshot of Star Trek Fleet Command"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Scopely has two updates for Star Trek Fleet Command this week as Outbreak: Zero Sum continues: a short Polaron Pass with a free officer, and a mid-episode patch with a new Alliance tool.

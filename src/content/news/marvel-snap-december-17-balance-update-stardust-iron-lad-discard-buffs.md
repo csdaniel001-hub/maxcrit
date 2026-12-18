@@ -19,7 +19,7 @@ image_url: "https://d2fstzkj6h0nvg.cloudfront.net/wp-content/uploads/2026/12/171
 image_source: "https://marvelsnap.com/balance-update-december-17-2026/"
 image_credit: "Second Dinner / Marvel"
 image_alt: "MARVEL SNAP December 17, 2026 OTA graphic showing the changed cards"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Second Dinner's December 17 OTA is bigger than usual and mostly buffs. The team says it is going on holiday break, so the gap before the next balance update will be longer, and it packed more changes in to cover it. Four cards come down, and most of the rest are early-Series cards that newer players pick up first.

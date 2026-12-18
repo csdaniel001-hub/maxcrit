@@ -16,7 +16,7 @@ image_url: "https://channeln.gcdn.netmarble.com/channeln/Upload/ed0c0090-c637-40
 image_source: "https://ch.netmarble.com/Eng/Newsroom/Detail?bbs_code=1020&post_seq=7192&post_tag=RAVEN2"
 image_credit: "Netmarble"
 image_alt: "RAVEN2 major update key art announcing the 1v1 Arena tournament"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Netmarble's December update for RAVEN2 brings the game's first 1v1 tournament mode and a limited winter event.
