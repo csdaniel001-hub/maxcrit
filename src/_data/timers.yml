@@ -113,3 +113,4 @@
 - { label: "PvP Season 6", game: underdark-defense, ends: "2027-01-15T15:00:00Z", url: "/news/underdark-defense-pvp-season-6-nexus-tower-lab.html", kind: event }
 - { label: "To You, My Hero event and Normandie build pool", game: azur-lane, ends: "2027-01-07T06:59:00Z", url: "/news/azur-lane-to-you-my-hero-normandie-le-fantasque-clemenceau-meta.html", kind: event }
 - { label: "Le Fantasque and Clemenceau META PT shop exchange", game: azur-lane, ends: "2027-01-14T06:59:00Z", url: "/news/azur-lane-to-you-my-hero-normandie-le-fantasque-clemenceau-meta.html", kind: event }
+- { label: "War Thunder Mobile: Collector's Trophies XXXV ends", game: war-thunder-mobile, ends: "2026-12-24T10:00:00Z", url: "/news/war-thunder-mobile-collectors-trophies-xxxv-december-24.html", kind: event }

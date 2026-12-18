@@ -1,0 +1,28 @@
+---
+title: "War Thunder Mobile's Collector's Trophies XXXV runs until December 24 with the Chi-To Late, Type 61 and BTR-3E1"
+seo_title: "War Thunder Mobile Collector's Trophies XXXV"
+summary: "War Thunder Mobile's Collector's Trophies XXXV runs to December 24 at 10:00 GMT, with separate tank, ship and aircraft passes and three new tanks to win."
+keyword: "War Thunder Mobile Collector's Trophies"
+tier: 1
+genres: [action]
+platforms: [ios, android]
+titles: [war-thunder-mobile]
+sources:
+  - { title: "War Thunder Mobile: Collector's Trophies XXXV (December 17, 2026)", url: "https://wtmobile.com/en/news/1443", primary: true }
+type: short
+published_at: '2026-12-18T13:23:25Z'
+image: "/assets/img/war-thunder-mobile-collectors-trophies-xxxv-december-24.jpg"
+image_url: "https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_december_2026/17_collector_trophy35/histbox35_tank_en.jpg"
+image_source: "https://wtmobile.com/en/news/1443"
+image_credit: "Gaijin Entertainment"
+image_alt: "Collector's Trophy XXXV tank contents screen in War Thunder Mobile"
+image_status: "candidate"
+---
+
+War Thunder Mobile's Collector's Trophies XXXV event is live until December 24 at 10:00 GMT. It is a chance to pick up premium versions of blueprint vehicles from past seasons, plus titles and decorators, and this round adds three tanks to the pool: the Chi-To Late, Type 61 and BTR-3E1.
+
+Tanks, ships and aircraft each have their own Collector's Pass and Trophies, and tasks and battle experience only count toward the campaign you have selected. Titles, avatars and decorators are shared across all three. You'll find the event under the chest icon in the hangar's Events section.
+
+On the free track, every odd-numbered level from 1 to 13 guarantees a Collector's Trophy. From level 15 onward, levels are unlimited and each one gives another Trophy. Experience comes from Pass tasks and from damage or points in battle, with no cap on the battle side.
+
+Two paid upgrades are on offer. The Collector's Pass unlocks the even-numbered levels, worth 3,045 Golden Eagles in total, plus one bonus Trophy. The VIP Pass unlocks the whole track, adds four more Collector's Trophies and completes eight levels instantly.
