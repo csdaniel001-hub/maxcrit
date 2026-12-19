@@ -69,6 +69,18 @@ export default function (eleventyConfig) {
   const wbase = (img) => String(img || "").replace(/^\/assets\/img\//, "/assets/img/w/").replace(/\.[^.]+$/, "");
   eleventyConfig.addFilter("wsrc", (img, w) => `${wbase(img)}-${WIDTHS.find((x) => x >= (w || 960)) || WIDTHS.at(-1)}.webp`);
   eleventyConfig.addFilter("srcset", function (img) { return WIDTHS.map((w) => `${eleventyConfig.getFilter("rel").call(this, wbase(img) + "-" + w + ".webp")} ${w}w`).join(", "); });
+  // In-article images: {% figure 1 %} renders the page's figures[0] (front matter) with caption and credit.
+  // Official images only, from the article's own sources, at most 3 per article; lib/check.js enforces this.
+  const escH = (v) => String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  eleventyConfig.addShortcode("figure", function (n) {
+    const figs = (this.ctx && this.ctx.figures) || [];
+    const f = figs[Number(n) - 1];
+    if (!f) throw new Error(`figure ${n}: no figures[${Number(n) - 1}] in front matter of ${this.page && this.page.inputPath}`);
+    const rel = eleventyConfig.getFilter("rel").bind(this);
+    const set = eleventyConfig.getFilter("srcset").call(this, f.src);
+    const cap = f.caption ? `${escH(f.caption)} ` : "";
+    return `<figure class="mc-fig"><img src="${rel(eleventyConfig.getFilter("wsrc")(f.src, 960))}" srcset="${set}" sizes="(max-width: 760px) 100vw, 720px" alt="${escH(f.alt)}" loading="lazy" decoding="async"><figcaption>${cap}<span class="mc-fig-cr">Image: ${escH(f.credit)} · <a href="${escH(f.source)}" target="_blank" rel="noopener">source ↗</a></span></figcaption></figure>`;
+  });
   // Stable pick from a list by page URL (character heads at article ends)
   eleventyConfig.addFilter("pick", (url, list) => { let h = 0; for (const c of String(url)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return list[h % list.length]; });
   // Undo entity escaping done by computed front matter, so titles are escaped exactly once

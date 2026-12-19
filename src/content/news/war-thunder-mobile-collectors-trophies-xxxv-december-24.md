@@ -10,6 +10,21 @@ titles: [war-thunder-mobile]
 sources:
   - { title: "War Thunder Mobile: Collector's Trophies XXXV (December 17, 2026)", url: "https://wtmobile.com/en/news/1443", primary: true }
 type: short
+figures:
+  - src: /assets/img/war-thunder-mobile-collectors-trophies-xxxv-december-24-f1.jpg
+    url: https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_december_2026/17_collector_trophy35/histbox35_ship_en.jpg
+    source: https://wtmobile.com/en/news/1443
+    credit: Gaijin Entertainment
+    alt: "Collector's Trophy XXXV ship contents screen listing the premium ships and titles it can contain"
+    caption: "What a ships Collector's Trophy XXXV can contain."
+    status: candidate
+  - src: /assets/img/war-thunder-mobile-collectors-trophies-xxxv-december-24-f2.jpg
+    url: https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_december_2026/17_collector_trophy35/histbox35_pass_en.jpg
+    source: https://wtmobile.com/en/news/1443
+    credit: Gaijin Entertainment
+    alt: "Collector's Pass track for tanks showing free Trophies on odd levels and Golden Eagles on even levels"
+    caption: "The tank Collector's Pass: free Trophies on odd levels, Golden Eagles on the paid even levels."
+    status: candidate
 published_at: '2026-12-18T13:23:25Z'
 image: "/assets/img/war-thunder-mobile-collectors-trophies-xxxv-december-24.jpg"
 image_url: "https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_december_2026/17_collector_trophy35/histbox35_tank_en.jpg"
@@ -23,6 +38,10 @@ War Thunder Mobile's Collector's Trophies XXXV event is live until December 24 a
 
 Tanks, ships and aircraft each have their own Collector's Pass and Trophies, and tasks and battle experience only count toward the campaign you have selected. Titles, avatars and decorators are shared across all three. You'll find the event under the chest icon in the hangar's Events section.
 
+{% figure 1 %}
+
 On the free track, every odd-numbered level from 1 to 13 guarantees a Collector's Trophy. From level 15 onward, levels are unlimited and each one gives another Trophy. Experience comes from Pass tasks and from damage or points in battle, with no cap on the battle side.
+
+{% figure 2 %}
 
 Two paid upgrades are on offer. The Collector's Pass unlocks the even-numbered levels, worth 3,045 Golden Eagles in total, plus one bonus Trophy. The VIP Pass unlocks the whole track, adds four more Collector's Trophies and completes eight levels instantly.
