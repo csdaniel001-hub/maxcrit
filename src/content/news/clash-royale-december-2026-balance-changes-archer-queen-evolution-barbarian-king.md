@@ -22,11 +22,11 @@ image_alt: "Clash Royale December 2026 balance changes header art"
 image_status: "candidate"
 ---
 
-Supercell ran two balance passes in Clash Royale this month, both listed in one post. The December 8 update hit several cards that were dominating the season, and a follow-up on December 16 reined in the new Evolved Archer Queen and helped her counterpart, the Barbarian King.
+Supercell ran two balance passes in Clash Royale this month, both listed in one post. The December 8 update hit several cards that were dominating the season, and a follow-up on December 16 reined in the Evolved Archer Queen and helped the Barbarian King.
 
 ## The December 16 fix for King and Queen
 
-Season 90 launched the Barbarian King as a 7-Elixir Champion and the Evolved Archer Queen as the first Champion Evolution. Nine days later Supercell adjusted both:
+The December 16 follow-up changes two cards:
 
 - **Archer Queen Evolution (nerf)**: her Sneaky Archers no longer get the DPS boost. Supercell says the pair was dominating the Arena.
 - **Barbarian King (buff)**: damage 384 to 419 and hit speed 1.5s to 1.4s, while his ability's Crown Tower damage drops from 563 to 419. Supercell says he was underperforming for his cost.
