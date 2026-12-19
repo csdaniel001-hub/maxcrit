@@ -1408,3 +1408,16 @@ yu-yu-hakusho-burning-spirit:
   official: "https://x.com/yuhaku_bs"
   appstore: "https://apps.apple.com/jp/app/id6824487060"
   status: "Pre-registration open in Japan"
+chainsaw-man-devil-crush:
+  name: "Chainsaw Man Devil Crush"
+  publisher: "GOODROID"
+  official: "https://devilcrush.com/"
+  appstore: "https://apps.apple.com/jp/app/id6819987305"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.co.goodroid.chaincrush"
+  status: "Pre-registration"
+genesis-war-idle-rpg:
+  name: "Genesis War: Idle RPG"
+  publisher: "LINE Games"
+  official: "https://gmi.floor.line.games/us/"
+  appstore: "https://apps.apple.com/us/app/genesis-war-idle-rpg/id6805117419"
+  status: "Pre-registration"
