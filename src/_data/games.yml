@@ -1421,3 +1421,9 @@ genesis-war-idle-rpg:
   official: "https://gmi.floor.line.games/us/"
   appstore: "https://apps.apple.com/us/app/genesis-war-idle-rpg/id6805117419"
   status: "Limited launch in 118 countries; global launch January 13, 2027"
+naruto-ninja-duel:
+  name: "NARUTO: Ninja Duel"
+  publisher: "Bandai Namco Entertainment"
+  official: "https://naruto-mobilegame.bn-ent.net/en/"
+  status: "Coming in 2027"
+  noicon: true
