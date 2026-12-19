@@ -9,6 +9,7 @@ platforms: [ios, android]
 titles: [war-thunder-mobile]
 sources:
   - { title: "War Thunder Mobile: Collector's Trophies XXXV (December 17, 2026)", url: "https://wtmobile.com/en/news/1443", primary: true }
+  - { title: "War Thunder Mobile: Season Update 1.27.0.140, Polar Conquest", url: "https://wtmobile.com/en/news/1433" }
 type: short
 figures:
   - src: /assets/img/war-thunder-mobile-collectors-trophies-xxxv-december-24-f1.jpg
@@ -45,3 +46,7 @@ On the free track, every odd-numbered level from 1 to 13 guarantees a Collector'
 {% figure 2 %}
 
 Two paid upgrades are on offer. The Collector's Pass unlocks the even-numbered levels, worth 3,045 Golden Eagles in total, plus one bonus Trophy. The VIP Pass unlocks the whole track, adds four more Collector's Trophies and completes eight levels instantly.
+
+## The season ends at the same time
+
+December 24 at 10:00 GMT is also the end of Season 40, Polar Conquest. War Bonds and Keys don't carry over to the next season. Anything you haven't spent by then is opened automatically in random campaigns, so use them yourself before the deadline if you want rewards from a particular campaign. When Season 41 starts, the Polar Conquest top vehicles (the T-72B3, Pr. 20380 and F-86F-25) move into the Medium and Big Trophy Jackpots.
