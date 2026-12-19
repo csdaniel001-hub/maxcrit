@@ -19,7 +19,7 @@ image_url: "https://naruto-mobilegame.bn-ent.net/image/ogp_en.png"
 image_source: "https://naruto-mobilegame.bn-ent.net/en/"
 image_credit: "Masashi Kishimoto; Bandai Namco Entertainment"
 image_alt: "NARUTO: Ninja Duel key art with Naruto and Sasuke"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Bandai Namco has given the worldwide version of Naruto Mobile its name: NARUTO: Ninja Duel. The official title and an announcement trailer were revealed at Jump Festa 2027, and the game is scheduled for 2027 on iOS and Android. No exact date or pre-registration has been announced.
