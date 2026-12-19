@@ -11,6 +11,7 @@
 
 <section class="gs" aria-labelledby="gs-h">
 <h2 id="gs-h">Banners right now: Version {{ c.version }}, Phase {{ c.phase }}</h2>
+<p class="gn-quick"><b>Next banner:</b> {% for x in G.next.reruns %}{{ x.name }}{% if loop.first %} and {% endif %}{% endfor %} rerun in Version {{ G.next.version }} Phase {{ G.next.phase }}, after the current banners end on {{ dmy(c.end_local) }} at {{ c.end_local.slice(11,16) }} server time.</p>
 <div class="gs-stage">
 {% set heroes = [] %}{% for p in c.pools %}{% if p.kind == 'character' %}{% set heroes = (heroes.push(p), heroes) %}{% endif %}{% endfor %}
 {% for p in heroes %}{% set x = p.chars[0] %}
@@ -38,8 +39,8 @@
 </section>
 
 <section class="gn">
-<h2>What comes next</h2>
-<p>{% for x in G.next.reruns %}<span class="gn-who">{{ pic(x) }}{{ x.name }}</span>{% if loop.first %} and {% endif %}{% endfor %} rerun in Version {{ G.next.version }} Phase {{ G.next.phase }}, after the current banners close.</p>
+<h2 id="next-banner">Next Genshin banner: Version {{ G.next.version }} Phase {{ G.next.phase }}</h2>
+<p>{% for x in G.next.reruns %}<span class="gn-who">{{ pic(x) }}{{ x.name }}</span>{% if loop.first %} and {% endif %}{% endfor %} rerun in Version {{ G.next.version }} Phase {{ G.next.phase }}, after the current banners close on {{ dmy(c.end_local) }} at {{ c.end_local.slice(11,16) }} server time.</p>
 </section>
 
 <section class="gh">

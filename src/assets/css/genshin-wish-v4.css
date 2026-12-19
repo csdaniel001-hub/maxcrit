@@ -118,3 +118,5 @@
 .gr-sp{grid-template-columns:1fr 1fr}
 }
 .gv a.gh-h,.gv a.gh-h:visited{color:#c3c9e8!important}.gv a.gh-h b{color:#fff}.gv a.gh-h:hover b{color:#ff5aa5}
+
+.gn-quick{margin:6px 0 14px;font-size:15px;line-height:1.5}.gn-quick b{font-weight:700}

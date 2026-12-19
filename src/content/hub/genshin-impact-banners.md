@@ -1,8 +1,8 @@
 ---
-title: Genshin Impact next banners and December 2026 schedule
-seo_title: Genshin Impact Next Banners & Schedule (December 2026)
+title: "Genshin Impact next banner: Nicole and Varka rerun after January 5, plus the 7.3 schedule"
+seo_title: "Next Genshin Banner: Nicole and Varka (7.3 Phase II)"
 summary: "Genshin Impact 7.3 banners: Anastasya and Danica from December 16 with Alyosha, Layla and Sucrose until January 5, then Nicole and Varka. Plus a rerun tracker."
-keyword: Genshin Impact next banners
+keyword: next Genshin banner
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
 updated_at: '2026-12-16T01:30:00Z'
