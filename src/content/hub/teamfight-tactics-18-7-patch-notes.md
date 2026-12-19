@@ -30,7 +30,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/85/e7
 image_source: "https://apps.apple.com/us/app/tft-teamfight-tactics/id1480616748"
 image_credit: "Riot Games"
 image_alt: "Official App Store screenshot of TFT: Teamfight Tactics"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 This page tracks Teamfight Tactics patch notes with the newest patch on top. The live patch is 19.2, the first big balance patch of Prismatic Tour, published on December 15. Riot says it is a longer-than-usual patch and the last one until the new year.

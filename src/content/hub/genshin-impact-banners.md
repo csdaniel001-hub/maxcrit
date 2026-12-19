@@ -73,7 +73,7 @@ image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/e3/50/
 image_source: https://apps.apple.com/us/app/genshin-impact/id1517783697
 image_credit: HoYoverse
 image_alt: Official App Store screenshot of Genshin Impact
-image_status: candidate
+image_status: approved
 banner_tracker:
   version: '7.2'
   phase: Phase II

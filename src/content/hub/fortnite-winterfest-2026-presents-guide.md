@@ -30,21 +30,21 @@ figures:
     credit: Epic Games
     alt: "Inside Crackshot's Cabin for Winterfest 2026, with the tree, presents and Sprites by the fireplace"
     caption: "Crackshot's Cabin, where this year's presents wait under the tree."
-    status: candidate
+    status: approved
   - src: /assets/img/fortnite-winterfest-2026-presents-guide-f2.jpg
     url: https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/output=format:webp/cmxozmlkd4tnm06o6cm6vxfxu
     source: https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home
     credit: Epic Games
     alt: "Two festive Fortnite Originals outfits in elf and reindeer styles"
     caption: "Two of the Fortnite Originals coming to the Item Shop during Winterfest."
-    status: candidate
+    status: approved
 published_at: '2026-12-19T09:19:56Z'
 image: "/assets/img/fortnite-winterfest-2026-presents-guide.jpg"
 image_url: "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/resize=fit:clip,width:1920/quality=value:85/output=format:jpg/cmxozl7312u6z08mxkh5lz82z"
 image_source: "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home"
 image_credit: "Epic Games"
 image_alt: "Winterfest 2026 presents overview showing the free in-game rewards from December 17 to January 8"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Fortnite Winterfest 2026 runs from December 17 through January 8. Crackshot's Cabin is back with 14 free presents under the tree, snow and festive decor cover more than half of the map, and a new crew of Sprites is causing trouble. This guide lists every present Epic has announced, how the two outfit unlocks work and what else is new for the holidays.
