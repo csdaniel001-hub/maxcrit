@@ -20,21 +20,21 @@ figures:
     credit: NetEase / Everstone Studio
     alt: "Merchant ships and river boats crowding a harbor in the Jiangnan expansion of Where Winds Meet"
     caption: "Jiangnan's river trade, from the developer letter."
-    status: candidate
+    status: approved
   - src: /assets/img/where-winds-meet-jiangnan-expansion-december-25-panlong-staff-game-of-fates-f2.jpg
     url: https://r.res.easebar.com/pic/20261216/ed30b6ed-6bb3-4ed2-b007-6b2c38e20ffa.jpg
     source: https://www.wherewindsmeetgame.com/news/official/1216devletter.html
     credit: NetEase / Everstone Studio
     alt: "A snowy bamboo forest in the Jiangnan expansion of Where Winds Meet"
     caption: "A snowy bamboo forest from the Jiangnan developer letter."
-    status: candidate
+    status: approved
 published_at: '2026-12-19T20:07:57Z'
 image: "/assets/img/where-winds-meet-jiangnan-expansion-december-25-panlong-staff-game-of-fates.jpg"
 image_url: "https://r.res.easebar.com/pic/20261216/33e8d9d6-3cd8-4b2e-9447-34122b62f222.png"
 image_source: "https://www.wherewindsmeetgame.com/news/official/1216devletter.html"
 image_credit: "NetEase / Everstone Studio"
 image_alt: "Where Winds Meet Beyond key art announcing the annual expansion on December 25"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Where Winds Meet's biggest expansion yet, Jiangnan, launches on December 25. Everstone Studio laid it out in a developer letter on December 16 under a single theme, "Beyond", and it changes more than the map: a branching story with multiple endings, a new weapon tied to your character's body type, a social deduction mode and better graphics on PC and mobile.
