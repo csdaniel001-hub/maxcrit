@@ -17,14 +17,14 @@ figures:
     credit: Gaijin Entertainment
     alt: "Collector's Trophy XXXV ship contents screen listing the premium ships and titles it can contain"
     caption: "What a ships Collector's Trophy XXXV can contain."
-    status: candidate
+    status: approved
   - src: /assets/img/war-thunder-mobile-collectors-trophies-xxxv-december-24-f2.jpg
     url: https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_december_2026/17_collector_trophy35/histbox35_pass_en.jpg
     source: https://wtmobile.com/en/news/1443
     credit: Gaijin Entertainment
     alt: "Collector's Pass track for tanks showing free Trophies on odd levels and Golden Eagles on even levels"
     caption: "The tank Collector's Pass: free Trophies on odd levels, Golden Eagles on the paid even levels."
-    status: candidate
+    status: approved
 published_at: '2026-12-18T13:23:25Z'
 image: "/assets/img/war-thunder-mobile-collectors-trophies-xxxv-december-24.jpg"
 image_url: "https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_december_2026/17_collector_trophy35/histbox35_tank_en.jpg"
