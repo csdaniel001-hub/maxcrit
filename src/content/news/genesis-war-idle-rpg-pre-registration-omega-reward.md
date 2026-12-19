@@ -41,3 +41,5 @@ Each character on each server can claim them once, through the in-game Mailbox a
 ## How it plays
 
 The App Store listing pitches the game around crafting instead of summoning. Legendary characters can be crafted for free with a guaranteed result, and many Shop packages can be crafted with time instead of money. Content includes Dungeons, the Tower of Seals, a World Boss, Hunts, Guild Raid and Guild Conquest, and missions and Enhancements keep progressing while the game sits idle. LINE Games' site also offers a PC client.
+
+*Correction, December 19: an earlier version of this story described the game as pre-registration only and gave the App Store's January 20 date. LINE Games' own notice shows the limited launch is already live and the global launch is January 13.*
