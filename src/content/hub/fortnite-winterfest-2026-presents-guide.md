@@ -29,7 +29,7 @@ figures:
     source: https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home
     credit: Epic Games
     alt: "Inside Crackshot's Cabin for Winterfest 2026, with the tree, presents and Sprites by the fireplace"
-    caption: "Crackshot's Cabin, where this year's presents wait under the tree."
+    caption: "The presents under the tree in Crackshot's Cabin."
     status: approved
   - src: /assets/img/fortnite-winterfest-2026-presents-guide-f2.jpg
     url: https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/output=format:webp/cmxozmlkd4tnm06o6cm6vxfxu

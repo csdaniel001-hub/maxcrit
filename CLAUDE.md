@@ -16,7 +16,7 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - Minimum 1000 px wide. Credit the rights holder, never the site the image was found on.
 - Never generate or draw a stand-in image. No fan art, no photos or likenesses of real people.
 - New images arrive as `image_status: candidate`. Only a human sets `approved` after looking at them.
-- In-article images (approved by Daniel 2026-12-19): list up to 3 under `figures:` (src, url, source, credit, alt, caption, status) and place each with `{% figure n %}` next to the paragraph it illustrates. Only official images from the article's own sources that show something the text can't (reward screens, maps, patch charts); never decoration, never the cover again. Same approval rule: `status: candidate` until Daniel says yes. `lib/check.js` enforces the rest.
+- In-article images (approved by Daniel 2026-12-19): list up to 3 under `figures:` (src, url, source, credit, alt, caption, status) and place each with `{% figure n %}` next to the paragraph it illustrates. Only official images from the article's own sources that show something the text can't (reward screens, maps, patch charts); never decoration, never the cover again. Same approval rule: `status: candidate` until Daniel says yes. `lib/check.js` enforces the rest. Captions are optional: add one only when it tells the reader something the picture alone doesn't (which item, which reward, what the numbers mean). No scene-setting prose, and never repeat where the image came from: the credit line already does that (Daniel, 2026-12-19).
 
 ## Menus and data
 - Sidebar: Home, Latest news, Games A–Z, Player Hub (hub types), Genres. A hub type or genre only appears once it has content.

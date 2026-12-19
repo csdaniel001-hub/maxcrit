@@ -19,14 +19,12 @@ figures:
     source: https://www.wherewindsmeetgame.com/news/official/1216devletter.html
     credit: NetEase / Everstone Studio
     alt: "Merchant ships and river boats crowding a harbor in the Jiangnan expansion of Where Winds Meet"
-    caption: "Jiangnan's river trade, from the developer letter."
     status: approved
   - src: /assets/img/where-winds-meet-jiangnan-expansion-december-25-panlong-staff-game-of-fates-f2.jpg
     url: https://r.res.easebar.com/pic/20261216/ed30b6ed-6bb3-4ed2-b007-6b2c38e20ffa.jpg
     source: https://www.wherewindsmeetgame.com/news/official/1216devletter.html
     credit: NetEase / Everstone Studio
     alt: "A snowy bamboo forest in the Jiangnan expansion of Where Winds Meet"
-    caption: "A snowy bamboo forest from the Jiangnan developer letter."
     status: approved
 published_at: '2026-12-19T20:07:57Z'
 image: "/assets/img/where-winds-meet-jiangnan-expansion-december-25-panlong-staff-game-of-fates.jpg"
