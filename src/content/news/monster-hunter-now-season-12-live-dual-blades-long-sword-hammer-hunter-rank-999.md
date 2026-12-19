@@ -19,7 +19,7 @@ image_url: "https://lh3.googleusercontent.com/mY35aCxIDwDLLz-SSTlon6iypl1xsPOP1o
 image_source: "https://monsterhunternow.com/news/season12release"
 image_credit: "Scopely / CAPCOM"
 image_alt: "Season 12 key art with Daimyo Hermitaur, Violet Mizutsune and Acidic Glavenus in Monster Hunter Now"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Monster Hunter Now's Season 12, Waltz of Whitefire, went live on December 17 with Violet Mizutsune, Daimyo Hermitaur, Acidic Glavenus and Riftborne Espinas. Beyond the new monsters and the Equipment Mastery feature, the launch post confirms a round of weapon balance and several quality-of-life changes.

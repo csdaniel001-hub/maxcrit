@@ -17,7 +17,7 @@ image_url: "https://pbs.twimg.com/media/HZttIUWaIAA-yr2?format=jpg&name=orig"
 image_source: "https://x.com/yuhaku_bs"
 image_credit: "Yoshihiro Togashi / Pierrot / Shueisha; AKLAS LABO"
 image_alt: "Kurama, Hiei, Yusuke Urameshi and Kazuma Kuwabara in the Yu Yu Hakusho -BURNING SPIRIT- announcement art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 A new Yu Yu Hakusho mobile game, 幽☆遊☆白書 頂上武術会 -BURNING SPIRIT-, opened pre-registration on December 18. The official account announced it alongside a pre-order listing on the Japanese App Store, where the developer is AKLAS LABO, Inc.

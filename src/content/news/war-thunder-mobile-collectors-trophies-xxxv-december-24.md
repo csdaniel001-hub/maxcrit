@@ -16,7 +16,7 @@ image_url: "https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_dece
 image_source: "https://wtmobile.com/en/news/1443"
 image_credit: "Gaijin Entertainment"
 image_alt: "Collector's Trophy XXXV tank contents screen in War Thunder Mobile"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 War Thunder Mobile's Collector's Trophies XXXV event is live until December 24 at 10:00 GMT. It is a chance to pick up premium versions of blueprint vehicles from past seasons, plus titles and decorators, and this round adds three tanks to the pool: the Chi-To Late, Type 61 and BTR-3E1.
