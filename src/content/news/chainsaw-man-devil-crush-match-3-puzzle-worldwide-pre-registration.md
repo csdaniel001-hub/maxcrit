@@ -20,7 +20,7 @@ image_url: "https://www.cyberagent.co.jp/files/topics/34097_ext_09_en_0.jpg"
 image_source: "https://www.cyberagent.co.jp/en/news/detail/id=34097"
 image_credit: "MAPPA / Chainsaw Man Project, Tatsuki Fujimoto; GOODROID"
 image_alt: "Chainsaw Man Devil Crush pre-registration key art with Denji, Makima, Power and Aki"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Chainsaw Man is getting a mobile game. CyberAgent announced Chainsaw Man Devil Crush on December 18, and worldwide pre-registration opened the same day on iOS and Android. It is developed and run by GOODROID, a CyberAgent subsidiary, and is free to play with in-app purchases. The release excludes certain regions that the announcement doesn't name, and no launch date has been given yet.

@@ -17,7 +17,7 @@ image_url: "https://hz-cdn-portal-images.invokers.com/news/120e80ecb5534b60abe4b
 image_source: "https://invokers.com/news/snowlight-gauntlet-live/"
 image_credit: "HitZone Games"
 image_alt: "Snowlight Gauntlet event art from Invokers: Titan Legacy"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Invokers: Titan Legacy's winter event, Snowlight Gauntlet, runs from December 18 until December 26. Each day features one of four obstacle courses, and the rotation repeats once:

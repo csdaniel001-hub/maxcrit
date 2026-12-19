@@ -17,7 +17,7 @@ image_url: "https://static.pcs.line.games/ogImg/gamesite/202611/gamesite_1795075
 image_source: "https://gmi.floor.line.games/us/bbsCmn/detail/1796092742935023838"
 image_credit: "LINE Games / New Normal Soft"
 image_alt: "Genesis War: Idle RPG key art with an armored knight"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Genesis War: Idle RPG, LINE Games' 3D idle game based on the Korean series The War of Genesis, is taking pre-registrations. Its US App Store pre-order currently lists January 20, 2027 as the expected date, and LINE Games' site also offers a PC client.

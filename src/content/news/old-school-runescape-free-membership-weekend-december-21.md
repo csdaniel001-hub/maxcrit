@@ -19,7 +19,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/fc/5a/0efc5
 image_source: "https://apps.apple.com/us/app/old-school-runescape/id1269648762"
 image_credit: "Jagex"
 image_alt: "Official App Store screenshot of Old School RuneScape"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Jagex is opening Old School RuneScape's members' worlds for free this weekend. The promotion started on December 18 at 13:00 UTC and ends on December 21 at 13:00 UTC, and you only need to log in to a members' world to take part.
