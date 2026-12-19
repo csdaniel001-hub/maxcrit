@@ -20,7 +20,7 @@ image_url: "https://lh3.googleusercontent.com/aG9yK7gdGOfhtN-f24ejvJ5EnURdM8-aIB
 image_source: "https://pokemongo.com/news/clone-special-raid-day-2026"
 image_credit: "Scopely / The Pokémon Company"
 image_alt: "Armored Mewtwo with Clone Pikachu, Venusaur, Charizard and Blastoise in Pokémon GO key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Pokémon GO's Clone Special Raid Day runs today, Saturday, December 19, and it is built around Armored Mewtwo and the Clone Pokémon from the movie Pokémon: Mewtwo Strikes Back – Evolution. All times are your local time.
