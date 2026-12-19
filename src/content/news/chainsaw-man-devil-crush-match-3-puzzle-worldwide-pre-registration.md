@@ -18,7 +18,7 @@ published_at: '2026-12-19T09:01:02Z'
 image: "/assets/img/chainsaw-man-devil-crush-match-3-puzzle-worldwide-pre-registration.jpg"
 image_url: "https://www.cyberagent.co.jp/files/topics/34097_ext_09_en_0.jpg"
 image_source: "https://www.cyberagent.co.jp/en/news/detail/id=34097"
-image_credit: "Tatsuki Fujimoto / Shueisha, MAPPA; GOODROID"
+image_credit: "MAPPA / Chainsaw Man Project, Tatsuki Fujimoto; GOODROID"
 image_alt: "Chainsaw Man Devil Crush pre-registration key art with Denji, Makima, Power and Aki"
 image_status: "candidate"
 ---

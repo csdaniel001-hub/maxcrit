@@ -15,7 +15,7 @@ tldr:
   - "Characters that had an active subscription when it was announced are not eligible."
 published_at: '2026-12-19T09:01:02Z'
 image: "/assets/img/old-school-runescape-free-membership-weekend-december-21.jpg"
-image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/d8/87/3dd8876c-1e7f-fd9d-3ceb-cb68c3a2762c/497c090b-4d4b-4c9e-9c6a-7af4452d5b82_OSRS_appStore_MasterSkills_2732x2048.jpg/2600x2600bb.jpg"
+image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0e/fc/5a/0efc5a2e-c020-a142-ca67-dfb999611c00/d6c3644c-4ddd-4399-a69f-3b57af77b7dc_OSRS_appStore_Adventure_2208x1242.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/old-school-runescape/id1269648762"
 image_credit: "Jagex"
 image_alt: "Official App Store screenshot of Old School RuneScape"
