@@ -19,7 +19,7 @@ image_url: "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/2T8EdowCxkHDX5C
 image_source: "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/"
 image_credit: "Supercell"
 image_alt: "Clash Royale December 2026 balance changes header art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Supercell ran two balance passes in Clash Royale this month, both listed in one post. The December 8 update hit several cards that were dominating the season, and a follow-up on December 16 reined in the Evolved Archer Queen and helped the Barbarian King.
