@@ -20,6 +20,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addDataExtension("yml,yaml", (contents) => yaml.load(contents));
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/favicon.ico": "favicon.ico" });
+  eleventyConfig.addPassthroughCopy({ "src/ads.txt": "ads.txt" });
   eleventyConfig.addPassthroughCopy({ "src/htaccess.txt": ".htaccess" });
   // One stylesheet per page: joined, unused rules removed, minified (lib/build/css.js)
   eleventyConfig.on("eleventy.after", async ({ dir }) => {
