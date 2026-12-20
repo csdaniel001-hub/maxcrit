@@ -16,7 +16,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/df/16/f3
 image_source: "https://apps.apple.com/us/app/raven2/id6448719154"
 image_credit: "Netmarble"
 image_alt: "RAVEN2 gameplay screenshot of a battle outside a castle"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 RAVEN2's December 22 update adds a new Familiar Expedition, Highposium, in Sinerim. It is the only place to get the Legendary Familiar Lakajen, and it arrives together with an EXP boost on every floor of the Abyss.

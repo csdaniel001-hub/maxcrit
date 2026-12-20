@@ -1,7 +1,7 @@
 ---
-title: "SAKAMOTO DAYS POCKET opens pre-registration: 6,000 Diamonds, a free SSR Taro Sakamoto and a 2027 launch"
-seo_title: "SAKAMOTO DAYS POCKET Pre-Registration Rewards"
-summary: "SAKAMOTO DAYS POCKET, an action RPG for iOS and Android due in 2027, has opened pre-registration with up to 6,000 Diamonds and a free SSR Taro Sakamoto."
+title: "Sakamoto Days is getting a mobile action RPG, and you won't have to pull for Sakamoto"
+seo_title: "SAKAMOTO DAYS POCKET: Free SSR Sakamoto, Pre-Registration"
+summary: "SAKAMOTO DAYS POCKET is coming to iOS and Android in 2027. SSR Taro Sakamoto is free on day three, and sign-up rewards reach 6,000 Diamonds."
 keyword: "SAKAMOTO DAYS POCKET"
 tier: 1
 genres: [action]
@@ -22,14 +22,14 @@ image_url: "https://sakapoke.com/preregister/assets/kv/kv-main-v2.jpg"
 image_source: "https://sakapoke.com/preregister/index.html?lang=en"
 image_credit: "Yuto Suzuki / SHUEISHA, SAKAMOTO DAYS PROJECT; Pied Pixels"
 image_alt: "SAKAMOTO DAYS POCKET key art with Taro Sakamoto and his crew outside Sakamoto's store"
-image_status: "candidate"
+image_status: "approved"
 ---
 
-SAKAMOTO DAYS POCKET, a mobile action RPG based on the anime, opened pre-registration on December 19. It is free to play, coming to iOS and Android, and planned for release in 2027.
+Taro Sakamoto, the legendary hitman who retired to run a neighborhood store, is getting a mobile game of his own, and you won't have to spend a single summon to recruit him. SAKAMOTO DAYS POCKET opened pre-registration on December 19 for iOS and Android, and the SSR version of its lead is handed to every player on their third login day.
 
-## Pre-registration rewards
+His partner comes even sooner. Clearing the tutorial gives you SR Shin Asakura, so the pair at the center of the series is in your roster by day three and your first Diamonds can go toward the rest of the cast.
 
-Rewards unlock for everyone as the sign-up count climbs, and they are sent once per account after launch.
+There could be quite a few of those Diamonds, depending on how many people sign up. The pre-registration campaign unlocks rewards for everyone as the count climbs:
 
 | Sign-ups | Reward |
 | --- | --- |
@@ -40,21 +40,14 @@ Rewards unlock for everyone as the sign-up count climbs, and they are sent once 
 | 250,000 | 3,000 Diamonds |
 | 300,000 | SSR Choice Ticket (Selected Characters) I |
 
-The four Diamond tiers add up to 6,000 Diamonds, which the Japanese announcement counts as 20 summons. Players under 14 can't take part in the campaign.
+Hit every tier and that's 6,000 Diamonds, which the Japanese announcement counts as 20 summons, plus a third free character and an SSR of your choice from a selected pool. When we looked on December 20, the counter was still working toward the first tier. Rewards go out once per account after launch, and players under 14 can't take part in the campaign.
 
-Two more characters are free at launch, whatever the sign-up count reaches:
+## A brawler with the whole cast on one side
 
-- **SR Shin Asakura** for clearing the tutorial
-- **SSR Taro Sakamoto** on your third login day
+POCKET is an action RPG in which you clear waves of enemies with each character's signature skills and finish with an anime-style Ultimate Skill. It plays in portrait or landscape. Story Mode follows the anime, and Boss and PvP modes sit alongside it.
 
-## How it plays
+The more interesting detail is team building, because factions don't apply. Former enemies can fight on the same team, which is how a roster that already lists 27 characters on the official site can put Sakamoto's store crew next to Order assassins such as Nagumo, Shishiba and Osaragi. One more slot on that page is still marked as coming soon.
 
-You fight through waves of enemies with each character's signature skills and anime-style Ultimate Skills, and the game runs in portrait or landscape. Story Mode follows the anime's story, and there are Boss and PvP modes on top.
+## Where to sign up, and when it's out
 
-Teams can mix factions, so former enemies can fight side by side. The official site already shows 27 characters, including Taro Sakamoto, Shin Asakura, Lu Shaotang, Nagumo, Shishiba, Osaragi, Heisuke Mashimo, Kashima and Takamido, with one more slot marked as coming soon.
-
-## Where to sign up
-
-Pre-registration is open on Google Play now. The App Store page hasn't opened yet and is due to follow. The release date shown on the store page is a system placeholder, not the official date, so 2027 is the only window so far.
-
-The game comes from Pied Pixels and QUEST SEVEN studio.
+Pre-registration is open on Google Play now, and the App Store page is due to follow. Don't read anything into the release date on the store page: it's a system placeholder, and the only official window is 2027. The game is free to play with in-app purchases, from Pied Pixels and QUEST SEVEN studio.

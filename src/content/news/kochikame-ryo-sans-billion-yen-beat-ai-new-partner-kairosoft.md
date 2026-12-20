@@ -19,14 +19,14 @@ figures:
     source: https://store.steampowered.com/app/4201590/
     credit: Osamu Akimoto, Atelier Beedama / SHUEISHA; SHUEISHA GAMES
     alt: "A pixel-art shopping district in KochiKame: Ryo-san's Billion-yen Beat"
-    status: candidate
+    status: approved
 published_at: '2026-12-20T17:47:44Z'
 image: "/assets/img/kochikame-ryo-sans-billion-yen-beat-ai-new-partner-kairosoft.jpg"
 image_url: "https://i.ytimg.com/vi/PymkR5b0ILc/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=PymkR5b0ILc"
 image_credit: "Osamu Akimoto, Atelier Beedama / SHUEISHA; SHUEISHA GAMES"
 image_alt: "Ai, the new pixel-art AI avatar character in KochiKame: Ryo-san's Billion-yen Beat"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Ryo-san has a new partner. SHUEISHA GAMES used Jump Festa 2027 to reveal Ai, an original character created by KochiKame author Osamu Akimoto for Kairosoft's shopping-district sim, KochiKame: Ryo-san's Billion-yen Beat. The game is coming to iOS and Android as well as consoles and Steam.
