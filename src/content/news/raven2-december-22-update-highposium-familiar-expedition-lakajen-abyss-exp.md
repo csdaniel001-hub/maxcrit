@@ -1,5 +1,5 @@
 ---
-title: "RAVEN2 December 22 update: Highposium Familiar Expedition, Legendary Familiar Lakajen and an Abyss EXP event"
+title: "RAVEN2 adds Highposium and doubles Abyss EXP on three floors"
 seo_title: "RAVEN2 December 22 Update: Highposium and Lakajen"
 summary: "RAVEN2's December 22 update adds the Highposium Familiar Expedition in Sinerim, the only source of Legendary Familiar Lakajen, plus an Abyss EXP boost."
 keyword: "RAVEN2 Highposium"
