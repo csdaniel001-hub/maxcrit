@@ -20,6 +20,8 @@ topics:
 sources:
 - title: 'Wuthering Waves Version Preview: Version 4.0 "Homebound, Into Twilight, Scars and All" (official website, December 11)'
   url: https://wutheringwaves.kurogames.com/en/main/news/detail/5881
+- title: 'Kuro Games: Wuthering Waves Version 4.0 Update Maintenance Notice (December 15)'
+  url: https://wutheringwaves.kurogames.com/en/main/news/detail/5930
 - title: 'Wuthering Waves on X: Version 4.0 Preview Special Broadcast redemption codes'
   url: https://x.com/Wuthering_Waves/status/2131374809171087595
 - title: Beneath Promeus's Embrace, Version 4.0 trailer (official Wuthering Waves YouTube channel)
@@ -86,4 +88,4 @@ On the technical side, iOS gets a beta frame generation option that raises the f
 
 Chapter IV Act V, A Bouquet for Tomorrow, is the main quest added in Version 3.8, and it introduces a man from the New Federation. Finishing it sets up the story.
 
-If you're saving Astrite for Anna or Lucielle, both arrive in 4.0. Kuro hasn't said in which 4.x update the other five Resonators arrive. Version 3.8 compensation of 600 Astrite, for accounts set up before the 3.8 update, stays claimable in your mail until the 4.0 maintenance, so collect it before December 22. Our [Wuthering Waves banner tracker](/hub/banners/wuthering-waves-banners.html) covers the current rotation, and the [events page](/hub/events/wuthering-waves-events.html) lists what's left in 3.8.
+If you're saving Astrite for Anna or Lucielle, both arrive in 4.0. Kuro hasn't said in which 4.x update the other five Resonators arrive. Version 3.8 compensation of 600 Astrite, for accounts set up before the 3.8 update, stays claimable in your mail until the 4.0 maintenance, so collect it before the maintenance starts on December 21 at 20:00 UTC. The [pre-download guide](/news/wuthering-waves-4-0-pre-download-sizes-maintenance-time-300-astrite.html) has the download sizes. Our [Wuthering Waves banner tracker](/hub/banners/wuthering-waves-banners.html) covers the current rotation, and the [events page](/hub/events/wuthering-waves-events.html) lists what's left in 3.8.

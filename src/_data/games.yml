@@ -1427,3 +1427,24 @@ naruto-ninja-duel:
   official: "https://naruto-mobilegame.bn-ent.net/en/"
   status: "Coming in 2027"
   noicon: true
+overgeared-hero:
+  name: "Overgeared Hero: Merge RPG"
+  publisher: "5minlab"
+  official: "https://overgearedhero.com/en/"
+  appstore: "https://apps.apple.com/us/app/overgeared-hero-merge-rpg/id6755585789"
+  googleplay: "https://play.google.com/store/apps/details?id=com.fiveminlab.overgeared.hero.backpack.merge"
+  status: "Live"
+mwt-tank-battles:
+  name: "MWT: Tank Battles"
+  publisher: "Artstorm"
+  official: "https://artstorm.com/en-US/tank-battles"
+  appstore: "https://apps.apple.com/us/app/mwt-tank-battles-modern-war/id6469805187"
+  googleplay: "https://play.google.com/store/apps/details?id=com.Shooter.ModernWarfront"
+  status: "Live"
+myriasands:
+  name: "MyriaSands"
+  publisher: "Nyota Games"
+  official: "https://myriasands.nyotagames.com/en/"
+  steam: "https://store.steampowered.com/app/5736470/MyriaSands/"
+  status: "Coming in 2027; Manuscript Test sign-ups open"
+  noicon: true
