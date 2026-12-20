@@ -80,6 +80,8 @@ Accuracy is the foundation, not the whole job. A news piece that is correct but 
 
 **Roles under V3.** Mira and Claude both look for news, from the source directory, the chart watchlist and the game catalogue, and share one queue so nothing is written twice. Mira writes complete news articles. Claude verifies independently, reviews editorial quality, sources images, validates and publishes. Claude corrects factual errors, spelling, terminology, missing material figures and source references directly, and logs each substantive correction in the verification record (original claim, corrected claim, evidence). Changes to angle, structure or voice are coordinated with the author, not silently rewritten. Neither treats the other's work as automatically correct. Daniel sets editorial direction.
 
+**No cap on daily news (Daniel, 2026-12-20).** There is no limit on how many news stories go out in a day. Carefully researched showcase pieces and fast coverage of time-sensitive news run side by side; one never holds the other back. Every story still has to pass verification and the review gate.
+
 **Review gate.** Before publishing, read the piece aloud in your head and ask: is the headline accurate and interesting, does the opening state the news, is there an angle, is attribution justified, are the material figures in, does it say why this matters, are fact and analysis distinguishable, does every paragraph add something, is every claim supported? A piece can pass every technical check and still fail this read.
 
 **Benchmarks.** Kotaku (personality, narrative) and Polygon (context, accessibility) are references, not templates. The Polygon review was preliminary.
