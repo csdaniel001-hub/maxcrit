@@ -26,7 +26,7 @@ Blizzard has rebuilt the road to the Hearthstone World Championship for 2027. Th
 
 ## Four seasons, four Championships
 
-The year is split into four Competitive Seasons, each with its own Masters Tour Championship. Blizzard's schedule graphic puts each Championship in the month after its season.
+The year is split into four Competitive Seasons, and each one ends with its own Masters Tour Championship the following month.
 
 | Season | Qualification months | Championship |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ There are still two ways in, the ranked ladder and Open Qualifiers, but both are
 - **Ranked ladder:** Competitive Points are gone and a fixed finish replaces them. Finish in the Top 50 of the ranked leaderboard on the Americas, Europe or Asia server in either month of a season, and you get an invite to that season's Championship.
 - **Open Qualifiers:** every season has two weekends of them. Day 1 is a Swiss qualifier for each region, Day 2 is single elimination, and there is no limit on how many players can enter.
 
-Blizzard says the goal is to give newer competitors a clearer target while asking less time of long-time players. Sign-ups for the first Open Qualifier weekend open during the first week of January.
+Sign-ups for the first Open Qualifier weekend open during the first week of January.
 
 ## The World Championship
 
@@ -55,4 +55,4 @@ Sixteen players reach the World Championship, which has a $450,000 prize pool:
 - 6 players: the two EMEA, two APAC and two Americas players with the most match wins across all four Championships
 - 2 players: the two players from any region with the most match wins who haven't qualified through their own region yet
 
-That means half the field qualifies on match wins across all four Championships. Blizzard says the full details are in the Official Rules, and sign-up news goes out on its competitive Discord server.
+That means half the field qualifies on match wins across all four Championships. Full details are in the Official Rules, and sign-up news goes out on the competitive Discord server.

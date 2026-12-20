@@ -45,4 +45,4 @@ Live from December 26 at 16:00 UTC until January 3 at 16:00 UTC (11 a.m. ET both
 
 {% figure 1 %}
 
-Digital Extremes flags one known issue. If you start the Alert from Laika in a Fornax Hub, selecting the Survival mission causes a script error, so load into the Alert another way.
+One known issue: starting the Alert from Laika in a Fornax Hub and selecting the Survival mission causes a script error, so load into the Alert another way.

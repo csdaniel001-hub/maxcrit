@@ -32,4 +32,4 @@ Ninja Duel is a battle action game built around squads. You pick three shinobi f
 
 A Story Mode lets you play through key moments from Naruto Classic, Shippuden and the Great Ninja War. There are also co-op battles against powerful enemies and alliances, the game's name for guilds.
 
-Bandai Namco notes that availability and supported languages will vary by country and region, and that the game may not launch in some regions. News will come through the teaser site and the official X, Facebook and Instagram accounts (@NRTNinjaDuelWW).
+Availability and supported languages will vary by country and region, and the game may not launch in some regions. News will come through the teaser site and the official X, Facebook and Instagram accounts (@NRTNinjaDuelWW).

@@ -38,6 +38,6 @@ These figures are for the HD resource package. Other resource tiers need a diffe
 
 ## What 4.0 brings
 
-The notice confirms the line-up our [Version 4.0 preview](/news/wuthering-waves-4-0-embers-of-the-everbright-preview.html) covered: Anna (Fusion, Rectifier) and Lucielle (Spectro, Pistols) as the new 5-star Resonators, the Sierra Buffalo region, Main Quest Chapter V Act I, Rustbone's Plaint, and the Strider Mechsuit. It also adds a new Resonance Mode, Tune Concord, a Chronicle feature and Frame Generation support on iOS.
+Version 4.0 brings the line-up our [Version 4.0 preview](/news/wuthering-waves-4-0-embers-of-the-everbright-preview.html) covered: Anna (Fusion, Rectifier) and Lucielle (Spectro, Pistols) as the new 5-star Resonators, the Sierra Buffalo region, Main Quest Chapter V Act I, Rustbone's Plaint, and the Strider Mechsuit. It also adds a new Resonance Mode, Tune Concord, a Chronicle feature and Frame Generation support on iOS.
 
-Kuro lists 65 GB of storage for a full install on Android and iOS, and the minimum iPhone is an iPhone 11 on iOS 15 or later.
+A full install on Android and iOS needs 65 GB of storage, and the minimum iPhone is an iPhone 11 on iOS 15 or later.

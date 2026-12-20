@@ -24,7 +24,7 @@ ARTSTORM's last MWT: Tank Battles update of 2026, 0.27.0 Operation Polar Griffin
 
 ## Eight new vehicles
 
-They aren't all available on day one: ARTSTORM says they arrive over the coming weeks through in-game events and activities.
+They aren't all available on day one: they arrive over the coming weeks through in-game events and activities.
 
 | Tier | Vehicle | Country |
 | --- | --- | --- |

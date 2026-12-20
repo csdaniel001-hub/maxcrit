@@ -39,7 +39,7 @@ Where Winds Meet's biggest expansion yet, Jiangnan, launches on December 25. Eve
 
 ## The new region
 
-Jiangnan has two sides in the letter: water, with rivers, canals and merchant ships, and fire, as the war from the Central Plains spreads south. It covers the canals of Hangzhou, the anomalies of Gusu and Jinling, plus standalone regions such as Weiyang City. Three names from Crouching Tiger, Hidden Dragon are involved: Michelle Yeoh as Global Martial Arts Grandmaster, art director Tim Yip as Jiangnan Aesthetics Consultant, and action choreographer Yuen Woo-ping as Global Action Consultant.
+Jiangnan has two sides: water, with rivers, canals and merchant ships, and fire, as the war from the Central Plains spreads south. It covers the canals of Hangzhou, the anomalies of Gusu and Jinling, plus standalone regions such as Weiyang City. Three names from Crouching Tiger, Hidden Dragon are involved: Michelle Yeoh as Global Martial Arts Grandmaster, art director Tim Yip as Jiangnan Aesthetics Consultant, and action choreographer Yuen Woo-ping as Global Action Consultant.
 
 {% figure 1 %}
 

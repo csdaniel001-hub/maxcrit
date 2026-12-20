@@ -21,11 +21,11 @@ image_alt: "The royal capital of the Silvergull Isles in MyriaSands"
 image_status: "approved"
 ---
 
-Nyota Games has revealed MyriaSands, a fantasy deckbuilding RPG with roguelike runs, developed by Omnee Games. It is planned for iOS, Android and PC, including Steam, and the Steam page lists 2027. The first test, the Manuscript Test, is now recruiting.
+Nyota Games has revealed MyriaSands, a fantasy deckbuilding RPG with roguelike runs, developed by Omnee Games. It is planned for iOS, Android and PC, including Steam, in 2027. The first test, the Manuscript Test, is now recruiting.
 
 ## What kind of game it is
 
-You play the Empyrean, one of the world's last thirteen mages and Sovereign of the Silvergull Isles, on a continent called Cindereon where the River Shade, known as Soulsand, is running dry. The official description lists four pillars:
+You play the Empyrean, one of the world's last thirteen mages and Sovereign of the Silvergull Isles, on a continent called Cindereon where the River Shade, known as Soulsand, is running dry. The game is built on four pillars:
 
 - **Exploration:** start in the royal capital of the Silvergull Isles, then travel to city-states and ruins across Cindereon.
 - **Companions:** allies from humans, elves, beastkin and other races, each from their own faction.
