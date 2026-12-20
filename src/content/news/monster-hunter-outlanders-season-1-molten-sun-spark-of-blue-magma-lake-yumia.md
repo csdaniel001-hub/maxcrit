@@ -22,7 +22,7 @@ image_url: "https://i.ytimg.com/vi/a5AlDtzseWc/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=a5AlDtzseWc"
 image_credit: "Capcom; Proxima Beta"
 image_alt: "Monster Hunter Outlanders Season 1 Molten Sun & Spark of Blue key art with hunters facing Umbral Ruger Aidal"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Ruger Aidal is coming back, but it no longer looks like the Elder Dragon you fought before. The golden creature has taken on a darker form in Monster Hunter Outlanders' first season, Molten Sun & Spark of Blue, which goes live on December 24 at 20:00 UTC.

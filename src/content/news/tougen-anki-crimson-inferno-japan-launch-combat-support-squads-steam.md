@@ -18,7 +18,7 @@ image_url: "https://prcdn.freetls.fastly.net/release_image/9066/1051/9066-1051-c
 image_source: "https://prtimes.com/main/html/rd/p/000001051.000009066.html"
 image_credit: "Yura Urushibara (Akita Shoten) / Tougen Anki Production Committee; Com2uS"
 image_alt: "TOUGEN ANKI Crimson Inferno launch key art with Shiki Ichinose and the cast"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 TOUGEN ANKI Crimson Inferno has arrived in Japan, turning the anime's conflict between the descendants of Oni and Momotaro into a turn-based RPG. Com2uS launched the game on December 15 across five mobile and PC storefronts, with an English-language Steam listing still marked as coming soon.

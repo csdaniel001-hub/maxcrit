@@ -17,7 +17,7 @@ image_url: "https://prcdn.freetls.fastly.net/release_image/179742/67/179742-67-2
 image_source: "https://prtimes.com/main/html/rd/p/000000067.000179742.html"
 image_credit: "Kohei Horikoshi / Shueisha, My Hero Academia Project; LINE PLUS"
 image_alt: "LINE Rangers x My Hero Academia collaboration key art with Rangers versions of the anime's characters"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Ochaco Uraraka has joined LINE Rangers' My Hero Academia crossover, and there are two versions of her to collect. The December 17 update put the standard character in the collaboration gacha and reserved a Santa-themed variant for a Christmas package. Both are available until maintenance on December 28.
