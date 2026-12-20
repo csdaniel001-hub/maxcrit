@@ -16,7 +16,7 @@ image: "/assets/img/wuthering-waves-4-0-pre-download-sizes-maintenance-time-300-
 image_url: "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/cua91v3573k50wut7o-1797249521383.jpg"
 image_source: "https://wutheringwaves.kurogames.com/en/main/news/detail/5930"
 image_credit: "Kuro Games"
-image_alt: "Wuthering Waves Version 4.0 Homebound, Into Twilight, Scars and All key art with Anna and Lucielle in Sierra Buffalo"
+image_alt: "Wuthering Waves Version 4.0 key art for Homebound, Into Twilight, Scars and All, set in a desert at sunset"
 image_status: "candidate"
 ---
 
