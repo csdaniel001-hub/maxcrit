@@ -13,10 +13,10 @@ sources:
   - { title: "Kuro Games: Wuthering Waves Version 4.0 Update Maintenance Notice (December 15, 2026)", url: "https://wutheringwaves.kurogames.com/en/main/news/detail/5930", primary: true }
 published_at: '2026-12-20T10:24:10Z'
 image: "/assets/img/wuthering-waves-4-0-pre-download-sizes-maintenance-time-300-astrite.jpg"
-image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6a/ce/57/6ace57af-9865-96b0-d9e6-1f0344bd545e/2.jpg/2600x2600bb.jpg"
-image_source: "https://apps.apple.com/us/app/wuthering-waves/id6475033368"
+image_url: "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/cua91v3573k50wut7o-1797249521383.jpg"
+image_source: "https://wutheringwaves.kurogames.com/en/main/news/detail/5930"
 image_credit: "Kuro Games"
-image_alt: "Official App Store screenshot of Wuthering Waves"
+image_alt: "Wuthering Waves Version 4.0 Homebound, Into Twilight, Scars and All key art with Anna and Lucielle in Sierra Buffalo"
 image_status: "candidate"
 ---
 
