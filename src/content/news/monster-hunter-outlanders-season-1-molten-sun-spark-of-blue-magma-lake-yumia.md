@@ -64,4 +64,4 @@ There's a recruit outside the banners too. Thornwind, an Assault SSR Buddy, is e
 
 Maintenance runs from December 22 at 19:00 UTC to December 23 at 02:00 UTC, and the new client is about 28 GB on both Android and iOS. You can pre-download it now from Settings, under Download Center. Compensation is 300 Rutacoin.
 
-If you upgraded Rarity 12 to 14 weapons in Season 0, there's a refund coming: 120,000, 270,000 or 470,000 zenny per weapon by rarity, capped at 1,000,000 in total. Season 1 also adds season-limited equipment rarities 15 to 17, which drop back to Rarity 14 when the season ends.
+If you upgraded Rarity 12 to 14 weapons in Season 0, there's a refund coming: 120,000, 270,000 or 470,000 zenny per weapon by rarity, capped at 1,000,000 in total. Season 1 also adds season-limited equipment rarities 15 to 17, which drop back to Rarity 14 when the season ends. Our [season reset guide](/hub/guides/monster-hunter-outlanders-season-1-reset-what-expires-carries-over-refunds) lists everything that expires and everything you get back.
