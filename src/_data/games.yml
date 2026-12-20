@@ -1448,3 +1448,17 @@ myriasands:
   steam: "https://store.steampowered.com/app/5736470/MyriaSands/"
   status: "Coming in 2027; Manuscript Test sign-ups open"
   noicon: true
+sakamoto-days-pocket:
+  name: "SAKAMOTO DAYS POCKET"
+  publisher: "Pied Pixels"
+  official: "https://sakapoke.com/"
+  googleplay: "https://play.google.com/store/apps/details?id=com.piedpixels.skp"
+  status: "Pre-registration open; coming in 2027"
+  noicon: true
+kochikame-billion-yen-beat:
+  name: "KochiKame: Ryo-san's Billion-yen Beat"
+  publisher: "SHUEISHA GAMES"
+  official: "https://shueisha-games.com/games/kochikame/"
+  steam: "https://store.steampowered.com/app/4201590/"
+  status: "In development; release date not set"
+  noicon: true

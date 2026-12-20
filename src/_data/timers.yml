@@ -120,3 +120,4 @@
 - { label: "Wuthering Waves: Version 4.0 maintenance starts", game: wuthering-waves, ends: "2026-12-21T20:00:00Z", url: "/news/wuthering-waves-4-0-pre-download-sizes-maintenance-time-300-astrite.html", kind: event }
 - { label: "Overgeared Hero: Holy Night Winter Festival ends", game: overgeared-hero, ends: "2027-02-15T23:59:00Z", url: "/news/overgeared-hero-1-46-0-holy-night-winter-festival-santa-cup-christmas-skins.html", kind: event }
 - { label: "MyriaSands: Manuscript Test applications close", game: myriasands, ends: "2027-02-15T03:00:00Z", url: "/news/myriasands-deckbuilding-rpg-ios-android-pc-manuscript-test-recruitment.html", kind: claim }
+- { label: "RAVEN2: Abyss EXP Boost Event ends", game: raven2, ends: "2026-12-29T19:59:59Z", url: "/news/raven2-december-22-update-highposium-familiar-expedition-lakajen-abyss-exp.html", kind: event }
