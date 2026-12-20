@@ -121,3 +121,5 @@
 - { label: "Overgeared Hero: Holy Night Winter Festival ends", game: overgeared-hero, ends: "2027-02-15T23:59:00Z", url: "/news/overgeared-hero-1-46-0-holy-night-winter-festival-santa-cup-christmas-skins.html", kind: event }
 - { label: "MyriaSands: Manuscript Test applications close", game: myriasands, ends: "2027-02-15T03:00:00Z", url: "/news/myriasands-deckbuilding-rpg-ios-android-pc-manuscript-test-recruitment.html", kind: claim }
 - { label: "RAVEN2: Abyss EXP Boost Event ends", game: raven2, ends: "2026-12-29T19:59:59Z", url: "/news/raven2-december-22-update-highposium-familiar-expedition-lakajen-abyss-exp.html", kind: event }
+- { label: "Monster Hunter Outlanders: Yumia Featured Recruitment ends", game: monster-hunter-outlanders, ends: "2027-01-22T02:59:59Z", url: "/news/monster-hunter-outlanders-season-1-molten-sun-spark-of-blue-magma-lake-yumia.html", kind: banner }
+- { label: "Monster Hunter Outlanders: Zinogre event When Lightning Trembles ends", game: monster-hunter-outlanders, ends: "2027-01-07T14:59:59Z", url: "/news/monster-hunter-outlanders-season-1-molten-sun-spark-of-blue-magma-lake-yumia.html", kind: event }

@@ -1462,3 +1462,20 @@ kochikame-billion-yen-beat:
   steam: "https://store.steampowered.com/app/4201590/"
   status: "In development; release date not set"
   noicon: true
+line-rangers:
+  name: "LINE Rangers"
+  publisher: "LY Corporation"
+  official: "https://rangers.game.line.me/ja/heroaca/"
+  appstore: "https://itunes.apple.com/jp/app/id767265270"
+  googleplay: "https://play.google.com/store/apps/details?id=com.linecorp.LGRGS"
+  status: "Live"
+  noicon: true
+tougen-anki-crimson-inferno:
+  name: "TOUGEN ANKI Crimson Inferno"
+  publisher: "Com2uS"
+  official: "https://tougenanki-crimsoninferno.com"
+  appstore: "https://apps.apple.com/jp/app/tougenanki/id6476490037"
+  googleplay: "https://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal"
+  steam: "https://store.steampowered.com/app/3779470/TOUGEN_ANKI_Crimson_Inferno/"
+  status: "Live in Japan; Steam version coming soon"
+  noicon: true
