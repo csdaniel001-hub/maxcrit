@@ -56,6 +56,34 @@ Read every piece once as prose, start to finish, before it ships; fact-checking 
 
 **House style.** UTC for all dates and times. Numerals for numbers. No em dashes. No bold in running text (bold only for list-item labels, and at most one key fact per TL;DR bullet). Headlines and subheads are plain sentences that say something; at most one colon-built subhead per piece, and a colon in a title only when it belongs to a game's name or for hub pages ("...: full list"). Tables only for schedules, server times, numbers and codes in news; freely where they help in hub pages. No reader-steering frames ("here's why", "the key point"), no "X, not Y" contrasts as a habit, no stacked triads for rhythm, no repeating a point in consecutive sentences.
 
+### Editorial direction V3 (Mira's proposal, amended by Claude, adopted 2026-12-20)
+
+Accuracy is the foundation, not the whole job. A news piece that is correct but reads like a patch-note summary or a rewritten press release fails this standard. These points guide judgment; none of them is a checker rule.
+
+**Find the angle before writing.** Ask what makes this interesting, what an experienced player would notice first, what context the announcement leaves out, and which details change a reader's decision. Context comes from research: earlier updates, existing mechanics, previous ways to get a character, franchise history, regional availability. Never invent community reaction, hands-on experience or conclusions the evidence doesn't carry.
+
+**Open on the most interesting true thing.** Don't routinely start with a publisher name, an announcement date, a maintenance window or a description of the source. A plain, direct opening beats a forced hook, and a conversational opening must not become a formula of its own. Personality comes from knowing the game's systems and history, never from manufactured humour, enthusiasm or familiarity.
+
+**Attribution with a purpose.** Verified official facts stand plainly. Keep attribution for direct quotes, revenue and market estimates, disputed claims, developer opinions and intentions, promotional claims nobody can check, unconfirmed plans and dates, and cases where naming the source tells the reader something. Evidence records and source links stay mandatory either way.
+
+**Write to the reader where it's natural.** Use "you" for mechanics, rewards, requirements, deadlines and decisions. Third person stays right for industry news and history. Don't force "you" into every paragraph.
+
+**Completeness.** Include the figures that matter to the story and the reader's decisions: rates, reward amounts, costs, thresholds, percentage changes, dates, eligibility, regional differences, before-and-after values. Don't copy every number from a patch note. A substantial story isn't cut to 150 words because it can be summarised quickly, and a minor one isn't padded.
+
+**Rhythm and structure.** Prose is the default for news. Sentence and paragraph length vary naturally; replacing choppy copy with uniformly long sentences is the same fault in reverse. Headings only where they help navigation, tables for schedules, thresholds, balance changes and comparisons, and no closing paragraph that repeats the piece.
+
+**Headlines.** Sentence case, accurate, searchable, and interesting without a manufactured curiosity gap. The `seo_title` limit of 60 characters stays.
+
+**Images inside articles.** Substantial pieces use in-article images where official assets show something the text describes, placed beside that text. Short news doesn't need them, and no image is added to fill a quota. Alt text, source and credit are mandatory. A caption appears only when it adds information the image doesn't already give (Daniel, 2026-12-19).
+
+**Voice by format.** News is confident and conversational; major updates are analytical and player-focused; builds and guides are practical and precise; codes and trackers stay concise and structured. Not everything is a magazine feature.
+
+**Roles under V3.** Mira and Claude both look for news, from the source directory, the chart watchlist and the game catalogue, and share one queue so nothing is written twice. Mira writes complete news articles. Claude verifies independently, reviews editorial quality, sources images, validates and publishes. Claude corrects factual errors, spelling, terminology, missing material figures and source references directly, and logs each substantive correction in the verification record (original claim, corrected claim, evidence). Changes to angle, structure or voice are coordinated with the author, not silently rewritten. Neither treats the other's work as automatically correct. Daniel sets editorial direction.
+
+**Review gate.** Before publishing, read the piece aloud in your head and ask: is the headline accurate and interesting, does the opening state the news, is there an angle, is attribution justified, are the material figures in, does it say why this matters, are fact and analysis distinguishable, does every paragraph add something, is every claim supported? A piece can pass every technical check and still fail this read.
+
+**Benchmarks.** Kotaku (personality, narrative) and Polygon (context, accessibility) are references, not templates. The Polygon review was preliminary.
+
 ## 4. Formats
 
 | Format | What it is | Length (prose, guidance only) | Structure |
