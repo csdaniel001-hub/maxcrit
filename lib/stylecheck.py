@@ -43,7 +43,7 @@ ATTR_SRC = re.compile(r"\b(?:the|its|their|this|that|[A-Z][\w']+'s)\s+(?:officia
 ATTR_VERB = re.compile(r"\b(?:says|said|states|stated|lists|listed|confirms|confirmed|describes|described|outlines|puts|explains|introduces|credits|warns|announces|announced|documents|mentions|specifies)\b", re.I)
 # Narrated sourcing with the company as subject ("Blizzard says", "Kuro lists", "the studio notes"),
 # added 2026-12-20 after Daniel flagged it again.
-ATTR_ACTOR = re.compile(r"\b(?:[A-Z][\w'&.-]+(?:\s+[A-Z][\w'&.-]+){0,2}|the (?:studio|developer|developers|publisher|team|dev team|company))\s+(?:says|said|notes|noted|flags|flagged|lists|listed|confirms|confirmed|warns|warned|explains|explained|calls|called|puts|adds|added|promises|promised|stresses|points out|tells players)\b")
+ATTR_ACTOR = re.compile(r"\b(?:[A-Z][\w'&.-]+(?:\s+[A-Z][\w'&.-]+){0,2}|the (?:studio|developer|developers|publisher|team|dev team|company))\s+(?:says|said|notes|noted|flags|flagged|lists|listed|confirms|confirmed|warns|warned|explains|explained|calls (?:it|this|that|them)|adds that|added that|promises|promised|stresses|points out|tells players)\b")
 ATTR_ACC = re.compile(r"\baccording to\b|\bintroduces (?:himself|herself|themselves)\b|\bin (?:his|her|their|its) (?:preview|post|profile|trailer)\b", re.I)
 
 # Stiff, report-like register (warnings, Daniel 2026-11-30). These make a piece read like a research memo.

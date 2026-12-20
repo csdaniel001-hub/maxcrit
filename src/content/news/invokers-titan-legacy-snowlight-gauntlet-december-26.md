@@ -40,11 +40,11 @@ Each day features one course, and the rotation repeats once:
 
 Every run costs one Snowlight Bell. You get 20 Bells a day, refreshing at 12:00 UTC. Each course has three difficulty levels, and the higher ones bring tougher enemies and traps in exchange for better score multipliers. Your points count toward both the Daily and Local Leaderboards.
 
-Presents along the courses hold Energy, Codexes, Bulwark Relics and Snowflakes. There is also a Personal Rewards track, which HitZone says works like the one in Frightfest and doesn't spend any Energy.
+Presents along the courses hold Energy, Codexes, Bulwark Relics and Snowflakes. There is also a Personal Rewards track, which works like the one in Frightfest and doesn't spend any Energy.
 
 ## Where the Snowflakes go: the Klauz Chase
 
-The Klauz Chase started on December 7 and runs until December 27. Its Tournaments start and end at 12:00 UTC, and together they offer 200 Snowflakes. Klauz the Joybringer, a Water Support Invoker, costs 170 of them in the Event Shop, so you can miss a few Tournaments and still get him. Finishing first on a Tournament's local leaderboard adds 10 more Snowflakes, and HitZone notes that Klauz can also be summoned with Stars.
+The Klauz Chase started on December 7 and runs until December 27. Its Tournaments start and end at 12:00 UTC, and together they offer 200 Snowflakes. Klauz the Joybringer, a Water Support Invoker, costs 170 of them in the Event Shop, so you can miss a few Tournaments and still get him. Finishing first on a Tournament's local leaderboard adds 10 more Snowflakes, and Klauz can also be summoned with Stars.
 
 Tournaments still open or coming up, per the official calendar (all dates in December):
 

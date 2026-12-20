@@ -30,19 +30,19 @@ Aniplex revealed its Demon Slayer mobile game in a livestream on December 15. Th
 
 ## Hunt demons or play as one
 
-Every battle puts you on one of two sides: a member of the Demon Slayer Corps, or a demon. The official site lists three parts of the game:
+Every battle puts you on one of two sides: a member of the Demon Slayer Corps, or a demon. The game has three parts:
 
 - **Missions:** you meet set conditions for rewards. Corps players take some missions alone and others with other players, depending on the mission. Demon players always go after their objective alone.
 - **PvP:** four Corps players against one demon player, played for ranking.
 - **Town:** the social hub between battles. Your avatar is a wind-up doll you can customize, and you can meet other players and wind-up doll versions of the series' characters, called Demon Slayer Pals.
 
-The game supports 1 to 5 players and is free to play with optional purchases. Aniplex notes that the screens shown so far come from a game still in development.
+The game supports 1 to 5 players and is free to play with optional purchases. The screens shown so far come from a game still in development.
 
 ## Pre-registration rewards
 
-The English site has pre-registration buttons but no reward list yet. The Japanese site lists the campaign in full:
+The English site has pre-registration buttons but no reward list yet. The campaign in full:
 
 - **Milestone rewards** as sign-ups grow: four X icons (Tanjiro, Nezuko, Zenitsu and Inosuke), one UR Corps battle character and one UR demon battle character from a set list, and one UR Demon Slayer Pal from each side.
 - **Launch rewards** for logging in during the first five days: premium currency worth 30 gacha pulls, plus an SR battle character and an SR Demon Slayer Pal of your choice from the launch lineup.
 
-Aniplex warns that pre-registration may not open at the same time on both stores. The App Store currently shows May 31, 2027 as the release date, but Aniplex says that date is only a placeholder. The only official window is spring 2027.
+Pre-registration may not open at the same time on both stores. The App Store currently shows May 31, 2027 as the release date, but Aniplex says that date is only a placeholder. The only official window is spring 2027.

@@ -26,7 +26,7 @@ Suikoden is coming to phones. KONAMI opened pre-registration for Suikoden STAR L
 
 ## What kind of Suikoden game it is
 
-The setup will feel familiar to series fans. On the App Store listing, KONAMI describes a journey to gather 108 allies, with more than 100 of them to meet on the road. Some new companions do more than fight: they set up facilities in your village, and the story is about rebuilding your lakeside home after a tragedy.
+The setup will feel familiar to series fans. The story is a journey to gather 108 allies, with more than 100 of them to meet on the road. Some new companions do more than fight: they set up facilities in your village, and the story is about rebuilding your lakeside home after a tragedy.
 
 The Rune of Change, one of the 27 True Runes said to have created the world, is at the centre of the plot, which opens in Solar Year 453. Battles are turn-based and lean on enemy weaknesses and each fighter's skills, so the party you bring changes your tactics. War Mode is in too, which KONAMI calls a must for a new Suikoden entry.
 

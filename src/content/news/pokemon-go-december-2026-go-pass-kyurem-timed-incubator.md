@@ -26,7 +26,7 @@ image_status: "candidate"
 
 Pokémon GO's December GO Pass is live, and the headline reward on the free track is a Kyurem encounter, with a chance of a Shiny. Rare Candy XL, a Premium Battle Pass and a Lucky Egg are also on the free side. The paid track adds a Super Incubator and the month's most useful item for Egg hunters: a Timed Incubator.
 
-The pass runs from December 1 at 10 a.m. to January 5, 2027 at 10 a.m. local time. GO Pass Deluxe costs $7.99, or $9.99 with ten ranks included, which takes you straight to Rank 11. Upgrading later still pays out the Deluxe rewards for ranks you have already reached. Niantic notes that Deluxe availability can vary by region. Buying through the Web Store adds a gift of Ultra Balls, Max Revives, Max Potions and Premium Battle Passes.
+The pass runs from December 1 at 10 a.m. to January 5, 2027 at 10 a.m. local time. GO Pass Deluxe costs $7.99, or $9.99 with ten ranks included, which takes you straight to Rank 11. Upgrading later still pays out the Deluxe rewards for ranks you have already reached. Deluxe availability can vary by region. Buying through the Web Store adds a gift of Ultra Balls, Max Revives, Max Potions and Premium Battle Passes.
 
 ## The Timed Incubator rewards an early start
 

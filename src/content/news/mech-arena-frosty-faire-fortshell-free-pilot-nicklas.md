@@ -43,6 +43,6 @@ Entrants record a separate video of each of the campaign's five levels and are r
 
 ## The rest of the season
 
-Themed Derby and Mega Crate Rush events will rotate until March, and Plarium says it will release promo codes during the season for free items and currency such as Credits and A-Coins. Exclusive skins and customisation items are sold as seasonal offers.
+Themed Derby and Mega Crate Rush events will rotate until March, and Plarium will release promo codes during the season for free items and currency such as Credits and A-Coins. Exclusive skins and customisation items are sold as seasonal offers.
 
 Mech Arena is free to download on iOS and Android, and on PC through the Microsoft Store or Plarium Play.

@@ -56,4 +56,4 @@ It comes with the Ultimate Skadi, a FreezeBlast energy weapon with 600 m range a
 
 ## Winter Solstice
 
-The Winter Solstice event started on December 8, and daily rewards are claimed from the Event Hub and the News section. Finishing the event earns the collectible GUIDING STAR title. The notes don't give an end date, so claim the daily rewards as they come.
+The Winter Solstice event started on December 8, and daily rewards are claimed from the Event Hub and the News section. Finishing the event earns the collectible GUIDING STAR title. No end date has been given, so claim the daily rewards as they come.

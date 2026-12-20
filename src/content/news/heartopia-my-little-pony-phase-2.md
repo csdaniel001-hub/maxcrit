@@ -36,4 +36,4 @@ Players can earn Friendship Sparkles from event tasks and contribute them toward
 
 New Princess Celestia and Princess Luna designs include outfits and vehicles obtainable through purchases or draws. Collecting every Celestial Pony-themed Vehicle awards a voucher for the Pony Magic Projector. The Mistmane and Photo Finish jumpsuits are available in the Acorn Store.
 
-Returning players have an advantage if they already started their Phase 1 collection: the publisher confirms that previous collection progress carries forward. Earlier outfits, vehicles and the Spike pet costume return to the Exchange Store. Check existing collection progress before spending on any returning items.
+Returning players have an advantage if they already started their Phase 1 collection: previous collection progress carries forward. Earlier outfits, vehicles and the Spike pet costume return to the Exchange Store. Check existing collection progress before spending on any returning items.

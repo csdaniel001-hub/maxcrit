@@ -74,7 +74,7 @@ The Grand Finals are played under the SMASH rule over up to 18 matches. If nobod
 | December 13 | OneRepublic play the opening ceremony, including the first live performance of "LEAN" |
 | December 13 | WHAT'S NEXT 2027, hosted by PUBG MOBILE producer Rick Li |
 
-WHAT'S NEXT 2027 is the one to watch if you play more than you spectate. PUBG MOBILE says it will give a first look at next year's plans, with partnership reveals and Classic Battle Royale updates.
+WHAT'S NEXT 2027 is the one to watch if you play more than you spectate. It will give a first look at next year's plans, with partnership reveals and Classic Battle Royale updates.
 
 ## Where to watch
 

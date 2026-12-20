@@ -95,4 +95,4 @@ The update adds eight cars across Shell & Snow and the season after it, First La
 - **Frame rate.** The Performance graphics preset offers 80 FPS and 120 FPS on iPhone 18 Pro and iPhone 18 Pro Max.
 - **Clubs.** The Club Menu has its own shortcut in the Main Menu.
 
-The notes give dates without clock times, so this page lists days only; use the in-game timer for an event's final hours.
+Event dates here are days only, because no clock times have been published; use the in-game timer for an event's final hours.

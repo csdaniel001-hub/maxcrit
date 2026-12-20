@@ -36,7 +36,7 @@ HitZone's update 0.63.2169 for Invokers: Titan Legacy, released on December 14, 
 
 Every dust also gives an Echo matching the Invoker's star level, up to 5 stars, and the last copy of any Invoker can't be dusted. Nine Rares that you can farm in the campaign give just 1 Stardust each: Elinis, Sinndra, Humi, Misuke, Chainbreaker Annis, Tomeseeker Clarus, Atriu, Astri and Nioko Glassfang. Commons, Uncommons and Titans give no Stardust at all, and Titans only return XP Potions.
 
-Sundust converts into Stardust one for one, but never the other way, so it's worth keeping Sundust for the Sundust Shop, where HitZone says two Invokers are sold that can't be obtained anywhere else. The first Stardust deal is Custodian Plumia for 400 Stardust during the update's first week, once per profile. That's four Epic duplicates, or three Light or Dark Epics, so most accounts can afford her straight away.
+Sundust converts into Stardust one for one, but never the other way, so it's worth keeping Sundust for the Sundust Shop, which sells two Invokers that can't be obtained anywhere else. The first Stardust deal is Custodian Plumia for 400 Stardust during the update's first week, once per profile. That's four Epic duplicates, or three Light or Dark Epics, so most accounts can afford her straight away.
 
 ## Arena fatigue and other changes
 

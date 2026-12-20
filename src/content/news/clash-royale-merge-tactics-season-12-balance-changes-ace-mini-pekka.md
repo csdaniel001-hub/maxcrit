@@ -28,11 +28,11 @@ Merge Tactics received a Season 12 balance patch on December 8. It is small: one
 | Bonus Damage | 10% / 20% / 50% | 8% / 15% / 30% |
 | Lifesteal | 15% / 25% / 50% | 8% / 15% / 30% |
 
-The top tier falls from 50% to 30% on both bonuses, and lifesteal at the first tier is almost halved. Supercell says Ace's damage and lifesteal made troops hard to take down at higher tiers, and that the lower values should give opponents more room to fight back.
+The top tier falls from 50% to 30% on both bonuses, and lifesteal at the first tier is almost halved. Ace's damage and lifesteal made troops hard to take down at higher tiers, and the lower values should give opponents more room to fight back.
 
 ## Mini P.E.K.K.A's pancakes no longer depend on attack speed
 
-Mini P.E.K.K.A used to trigger a pancake after 5, 4, 3 or 2 hits as his star level rose. It now triggers every 12, 10, 8 or 6 seconds instead. The old rule tied his timing to how often he attacked, which Supercell says worked a little too well with Dagger Duchess even at 1-Star. Anything that speeds up his attacks no longer speeds up the pancakes.
+Mini P.E.K.K.A used to trigger a pancake after 5, 4, 3 or 2 hits as his star level rose. It now triggers every 12, 10, 8 or 6 seconds instead. The old rule tied his timing to how often he attacked, which worked a little too well with Dagger Duchess even at 1-Star. Anything that speeds up his attacks no longer speeds up the pancakes.
 
 ## Two bug fixes
 

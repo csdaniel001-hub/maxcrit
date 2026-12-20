@@ -40,7 +40,7 @@ The new Identity Target Extraction features two Season 8 Identities:
 
 It runs from November 26 at 03:00 UTC until December 10 at 01:00 UTC. Two more Target Extractions share that window: one for Rodion that also boosts three Rodion E.G.O (Indicant's Trial, Pursuance and Into the Sunset), and one for The Middle Identities.
 
-The Overseer Announcer can drop from all of these and from the Standard Extraction during the same period. Its rate comes out of the 2★ and 1★ Identity rates, so your odds of a 3★ Identity or E.G.O stay the same. After December 10 it leaves the pools, though Project Moon says it may return through Yisang Exchange in certain future Target Extractions, and the Nominable Announcer Ticket [Yisang Exchange] can also pick it.
+The Overseer Announcer can drop from all of these and from the Standard Extraction during the same period. Its rate comes out of the 2★ and 1★ Identity rates, so your odds of a 3★ Identity or E.G.O stay the same. After December 10 it leaves the pools, though it may return through Yisang Exchange in certain future Target Extractions, and the Nominable Announcer Ticket [Yisang Exchange] can also pick it.
 
 Two limited packs sit alongside the banner until December 10 at 01:00 UTC, each priced at $21.99:
 
@@ -51,7 +51,7 @@ Two limited packs sit alongside the banner until December 10 at 01:00 UTC, each 
 
 You need every stage of Chapter 9.5 "Mnestic Experience" and Chapter 10 "The Gaze Bearing" cleared. The mode then opens from the Schemacraft button on the Drive tab and costs no Enkephalin or Enkephalin Modules to play.
 
-Schemacraft has its own pass. Runs earn Schemacraft Pass EXP, and nothing you do there raises your Limbus Pass level or counts toward Limbus Pass missions. Project Moon calls this a playable beta that it will keep adjusting after launch, and warns that the preview images may differ from the final version. Our [Schemacraft Beta guide](/hub/guides/limbus-company-schemacraft-guide.html) covers team building, dice rolls, E.G.O resources and the pass in detail.
+Schemacraft has its own pass. Runs earn Schemacraft Pass EXP, and nothing you do there raises your Limbus Pass level or counts toward Limbus Pass missions. This is a playable beta that Project Moon will keep adjusting after launch, and the preview images may differ from the final version. Our [Schemacraft Beta guide](/hub/guides/limbus-company-schemacraft-guide.html) covers team building, dice rolls, E.G.O resources and the pass in detail.
 
 ## 4th Match Flame gets Synergy effects
 

@@ -28,8 +28,8 @@ Supercell ran two balance passes in Clash Royale this month, both listed in one 
 
 The December 16 follow-up changes two cards:
 
-- **Archer Queen Evolution (nerf)**: her Sneaky Archers no longer get the DPS boost. Supercell says the pair was dominating the Arena.
-- **Barbarian King (buff)**: damage 384 to 419 and hit speed 1.5s to 1.4s, while his ability's Crown Tower damage drops from 563 to 419. Supercell says he was underperforming for his cost.
+- **Archer Queen Evolution (nerf)**: her Sneaky Archers no longer get the DPS boost. The pair was dominating the Arena.
+- **Barbarian King (buff)**: damage 384 to 419 and hit speed 1.5s to 1.4s, while his ability's Crown Tower damage drops from 563 to 419. He was underperforming for his cost.
 
 ## December 8 nerfs
 

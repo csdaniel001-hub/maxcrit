@@ -37,7 +37,7 @@ Lost Order has a release window. Cygames showed an announcement trailer for the 
 | Voice languages | Japanese and English |
 | Development | Cygames, Inc. and CyDesignation, Inc. |
 
-The game is set in Goldhaven, a city the Steam page describes as consumed by the pursuit of wealth, pleasure and power. You play as four adoptive siblings, Roz, Chelsea, Blaise and Sean, and the story leans on an old legend about black-clad warriors called the Ebon Knights Ascendant.
+The game is set in Goldhaven, a city consumed by the pursuit of wealth, pleasure and power. You play as four adoptive siblings, Roz, Chelsea, Blaise and Sean, and the story leans on an old legend about black-clad warriors called the Ebon Knights Ascendant.
 
 ## The names behind it
 

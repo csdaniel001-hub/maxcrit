@@ -36,10 +36,10 @@ Gothic II Complete Classic arrived on the App Store on December 8, 2026. THQ Nor
 
 The publisher counts more than 50 hours of play, over 100 quests, three guilds to join, more than 200 weapons and spells and upwards of 500 characters who follow their own daily routines.
 
-The publisher itself calls Gothic II punishing, and the release does not pretend otherwise. THQ Nordic Mobile's own description warns that many of the island's secrets are best left alone until your hero is ready.
+The publisher itself calls Gothic II punishing, and the release does not pretend otherwise. Many of the island's secrets are best left alone until your hero is ready.
 
 ## Worth knowing before you buy
 
-The announcement covers iPhone and iPad only and says nothing about an Android version.
+The release is for iPhone and iPad only.
 
 A premium price is rare on mobile, so the real question is whether you want to play a long RPG built for PC on a phone screen. If you own a controller, the gamepad support makes that an easier yes, and cloud saves let you move between an iPhone and an iPad without losing progress.

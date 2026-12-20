@@ -47,7 +47,7 @@ Warrior gets one fix. With the Greatsword selected and Berserk Blood active, Rec
 
 ## Archer and Ranger
 
-Both ranged classes lose defensive effects. Pearl Abyss says Archer could keep attacking in relative safety because so many of his skills carried Damage Reduction or Grab Immunity, and that Ranger's Grab Immunity skills let her deal with anyone who closed in at little risk, on top of the mobility she uses to avoid attacks.
+Both ranged classes lose defensive effects. The reasoning is that Archer could keep attacking in relative safety because so many of his skills carried Damage Reduction or Grab Immunity, and Ranger's Grab Immunity skills let her deal with anyone who closed in at little risk, on top of the mobility she uses to avoid attacks.
 
 | Class | Skill | Change |
 |---|---|---|
@@ -65,7 +65,7 @@ Ranger also gets a fix for auto-combat. Flurry of Arrows is no longer used beyon
 
 ## Sorceress
 
-Pearl Abyss says the ranged skills it buffed in an earlier patch ended up carrying a larger share of Sorceress damage than planned. Cartian's Wrath still goes up 5% in PvE and PvP. In PvP, Wrath of Chaos and Soul Spike drop 10% and Wings of Death drops 5%. The studio describes its approach as incremental, with more changes to follow if the data calls for them.
+The ranged skills buffed in an earlier patch ended up carrying a larger share of Sorceress damage than planned. Cartian's Wrath still goes up 5% in PvE and PvP. In PvP, Wrath of Chaos and Soul Spike drop 10% and Wings of Death drops 5%. The studio describes its approach as incremental, with more changes to follow if the data calls for them.
 
 ## Siege War gets extra time
 

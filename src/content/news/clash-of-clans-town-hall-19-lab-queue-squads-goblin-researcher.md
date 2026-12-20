@@ -25,7 +25,7 @@ Three weeks after Town Hall 19 arrived, Supercell has conceded that it asked too
 
 ## How the queue got this long
 
-The post explains the jam as the result of two decisions that were each reasonable on their own. The first was a reaction to Town Hall 18, where Supercell now says the meta was too narrow at launch: Meteor Golems hit hard, but players who preferred Yetis or Root Riders had to wait until April for those troops to get new levels. To avoid repeating that, Town Hall 19 shipped with a large batch of troop upgrades on day one, Yeti level 9 and Root Rider level 5 among them, so that nobody's favourite army had to sit out the launch.
+The jam is the result of two decisions that were each reasonable on their own. The first was a reaction to Town Hall 18, where Supercell now says the meta was too narrow at launch: Meteor Golems hit hard, but players who preferred Yetis or Root Riders had to wait until April for those troops to get new levels. To avoid repeating that, Town Hall 19 shipped with a large batch of troop upgrades on day one, Yeti level 9 and Root Rider level 5 among them, so that nobody's favourite army had to sit out the launch.
 
 The second decision was to release Squads in the same update. Squad upgrades are researched in the Lab too, in the same single slot as troops, so every new thing to try became one more thing waiting in line behind the others. Supercell's own summary is that more options also meant more research, and it says it understands why that has been frustrating.
 

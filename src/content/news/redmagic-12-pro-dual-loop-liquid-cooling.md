@@ -28,7 +28,7 @@ Turn the REDMAGIC 12 Pro over and an RGB halo lights up the coolant channels thr
 
 ## Two loops instead of one
 
-The upper and lower loops cover the battery and the chipset, and the channels reach into the area where the fan pushes air out. A piezoelectric micro pump drives the coolant, a fluorinated liquid that REDMAGIC says is electrically insulating and stays liquid from -60°C to 108°C. The system is sealed, and REDMAGIC says it uses a new ultra-low-temperature bonding process to keep it leak-proof.
+The upper and lower loops cover the battery and the chipset, and the channels reach into the area where the fan pushes air out. A piezoelectric micro pump drives the coolant, a fluorinated liquid that REDMAGIC says is electrically insulating and stays liquid from -60°C to 108°C. The system is sealed, and a new ultra-low-temperature bonding process is meant to keep it leak-proof.
 
 The rest of the stack pulls heat away from the chip. Liquid Metal 4.0 sits on a copper foil base between the chip and the vapor chamber. The vapor chamber has no fill ports, which REDMAGIC calls an industry first, and a raised-step design. The turbo fan has a labyrinth design, reinforced shafts and an anti-puncture membrane, and the halo on the back is there to show it all off.
 
@@ -43,7 +43,7 @@ REDMAGIC's numbers for the new system:
 | Vapor chamber | 15% larger effective area, 50% higher thermal conductivity |
 | Turbo fan | 25,500 RPM, 30% more durable, IPX8 |
 
-These are manufacturer figures. REDMAGIC's own FAQ adds that the system manages heat but can't remove it entirely.
+These are manufacturer figures. The system manages heat but can't remove it entirely.
 
 ## What it means in games
 

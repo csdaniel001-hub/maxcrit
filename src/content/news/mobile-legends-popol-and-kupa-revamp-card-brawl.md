@@ -63,7 +63,7 @@ The designer note gives the reason for the wider changes: fighters had been taki
 - **Turrets**: the Golden Turret's base HP increase doubles from 1,000 to 2,000, while team gold falls from 100 to 90 for an Outer Turret and from 140 to 120 for an Inner Turret.
 - **Sprint**: cooldown drops from 100 to 75 seconds.
 - **Items**: Antique Cuirass now cuts the attacker's Physical Damage by 8%, up from 6%. Chastise Pauldron is weaker: it reduces the attacker's Attack Speed to 80%, where it was 75%.
-- **Concussive Blast**: damage scales with 8% of Total HP, up from 7%, but it deals 50% less damage to minions. Moonton says this is meant to bring fighters back to the EXP Lane.
+- **Concussive Blast**: damage scales with 8% of Total HP, up from 7%, but it deals 50% less damage to minions. This is meant to bring fighters back to the EXP Lane.
 - **Healing Turtle**: killing an enemy Turtle now gives Gold and EXP roughly equal to a minion wave, shared among allies in range.
 
 ## Card Brawl

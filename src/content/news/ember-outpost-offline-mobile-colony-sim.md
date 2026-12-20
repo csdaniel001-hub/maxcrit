@@ -30,9 +30,9 @@ image_alt: "Ember Outpost colony settlement screenshot from the official press k
 image_status: "candidate"
 ---
 
-Ember Outpost: Colony Sim is a colony management game built for playing on a phone at your own pace, with no daily login schedule. German developer Rocketsauce Studios released the Android edition on November 12. Its official site also lists an iPhone and iPad version, with landscape play on both platforms.
+Ember Outpost: Colony Sim is a colony management game built for playing on a phone at your own pace, with no daily login schedule. German developer Rocketsauce Studios released the Android edition on November 12. There is also an iPhone and iPad version, with landscape play on both platforms.
 
-The game sells for €4.99 in Germany according to the developer's press kit, with prices varying by region. It is single-player, requires no account and works offline. There are no ads or in-app purchases.
+The game sells for €4.99 in Germany, with prices varying by region. It is single-player, requires no account and works offline. There are no ads or in-app purchases.
 
 ## Build a settlement that can survive winter
 

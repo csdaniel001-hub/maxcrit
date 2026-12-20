@@ -55,7 +55,7 @@ Version 1.1 also makes some levels wait on a hunt before you can move up. That a
 
 Photograph a physical object, hold steady through a short countdown and the game identifies your find. A steadier hold raises your score multiplier, up to five times. Finding another example of something already in your collection adds to its count instead of awarding another set of points.
 
-There is a resource limit, too. According to the [official support guide](https://onemoreitem.com/support/), a roll holds 50 shots, and a new one arrives an hour after you start a full roll. Every snap uses a frame whether it counts or not, although cancelling during the countdown does not. Better film from the Workshop gives you more shots per roll, and some level rewards, harder collections and full albums grant bonus film.
+There is a resource limit, too. A roll holds 50 shots, and a new one arrives an hour after you start a full roll. Every snap uses a frame whether it counts or not, although cancelling during the countdown does not. Better film from the Workshop gives you more shots per roll, and some level rewards, harder collections and full albums grant bonus film.
 
 That creates a small but meaningful choice for collectors: use a frame on an uncertain discovery or save it for a more promising object. Repeatedly photographing the same household items is unlikely to be the most productive way to advance.
 

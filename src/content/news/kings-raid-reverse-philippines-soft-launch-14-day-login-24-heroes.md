@@ -25,7 +25,7 @@ image_status: "approved"
 
 KING'S RAID RE:VERSE has started its mobile soft launch. Masangsoft opened it in the Philippines on December 10, 2026 at 10:00 a.m. Philippine time (02:00 UTC), and says more Southeast Asian markets will follow in phases.
 
-Soft launch accounts are not throwaways either, because Masangsoft says accounts and in-game progress carry over to the official release.
+Soft launch accounts are not throwaways either, because accounts and in-game progress carry over to the official release.
 
 ## The 14-day login event
 

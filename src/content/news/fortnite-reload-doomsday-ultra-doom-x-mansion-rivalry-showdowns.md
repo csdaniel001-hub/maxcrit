@@ -38,7 +38,7 @@ In Duos and Squads, eliminated players no longer just spectate. They fly Zadie's
 
 ## Ranked, Map Mastery and rotation
 
-Ranked Reload is back with Elimination Quests that pay out at any Rank, alongside the existing Ranked Tier Rewards, which Epic says will expand in 2027. Unreal is no longer safe: players can now be demoted out of it like any other tier. Map Mastery has a new quest structure with new rewards, and Epic says map rotation will start once Oasis and Venture are available.
+Ranked Reload is back with Elimination Quests that pay out at any Rank, alongside the existing Ranked Tier Rewards, which will expand in 2027. Unreal is no longer safe: players can now be demoted out of it like any other tier. Map Mastery has a new quest structure with new rewards, and map rotation will start once Oasis and Venture are available.
 
 ## Loot pool changes
 

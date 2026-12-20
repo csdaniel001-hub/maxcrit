@@ -33,7 +33,7 @@ Second Dinner's December 17 OTA is bigger than usual and mostly buffs. The team 
 | Zombie Galacti | 7/5 | 7/4 |
 | King Eitri | 1/3 | 1/2 |
 
-Second Dinner says Stardust shuts down many decks while keeping near on-curve stats, and that a tech card should cost Power. Iron Lad has become a consistency piece in Anti-Polar Magneto and other combo decks, especially alongside Jubilee. King Eitri has had a high play rate and win rate for a while.
+The reasoning: Stardust shuts down many decks while keeping near on-curve stats, and a tech card should cost Power. Iron Lad has become a consistency piece in Anti-Polar Magneto and other combo decks, especially alongside Jubilee. King Eitri has had a high play rate and win rate for a while.
 
 ## Discard gets two reworks
 
@@ -56,4 +56,4 @@ Ghost Rider also goes from 4/5 to 4/6 as an early Discard support card.
 | Punisher | 3/3 | 3/4 |
 | Soul Stone | 1/1 | 1/2 |
 
-Namor keeps his stats, but his Ongoing bonus rises from +5 to +6 Power when he is your only card at a location. Second Dinner adds that Namor can now complete Thor Doomsday's Objective by himself. Devil Dinosaur moves up to the same 5/5 statline as Ronan the Accuser.
+Namor keeps his stats, but his Ongoing bonus rises from +5 to +6 Power when he is your only card at a location. Namor can now complete Thor Doomsday's Objective by himself. Devil Dinosaur moves up to the same 5/5 statline as Ronan the Accuser.

@@ -27,7 +27,7 @@ Scopely has two updates for Star Trek Fleet Command this week as Outbreak: Zero 
 
 ## The Polaron Pass and a free Planetfall Uhura
 
-The Polaron Pass runs from December 16 through 23 for Ops 51+ Commanders. Everyone starts on the Free Track, which includes a full unlock of Planetfall Uhura even if you haven't touched Polaron content yet. Scopely says it is also a second chance for newer G5 Commanders who missed the earlier free Uhura unlock. The Free Track adds Polaron Research Center upgrade materials and Outbreak Research currencies.
+The Polaron Pass runs from December 16 through 23 for Ops 51+ Commanders. Everyone starts on the Free Track, which includes a full unlock of Planetfall Uhura even if you haven't touched Polaron content yet. It is also a second chance for newer G5 Commanders who missed the earlier free Uhura unlock. The Free Track adds Polaron Research Center upgrade materials and Outbreak Research currencies.
 
 The paid tracks build on that:
 

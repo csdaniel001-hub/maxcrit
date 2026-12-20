@@ -31,9 +31,9 @@ MY HERO ULTRA RUMBLE Mobile launched December 2 on iOS and Android with two ways
 
 ## Which tickets are on a timer?
 
-The 14-day login bonus is permanent. Bandai Namco lists the launch missions through January 26, 2027 at 7:29 p.m. PST, or January 27 at 03:29 UTC, as a planned cutoff. Together the two tracks give up to 700 tickets.
+The 14-day login bonus is permanent. The launch missions run through January 26, 2027 at 7:29 p.m. PST, or January 27 at 03:29 UTC, as a planned cutoff. Together the two tracks give up to 700 tickets.
 
-The rolls themselves have separate deadlines. Hot Picks Select Roll Part 1 lets you choose four eligible characters to feature, including Lady Nagant and Armored All Might. That's a choice of who appears on your roll, not four characters handed to you. Bandai Namco lists its planned end at December 23 at 03:29 UTC. The mobile-exclusive rolls for Midoriya's Rising and Bakugo's Cluster Battle Styles are scheduled to end January 6 at 03:29 UTC. If one of those is what you're saving for, plan around its own deadline so the roll is still open when you have the tickets.
+The rolls themselves have separate deadlines. Hot Picks Select Roll Part 1 lets you choose four eligible characters to feature, including Lady Nagant and Armored All Might. That's a choice of who appears on your roll, not four characters handed to you. Its planned end is December 23 at 03:29 UTC. The mobile-exclusive rolls for Midoriya's Rising and Bakugo's Cluster Battle Styles are scheduled to end January 6 at 03:29 UTC. If one of those is what you're saving for, plan around its own deadline so the roll is still open when you have the tickets.
 
 ## What carries over to mobile?
 

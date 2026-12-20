@@ -47,4 +47,4 @@ Harry's chapter opens only five days before the event ends on December 31. The u
 | Sort the Magic Special Orders, Postcards version | December 24 to January 1 |
 | Panda Suit Tapper Event | December 31 to January 3 |
 
-During the event, Radiator Springs Racers zone quests give Dreamsparks. The Bronze Chest's special drop is now a Home Alone Relic, the Lemon Ribbon Chest holds Home Alone character and costume tokens, and Merlin's Shop adds Plane Tickets and a Kate McCallister Ears Hat. Gameloft says some platforms may get the update later, but the timed events start at the same moment for everyone.
+During the event, Radiator Springs Racers zone quests give Dreamsparks. The Bronze Chest's special drop is now a Home Alone Relic, the Lemon Ribbon Chest holds Home Alone character and costume tokens, and Merlin's Shop adds Plane Tickets and a Kate McCallister Ears Hat. Some platforms may get the update later, but the timed events start at the same moment for everyone.

@@ -23,13 +23,13 @@ image_alt: "Official Ananta screenshot of a character crossing a busy city stree
 image_status: "approved"
 ---
 
-Ananta has a release date, and it covers phones. NetEase Games and Naked Rain Studio will launch the urban open-world RPG on January 15, 2027, and the press release NetEase issued in Japan on December 8 lists three platforms for that day: PlayStation 5, PC and mobile. The English announcement on the PlayStation Blog talks only about PS5, so the mobile date is easy to miss.
+Ananta has a release date, and it covers phones. NetEase Games and Naked Rain Studio will launch the urban open-world RPG on January 15, 2027 on three platforms: PlayStation 5, PC and mobile. The English announcement on the PlayStation Blog talks only about PS5, so the mobile date is easy to miss.
 
 The same release contains the line that mobile players will look for first. NetEase states plainly that Ananta does not use a character gacha system. You play as several characters and switch between them freely, and none of the announcements describes pulling for them. Neither source says what the game costs or how it will make its money, so that part of the picture is still missing.
 
 ## What the new trailer shows
 
-The date arrived with about eight minutes of gameplay, and the trailer's main reveal is Zhaozhao, the female protagonist, shown for the first time. According to NetEase's release, you can switch between the male and female protagonist in the middle of the game.
+The date arrived with about eight minutes of gameplay, and the trailer's main reveal is Zhaozhao, the female protagonist, shown for the first time. You can switch between the male and female protagonist in the middle of the game.
 
 You play a newly appointed Captain of the Anti-Chaos Directorate, or ACD, who reaches Nova City to find the agency facing closure. Rebuilding it means taking missions, resolving Chaos incidents and recruiting companions, with help from an unlikely source: after going viral as the "Yeet Master", you use social media fame to win fans and gather a crew. Writing on the PlayStation Blog, Naked Rain's global publishing lead Kun Lin calls the footage a look at the game's single-player experience.
 

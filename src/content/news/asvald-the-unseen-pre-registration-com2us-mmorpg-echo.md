@@ -42,6 +42,6 @@ The multiplayer side is cooperative without the scheduling. Field Bosses, World 
 
 ## Pre-registration rewards and platforms
 
-According to Com2uS Holdings' announcement, as reported by Digital Today, pre-registering on Google Play or the App Store earns a Skin Summon Ticket and a Mount Summon Ticket after launch. The same announcement puts ASVALD on mobile and PC.
+According to Com2uS Holdings' announcement, as reported by Digital Today, pre-registering on Google Play or the App Store earns a Skin Summon Ticket and a Mount Summon Ticket after launch. ASVALD is coming to mobile and PC.
 
 The game supports English, Korean, Japanese, Simplified Chinese and Traditional Chinese. On Android it needs at least Android 12 and 8 GB of RAM, and Com2uS recommends Android 15 and 12 GB.

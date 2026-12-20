@@ -19,20 +19,20 @@ image_alt: "Official App Store screenshot of Call of Dragons"
 image_status: "approved"
 ---
 
-Call of Dragons has two community events open at once, and one of them closes on December 10. Nominations for the game's first Lords of the Year awards run from December 1 to December 10, and a Christmas fan art contest is open until December 27. Both were announced on the game's official Facebook page.
+Call of Dragons has two community events open at once, and one of them closes on December 10. Nominations for the game's first Lords of the Year awards run from December 1 to December 10, and a Christmas fan art contest is open until December 27.
 
 ## Lords of the Year 2026
 
-Farlight calls it the first Lords of the Year event the game has held. There are four awards:
+It is the first Lords of the Year event the game has held. There are four awards:
 
 - Lord of the Year
 - Alliance of the Year
 - Creator Gem of the Year
 - Most Influential Creator
 
-Nominations go through a form linked in the official post, and you may nominate yourself. Voting is due to open on December 17, though the post says the time may change and promises a separate announcement. Entrants must be at least 18, and each participant can win only once.
+Nominations go through a form linked in the official post, and you may nominate yourself. Voting is due to open on December 17, though the time may change, and a separate announcement will follow. Entrants must be at least 18, and each participant can win only once.
 
-The prizes are physical. The Lord of the Year winner gets a Nico figurine. Winners of all four awards receive a Black Dragon fridge magnet and a Shield & Axe set, with a winning alliance represented by its leader, and every finalist gets a commemorative medal. Farlight says the full rules and reward details will come in later announcements.
+The prizes are physical. The Lord of the Year winner gets a Nico figurine. Winners of all four awards receive a Black Dragon fridge magnet and a Shield & Axe set, with a winning alliance represented by its leader, and every finalist gets a commemorative medal. The full rules and reward details will come in later announcements.
 
 ## Christmas Fan Art Contest
 

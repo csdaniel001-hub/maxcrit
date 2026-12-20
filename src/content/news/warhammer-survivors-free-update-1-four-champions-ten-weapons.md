@@ -41,6 +41,6 @@ A few behaviours are described. Narthecium protects the player from damage and h
 
 ## December 15 hotfix: a fix for mobile players
 
-A second patch on December 15 brings balance and quality-of-life changes. The one that matters most on a phone is the level-up screen: you will need to tap and release to pick an option, and you can slide your finger to a different option before letting go. Auroch says this should mean fewer accidental picks.
+A second patch on December 15 brings balance and quality-of-life changes. The one that matters most on a phone is the level-up screen: you will need to tap and release to pick an option, and you can slide your finger to a different option before letting go. This should mean fewer accidental picks.
 
 Also on the preview list: new enemy event moments in the Gallowdark stage, character descriptions in the pause menu, a chest drop from self-destructing minibosses, and fixes for Max Mahon's Strength bonus, chests dropping outside playable areas and a crash with the Bale Eye weapon. Full patch notes are due next week.

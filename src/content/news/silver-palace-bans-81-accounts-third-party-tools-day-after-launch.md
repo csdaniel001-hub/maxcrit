@@ -26,6 +26,6 @@ image_status: "approved"
 
 Silver Palace has been out for a day, and Elementa has already published its first ban list. The December 15 notice names 81 accounts by partly masked UID, every one of them penalised for using third-party tools: 73 are banned permanently and eight are suspended for 30 days.
 
-Elementa says it is acting against cheats and against players who exploit or spread bugs and vulnerabilities, and that penalties range from removing illicitly obtained items to temporary suspensions and permanent bans, depending on how serious and how frequent the violation is. This first list, though, is all third-party tools and almost all permanent.
+Elementa is acting against cheats and against players who exploit or spread bugs and vulnerabilities, and penalties range from removing illicitly obtained items to temporary suspensions and permanent bans, depending on how serious and how frequent the violation is. This first list, though, is all third-party tools and almost all permanent.
 
 The notice also asks players not to buy or sell accounts, warning that it can cost them both the account and what is on it, and says Elementa reserves the right to take legal action. For the launch banners and free rewards, see our [Silver Palace launch guide](/news/silver-palace-global-launch-december-14-banners-code.html).

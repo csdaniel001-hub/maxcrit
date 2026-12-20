@@ -45,7 +45,7 @@ The Conqueror's Challenge gets a new top level at 2,000,000 Might, rewarding the
 
 ## Dragon Sanctuary loot doubles
 
-The developers say the Dragon Sanctuary fights are in a good place but the rewards weren't worth the gear and time. Azaryon's chest now holds double the loot value overall, with more generous progression at higher tiers, and the team says it will keep watching loot values.
+The developers say the Dragon Sanctuary fights are in a good place but the rewards weren't worth the gear and time. Azaryon's chest now holds double the loot value overall, with more generous progression at higher tiers, and the team will keep watching loot values.
 
 The Armory adds categories for the Ancient Lands and the Dragon Sanctuary. Arena, Crystal Arena, Crystal League, Hellgates and Corrupted Dungeons now show stats per match with a win rate, and the Mists and Open-World Solo categories get an Escapability metric.
 

@@ -41,4 +41,4 @@ Two mission sets came with Book 4:
 - **Christmas Stamp Missions Round 4**, until December 18 at 07:59 UTC: nine missions for 8 Christmas Presents, 20 Christmas Town Magic Paint, 20 Christmas Town Metal, a Bottle of Sunshards, a Bottle of Starshards and 20 Gems, plus a Magical Key for clearing all of them. Claim the rewards on the stamp missions screen before the round ends, because they disappear with it.
 - **Christmas Book 4 Missions**, until December 31 at 06:59 UTC: Gems and other items, counted only from lessons played after you unlock Book 4.
 
-Aniplex says the limited cards, backgrounds and furniture may return later through showcases or shops.
+The limited cards, backgrounds and furniture may return later through showcases or shops.

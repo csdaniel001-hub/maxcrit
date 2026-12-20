@@ -20,7 +20,7 @@ image_alt: "Official key art for League of Legends: Wreck the Nexus and Teamfigh
 image_status: "approved"
 ---
 
-Two Riot games open inside Roblox on December 9, and both are free. League of Legends: Wreck the Nexus and Teamfight Tactics: Spatula Smackdown were built for Roblox by Twin Atlas, the studio behind Creatures of Sonaria and World // Zero, with a small group of Riot staff giving creative feedback. Roblox says they run on mobile, PC and consoles, so the Roblox app on your phone is all you need.
+Two Riot games open inside Roblox on December 9, and both are free. League of Legends: Wreck the Nexus and Teamfight Tactics: Spatula Smackdown were built for Roblox by Twin Atlas, the studio behind Creatures of Sonaria and World // Zero, with a small group of Riot staff giving creative feedback. They run on mobile, PC and consoles, so the Roblox app on your phone is all you need.
 
 Roblox gives the date but no launch hour. If neither game shows up in Roblox's search yet, look again later in the day.
 
@@ -36,4 +36,4 @@ You still buy champions, upgrade them and build a board. The difference is the s
 
 ## How long they will last
 
-Riot says it has made no long-term decisions about either game and wants to see how Roblox players respond first. Aaron "Noxy" Donaghey, Riot's project lead for both, describes the work as an experiment in keeping the games true to League and TFT while tuning them for Roblox. Neither company mentions account linking or rewards that carry over to League, Teamfight Tactics or Wild Rift, so treat progress as staying inside Roblox.
+Riot has made no long-term decisions about either game and wants to see how Roblox players respond first. Aaron "Noxy" Donaghey, Riot's project lead for both, describes the work as an experiment in keeping the games true to League and TFT while tuning them for Roblox. Neither company mentions account linking or rewards that carry over to League, Teamfight Tactics or Wild Rift, so treat progress as staying inside Roblox.

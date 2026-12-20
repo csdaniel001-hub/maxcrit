@@ -48,8 +48,8 @@ Commander's League is a dedicated league for high Victory Point players. Superce
 | Nemesis rules | Do not apply |
 | Inactivity | Does not remove you from PvP matchmaking while you are in the league; you leave matchmaking as usual once you drop below 2,000 VP while inactive |
 
-The league arrives with a VP crunch. For every player in it, the portion of VP above 2,000 will be reduced by a fixed percentage, which Supercell says will make the top spots more achievable while preserving the current rankings. The post doesn't state the percentage.
+The league arrives with a VP crunch. For every player in it, the portion of VP above 2,000 will be reduced by a fixed percentage. The aim is to make the top spots more achievable while preserving the current rankings. The post doesn't state the percentage.
 
 If you sit above 2,000 VP, the inactivity rule is the one to think about. Inside the league, going quiet no longer takes your base out of matchmaking until you have fallen back below the line.
 
-Supercell adds that it is considering broader matchmaking changes beyond the league. Our [earlier story on the Perfectly Matched update](/news/boom-beach-perfectly-matched-update.html) covers the system this hotfix adjusts.
+Supercell is also considering broader matchmaking changes beyond the league. Our [earlier story on the Perfectly Matched update](/news/boom-beach-perfectly-matched-update.html) covers the system this hotfix adjusts.

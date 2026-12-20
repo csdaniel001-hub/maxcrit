@@ -50,18 +50,18 @@ Fizz's Rending Wave is the other one to notice: at max rank its cooldown drops f
 | Nocturne | Base Attack Damage 54 to 56, but AD per level 5 to 4; Shroud of Darkness slow 20/25/30/35% to 20% at all levels; Paranoia bonus AD ratio 120% to 110% |
 | Tristana | Base Attack Range 5.45 to 5.75; Attack Damage per level 5 to 4.5 |
 
-Riot says Nocturne's win and ban rates are still high, so the patch cuts how well he chases and snowballs. Tristana is an adjustment more than a nerf: more range to help her early and mid game, paid for with slower Attack Damage growth, which Riot describes as well ahead of other marksmen.
+Nocturne's win and ban rates are still high, so the patch cuts how well he chases and snowballs. Tristana is an adjustment more than a nerf: more range to help her early and mid game, paid for with slower Attack Damage growth, which Riot describes as well ahead of other marksmen.
 
 ## Items, Teleport and bounties
 
 - **Blade of the Ruined King:** Ruined Strikes melee damage 8% to 9%.
 - **Fated Ashes:** price 900 to 800, Ability Power 40 to 30.
 - **Teleport:** cooldown 150s to 180s.
-- **Bounties:** for a positive or neutral bounty, the gold from minions, monsters, support items and Smite needed to add 1 gold to a bounty goes from 25 to 30, and the gold from kills and assists from 3.5 to 4. The thresholds for every bounty tier are raised. Riot says the system was giving teams that are behind too much of a boost.
+- **Bounties:** for a positive or neutral bounty, the gold from minions, monsters, support items and Smite needed to add 1 gold to a bounty goes from 25 to 30, and the gold from kills and assists from 3.5 to 4. The thresholds for every bounty tier are raised. The system was giving teams that are behind too much of a boost.
 
 ## AAA ARAM
 
-These apply only in AAA ARAM. Riot says it is gradually lowering the highest damage reduction modifiers.
+These apply only in AAA ARAM. Riot is gradually lowering the highest damage reduction modifiers.
 
 | Champion | Change |
 |---|---|

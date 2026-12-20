@@ -32,7 +32,7 @@ Two dates come with it. The post says "a new course will emerge from the other s
 
 ## A free 5-star before 5.0
 
-Version 4.8 comes first, and it brings the gift HoYoverse confirmed in a separate notice on November 20. Anyone who logs in between the Version 4.8 update and the end of Version 5.0 can claim Astra Yao, a limited 5-star on the Harmony path with the Quantum type, along with the materials to raise her to Lv. 60. Because the claim window covers two full versions, players who return late in 4.8 or during 5.0 still qualify.
+Version 4.8 comes first, and it brings the gift announced on November 20. Anyone who logs in between the Version 4.8 update and the end of Version 5.0 can claim Astra Yao, a limited 5-star on the Harmony path with the Quantum type, along with the materials to raise her to Lv. 60. Because the claim window covers two full versions, players who return late in 4.8 or during 5.0 still qualify.
 
 Astra Yao comes from Zenless Zone Zero, and she isn't travelling alone: Gematsu's write-up of the Version 4.6 announcement quotes HoYoverse as saying that she and Ellen will both join in Version 4.8. Only Astra Yao has been announced as free. The exchange already runs the other way, since [Zenless Zone Zero 3.4](/news/zenless-zone-zero-3-4-december-2-honkai-star-rail-crossover.html) gave its own players Robin.
 

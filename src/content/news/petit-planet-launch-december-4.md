@@ -34,7 +34,7 @@ You won't be alone for long. Planet Coordinator Mobai and Starsea Racer Elsasani
 
 ## Launch events and free items
 
-- **Free items**: HoYoverse says over 1,000 clothing and furniture items can be earned for free through regular gameplay.
+- **Free items**: Over 1,000 clothing and furniture items can be earned for free through regular gameplay.
 - **"Besties, Made to Match!"**: pre-register as a team of three with two friends and each of you gets an exclusive clothing item.
 - **"Launch a Planet"**: a web event, running since November 1, where you design a planet on the official event site for a chance at prizes.
 - **Seasonal Creation Event**: the first one starts on launch day, with cash prizes, in-game rewards and official merchandise for selected fan creations.

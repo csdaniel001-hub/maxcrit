@@ -35,7 +35,7 @@ Riot sorts the unlocks into three kinds:
 - **Capstones**: 5-costs locked behind playing their vertical trait, which are game-winning at full strength.
 - **Chases**: unlocks that need a specific situation you won't see every game.
 
-Prismatic Quests are new. They're rare, trait-specific quests you get through Augments, and finishing one grants that trait's prismatic tier. Riot says this lets emblems be stronger and more common without players hitting prismatic all the time.
+Prismatic Quests are new. They're rare, trait-specific quests you get through Augments, and finishing one grants that trait's prismatic tier. This lets emblems be stronger and more common without players hitting prismatic all the time.
 
 There's also a dynamic music system: as you add units to your board, their music tracks blend into your own soundtrack during combat. For a set built around bands, it's a fitting touch.
 
@@ -54,4 +54,4 @@ Some of the bigger traits:
 
 The single-unit traits are the strangest part of the set. With Composer Malzahar, Mystical Instruments can appear in your shop, and collecting all five while meeting his damage requirement unlocks Baron Nashor, who takes two team slots as the One Monster Band.
 
-Riot says there are about 100 new augments and item refreshes on top of this. With 32 units locked behind quests, the first days of the set will reward players who learn the unlock conditions, since a unit you never unlock never appears in your shop.
+There are about 100 new augments and item refreshes on top of this. With 32 units locked behind quests, the first days of the set will reward players who learn the unlock conditions, since a unit you never unlock never appears in your shop.

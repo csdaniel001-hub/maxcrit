@@ -30,7 +30,7 @@ image_alt: "Official Door Kickers 2 screenshot of the new Ja'Far District map"
 image_status: "approved"
 ---
 
-Door Kickers 2: Task Force North is out on iPhone, iPad and Android, priced at $9.99 on both the App Store and Google Play in the US. KillHouse Games calls it the same game as on PC, with the interface adjusted for touch. Two things stay PC-only for now: mods and the mission editor, which the studio says it will look into.
+Door Kickers 2: Task Force North is out on iPhone, iPad and Android, priced at $9.99 on both the App Store and Google Play in the US. It is the same game as on PC, with the interface adjusted for touch. Two things stay PC-only for now: mods and the mission editor, which the studio plans to look into.
 
 The tactics are unchanged. Play runs in real time, but you can pause whenever you want to revise orders, then resume from the same moment. The mobile version has over 90 handcrafted missions and both campaign modes: handcrafted Operations and endless, procedurally generated Tours of Duty. The optional Iron Man mode makes troopers lost in campaign missions gone for good.
 

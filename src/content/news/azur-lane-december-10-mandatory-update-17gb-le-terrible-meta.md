@@ -24,21 +24,21 @@ image_alt: "Official Azur Lane combat screenshot from the Google Play listing"
 image_status: "approved"
 ---
 
-Azur Lane goes down for maintenance on December 10 at 07:00 UTC for about six hours, and nobody gets back in without a large download. The update is mandatory. Yostar says the new client is about 2 GB on Google Play and about 3 GB on the App Store, and that the game then pulls an extra 17 GB of assets the first time it launches.
+Azur Lane goes down for maintenance on December 10 at 07:00 UTC for about six hours, and nobody gets back in without a large download. The update is mandatory. The new client is about 2 GB on Google Play and about 3 GB on the App Store, and the game then pulls an extra 17 GB of assets the first time it launches.
 
 ## What to do before maintenance
 
-- **Free up space.** Plan for roughly 19 GB on Android and 20 GB on iOS in downloads alone, going by the sizes Yostar lists.
+- **Free up space.** Plan for roughly 19 GB on Android and 20 GB on iOS in downloads alone.
 - **Use Wi-Fi.** Yostar recommends it for a download this size.
 - **Link your account.** Yostar asks players to link the game account to a Yostar account in advance so progress is saved.
 - **Take two screenshots.** One of your in-game UID page and one of the account linking information under Settings, in case you need support afterwards.
-- **Don't delete the game during maintenance.** The notice says so directly.
+- **Don't delete the game during maintenance.**
 
 After maintenance you have to update manually from the app store before the in-game download begins.
 
 ## Why the download is so large
 
-Yostar says the update adds support for future content. The client changes it lists are all groundwork:
+The update adds support for future content. The client changes it lists are all groundwork:
 
 - Interaction prompts for Dynamic skins, which some future skins will use.
 - Configurable standby settings, with more customizable standby animations to come.

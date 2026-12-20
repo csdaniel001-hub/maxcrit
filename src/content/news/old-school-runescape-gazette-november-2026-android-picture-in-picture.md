@@ -36,6 +36,6 @@ The rest of the Gazette is a mix of reworks, tradeables and groundwork:
 - **New Renderer**: it moves into a further stage of internal testing. This is groundwork with no visual changes yet, and the separate HD project continues alongside it.
 - **Pet dogs**: A Ruff Situation added pups in 12 breeds with 3 colours each. Cat breeds are research only for now.
 
-Some plans are on hold. Jagex says the polled Sailing content from the 2025 Winter Summit (Barracuda Trial, Pirate Encounters and Sea Expansions) will not move forward soon, because the team's focus is on its RuneFest announcements. Hard Mode for The Fractured Archive is not being worked on.
+Some plans are on hold. The polled Sailing content from the 2025 Winter Summit (Barracuda Trial, Pirate Encounters and Sea Expansions) will not move forward soon, because the team's focus is on its RuneFest announcements. Hard Mode for The Fractured Archive is not being worked on.
 
 Android players have something to try before New Year. The beta is opt-in, so nothing changes on your phone until you switch it on.
