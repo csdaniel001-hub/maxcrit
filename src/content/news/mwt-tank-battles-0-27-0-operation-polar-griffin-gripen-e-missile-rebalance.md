@@ -17,7 +17,7 @@ image_url: "https://i.ytimg.com/vi/bKK7jiH8kg4/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=bKK7jiH8kg4"
 image_credit: "Artstorm"
 image_alt: "Saab JAS 39 Gripen E over polar ice in the Operation Polar Griffin update art for MWT: Tank Battles"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 ARTSTORM's last MWT: Tank Battles update of 2026, 0.27.0 Operation Polar Griffin, went out with its trailer on December 18. It adds eight vehicles that unlock gradually over the coming weeks, rebalances 21 bombs and missiles, and makes collections fill up faster.

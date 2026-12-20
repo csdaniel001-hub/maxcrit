@@ -17,7 +17,7 @@ image_url: "https://hw-media-cdn-mingchao.kurogame.com/object/1797177600000/cua9
 image_source: "https://wutheringwaves.kurogames.com/en/main/news/detail/5930"
 image_credit: "Kuro Games"
 image_alt: "Wuthering Waves Version 4.0 key art for Homebound, Into Twilight, Scars and All, set in a desert at sunset"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 You can pre-download Wuthering Waves Version 4.0, Homebound, Into Twilight, Scars and All, right now. Pre-download opened on December 20 at 02:00 UTC (10:00 UTC+8), and the update maintenance starts on Monday, December 21.

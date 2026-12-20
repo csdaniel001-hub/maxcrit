@@ -17,14 +17,14 @@ figures:
     credit: Digital Extremes
     alt: "Rewards of the second Gift of the Lotus Alert: Forma, Orokin Reactor, Orokin Catalyst, Vespidae Lashalus and 150 Distilled Lashali"
     caption: "The second Alert, live December 26 to January 3."
-    status: candidate
+    status: approved
 published_at: '2026-12-20T10:24:10Z'
 image: "/assets/img/warframe-holiday-gift-of-the-lotus-alerts-umbra-forma-vespidae-lashalus.jpg"
 image_url: "https://www-static.warframe.com/uploads/14e5a17ca4bfe6244b1ccaa07dd9aced.png"
 image_source: "https://forums.warframe.com/topic/1539370-holiday-break-gift-of-the-lotus-alerts/"
 image_credit: "Digital Extremes"
 image_alt: "Warframe Gift of the Lotus Alerts rewards: Umbra Forma, Primary Arcane Adapter, 20,000 Chips and a Fornax Alliance Ace Card"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Digital Extremes is on its holiday break until January, and it has left two rounds of Gift of the Lotus Alerts running while the team is away. Each round has an Origin System Alert and a Tau System Alert, and the Tau ones need the Tau quest completed.

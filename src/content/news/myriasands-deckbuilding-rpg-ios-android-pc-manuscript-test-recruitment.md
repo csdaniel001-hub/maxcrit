@@ -18,7 +18,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5
 image_source: "https://store.steampowered.com/app/5736470/MyriaSands/"
 image_credit: "Nyota Games"
 image_alt: "The royal capital of the Silvergull Isles in MyriaSands"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Nyota Games has revealed MyriaSands, a fantasy deckbuilding RPG with roguelike runs, developed by Omnee Games. It is planned for iOS, Android and PC, including Steam, and the Steam page lists 2027. The first test, the Manuscript Test, is now recruiting.

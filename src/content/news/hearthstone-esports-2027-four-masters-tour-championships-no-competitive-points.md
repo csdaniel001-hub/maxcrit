@@ -19,7 +19,7 @@ image_url: "https://bnetcmsus-a.akamaihd.net/cms/content_entry_media/oh/OH630ZYY
 image_source: "https://hearthstone.blizzard.com/en-us/news/24317871/get-ready-for-hearthstone-esports-in-2027"
 image_credit: "Blizzard Entertainment"
 image_alt: "Hearthstone Masters Tour 2027 schedule: four seasons with Championships in March, May, July and September"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Blizzard has rebuilt the road to the Hearthstone World Championship for 2027. There is one more Masters Tour Championship than before, Competitive Points and the Masters Tour Playoffs are gone, and each Championship becomes a three-day event for more than 300 players.

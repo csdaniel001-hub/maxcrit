@@ -20,7 +20,7 @@ image_url: "https://overgearedhero.com/assets/home/title/key-illustration.jpg"
 image_source: "https://overgearedhero.com/en/"
 image_credit: "5minlab"
 image_alt: "Overgeared Hero: Merge RPG key art with the game's heroes"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Overgeared Hero: Merge RPG gets its Christmas update, 1.46.0, on Tuesday, December 22. Maintenance runs from 05:30 to 08:29 UTC, and afterwards the Holy Night Winter Festival opens alongside six new skins, a new Legendary Artifact and higher level caps.
