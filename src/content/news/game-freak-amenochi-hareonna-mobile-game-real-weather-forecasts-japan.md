@@ -17,14 +17,14 @@ figures:
     source: https://prtimes.com/main/html/rd/p/000000009.000046977.html
     credit: GAME FREAK
     alt: "Himawari, Yuri and Izu in the café uniform outfits given away at the launch of Amenochi Hareonna"
-    status: candidate
+    status: approved
 published_at: '2026-12-21T09:42:12Z'
 image: "/assets/img/game-freak-amenochi-hareonna-mobile-game-real-weather-forecasts-japan.jpg"
 image_url: "https://prcdn.freetls.fastly.net/release_image/46977/9/46977-9-eaba2d384d4a35252f0e03bf080f3c6d-1351x955.png"
 image_source: "https://prtimes.com/main/html/rd/p/000000009.000046977.html"
 image_credit: "GAME FREAK"
 image_alt: "Amenochi Hareonna key art with two girls hanging laundry on a school rooftop"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 A rain forecast normally means remembering to pack an umbrella. In Game Freak's latest mobile game, it could also be a reason to change your party.
