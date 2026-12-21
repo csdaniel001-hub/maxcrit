@@ -1506,3 +1506,9 @@ grisaia-s100:
   official: "https://grisaia-s100.com/"
   status: "Live on iOS in Japan"
   noicon: true
+dc-dark-legion:
+  name: "DC: Dark Legion"
+  publisher: "FunPlus"
+  official: "https://funplus.com/dc-dark-legion-infinite-holidays-event-and-new-storytelling-experience/"
+  status: "Live"
+  noicon: true
