@@ -1492,3 +1492,17 @@ minecraft-dungeons:
   appstore: "https://apps.apple.com/us/app/minecraft-dungeons/id6841177668"
   status: "Live on iOS"
   noicon: true
+marfusha:
+  name: "Marfusha"
+  publisher: "PLAYISM"
+  official: "https://playism.com/game/marfusha/"
+  appstore: "https://apps.apple.com/app/marfusha/id6802967717"
+  googleplay: "https://play.google.com/store/apps/details?id=com.PLAYISM.Marfusha"
+  status: "Live"
+  noicon: true
+grisaia-s100:
+  name: "グリザイア 集結の百果"
+  publisher: "Frontwing / CLYRE / GOOD SMILE COMPANY"
+  official: "https://grisaia-s100.com/"
+  status: "Live on iOS in Japan"
+  noicon: true
