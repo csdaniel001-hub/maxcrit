@@ -18,7 +18,7 @@ image_url: "https://grisaia-s100.com/asset/pc/pjgs_ogp.png"
 image_source: "https://grisaia-s100.com/"
 image_credit: "Frontwing / CLYRE / GOOD SMILE COMPANY"
 image_alt: "Logo of グリザイア 集結の百果 over ruined buildings under a red evening sky"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Grisaia visual novel series has a new mobile game, but on launch day only iPhone owners could play it. グリザイア 集結の百果 began service on iOS in Japan on December 21, while the Android version missed its planned release because it is still waiting on Google Play's review.

@@ -16,7 +16,7 @@ image_url: "https://playism.com/wp-content/uploads/2026/12/KEYART.png"
 image_source: "https://playism.com/en/news/2026/1217/1729/"
 image_credit: "hinyari9 / PLAYISM"
 image_alt: "Marfusha key art: the Sentinel Girls off duty in their barracks, decorated with bunting and balloons"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Most shooters reward a good day with more firepower. Marfusha rewards it with a tax bill. PLAYISM released the game on iOS and Android on December 17 for $4.99, more than five years after it first came out on Steam.
