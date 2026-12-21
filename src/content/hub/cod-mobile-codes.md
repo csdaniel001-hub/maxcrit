@@ -12,7 +12,7 @@ platforms:
 - android
 titles:
 - call-of-duty-mobile
-updated_at: '2026-12-12T20:10:11Z'
+updated_at: '2026-12-21T07:00:00Z'
 sources:
 - title: 'games.gg: Call of Duty Mobile redeem codes October 2026'
   url: https://games.gg/call-of-duty-mobile/guides/call-of-duty-mobile-redeem-codes-october-2026/
@@ -22,7 +22,7 @@ sources:
   url: https://www.callofduty.com/redemption
 tldr:
 - <b>6 seasonal codes</b> have known rewards, including 500 Credits, 50 CP and an Epic Secret Cache.
-- 17 more codes were reported active on December 12, 2026, without listed rewards.
+- 17 more codes are reported active without listed rewards. Tracker lists haven't changed since December 12.
 - Redeem through the official page (Activision Redemption Center) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/cod-mobile-codes.jpg"
@@ -35,7 +35,7 @@ image_status: "candidate"
 
 Whether you play ranked Multiplayer or Battle Royale, promotional drops may add cosmetics or other items to your CODM account.
 
-These lists come from public trackers, checked again on December 12, 2026. A promotion may be tied to a single region's edition, may be deactivated when its campaign closes, or can be used up after a set number of claims. Enter each string with the capitals shown.
+These lists come from public trackers, checked again on December 21, 2026. Nothing has been added or removed since December 12. A promotion may be tied to a single region's edition, may be deactivated when its campaign closes, or can be used up after a set number of claims. Enter each string with the capitals shown.
 
 ## Seasonal codes with known rewards
 

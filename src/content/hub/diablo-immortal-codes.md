@@ -1,7 +1,7 @@
 ---
 title: Diablo Immortal codes (December 2026)
 seo_title: Diablo Immortal codes (December 2026)
-summary: 'Diablo Immortal codes for December 2026: NOCOWS has ended, no new promo code is live yet, and here is how to redeem the next one on the official site.'
+summary: 'Diablo Immortal codes for December 2026: NOCOWS has ended and no new code is out. EASTGATE, an older official code, has no stated end date.'
 keyword: diablo immortal codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -14,13 +14,16 @@ platforms:
 titles:
 - diablo-immortal
 tldr:
-- <b>No codes</b> are reported as active on December 1, 2026; NOCOWS ended November 30.
+- <b>No new code</b> has appeared since NOCOWS ended on November 30. Checked December 21, 2026.
+- EASTGATE, from Blizzard's 30th Anniversary Spotlight, was published without an end date.
 - Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-21T07:00:00Z'
 sources:
 - title: RaidDex reproduction of promotional terms
   url: https://raiddex.com/en/diablo-immortal/news/code-nocows-crests-gems
   primary: true
+- title: 'Blizzard News: Catch Up on the Diablo 30th Anniversary Spotlight'
+  url: https://news.blizzard.com/en-us/article/24247154
 - title: Pocket Gamer redemption guide
   url: https://www.pocketgamer.com/diablo-immortal/codes/
 image: "/assets/img/diablo-immortal-codes.jpg"
@@ -31,11 +34,15 @@ image_alt: "Official Diablo Immortal gameplay artwork"
 image_status: "candidate"
 ---
 
-Diablo Immortal has no working promo code right now. The NOCOWS promotion ended on December 1, 2026, and as of December 1 no tracker lists a newer one; older strings still circulating on general code lists have no current end date and aren't included. Blizzard usually announces codes on its news site, livestreams and Diablo Immortal's social channels. When one arrives, it may be deactivated early or used up, so redeem it quickly.
+Diablo Immortal has no new promo code right now. The NOCOWS promotion ended on December 1, 2026, and as of December 21 nothing newer has been announced. One older official code, EASTGATE, was published without an end date, so it's the only one worth trying. Blizzard usually announces codes on its news site, livestreams and Diablo Immortal's social channels. When one arrives, it may be deactivated early or used up, so redeem it quickly.
 
 ## Current Diablo Immortal codes
 
-No active codes right now.
+No code with a confirmed current window.
+
+| Code | Reward | Status |
+| --- | --- | --- |
+| `EASTGATE` | 10 Legendary Crests, a piece of Legendary Gear, 50,000 Gold and more | From Blizzard's Diablo 30th Anniversary Spotlight; no end date was published, so it may no longer work |
 
 ## Recently expired codes
 

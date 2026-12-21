@@ -35,10 +35,10 @@ image_source: https://apps.apple.com/us/app/lords-mobile-kingdom-wars/id10719763
 image_credit: IGG
 image_alt: 'Official App Store screenshot of Lords Mobile: Kingdom Wars'
 image_status: candidate
-updated_at: '2026-12-12T20:09:41Z'
+updated_at: '2026-12-21T07:00:00Z'
 ---
 
-Three Lords Mobile gift codes run until December 31 (UTC-5): LMDUNE2026, LORDSTHANKS26 and lm2026. Two more, LM001 and PlayLM4PC, have no end date. Checked against public trackers on December 12, 2026; four spring codes that had expired are now off the list.
+Three Lords Mobile gift codes run until December 31 (UTC-5): LMDUNE2026, LORDSTHANKS26 and lm2026. Two more, LM001 and PlayLM4PC, are reported as permanent by some trackers and as expired by Pocket Gamer, so try them but don't count on them. Checked against public trackers on December 21, 2026.
 
 Codes may already be deactivated, used up or region-locked. Several older codes use lowercase letters, so match the case exactly when entering them.
 
@@ -49,10 +49,10 @@ Codes may already be deactivated, used up or region-locked. Several older codes 
 | `LMDUNE2026` | Gift rewards (reported) | Dec 31 (UTC-5, reported) |
 | `LORDSTHANKS26` | Gift rewards (reported) | Dec 31 (UTC-5, reported) |
 | `lm2026` | Gift rewards (reported) | Dec 31 (UTC-5, reported) |
-| `LM001` | Gift rewards (reported) | Permanent (reported) |
-| `PlayLM4PC` | Gift rewards (reported) | Permanent (reported) |
+| `LM001` | Gift rewards (reported) | Disputed: permanent or expired, depending on the tracker |
+| `PlayLM4PC` | Gift rewards (reported) | Disputed: permanent or expired, depending on the tracker |
 
-Claim the three December codes first, since they stop working when December 31 ends in UTC-5, which is the morning of January 1 in Europe; the two permanent codes can wait.
+Claim the three December codes first, since they stop working when December 31 ends in UTC-5, which is the morning of January 1 in Europe; the two disputed codes cost nothing to try.
 
 These older codes have no published end date and may close without notice:
 
