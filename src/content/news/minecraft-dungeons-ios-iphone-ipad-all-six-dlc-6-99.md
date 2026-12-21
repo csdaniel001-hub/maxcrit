@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/e2/47
 image_source: "https://apps.apple.com/us/app/minecraft-dungeons/id6841177668"
 image_credit: "Mojang"
 image_alt: "Minecraft Dungeons on iPhone: a hero fights through the Crimson Forest with on-screen touch controls"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Minecraft Dungeons now runs natively on iPhone and iPad. Mojang announced the iOS release on December 18, and the whole game comes in a single purchase: $6.99 on the US App Store for the base campaign and all six DLCs.
