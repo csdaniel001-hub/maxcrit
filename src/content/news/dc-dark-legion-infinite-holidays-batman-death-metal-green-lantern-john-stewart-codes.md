@@ -17,7 +17,7 @@ image_url: "https://funplus.com/wp-content/uploads/2026/12/DCDarkLegion_Infinite
 image_source: "https://funplus.com/dc-dark-legion-infinite-holidays-event-and-new-storytelling-experience/"
 image_credit: "FunPlus / DC"
 image_alt: "DC: Dark Legion holiday art: the Bat-family decorating a Christmas tree, with Batgirl holding a gift"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 DC: Dark Legion's Christmas event comes with a new Iconic Champion. Infinite Holidays runs from December 22 to January 1, and Batman Death Metal is obtainable through the event itself. Green Lantern (John Stewart) joins the roster in the same update.
