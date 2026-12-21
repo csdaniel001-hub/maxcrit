@@ -1485,3 +1485,10 @@ amenochi-hareonna:
   official: "https://www.hare-onna.jp/lp/"
   status: "Live in Japan (Japanese only)"
   noicon: true
+minecraft-dungeons:
+  name: "Minecraft Dungeons"
+  publisher: "Mojang"
+  official: "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios"
+  appstore: "https://apps.apple.com/us/app/minecraft-dungeons/id6841177668"
+  status: "Live on iOS"
+  noicon: true
