@@ -1479,3 +1479,9 @@ tougen-anki-crimson-inferno:
   steam: "https://store.steampowered.com/app/3779470/TOUGEN_ANKI_Crimson_Inferno/"
   status: "Live in Japan; Steam version coming soon"
   noicon: true
+amenochi-hareonna:
+  name: "Amenochi Hareonna"
+  publisher: "GAME FREAK"
+  official: "https://www.hare-onna.jp/lp/"
+  status: "Live in Japan (Japanese only)"
+  noicon: true
