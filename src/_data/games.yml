@@ -1512,3 +1512,8 @@ dc-dark-legion:
   official: "https://funplus.com/dc-dark-legion-infinite-holidays-event-and-new-storytelling-experience/"
   status: "Live"
   noicon: true
+dissidia-duellum-final-fantasy:
+  name: "Dissidia Duellum Final Fantasy"
+  publisher: "Square Enix"
+  status: "Live"
+  noicon: true
