@@ -1,6 +1,6 @@
 ---
 title: "Game Freak has released a mobile game powered by real weather forecasts"
-seo_title: "Game Freak's Weather Forecast Mobile Game Is Out in Japan"
+seo_title: "Amenochi Hareonna: Game Freak's Weather Mobile Game Is Out"
 summary: "Game Freak's Amenochi Hareonna is out in Japan on iOS and Android. It turns the real weather forecast into battle power, and laundry into progression."
 keyword: "Game Freak Amenochi Hareonna"
 tier: 1
