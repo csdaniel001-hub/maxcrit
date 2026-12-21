@@ -19,7 +19,7 @@ image_url: "https://i.ytimg.com/vi/F7Y3mf408IQ/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=F7Y3mf408IQ"
 image_credit: "SQUARE ENIX"
 image_alt: "Tifa Lockhart in the official Dissidia Duellum Final Fantasy character trailer"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Tifa Lockhart is the next fighter in Dissidia Duellum Final Fantasy, and you won't need a single draw to get her. She arrives after maintenance on December 22 as a limited-time fighter, and the normal rewards of the new season, Ever the Childhood Friend, unlock her for free. Both the season and her availability end on January 25, 2027.

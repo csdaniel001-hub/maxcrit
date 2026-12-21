@@ -82,6 +82,17 @@ Accuracy is the foundation, not the whole job. A news piece that is correct but 
 
 **No cap on daily news (Daniel, 2026-12-20).** There is no limit on how many news stories go out in a day. Carefully researched showcase pieces and fast coverage of time-sensitive news run side by side; one never holds the other back. Every story still has to pass verification and the review gate.
 
+**Verification method (Mira's proposal, adopted by Daniel 2026-12-21).** Accuracy is non-negotiable; the method of verifying is flexible.
+
+- An official developer or publisher livestream, video, social media post, press release or in-game notice is a valid primary source. A written web page is not required.
+- Reputable secondary reporting may be used where it helps, with transparent attribution in the text.
+- When a source will not load, try other reasonable routes to its contents before holding the story. A retrieval failure is not a verification failure, and the verification record says which one it was.
+- If one claim cannot be verified, remove it or qualify it. Do not reject the whole article for it.
+- Confirmed upcoming content is published before release. Do not wait for patch notes that are only expected later.
+- Hard blocks are for material factual uncertainty, conflicting evidence, unreliable sourcing or real editorial risk.
+- Guard (Claude): when no official source could be read directly, the verification record says so, names what the story rests on, and the story is rechecked once the official text is available. Exact timers still need an exact official time.
+- Games Press stays not citable and unlinked until Daniel says otherwise.
+
 **Review gate.** Before publishing, read the piece aloud in your head and ask: is the headline accurate and interesting, does the opening state the news, is there an angle, is attribution justified, are the material figures in, does it say why this matters, are fact and analysis distinguishable, does every paragraph add something, is every claim supported? A piece can pass every technical check and still fail this read.
 
 **Benchmarks.** Kotaku (personality, narrative) and Polygon (context, accessibility) are references, not templates. The Polygon review was preliminary.
