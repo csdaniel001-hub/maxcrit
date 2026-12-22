@@ -5,3 +5,7 @@ Material names, kit effects and the joint attack read from HoYoverse's two chara
 
 ## Rebuilt 2026-12-22
 Daniel flagged the first version as too close to a BitTopup article. He was right: the wording was ours, but the title, the Lv. 60 leftovers point and the weekly-boss-first order matched, and that page was one of our sources. Rebuilt around her kit, team fit and the 4.8 event calendar, using HoYoverse pages only. All fan-site amounts and locations removed. Team advice is our own reasoning from the official ability text.
+
+## Expanded 2026-12-22
+Daniel found the rebuilt version too short. Added turn order, both Zoned In on Zero sequences, Ellen's Shark's Gotta Bite and Bite Mark, Roaming Mode, the Light Cone text with its numbers, and Trace order. All ability facts read from HoYoverse's two character previews. Advice on order, teams and spending is our own reasoning. No relic or stat build given: that belongs on a Tier 3 build page.
+Angle check against BitTopup: their page is a pre-launch farming list with amounts, relics and a ten-day countdown; ours is about playing and pairing her.
