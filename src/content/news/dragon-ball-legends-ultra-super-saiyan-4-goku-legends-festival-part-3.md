@@ -21,7 +21,7 @@ image_url: "https://i.ytimg.com/vi/D7jTXO6dqh4/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=D7jTXO6dqh4"
 image_credit: "Bandai Namco Entertainment"
 image_alt: "ULTRA Super Saiyan 4 Goku in the official DRAGON BALL LEGENDS Character Spotlight"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Knock out the new ULTRA Super Saiyan 4 Goku in DRAGON BALL LEGENDS and he gets straight back up. The DAIMA version of the form headlines Legends Festival Part 3, and Bandai Namco has published his full ability list along with a summon window that runs from December 23 to February 10 at 06:00 UTC.

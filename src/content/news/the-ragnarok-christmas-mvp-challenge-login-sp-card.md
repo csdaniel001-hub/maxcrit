@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/1e/56
 image_source: "https://apps.apple.com/sg/app/the-ragnarok/id6575353957"
 image_credit: "Gravity"
 image_alt: "Official App Store screenshot of MVP hunting in The Ragnarok"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The best present in The Ragnarok this Christmas goes to anyone who simply keeps logging in. The December 22 patch for the Southeast Asian version ends its nine-day login event with an All-In-One SP Card, and alongside it Gravity has opened seven one-on-one MVP fights with cards as prizes.

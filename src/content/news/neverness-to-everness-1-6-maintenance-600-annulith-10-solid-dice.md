@@ -21,7 +21,7 @@ image_url: "https://i.ytimg.com/vi/6_XhFv9cFTo/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=6_XhFv9cFTo"
 image_credit: "Hotta Studio / Perfect World Games"
 image_alt: "Nitsa in the official Neverness to Everness Combat Showcase"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Every Neverness to Everness player with a character gets 600 Annulith when Version 1.6 opens, half for the maintenance and half for bug fixes. The servers close on December 22 at 22:00 UTC and are due back at 03:00 UTC on December 23, though the finish can move either way.

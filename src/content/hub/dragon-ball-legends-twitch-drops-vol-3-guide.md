@@ -24,7 +24,7 @@ image_url: "https://dble.bn-ent.net/news/LpOvmfE7GJ/wp-content/uploads/EN_DBL_bn
 image_source: "https://dble.bn-ent.net/news/en/other/8907/"
 image_credit: "Bandai Namco Entertainment"
 image_alt: "Official DRAGON BALL LEGENDS Twitch Drops Vol. 3 banner with the reward list"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Three hours of DRAGON BALL LEGENDS on Twitch gets you 200 Chrono Crystals and a stack of upgrade items, and you can leave it running while you do something else. The part that goes wrong is the account linking. If it isn't finished when you press Claim, the rewards are gone, so do that first.

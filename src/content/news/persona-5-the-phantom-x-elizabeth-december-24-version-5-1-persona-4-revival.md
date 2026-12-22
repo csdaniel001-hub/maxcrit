@@ -24,7 +24,7 @@ image_url: "https://i.ytimg.com/vi/p5ZydXdn3gg/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=p5ZydXdn3gg"
 image_credit: "SEGA / ATLUS"
 image_alt: "Elizabeth in the special event opening animation for Persona5: The Phantom X"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Elizabeth is getting out of the elevator. The Velvet Room attendant from Persona 3 Reload joins Persona5: The Phantom X as a playable character on December 24, when Version 5.1 opens the game's 1.5-year anniversary, and this time nobody has to wait for their region to catch up.
