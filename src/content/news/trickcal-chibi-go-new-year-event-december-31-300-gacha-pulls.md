@@ -19,7 +19,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a6/58/cc
 image_source: "https://apps.apple.com/us/app/trickcal-chibi-go/id6479391944"
 image_credit: "EPIDGames / Bilibili Game"
 image_alt: "The cast of Trickcal: Chibi Go flying together in official key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you play Trickcal: Chibi Go, hold on to your Crystal Leaves for another week. The New Year Special Event begins on December 31, and the game's official account says it comes with "a total of 300 gacha pulls".

@@ -25,7 +25,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/f3/bb
 image_source: "https://apps.apple.com/us/app/bang-dream-our-notes/id6757695187"
 image_credit: "Bilibili Game / BanG Dream! Project"
 image_alt: "Band members from BanG Dream! Our Notes in the game's key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Our Notes used to leave you with little to show for an unlucky night. Since the Lumière de Noël gacha, every pull on an eligible banner also earns an SP Sticker, and enough of them turn into a guaranteed SSR. The two rewards sound alike but aren't the same thing, so it pays to know which one you are pulling toward.

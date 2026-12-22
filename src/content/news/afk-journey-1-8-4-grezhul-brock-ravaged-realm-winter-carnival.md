@@ -18,7 +18,7 @@ image_url: "https://i.ytimg.com/vi/xQXsxJU7UFY/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=xQXsxJU7UFY"
 image_credit: "Farlight Games"
 image_alt: "Grezhul and Brock in the AFK Journey Patch 1.8.4 preview art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 AFK Journey's next hero has no patience for turncoats, even the ones who switch to his side. Grezhul's character trailer introduces a cold-faced man for whom loyalty offered by an enemy is as hateful as treason, and who thinks betrayal should only end one way. He joins the roster in patch 1.8.4 with a second new hero, Brock.

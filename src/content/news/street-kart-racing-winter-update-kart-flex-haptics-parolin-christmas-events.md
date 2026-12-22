@@ -16,7 +16,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/08/24/4f/08244
 image_source: "https://apps.apple.com/us/app/sk26-street-kart-racing-game/id727544019"
 image_credit: "Fat Cigar Productions"
 image_alt: "A kart driver in a red and yellow helmet on track in Street Kart Racing store art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 A real kart has no suspension, so the frame itself has to bend to get around a corner. Street Kart Racing has simulated that for years, and its winter update finally shows it to you: the chassis twists under load, the bodywork moves, and the inside rear wheel lifts as you lean on it through slow corners.
