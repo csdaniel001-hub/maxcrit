@@ -15,7 +15,7 @@ image_url: "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/e9bd7dde
 image_source: "https://wildrift.leagueoflegends.com/en-us/news/game-updates/looking-ahead-wild-rift-in-2027/"
 image_credit: "Riot Games"
 image_alt: "Poros and a snowy holiday market in the art for Riot's Wild Rift 2027 post"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Wild Rift's roster is closing in on 150 champions, and Riot has decided that is enough to slow down. From 2027, each patch brings two new champions instead of three, with the time saved going into the ones already in the game.

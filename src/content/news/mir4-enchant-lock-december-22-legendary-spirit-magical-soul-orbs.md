@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f4/87/ed/f487e
 image_source: "https://apps.apple.com/us/app/mir4/id1566500955"
 image_credit: "Wemade"
 image_alt: "MIR4 store art: an armored warrior with a greatsword beside a combat screenshot"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Anyone who has rerolled a good enchant in MIR4 and lost the one stat worth keeping has a reason to log in today. The December 22 update adds Enchant Lock, which holds up to two options in place while the rest of the item rerolls.

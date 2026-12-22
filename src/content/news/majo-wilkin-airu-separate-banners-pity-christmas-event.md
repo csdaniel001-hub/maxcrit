@@ -16,7 +16,7 @@ image_url: "https://majo-official.com/images/og/og-general.jpg"
 image_source: "https://majo-official.com/en/news/20261214_annoucentment/"
 image_credit: "DarkWind"
 image_alt: "MAJO key art: a witch in black surrounded by red light"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 MAJO players were expecting one banner with two new SSR Witches on it. They are getting two banners with one Witch each, which means you can now aim for the one you want.

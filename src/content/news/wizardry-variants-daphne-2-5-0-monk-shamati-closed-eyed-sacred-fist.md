@@ -19,7 +19,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2
 image_source: "https://store.steampowered.com/app/2379740/Wizardry_Variants_Daphne/"
 image_credit: "Drecom"
 image_alt: "A party of adventurers rests around a campfire in the dungeon in Wizardry Variants Daphne"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Shamati fought the monsters of the Abyss with her bare fists and her eyes shut, and that is where her title comes from. The Closed-Eyed Sacred Fist is the new Legendary Adventurer in Wizardry Variants Daphne, and she fights as a Monk.

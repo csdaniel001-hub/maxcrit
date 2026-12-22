@@ -18,7 +18,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/63/1d
 image_source: "https://apps.apple.com/us/app/heartopia/id6746151928"
 image_credit: "XD Games"
 image_alt: "Guests with a suitcase check in at the Heartopia resort's front desk"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Heartopia's cozy town life now comes with a business to run. The Whimsy Business Wave season started on December 19 and hands you Whimsy Resort, a holiday spot you lay out, staff and grow yourself. The season runs until January 30.

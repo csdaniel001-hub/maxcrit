@@ -15,7 +15,7 @@ image_url: "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/6b84f8ab
 image_source: "https://wildrift.leagueoflegends.com/en-us/news/game-updates/wild-rift-patch-8-0-treasure-mall-launch/"
 image_credit: "Riot Games"
 image_alt: "Wild Rift champions in pink and black outfits in the Treasure Mall announcement art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you have Wondrous Gems saved up in Wild Rift, they are about to become a different currency. Patch 8.0 folds Collected Legends into a new system called the Treasure Mall, and the shop behind it runs on Fortune Coins.

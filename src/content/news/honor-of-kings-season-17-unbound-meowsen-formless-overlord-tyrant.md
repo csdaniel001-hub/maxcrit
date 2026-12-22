@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/1f/e8
 image_source: "https://apps.apple.com/us/app/honor-of-kings/id1619254071"
 image_credit: "Level Infinite / TiMi Studio Group"
 image_alt: "Meowsen, the new cat hero, leaps through fireworks in Honor of Kings Season 17 art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The new hero in Honor of Kings is a cat who sets himself on fire and explodes. Meowsen arrived on December 22 with Season 17, Unbound, and he is a mid lane mage who doesn't use mana.

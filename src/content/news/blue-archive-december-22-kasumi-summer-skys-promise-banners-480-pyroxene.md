@@ -17,7 +17,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/da/30
 image_source: "https://apps.apple.com/us/app/blue-archive/id1571873795"
 image_credit: "NEXON"
 image_alt: "Blue Archive store art: a student at a window overlooking the city of Kivotos"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Five recruitment banners opened in Blue Archive today, and they all share one deadline. After the December 22 maintenance, everything runs until January 5 at 01:59 UTC, so you have two weeks to decide where your Pyroxene goes.
