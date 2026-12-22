@@ -1517,3 +1517,18 @@ dissidia-duellum-final-fantasy:
   publisher: "Square Enix"
   status: "Live"
   noicon: true
+wizardry-variants-daphne:
+  name: "Wizardry Variants Daphne"
+  publisher: "Drecom"
+  official: "https://wizardry.info/en/daphne/"
+  appstore: "https://apps.apple.com/us/app/wizardry-variants-daphne/id1663423521"
+  steam: "https://store.steampowered.com/app/2379740/Wizardry_Variants_Daphne/"
+  status: "Live"
+  noicon: true
+majo:
+  name: "MAJO - Apocalypse Tactics RPG"
+  publisher: "DarkWind Ltd."
+  official: "https://majo-official.com/en/"
+  appstore: "https://apps.apple.com/us/app/majo-apocalypse-tactics-rpg/id6742809054"
+  status: "Live"
+  noicon: true

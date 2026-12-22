@@ -123,3 +123,7 @@
 - { label: "RAVEN2: Abyss EXP Boost Event ends", game: raven2, ends: "2026-12-29T19:59:59Z", url: "/news/raven2-december-22-update-highposium-familiar-expedition-lakajen-abyss-exp.html", kind: event }
 - { label: "Monster Hunter Outlanders: Yumia Featured Recruitment ends", game: monster-hunter-outlanders, ends: "2027-01-22T02:59:59Z", url: "/news/monster-hunter-outlanders-season-1-molten-sun-spark-of-blue-magma-lake-yumia.html", kind: banner }
 - { label: "Monster Hunter Outlanders: Zinogre event When Lightning Trembles ends", game: monster-hunter-outlanders, ends: "2027-01-07T14:59:59Z", url: "/news/monster-hunter-outlanders-season-1-molten-sun-spark-of-blue-magma-lake-yumia.html", kind: event }
+- { label: "Blue Archive: 480 Pyroxene compensation expires", game: blue-archive, ends: "2026-12-29T14:59:59Z", url: "/news/blue-archive-december-22-kasumi-summer-skys-promise-banners-480-pyroxene.html", kind: claim }
+- { label: "Blue Archive: December 22 banners end", game: blue-archive, ends: "2027-01-05T01:59:59Z", url: "/news/blue-archive-december-22-kasumi-summer-skys-promise-banners-480-pyroxene.html", kind: banner }
+- { label: "MAJO: Limited Contact Wilkin ends", game: majo, ends: "2027-01-12T21:00:00Z", url: "/news/majo-wilkin-airu-separate-banners-pity-christmas-event.html", kind: banner }
+- { label: "Wizardry Variants Daphne: Shamati featured period ends", game: wizardry-variants-daphne, ends: "2027-01-13T14:59:59Z", url: "/news/wizardry-variants-daphne-2-5-0-monk-shamati-closed-eyed-sacred-fist.html", kind: banner }
