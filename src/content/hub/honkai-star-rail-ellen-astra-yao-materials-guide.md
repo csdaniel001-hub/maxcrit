@@ -26,7 +26,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/42ae7f
 image_source: "https://www.hoyolab.com/article/47867192"
 image_credit: "HoYoverse"
 image_alt: "Ellen and Astra Yao in the official Honkai: Star Rail Version 4.8 key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 A free limited 5-star is easy to claim and forget, and Astra Yao deserves better than that. She's a Harmony character who rewards one particular style of play, Basic ATKs, so she can carry one of your teams and do much less for another. Here is how to get her, how she works and which teams she belongs in.
