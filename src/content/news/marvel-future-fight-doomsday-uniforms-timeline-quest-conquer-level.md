@@ -22,9 +22,9 @@ image_alt: "Doctor Doom in his Avengers: Doomsday uniform in MARVEL Future Fight
 image_status: "candidate"
 ---
 
-Doctor Doom has arrived in MARVEL Future Fight in his Avengers: Doomsday look, and the update he came with brings a change World Boss players were already asking for in January. Conquer Level EXP and rewards no longer stop after your fifth World Boss run of the day.
+Doctor Doom has arrived in MARVEL Future Fight in his Avengers: Doomsday look, and the update he came with also changes World Boss: you keep earning Conquer Level EXP after your fifth run.
 
-That matters if you are pushing a boss toward its next Conquer milestone, since extra runs now count. The patch notes only promise this for Conquer progress, so don't expect the regular clear rewards to keep dropping as well.
+That matters if you are pushing a boss toward its next Conquer milestone, since extra runs now count. The change covers Conquer Level EXP only, so don't expect the regular clear rewards to keep dropping as well.
 
 ## Four uniforms now, two more in two weeks
 
