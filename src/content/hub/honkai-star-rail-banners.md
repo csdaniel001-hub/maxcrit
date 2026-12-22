@@ -1,75 +1,75 @@
 ---
-title: 'Honkai: Star Rail banners (December 2026): Version 4.7 Phase II'
-seo_title: 'Honkai: Star Rail Banners: December 2026'
-summary: 'Current Honkai: Star Rail banners for December 2026, featuring Aeon ★ Aha, Acheron, Imbibitor Lunae and Jing Yuan
-  with their Light Cones and end times.'
+title: 'Honkai: Star Rail banners: Version 4.8 Phase 1 with Ellen, Astra Yao and Robin • Summeretto'
+seo_title: 'Honkai: Star Rail Banners: 4.8 Phase 1 (Dec 2026)'
+summary: 'Honkai: Star Rail 4.8 banners: Ellen and Astra Yao until February 1, Robin • Summeretto until January 13, with boosted 4-stars and end times in UTC.'
 keyword: 'Honkai: Star Rail banners'
 hub_type: banners
 tier: 3
-review_by: '2026-12-22'
-genres:
-- rpg
-platforms:
-- ios
-- android
-- pc
-titles:
-- honkai-star-rail
-topics:
-- gacha
+review_by: '2027-01-13'
+genres: [rpg]
+platforms: [ios, android, pc]
+titles: [honkai-star-rail]
+topics: [gacha]
 tldr:
-- Four limited 5-star characters and their Light Cones are available until December 22 at 15:00 server time.
-- All four character banners share pity; Light Cone banners use a separate shared counter.
-- Claim the free character and Affinitive Eidolon before spending on the reruns.
+- 'Ellen and Astra Yao stay for the <b>whole version</b>, until January 31, 19:59 UTC.'
+- 'Robin • Summeretto leaves on <b>January 13</b> at 11:59 server time, when Aventurine • Waveflair takes over.'
+- '<b>Astra Yao is free</b> for logging in, so her Warp only matters if you want extra copies.'
 sources:
-- title: 'HoYoverse: Version 4.7 Event Warp Phase II'
-  url: https://www.hoyolab.com/article/47618004?reply=1
+- title: 'HoYoverse: Version 4.8 Event Warp: Phase I'
+  url: https://www.hoyolab.com/article/47904098
   primary: true
-- title: 'HoYoverse: Version 4.7 update details'
-  url: https://www.hoyolab.com/article/47394097?reply=1
-  primary: true
+- title: 'HoYoverse: Version 4.8 Update and Maintenance Notice'
+  url: https://www.hoyolab.com/article/47893861
+- title: 'HoYoverse: Version 4.8 Special Program summary'
+  url: https://www.hoyolab.com/article/47758481
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-11T14:14:00Z'
+updated_at: '2026-12-22T15:25:48Z'
 image: "/assets/img/honkai-star-rail-banners.jpg"
-image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/11/30/991dadd2cc3eadfd9828ae1d95fcf76a_3895432378860662253.png"
-image_source: "https://www.hoyolab.com/article/47618004"
+image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/56b9d412494d6261721d3944ecf35406_2413829850831790922.png"
+image_source: "https://www.hoyolab.com/article/47904098"
 image_credit: "HoYoverse"
-image_alt: "Official Version 4.7 Phase II Event Warp artwork"
+image_alt: "Official Version 4.8 Phase I Event Warp artwork"
 image_status: "candidate"
 ---
 
-Aeon ★ Aha shares the December banner lineup with Acheron, Dan Heng • Imbibitor Lunae and Jing Yuan, and all four leave at 15:00 server time on December 22. The three reruns are also available through this version's free character selector, which makes the opening gifts worth claiming before a single Warp.
+Ellen from Zenless Zone Zero headlines the Honkai: Star Rail 4.8 banners, together with Astra Yao and a rerun for Robin • Summeretto. They open once the Version 4.8 update is done. Maintenance starts on December 22 at 22:00 UTC and takes about five hours, so expect to be Warping from around 03:00 UTC on December 23.
 
-## Current character and Light Cone banners
+## Character and Light Cone banners
 
-| 5-star character | Path and type | Featured 5-star Light Cone | Start (server time) | End (server time) |
+| 5-star character | Path and type | Warp | Featured Light Cone | Ends |
 |---|---|---|---|---|
-| Aeon ★ Aha | Elation / Quantum | Upon the First Echo of 'Aha' | Nov 11, after update | Dec 22, 15:00 |
-| Acheron | Nihility / Lightning | Along the Passing Shore | Dec 2, 12:00 | Dec 22, 15:00 |
-| Dan Heng • Imbibitor Lunae | Destruction / Imaginary | Brighter Than the Sun | Dec 2, 12:00 | Dec 22, 15:00 |
-| Jing Yuan | Erudition / Lightning | Before Dawn | Dec 2, 12:00 | Dec 22, 15:00 |
+| Ellen | Destruction / Ice | Let Sleeping Sharks Lie | No Shifts on Rainy Days | Feb 1, 03:59 (UTC+8) |
+| Astra Yao | Harmony / Quantum | The Greatest Glow | Shine Bright Like Her | Feb 1, 03:59 (UTC+8) |
+| Robin • Summeretto | Remembrance / Wind | Summer Chorus | Rise and Sing | Jan 13, 11:59 (server time) |
 
-Every character banner features Asta, Lynx and Yukong at boosted 4-star rates. All four Light Cone banners share the same boosted 4-star selection: Trend of the Universal Market, Geniuses' Repose and Shadowed by Night.
+Natasha, Pela and Hanya are the boosted 4-star characters on all three Warps. The Light Cone banners boost Make the World Clamor, Resolution Shines As Pearls of Sweat and Concert for Two. These line-ups stay the same in Phase 2, so there's no better set of 4-stars to wait for.
 
-The published closing time is local to each game server, so 15:00 lands at a different moment in Europe, America and Asia, and the countdown on your own Warp screen is the one to trust.
+## End times in UTC
 
-## Next: the Version 4.8 banners
+Ellen and Astra Yao leave at the same moment everywhere, January 31 at 19:59 UTC. Robin • Summeretto's end depends on your server.
 
-Version 4.8 has four character Warps; HoYoverse hasn't given their dates or 4-star line-ups yet.
+| Server | Robin • Summeretto ends |
+|---|---|
+| Asia, TW/HK/MO (UTC+8) | January 13, 03:59 UTC |
+| Europe (UTC+1) | January 13, 10:59 UTC |
+| America (UTC-5) | January 13, 16:59 UTC |
 
-| 5-star character | Warp name | Featured 5-star Light Cone | When |
-| --- | --- | --- | --- |
-| Ellen | Let Sleeping Sharks Lie | No Shifts on Rainy Days | All of Version 4.8 |
-| Astra Yao | The Greatest Glow | Shine Bright Like Her | All of Version 4.8 |
-| Robin • Summeretto | Summer Chorus | Rise and Sing | Phase 1 |
-| Aventurine • Waveflair | Over the Gilded Tides | Summer Rides the Surf | Phase 2 |
+## Who should you pull for?
 
-Astra Yao (Harmony: Quantum) can also be claimed for free by logging in between the start of Version 4.8 and the end of Version 5.0. Our [Version 4.8 preview](/news/honkai-star-rail-4-8-preview-ellen-astra-yao-banners-free-rewards.html) has the rest.
+Start with Astra Yao, because you don't have to pull for her at all. Log in at any point from the start of Version 4.8 until the end of Version 5.0 and you can claim her for free. Spend on her Warp only if you want Eidolons.
 
-## Claim the free rewards before using your pity
+That leaves Ellen and Robin • Summeretto, and the calendar helps. Robin • Summeretto goes first, while Ellen stays for almost three weeks longer. If you want both, pull for Robin • Summeretto now and use what you earn afterwards on Ellen.
 
-Magic Invitation lets players choose one of the three returning 5-stars, while Affinitive Starveil provides a separate choice of Affinitive Eidolon. Both are part of Grab Your Opening Gifts, available from Trailblaze Level 4 during Version 4.7.
+If Ellen is the only one you're after, leave the other two Warps alone, even for a boosted 4-star. All three character Warps share one guarantee counter, so a 5-star you didn't plan for resets the progress you were saving for her.
 
-A Comedy of Stars and the three Indelible Coterie banners share the same character guarantee counter. Pulling on a rerun uses the progress you might have reserved for Aha, even if you only wanted a boosted 4-star. Brilliant Fixation and Coalesced Truths share their own Light Cone counter, independent of character Warps.
+## What carries over from Version 4.7
 
-For character-specific investment, compare our [Acheron](/hub/builds/honkai-star-rail-acheron-build.html), [Imbibitor Lunae](/hub/builds/honkai-star-rail-imbibitor-lunae-build.html), [Jing Yuan](/hub/builds/honkai-star-rail-jing-yuan-build.html) and [Aeon ★ Aha](/hub/builds/honkai-star-rail-aeon-aha-build.html) builds. Our [Warp pity guide](/hub/guides/honkai-star-rail-warp-pity-stellar-jade-guide.html) works out the remaining maximum cost for a featured character or Light Cone.
+Any pity you built on Aeon ★ Aha, Acheron, Dan Heng • Imbibitor Lunae or Jing Yuan counts toward these characters. Light Cone Warps have a counter of their own, which carries over in the same way and never mixes with the character one. Our [Warp pity guide](/hub/guides/honkai-star-rail-warp-pity-stellar-jade-guide.html) works out the most a featured character or Light Cone can still cost you.
+
+You also get 300 Stellar Jade by in-game mail for the maintenance, provided you reached Trailblaze Level 4 before it began. Claim it before Version 4.8 ends.
+
+## Next: Phase 2 on January 13
+
+Aventurine • Waveflair returns on Over the Gilded Tides with the Light Cone Summer Rides the Surf. His Warp opens on January 13 at 12:00 server time, right after Robin • Summeretto's closes.
+
+The [Version 4.8 preview](/news/honkai-star-rail-4-8-preview-ellen-astra-yao-banners-free-rewards.html) covers the events and free rewards that come with the update.

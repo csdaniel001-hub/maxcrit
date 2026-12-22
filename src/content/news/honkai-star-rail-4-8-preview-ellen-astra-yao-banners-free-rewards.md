@@ -62,11 +62,10 @@ The update adds the Trailblaze Mission "Traveler from the Film Reel", a Trailbla
 
 ## When it starts
 
-The summary does not print a release date. Version 4.7's events are scheduled to end on December 23 at 03:59 (UTC+8).
+Maintenance begins on December 23 at 06:00 (UTC+8), which is December 22 at 22:00 UTC, and takes about five hours. Exact end dates for each Warp are on our [Honkai: Star Rail banners page](/hub/banners/honkai-star-rail-banners.html).
 
-Two things to do before then:
+One thing to do before then:
 
-- **Redeem the broadcast codes.** The three codes from the program are worth 300 Stellar Jade and expire on December 13 at 16:00 UTC. They are on our [Honkai: Star Rail codes page](/hub/codes/honkai-star-rail-codes.html).
 - **Use your double relic runs.** The Realm of the Strange event doubles Cavern of Corrosion rewards for a limited number of runs until December 23 at 03:59 (UTC+8), and the count does not reset.
 
 The same broadcast also showed the Final Fantasy VII collaboration again, with an official "Coming in Q3 2027" card. Our [Tifa story](/news/honkai-star-rail-final-fantasy-vii-remake-tifa-collaboration-2027.html) has what is known.

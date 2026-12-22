@@ -130,3 +130,5 @@
 - { label: "Limbus Company: free 4th Match Flame upgrade mails", game: limbus-company, ends: "2026-12-31T01:00:00Z", url: "/hub/guides/limbus-company-schemacraft-guide.html", kind: claim }
 - { label: "Wuthering Waves 4.0 Phase I banners end (Asia server)", game: wuthering-waves, ends: "2027-01-14T01:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
 - { label: "Wuthering Waves: Lucy and Rebecca's final rerun ends (Asia server)", game: wuthering-waves, ends: "2027-02-01T03:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
+- { label: "Honkai: Star Rail: Robin • Summeretto warp ends (Asia server)", game: honkai-star-rail, ends: "2027-01-13T03:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner }
+- { label: "Honkai: Star Rail: Ellen and Astra Yao warps end", game: honkai-star-rail, ends: "2027-01-31T19:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner }
