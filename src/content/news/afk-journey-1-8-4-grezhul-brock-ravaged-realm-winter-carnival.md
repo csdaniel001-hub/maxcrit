@@ -25,4 +25,4 @@ AFK Journey's next hero has no patience for turncoats, even the ones who switch 
 
 The patch preview, published on December 18, also confirms that Ravaged Realm is coming back. Three events arrive with the update: Winter Carnival, Snow Chimes and Ashvale Showdown. Clash of Glory and Showdown Smackdown are both getting improvements, and there are new hero skins, cosmetic sets and a Homestead set.
 
-The date and the way to get each hero will come with the full patch notes. If you're saving up before then, our [AFK Journey codes page](/assets/img/afk-journey-codes.jpg) has the codes that still work.
+The date and the way to get each hero will come with the full patch notes. If you're saving up before then, our [AFK Journey codes page](/hub/codes/afk-journey-codes.html) has the codes that still work.
