@@ -7,7 +7,7 @@ published_at: 2026-11-26T21:02:00Z
 updated_at: 2026-12-11T23:23:35Z
 hub_type: banners
 tier: 2
-review_by: 2026-12-23
+review_by: 2027-01-01
 genres: [rpg]
 topics: [gacha]
 platforms: [ios, android, pc]
@@ -17,6 +17,7 @@ tldr:
   - "Robin is also free from the Special Visitor login event, open until February 24, 2027 (UTC+8)."
   - "Kafka's channel, Final Act's Nocturne, comes after January 1; Version 3.4 ends on January 13 (UTC+8)."
 sources:
+  - { title: "HoYoverse: V3.4 Limited-Time Channels", url: "https://www.hoyolab.com/article/47607045" }
   - { title: "Zenless Zone Zero: Version 3.4 \"The Finality of the Day\" Update Announcement (December 2, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167559", primary: true }
   - { title: "Zenless Zone Zero: The Finality of the Day, Version 3.4 Content Preview (Phase I)", url: "https://zenless.hoyoverse.com/en-us/news/167562" }
   - { title: "Zenless Zone Zero: V3.3 Limited-Time Channels (Phase II) (November 9, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167269" }
@@ -40,7 +41,7 @@ Zenless Zone Zero Version 3.4 went live on December 2 with two new limited S-Ran
 | Iridescent Starsong | Iridescent Starsong (Defense W-Engine) |
 | An Outstanding Partner | Sleepwalkerboo (S-Rank Bangboo) |
 
-Sunbringer, Robin and their two W-Engines are available now. Kafka (Electric, Anomaly) follows on her own channel, Final Act's Nocturne, with her W-Engine Requiem Araneae, after January 1.
+Sunbringer, Robin and their two W-Engines are available until January 12, 2027 at 14:59 server time. That's 06:59 UTC on Asia servers, 13:59 UTC in Europe and 19:59 UTC in America. Kafka (Electric, Anomaly) follows on her own channel, Final Act's Nocturne, with her W-Engine Requiem Araneae, after January 1.
 
 ## Robin for free
 

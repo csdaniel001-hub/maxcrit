@@ -29,7 +29,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/18/56b9d4
 image_source: "https://www.hoyolab.com/article/47904098"
 image_credit: "HoYoverse"
 image_alt: "Official Version 4.8 Phase I Event Warp artwork"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Ellen from Zenless Zone Zero headlines the Honkai: Star Rail 4.8 banners, together with Astra Yao and a rerun for Robin • Summeretto. They open once the Version 4.8 update is done. Maintenance starts on December 22 at 22:00 UTC and takes about five hours, so expect to be Warping from around 03:00 UTC on December 23.

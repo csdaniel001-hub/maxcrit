@@ -1,33 +1,25 @@
 ---
-title: 'Honkai: Star Rail events: Version 4.7 schedule to December 23 (December 2026)'
-seo_title: 'Honkai: Star Rail Events: December 2026 Schedule'
-summary: 'Every live Honkai: Star Rail event in December 2026, with end dates from December 21 to 23, rewards, and the Version 4.7 Phase II Event Warps.'
+title: 'Honkai: Star Rail events: Version 4.8 schedule and rewards (December to February)'
+seo_title: 'Honkai: Star Rail Events: Version 4.8 Schedule'
+summary: 'All Honkai: Star Rail 4.8 events with dates and rewards, including the free Astra Yao, 10 Special Passes, 1,860 Stellar Jade and double Planar Ornaments.'
 keyword: 'Honkai: Star Rail events'
 hub_type: events
+review_by: '2027-01-13'
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-11T14:09:00Z'
-genres:
-- rpg
-platforms:
-- ios
-- android
-- pc
-titles:
-- honkai-star-rail
+updated_at: '2026-12-22T15:49:40Z'
+genres: [rpg]
+platforms: [ios, android, pc]
+titles: [honkai-star-rail]
 sources:
-- title: hoyolab.com (official)
-  url: https://www.hoyolab.com/article/47394097?reply=1
+- title: 'HoYoverse: Traveler from the Film Reel, Version 4.8 Preview'
+  url: https://www.hoyolab.com/article/47867192
   primary: true
-- title: hoyolab.com (official)
-  url: https://www.hoyolab.com/article/47398071
-  primary: true
-- title: 'HoYoLAB: Version 4.7 Event Warp Phase II'
-  url: https://www.hoyolab.com/article/47618004
+- title: 'HoYoverse: Version 4.8 Update and Maintenance Notice'
+  url: https://www.hoyolab.com/article/47893861
 tldr:
-- '5 Version 4.7 events, all closing between December 21 and 23.'
-- 'Phase II Event Warps (Acheron, Imbibitor Lunae, Jing Yuan) run December 2 to 22.'
-- 'First to end: Version 4.7 Discord Quest reward redemption, on 2026-12-21.'
-- 'Longest running: The Fluffy Movie: Overheated, until 2026-12-23.'
+- 'Log in to claim <b>Astra Yao</b> and materials to take her to Lv. 60, any time until Version 5.0 ends.'
+- 'Two events pay <b>1,860 Stellar Jade</b> between them, and checking in adds 10 Star Rail Special Passes.'
+- 'Planar Ornament drops are <b>doubled from January 4 to January 18</b>.'
 image: "/assets/img/honkai-star-rail-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/dd/1d/df/dd1ddfa4-996b-2940-0676-3240b749fde7/EN-2622_U00d71206-3-_U7eef_U82f1.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/honkai-star-rail/id1599719154"
@@ -36,69 +28,41 @@ image_alt: "Official App Store screenshot of Honkai: Star Rail"
 image_status: "candidate"
 ---
 
-Every Honkai: Star Rail event on this list closes between December 21 and 23, so the end of this version comes down to one short stretch. Version 4.7 mixes a comic-themed event, relic farming, a cosmetic draw and a Resonance campaign for Affinitive Eidolons.
+Version 4.8 of Honkai: Star Rail opens with its two best gifts already waiting. Astra Yao is free for logging in, and a check-in event adds 10 Star Rail Special Passes. The rest of the events are spread across the version, which runs until February 1 at 03:59 (UTC+8), or January 31 at 19:59 UTC.
 
-Dates come from the official announcements, rechecked on December 2, 2026. All times are UTC+8, so convert them to your own server before you count on a late-night finish.
+## Event schedule
 
-Phase II of the Version 4.7 Event Warps started on December 2: Acheron, Dan Heng • Imbibitor Lunae and Jing Yuan rerun alongside Aeon ★ Aha until December 22 at 15:00 server time. The [Phase II article](/news/honkai-star-rail-4-7-phase-2-acheron-imbibitor-lunae-jing-yuan.html) lists the Light Cones and boosted 4-stars.
+| Event | Starts | Ends | Main rewards |
+|---|---|---|---|
+| Intersecting Melodies | Version 4.8 update | End of Version 5.0 | Astra Yao, materials to Lv. 60 |
+| Gift of Odyssey | Version 4.8 update | Jan 31, 03:59 (server time) | 10 Star Rail Special Passes, pet "Eous" |
+| "En-nah" Arcadia Symphony! | Version 4.8 update | Feb 1, 03:59 (UTC+8) | 1,360 Stellar Jade, Self-Modeling Resin, 2 Tracks of Destiny |
+| Planar Fissure | Jan 4, 04:00 (server time) | Jan 18, 03:59 (server time) | Double Planar Ornament drops |
+| Containment Starts With a Roll | Jan 13, 12:00 (server time) | Feb 1, 03:59 (UTC+8) | 500 Stellar Jade, 1 Tracks of Destiny |
+| Ready to Move Out | Jan 20, 20:30 (UTC+8) | Feb 1, 03:59 (UTC+8) | 120 extra Trailblaze Power a day |
 
-## Current event schedule
+## "En-nah" Arcadia Symphony!
 
-| Event | Starts | Ends | Time basis | Status |
-|---|---|---|---|---|
-| Realm of the Strange (double Cavern Relic rewards) | 2026-12-11 04:00 server time | 2026-12-23 03:59 | UTC+8 | Live; limited number of double runs, no reset |
-| The Fluffy Movie: Overheated | 2026-11-11 after version update | 2026-12-23 03:59 | UTC+8 | Live window |
-| Relic Recon | 2026-11-11 after version update | 2026-12-23 03:59 | UTC+8 | Live window |
-| Cosmic Aesthetics: Phantasia Showstage | 2026-11-11 after version update | 2026-12-23 03:59 | UTC+8 | Live window |
-| Myriad Symphony | 2026-11-11 after version update | 2026-12-23 03:59 | UTC+8 | Live window |
-| Version 4.7 Discord Quest reward redemption | 2026-11-11 | 2026-12-21 11:00 | UTC+8 | Redemption window live; quest availability unverified |
+This is the big collaboration event. You take a commission from Astra Yao and command the Bangboo against out-of-control wispae, and it opens up as you play through the Trailblaze Continuance "Planarcadia Reverie", so start with the story.
 
-## Event details
+Not all of it is on a timer. Of the rewards HoYoverse has shown, 1,000 Stellar Jade, the Self-Modeling Resin and one Tracks of Destiny are limited to the event period. The other 360 Stellar Jade, the second Tracks of Destiny and the shark headwear "Awesome Jawsome" are permanent. If you're short on time, clear the limited part first.
 
-### The Fluffy Movie: Overheated
+## Gift of Odyssey ends a day early
 
-- **Event window**: 2026-11-11 after version update to 2026-12-23 03:59 (UTC+8).
+The check-in event closes on January 31 at 03:59 server time, about a day before the rest of the version. It counts the days you check in in total, so missing one doesn't reset you, but don't leave it for the last week.
 
-Finish the comic-themed event and its challenges.
+## When to spend your Trailblaze Power
 
-- **Rewards**: Event inheritance and challenge rewards.
+Hold off on Planar Ornaments until January 4, when Planar Fissure doubles the drops for two weeks. Until then, spend on Traces and Ascension. Our [Ellen and Astra Yao materials guide](/hub/guides/honkai-star-rail-ellen-astra-yao-materials-guide.html) lists what the new characters need.
 
-### Relic Recon
+From January 20, Ready to Move Out gives you 120 extra Trailblaze Power a day and lets you farm some Version 5.0 Relics and character materials early. It's the best time to prepare for a 5.0 character.
 
-- **Event window**: 2026-11-11 after version update to 2026-12-23 03:59 (UTC+8).
+## Endgame resets
 
-Explore the collection vault and obtain access cards.
+| Mode | Opens | Closes |
+|---|---|---|
+| Apocalyptic Shadow | December 28 | February 8 |
+| Pure Fiction | January 11 | February 22 |
+| Forgotten Hall | January 25 | March 8 |
 
-- **Rewards**: Five-star +15 Relics.
-
-- **Eligibility**: Trailblaze Level 21+
-
-### Cosmic Aesthetics: Phantasia Showstage
-
-- **Event window**: 2026-11-11 after version update to 2026-12-23 03:59 (UTC+8).
-
-Use Fashion Invites in cosmetic draws.
-
-- **Rewards**: Star Lotto outfit, back cosmetic, namecard and chat box.
-
-- **Eligibility**: Trailblaze Level 4+
-
-### Myriad Symphony
-
-- **Event window**: 2026-11-11 after version update to 2026-12-23 03:59 (UTC+8).
-
-Use eligible Star Rail Special Passes or Fashion Invites to accumulate Resonance.
-
-- **Rewards**: Affinitive Eidolons.
-
-### Version 4.7 Discord Quest reward redemption
-
-- **Event window**: 2026-11-11 to 2026-12-21 11:00 (UTC+8).
-
-Accept the official Discord Quest and follow its instructions if it is still offered. The dates above are for redeeming rewards, so anyone who already took part should redeem before December 21 at 11:00.
-
-- **Rewards**: Chance to receive Stellar Jades and other rewards.
-
-## Before the event ends
-
-The Discord redemption goes first, on December 21 at 11:00. The four in-game events all end together on December 23 at 03:59, which makes the last session before then the time to finish The Fluffy Movie: Overheated challenges, wrap up Relic Recon and claim whatever you have unlocked. Schedules can move after publication, and a long campaign window still doesn't promise that every activity is open on every day of it.
+Everyone at Trailblaze Level 4 or higher before the maintenance also gets 300 Stellar Jade by in-game mail, which you need to claim before Version 4.8 ends. For Ellen, Astra Yao and the reruns, see the [banners page](/hub/banners/honkai-star-rail-banners.html).
