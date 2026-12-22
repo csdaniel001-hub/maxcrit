@@ -9,3 +9,6 @@ Literary edit and fact check by an independent agent on 2026-12-14 (raw page HTM
 - Unsupported "cheapest swarm" adjective removed.
 VERIFIED after fixes: dates (no times given), no tie between Legendary Modifiers and either mode, round-4 mechanic, "Switcher", all table values.
 Not included: modifier rankings (would be Tier 3 meta).
+
+## Refresh 2026-12-22
+Season post reread: Draft December 7 to 21, Legends December 21 to January 4. Only the timing lines changed. The modifier table was not reread value by value today.

@@ -127,3 +127,6 @@
 - { label: "Blue Archive: December 22 banners end", game: blue-archive, ends: "2027-01-05T01:59:59Z", url: "/news/blue-archive-december-22-kasumi-summer-skys-promise-banners-480-pyroxene.html", kind: banner }
 - { label: "MAJO: Limited Contact Wilkin ends", game: majo, ends: "2027-01-12T21:00:00Z", url: "/news/majo-wilkin-airu-separate-banners-pity-christmas-event.html", kind: banner }
 - { label: "Wizardry Variants Daphne: Shamati featured period ends", game: wizardry-variants-daphne, ends: "2027-01-13T14:59:59Z", url: "/news/wizardry-variants-daphne-2-5-0-monk-shamati-closed-eyed-sacred-fist.html", kind: banner }
+- { label: "Limbus Company: free 4th Match Flame upgrade mails", game: limbus-company, ends: "2026-12-31T01:00:00Z", url: "/hub/guides/limbus-company-schemacraft-guide.html", kind: claim }
+- { label: "Wuthering Waves 4.0 Phase I banners end (Asia server)", game: wuthering-waves, ends: "2027-01-14T01:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
+- { label: "Wuthering Waves: Lucy and Rebecca's final rerun ends (Asia server)", game: wuthering-waves, ends: "2027-02-01T03:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }

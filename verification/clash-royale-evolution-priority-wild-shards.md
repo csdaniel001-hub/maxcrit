@@ -4,3 +4,6 @@ VERIFIED (agent, official pages): Wild Shards from Shop and Pass Royale, 1 per E
 ACCESS BLOCKED, removed: Giant 50% HP threshold, speed changes, 1 cycle; Mirror 2 cycles; Giant as premium Pass "choice" reward; Mirror via Royal Market (November support page not readable; fallback wording used).
 Battle Ram WIP nerf: RoyaleAPI page unreadable this session; content relayed by timesaver.gg (Nov 20) and seen by the r1 agent. Kept as attributed, provisional, no numbers. Update trigger: final December balance notes (~Dec 7); review_by 2026-12-07.
 Added after review: six-Shard cap consequence for "save" advice (agent issue A). Filler cut. Image: Giant Evolution article hero, King vs. King post, Supercell.
+
+## Refresh 2026-12-22
+Read: December balance changes, Holiday Spirit season post, Card Evolution support page. The Battle Ram nerf is final (573 to 286), so the wait-and-see advice is replaced. Archer Queen Evolution added. November Pass, Shop and Royal Market lines removed as expired. The six-Wild-Shard limit was not rechecked today.

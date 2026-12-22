@@ -5,7 +5,7 @@ summary: How to unlock Schemacraft Beta in Limbus Company, pick a Manual or Rand
 keyword: Limbus Company Schemacraft
 hub_type: guides
 tier: 2
-review_by: 2026-12-10
+review_by: '2026-12-31'
 genres:
 - rpg
 topics:
@@ -20,9 +20,13 @@ tldr:
 - Clear every stage of Chapter 9.5 and Chapter 10 to unlock Schemacraft on the Drive tab. Entry is free.
 - A Randomized Team gets 10 Cost and <b>40% more Schemacraft Pass EXP</b>; a Manual Team gets 6 Cost.
 - Each Schema zone gives you 5 dice rolls before Schema Deformation starts strengthening enemies.
-- E.G.O resources reset every battle and start at half your team's Attack Skills of each Sin Affinity, rounded down.
-- Pass EXP caps at 1,000 a week (reset Wednesday 21:00 UTC); Pass Level 10 gives a Nominable Announcer Ticket.
+- Pass EXP caps at 1,000 a week (reset Wednesday 21:00 UTC), and the Pass level cap rises to <b>80 on December 24</b>.
+- Claim the <b>free 4th Match Flame upgrade materials</b> from your mailbox before December 31, 01:00 UTC.
 sources:
+- title: 'Project Moon: Planned Improvements to Schemacraft Beta and Update Schedule (Steam, December 21, 2026)'
+  url: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746896
+- title: 'Project Moon: Regarding the 4th Match Flame E.G.O Synergy and Future Combat Contents (Steam, December 7, 2026)'
+  url: https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567586835
 - title: 'Project Moon: New Content - Schemacraft Beta (Steam, November 24, 2026)'
   url: https://store.steampowered.com/news/app/1973530/view/667256672057558433
   primary: true
@@ -42,7 +46,7 @@ image_credit: Project Moon
 image_alt: Official Limbus Company App Store screenshot of a battle
 image_status: candidate
 published_at: 2026-11-25T23:50:00Z
-updated_at: '2026-12-06T22:19:44Z'
+updated_at: '2026-12-22T12:19:23Z'
 ---
 
 
@@ -124,19 +128,51 @@ Respite and Universal Sliver upgrades stop at Uptie III in Schemas 1 to 3 and al
 
 ## Schemacraft Pass and the weekly cap
 
-Pass EXP is capped at 1,000 per week, resetting every Thursday at 06:00 KST (Wednesday 21:00 UTC). Higher zones and harder Encounters give more EXP, Randomized Teams add 40%, and EXP stops once you reach the highest Pass level unlocked so far.
+Pass EXP is capped at 1,000 per week, resetting every Thursday at 06:00 KST (Wednesday 21:00 UTC). Higher zones and harder Encounters give more EXP, Randomized Teams add 40%, and EXP stops once you reach the highest Pass level unlocked so far. If you have been sitting at that limit, the cap goes up to 80 on December 24 and to 100 on January 7.
 
 Pass Level 10 gives the Nominable Announcer Ticket [Yisang Exchange] (Schemacraft Beta). It picks one Announcer from those in Yisang Exchange on the Extraction menu that were released up to the end of Season 8. Walpurgis Night Announcers are excluded.
 
-## Synergy changes announced on November 27
+## What changes on December 24, December 31 and January 14
 
-Project Moon has changed its plans for Synergies since launch. Schemacraft-exclusive Synergies will give themed teams stat boosts and visual effects, sit at E.G.O Threadspin Tier 3 and only work inside Schemacraft. E.G.O Synergies at Tiers 4 and 5 are a separate system for the rest of the game.
+Project Moon has published its plan for fixing the beta's biggest complaints. The dates are targets and can still move.
 
-E.G.O will also be Threadspinnable up to Tier 5 during a run, including E.G.O you don't own, so you won't need to Threadspin on your account to use the Schemacraft Synergies once they arrive. The 4th Match Flame Synergy stays as released. Project Moon plans to share its improvements after gathering feedback.
+| Date | Change |
+|---|---|
+| December 24 | Schemacraft Pass level cap rises to 80 |
+| December 31 | E.G.O Auto-Use, cheaper Uptie for low-Cost Identities, and the Boss shown on the map in every Schema |
+| January 7 | Schemacraft Pass level cap rises to 100 |
+| January 14 | Enemy details before you enter an Encounter, and a marker for Identities and E.G.O you don't own |
 
-## December 3 achievement hotfix
+E.G.O Auto-Use starts switched off and can be toggled during a battle. It decides from each Sinner's SP and your E.G.O resources, never Overclocks for you, and leaves manual use as it is now. Watch it with E.G.O that can also target allies, because Auto-Use can hit your own team with them.
 
-Clearing the Schema 6 Boss Encounter wasn't fulfilling the "Clear Schema 5 Boss Encounter" achievement condition, which blocked 41 achievements across Loadout (24), Cohesion (4), Crafting (12) and Obstacles (1). Project Moon scheduled a hotfix for December 3 at 09:00 UTC that applies when you restart the game, with no separate client update, and promised to clear the achievements retroactively for Managers who finished their runs before it went out, on a schedule it will announce separately.
+The Sliver change matters more for how you draft. Raising an Identity from Uptie I to Uptie IV costs 8 Slivers today whatever its Cost, which makes it tempting to hoard them for an expensive Identity that may never show up.
+
+| Identity Cost | Slivers now | Slivers after the change |
+|---|---|---|
+| 0 | 8 | 3 |
+| 1 | 8 | 4 |
+| 2 | 8 | 5 |
+| 3 | 8 | 6 |
+
+Those totals are for Identities you own. From December 31, upgrading the cheap Identities in your starting team becomes a sensible early move. You also get fewer Slivers back when you drop one: a 2-Cost Identity at Uptie IV will return 2 instead of 4.
+
+## Claim the free 4th Match Flame materials by December 31
+
+Every account can claim three mails with everything needed to raise the Yi Sang, Ryōshū and Rodion versions of 4th Match Flame from Threadspin Tier 1 to Tier 5. Each mail also holds a Nominable S1 Battle Pass E.G.O Ticket, so you can pick up the E.G.O itself if you don't have it.
+
+| Mail | Thread | Egoshards | Spinchains |
+|---|---|---|---|
+| Yi Sang | 225 | 90 (Yi Sang) | 150 |
+| Ryōshū | 260 | 100 (Ryōshū) | 175 |
+| Rodion | 260 | 100 (Rodion) | 175 |
+
+Claim them before December 31 at 10:00 KST (01:00 UTC), and don't leave the mails sitting, because each one expires after 7 days. Accounts created before then qualify too, and it makes no difference whether you already upgraded these E.G.O.
+
+## How Synergies work in Schemacraft
+
+Schemacraft is getting Synergies of its own that boost themed teams, at E.G.O Threadspin Tier 3 and only inside the mode. They are separate from the E.G.O Synergies at Tiers 4 and 5 used in the rest of the game, such as the one on 4th Match Flame, which keeps its current strength.
+
+E.G.O can be Threadspun up to Tier 5 during a run, including E.G.O you don't own, so you won't have to upgrade anything on your account for the Schemacraft Synergies.
 
 ## First-run checklist
 

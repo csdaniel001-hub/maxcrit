@@ -7,14 +7,14 @@ hub_type: guides
 tier: 2
 published_at: '2026-12-14T00:04:36Z'
 updated_at: '2026-12-14T00:04:36Z'
-review_by: '2026-12-22'
+review_by: '2027-01-04'
 genres: [strategy]
 platforms: [ios, android]
 titles: [clash-royale]
 sources:
   - { title: "Supercell: New Season: Fight the Holiday Spirit!", url: "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit/", primary: true }
 tldr:
-  - "C.H.A.O.S. Draft runs December 7 to 21, then Legends of C.H.A.O.S. runs December 21 to January 4."
+  - "Legends of C.H.A.O.S. is on now and runs until January 4. C.H.A.O.S. Draft ended on December 21."
   - "In your 4th modifier round, the first card you modified becomes Legendary: its Common, Rare and Epic modifiers all at once."
   - "That makes the first pick of a match the most important one, so put it on a card you will play all game."
   - "Supercell reworked modifiers on dozens of cards; Arrows deals far less Crown Tower damage, and Miner's Rare tower healing is halved."
@@ -28,7 +28,7 @@ image_status: "approved"
 
 Legendary Modifiers are a new rarity in Clash Royale's C.H.A.O.S. mode, and they work automatically. Whichever card you modify first in a match gets upgraded in your 4th round of modifiers, and the upgrade stacks that card's Common, Rare and Epic modifiers into a single boost. You don't pick a Legendary Modifier; you set it up with your very first choice.
 
-Supercell announced them in its Fight the Holiday Spirit season post on December 1, alongside new troops and modifiers for the pool and a long list of changes to existing ones.
+They came in with the Fight the Holiday Spirit season, alongside new troops and modifiers for the pool and a long list of changes to existing ones.
 
 ## When C.H.A.O.S. is on in December
 
@@ -37,7 +37,7 @@ Supercell announced them in its Fight the Holiday Spirit season post on December
 | C.H.A.O.S. Draft | December 7 to December 21 |
 | Legends of C.H.A.O.S. | December 21 to January 4 |
 
-Supercell gives dates only, with no start or end times, and describes Legendary Modifiers as part of this season's C.H.A.O.S. without tying them to one of the two modes. While a mode is live, you'll find it in the game's mode Switcher.
+Look for the live mode in the game's mode Switcher, and use the countdown there for the exact closing time on January 4.
 
 ## How a Legendary Modifier is decided
 

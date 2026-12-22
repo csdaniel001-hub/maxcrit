@@ -15,3 +15,6 @@ INTERPRETATION (editorial, from verified premises): Randomized Team as the stron
 Update triggers: live release (check UI names against the preview, notice warns images may differ), any Schemacraft adjustment notice, review_by 2026-12-03.
 
 - 2026-12-06: hotfix section rewritten by Claude from the Dec 3 notice (re-read): 'Clear Schema 5 Boss Encounter' not fulfilled when clearing Schema 6; 41 achievements Loadout 24/Cohesion 4/Crafting 12/Obstacles 1; ETA Dec 3 18:00 KST = 09:00 UTC; restart, no client update; retroactive clears with schedule TBA. Notice confirms Schema 6 exists, so the fixed 'ends at Schema 5' line was removed. Survey deadline Dec 9 23:59 KST = 14:59 UTC per survey notice. published_at restored.
+
+## Refresh 2026-12-22
+Project Moon's December 21 roadmap read in full through Steam's news feed; the December 7 notice (17 images) read page by page from Steam's image host. Added roadmap, Sliver table, free materials (10:00 KST = 01:00 UTC). Removed the December 3 achievement hotfix section: clears were applied December 10 (December 17 notice). Rest of the guide not contradicted by any notice since. Recheck December 31.

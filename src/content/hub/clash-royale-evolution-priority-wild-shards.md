@@ -4,9 +4,10 @@ seo_title: "Clash Royale Evolution Priority and Wild Shard Guide"
 summary: "Choose your next Clash Royale Evolution by deck fit, Shard cost and card mechanics. Compare Giant, Mirror, Goblin Cage, Royal Ghost and Battle Ram."
 keyword: "Clash Royale Evolution priority"
 published_at: 2026-11-26T20:18:00Z
+updated_at: '2026-12-22T12:19:23Z'
 hub_type: guides
 tier: 2
-review_by: 2026-12-07
+review_by: '2027-01-05'
 genres: [strategy]
 platforms: [ios, android]
 titles: [clash-royale]
@@ -14,7 +15,8 @@ tldr:
   - "Prioritise an Evolution for a card you already use regularly."
   - "Wild Shards come from the Shop and Pass Royale; <b>six</b> unlock an Evolution from scratch."
   - "Giant suits established beatdown decks, while Mirror needs careful card sequencing."
-  - "Wait for the final December balance changes before committing Shards to Battle Ram."
+  - "Skip Battle Ram for now: its Evolution lost <b>50%</b> of its charge damage after the first bounce on December 8."
+  - "Archer Queen is the first Champion Evolution, and her Shards come from events."
 sources:
   - { title: "Clash Royale Support: Card Evolution", url: "https://support.clashroyale.com/hc/en-us/articles/49484923993883-Card-Evolution", primary: true }
   - { title: "Clash Royale Support: Magic Items", url: "https://support.clashroyale.com/hc/en-us/articles/49484940179483-Magic-Items" }
@@ -24,8 +26,8 @@ sources:
   - { title: "Supercell: Final August balance changes", url: "https://supercell.com/en/games/clashroyale/blog/news/final-august-balance-changes-826/" }
   - { title: "Supercell: New Season: Rock and Rule", url: "https://supercell.com/en/games/clashroyale/blog/news/new-season-rock-rule/" }
   - { title: "Supercell: October Update 2025", url: "https://supercell.com/en/games/clashroyale/blog/release-notes/october-update-2025/" }
-  - { title: "Timesaver.gg: Clash Royale balance changes, relaying RoyaleAPI's December WIP list (November 20, 2026)", url: "https://timesaver.gg/blog/clash-royale-october-2026-balance-changes" }
-  - { title: "RoyaleAPI: Season 90 balance work in progress (December 2026, provisional)", url: "https://royaleapi.com/blog/season-90-balance-wip-december-2026" }
+  - { title: "Supercell: December 2026 balance changes", url: "https://supercell.com/en/games/clashroyale/blog/release-notes/december-2026-balance-changes/" }
+  - { title: "Supercell: New Season: Fight the Holiday Spirit!", url: "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit/" }
 image: "/assets/img/clash-royale-evolution-priority-wild-shards.jpg"
 image_url: "https://clashroyale.inbox.supercell.com/9jtsgmsiuthj/2I6fhXFvGzXdsqYFgImRYS/acd3cad0cc7bfe554b0605c6bfb9eb20/Evolution-Giant_ArticleHeroImage_1440x810.jpg"
 image_source: "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-king-vs-king/"
@@ -36,7 +38,7 @@ image_status: "candidate"
 
 Six Wild Shards can transform a deck you have spent months leveling. Your next Evolution should solve a problem that comes up regularly in the deck you already play, whether that is stopping a ground push, keeping a tank alive long enough for its support troops to connect, or creating more pressure at the bridge.
 
-For Giant beatdown players, Giant is an obvious candidate to investigate this season. Royal Ghost and Goblin Cage make sense for different reasons, while Mirror rewards decks built to exploit its unusual copying mechanic. Battle Ram players should pay particular attention to the upcoming balance decisions before spending their Shards.
+For Giant beatdown players, Giant is the obvious candidate. Royal Ghost and Goblin Cage make sense for different reasons, while Mirror rewards decks built to exploit its unusual copying mechanic. Battle Ram is the one to hold off on, because December's balance changes cut deep into what its Evolution does.
 
 ## How to get and spend Wild Shards
 
@@ -62,26 +64,34 @@ Having an unlocked Evolution therefore creates a second decision: which card des
 | Royal Ghost bridge pressure | Royal Ghost | Two Souldiers summoned with damage when Ghost becomes visible |
 | Goblin Cage defense | Goblin Cage | Captures eligible enemy troops and damages them inside the Cage |
 | Mirror-focused deck | Mirror | Copies your last card in evolved form, one level higher, when that card has an Evolution |
-| Battle Ram bridge spam | Battle Ram | Its charge can now be interrupted by Zap and similar interactions; wait for December balance decisions |
+| Battle Ram bridge spam | Battle Ram | Repeated charges, but each one after the first bounce now deals 286 damage instead of 573 |
 
 Royal Ghost already fits decks that use him to threaten a lane or convert surviving defenders into a counterpush. His Souldiers provide additional bodies when he appears. If you also use Battle Ram, compare whether your losses come from weak bridge pressure or insufficient defensive support before choosing which card to evolve.
 
 Goblin Cage is a useful candidate when it already anchors your defense. Its capture mechanic grabs an enemy troop and damages it inside the Cage. The August balance patch changed its cycle requirement from one to two, so don't assume it will be available for every push. The October 2025 update also excluded Mega Knight during his jump from the capture interaction.
 
-Battle Ram remains a natural candidate for an established bridge spam deck. However, specialist tracker RoyaleAPI's November 20 work-in-progress report identifies its later-bounce damage as a proposed December nerf. Treat that proposal as provisional and wait for the final balance list if Battle Ram is your main reason for spending six Wild Shards today.
+Battle Ram used to be the obvious pick for bridge spam. Since December 8 its charge damage after the first bounce is 286 instead of 573, so the part of the Evolution you were paying for hits half as hard. If you already own it, it still fits the deck. If you don't, six Wild Shards go further elsewhere.
 
-## Giant or Mirror in King vs. King?
+Two more Evolutions were weakened the same day. Cannon's barrage now starts 0.75 seconds later, and Elite Barbarians' spears deal 192 damage instead of 220. Our [December balance breakdown](/news/clash-royale-december-balance-changes-hero-ice-wizard-valkyrie-pekka.html) has the full list.
+
+## Archer Queen, the first Champion Evolution
+
+Archer Queen's Evolution summons two Sneaky Archers, and her ability turns the whole squad invisible and makes them shoot faster. It needs only one cycle. Her Evolution Shards come from the Reigning Champ event and her Attack the Halls reward track, so check those before you think about Wild Shards.
+
+The catch is the slot. A Champion Evolution has to go in the Wild Slot, and your other special slot then takes one Evolution, Hero or Champion. She was also toned down on December 16, when her Sneaky Archers lost their damage boost.
+
+## Giant or Mirror?
 
 Evolved Giant becomes enraged once he has taken enough damage, leaving a trail of Rage that boosts the troops following him, and each of his attacks makes that trail bigger. Try to preserve the units supporting your Giant so they can exploit that trail as the push moves forward. An unsupported Giant may die before the rest of the deck benefits.
 
-Giant can be unlocked in Pass Royale or with Wild Shards. If you're taking him from the Pass, your Wild Shards can go to another unlock.
-
 Evolved Mirror reproduces your last played card in its evolved form, one level higher, as long as that card has an Evolution, even if the card isn't in your Evolution Slot or your Collection. A card with no Evolution receives the ordinary Mirror treatment at the increased level. Mirror therefore offers ways to access Evolutions beyond your other dedicated slots, provided your sequencing allows you to copy the intended card.
 
-Mirror Evolution arrived in the Shop in the season's second week and can also be unlocked with Wild Shards. Its value depends on how frequently you can afford to repeat a useful play. A deck that needs an immediate defensive response after committing to offense may find its previous card a poor target for Mirror. Giant players have a simpler investment decision because the Evolution strengthens a card already central to their game plan.
+Its value depends on how frequently you can afford to repeat a useful play. A deck that needs an immediate defensive response after committing to offense may find its previous card a poor target for Mirror. Giant players have a simpler investment decision because the Evolution strengthens a card already central to their game plan.
 
 ## Decide before spending
 
 Start with the three or four cards you deploy most often in meaningful situations, then narrow the options to cards you would keep in your deck even without an Evolution. Compare their available Shards, current levels and the role each would occupy. A card needing two more Shards may be an excellent investment when a six-Shard alternative provides only a small improvement.
 
-The King vs. King Royal Market runs through December 7. Review its remaining rewards and your Pass Royale rewards before using flexible Shards. Saving them keeps your options open while the December balance changes are pending, but only up to six: if you're already at six and more are due, assign some before they overflow.
+Check what's still to come on your Pass Royale track before you use flexible Shards. Saving them keeps your options open, but only up to six: if you're already at six and more are due, assign some before they overflow.
+
+Heroes use a different currency altogether. The [Hero Coins guide](/hub/guides/clash-royale-hero-coins-guide.html) explains how to earn those.

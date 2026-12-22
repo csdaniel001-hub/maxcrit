@@ -19,7 +19,7 @@ image_url: "https://i.ytimg.com/vi/-LqVzV8ZpqU/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=-LqVzV8ZpqU"
 image_credit: "Netmarble / MARVEL"
 image_alt: "Doctor Doom in his Avengers: Doomsday uniform in MARVEL Future Fight's update cinematic"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Doctor Doom has arrived in MARVEL Future Fight in his Avengers: Doomsday look, and the update he came with also changes World Boss: you keep earning Conquer Level EXP after your fifth run.
