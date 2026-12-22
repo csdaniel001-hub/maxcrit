@@ -1553,3 +1553,10 @@ trickcal-chibi-go:
   appstore: "https://apps.apple.com/us/app/trickcal-chibi-go/id6479391944"
   status: "Live"
   noicon: true
+the-ragnarok:
+  name: "The Ragnarok"
+  publisher: "Gravity Game Tech"
+  official: "http://theragnaroksea.com/"
+  appstore: "https://apps.apple.com/sg/app/the-ragnarok/id6575353957"
+  status: "Live"
+  noicon: true

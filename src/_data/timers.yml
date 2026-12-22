@@ -134,3 +134,8 @@
 - { label: "Honkai: Star Rail: Ellen and Astra Yao warps end", game: honkai-star-rail, ends: "2027-01-31T19:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner }
 - { label: "Zenless Zone Zero: Sunbringer and Robin channels end (Asia server)", game: zenless-zone-zero, ends: "2027-01-12T06:59:00Z", url: "/hub/banners/zenless-zone-zero-banners.html", kind: banner }
 - { label: "Honkai: Star Rail: Gift of Odyssey check-in ends (Asia server)", game: honkai-star-rail, ends: "2027-01-30T19:59:00Z", url: "/hub/events/honkai-star-rail-events.html", kind: event }
+- { label: "DRAGON BALL LEGENDS Twitch Drops: last day to watch", game: dragon-ball-legends, ends: "2027-01-15T06:00:00Z", url: "/hub/guides/dragon-ball-legends-twitch-drops-vol-3-guide.html", kind: claim }
+- { label: "DRAGON BALL LEGENDS: ULTRA Super Saiyan 4 Goku summon ends", game: dragon-ball-legends, ends: "2027-02-10T06:00:00Z", url: "/news/dragon-ball-legends-ultra-super-saiyan-4-goku-legends-festival-part-3.html", kind: banner }
+- { label: "Neverness to Everness: Nitsa and Iroi boards end", game: neverness-to-everness, ends: "2027-01-12T21:59:00Z", url: "/news/neverness-to-everness-1-6-maintenance-600-annulith-10-solid-dice.html", kind: banner }
+- { label: "Neverness to Everness: 10 Solid Dice login event ends", game: neverness-to-everness, ends: "2027-02-02T21:59:00Z", url: "/news/neverness-to-everness-1-6-maintenance-600-annulith-10-solid-dice.html", kind: event }
+- { label: "The Ragnarok: MVP Challenge ends", game: the-ragnarok, ends: "2026-12-28T21:00:00Z", url: "/news/the-ragnarok-christmas-mvp-challenge-login-sp-card.html", kind: event }

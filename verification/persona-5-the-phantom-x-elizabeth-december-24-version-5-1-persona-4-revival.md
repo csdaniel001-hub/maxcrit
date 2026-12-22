@@ -1,0 +1,3 @@
+# Verification: persona-5-the-phantom-x-elizabeth-december-24-version-5-1-persona-4-revival
+Checked 2026-12-22. From Mira's evening list; written by Claude.
+December 24 from the official Steam post and SEGA's release. Simultaneous release on all servers: RPG Site. Virtuoso and Almighty: official character intro as reported by Siliconera and FandomWire. Persona 4 Revival, Soejima character and glasses: Persona Central's report of the December 22 broadcast, which was not watched here. Current end dates from the official December 10 notice. Exact kit and 5.1 banner dates still missing: update when the notice posts.

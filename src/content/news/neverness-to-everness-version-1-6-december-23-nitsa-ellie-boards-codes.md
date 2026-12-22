@@ -56,7 +56,7 @@ The new main episode is "A Carnival Night to Forget", and both new characters ge
 
 | Event | Dates |
 |---|---|
-| Stamina Recharge (double rewards for double City Stamina in select Hethereau Hobbies) | December 21 to January 4 |
+| Stamina Recharge (double rewards for double City Stamina in select Hethereau Hobbies) | December 28 to January 11 |
 | Anomaly Rumble | December 23 to February 3 |
 | Shadows of the Past | December 23 to February 3 |
 | Zero's Companion: Pukaland Edition | December 31 to February 3 |
@@ -65,7 +65,7 @@ The new main episode is "A Carnival Night to Forget", and both new characters ge
 | Pixel Surge (double rewards for Character Pixels in four activities) | January 18 to 25 |
 | Teatime Treasure Hunt | January 21 to February 3 |
 
-Stamina Recharge is listed with a December 21 start, two days before the update itself.
+Maintenance times and the free rewards for the update are in our [Version 1.6 launch story](/news/neverness-to-everness-1-6-maintenance-600-annulith-10-solid-dice.html).
 
 ## Outfits and vehicles
 
