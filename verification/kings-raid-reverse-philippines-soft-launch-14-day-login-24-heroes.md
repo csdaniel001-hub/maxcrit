@@ -12,3 +12,6 @@ Lead from the second December 10 memo. Written by Claude.
 - games.yml: Google Play link added, status changed to soft launch. Yesterday's Road to 1 Million story left as published (its store-date paragraph is dated December 9 and still accurate for iOS).
 - Image: official screenshot from the Steam store page (1920x1080), Masangsoft, different from yesterday's. Candidate.
 - Image approved by Daniel in chat ("ok" to a direct question naming this image), 2026-12-10T21:23:00Z.
+
+## Update 2026-12-22
+Expansion to seven countries on December 14 and carry-over: Masangsoft announcement as carried by Enduins; Pocket Gamer agrees. App Store release dates from Apple's lookup API (TH/MY/SG December 16, PH December 18; 1.1.1 on December 22). The old 'iPhone not yet' section was out of date and is replaced. Slug kept.

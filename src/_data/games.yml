@@ -1128,7 +1128,7 @@ kings-raid-reverse:
   official: "https://store.steampowered.com/app/3689540/"
   appstore: "https://apps.apple.com/ph/app/kings-raid-re-verse/id6743420318"
   googleplay: "https://play.google.com/store/apps/details?id=com.masang.kingsraid"
-  status: "Soft launch in the Philippines since December 10, 2026"
+  status: "Soft launch in eight Southeast Asian countries"
 cookierun-ovensmash:
   name: "CookieRun: OvenSmash"
   publisher: "Devsisters"
@@ -1530,5 +1530,26 @@ majo:
   publisher: "DarkWind Ltd."
   official: "https://majo-official.com/en/"
   appstore: "https://apps.apple.com/us/app/majo-apocalypse-tactics-rpg/id6742809054"
+  status: "Live"
+  noicon: true
+street-kart-racing:
+  name: "Street Kart Racing"
+  publisher: "Fat Cigar Productions"
+  official: "https://www.streetkart.me/"
+  appstore: "https://apps.apple.com/us/app/sk26-street-kart-racing-game/id727544019"
+  status: "Live on iOS"
+  noicon: true
+bang-dream-our-notes:
+  name: "BanG Dream! Our Notes"
+  publisher: "Bilibili Game"
+  official: "https://x.com/bangdreamon_EN"
+  appstore: "https://apps.apple.com/us/app/bang-dream-our-notes/id6757695187"
+  status: "Live"
+  noicon: true
+trickcal-chibi-go:
+  name: "Trickcal: Chibi Go"
+  publisher: "Bilibili Game"
+  official: "https://trickcal.biligames.com/en/"
+  appstore: "https://apps.apple.com/us/app/trickcal-chibi-go/id6479391944"
   status: "Live"
   noicon: true
