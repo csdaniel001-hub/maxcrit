@@ -53,7 +53,7 @@ The check-in event closes on January 31 at 03:59 server time, about a day before
 
 ## When to spend your Trailblaze Power
 
-Hold off on Planar Ornaments until January 4, when Planar Fissure doubles the drops for two weeks. Until then, spend on Traces and Ascension. Our [Ellen and Astra Yao materials guide](/hub/guides/honkai-star-rail-ellen-astra-yao-materials-guide.html) lists what the new characters need.
+Hold off on Planar Ornaments until January 4, when Planar Fissure doubles the drops for two weeks. Until then, spend on Traces and Ascension. Our [free Astra Yao guide](/hub/guides/honkai-star-rail-ellen-astra-yao-materials-guide.html) shows what she needs and when to farm it.
 
 From January 20, Ready to Move Out gives you 120 extra Trailblaze Power a day and lets you farm some Version 5.0 Relics and character materials early. It's the best time to prepare for a 5.0 character.
 

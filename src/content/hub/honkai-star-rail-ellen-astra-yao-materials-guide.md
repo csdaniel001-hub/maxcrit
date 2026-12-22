@@ -1,27 +1,26 @@
 ---
-title: "Ellen and Astra Yao materials: what to farm first in Honkai: Star Rail 4.8"
-seo_title: "HSR Ellen and Astra Yao Materials: What to Farm First"
-summary: "Every material Ellen and Astra Yao need in Honkai: Star Rail 4.8, what the free Astra Yao already covers, and the order to spend your Trailblaze Power in."
-keyword: "Ellen Astra Yao materials"
+title: "Free Astra Yao in Honkai: Star Rail: how to claim her, who to pair her with and what she needs"
+seo_title: "HSR Free Astra Yao Guide: Claim, Teams, Materials"
+summary: "Astra Yao is free in Honkai: Star Rail 4.8. How to claim her, how her Basic ATK support works, whether she needs Ellen, and what to upgrade on which date."
+keyword: "free Astra Yao Honkai Star Rail"
 hub_type: guides
 tier: 2
-review_by: '2027-01-04'
+review_by: '2027-01-13'
 game_version: 'Version 4.8'
 genres: [rpg]
 platforms: [ios, android, pc]
 titles: [honkai-star-rail]
 topics: [gacha]
 sources:
-  - { title: "HoYoverse: Character Preview, Ellen", url: "https://www.hoyolab.com/article/47809826", primary: true }
   - { title: "HoYoverse: Character Preview, Astra Yao", url: "https://www.hoyolab.com/article/47838044", primary: true }
-  - { title: "HoYoverse: Traveler from the Film Reel, Version 4.8 Preview", url: "https://www.hoyolab.com/article/47867192" }
-  - { title: "Game8: Ellen ascension and Trace materials (amounts)", url: "https://game8.co/games/Honkai-Star-Rail/archives/649327" }
-  - { title: "BitTopup: Astra Yao and Ellen materials (amounts and locations)", url: "https://bittopup.com/article/astra-yao-ellen-hsr-materials-what-to-farm-first" }
+  - { title: "HoYoverse: Character Preview, Ellen", url: "https://www.hoyolab.com/article/47809826", primary: true }
+  - { title: "HoYoverse: Traveler from the Film Reel, Version 4.8 Preview", url: "https://www.hoyolab.com/article/47867192", primary: true }
 tldr:
-  - "Astra Yao is <b>free</b>, with the materials to take her to Lv. 60, so her Traces are the first thing to farm."
-  - "Ellen needs <b>65 Sea Siren's Torn Fin</b> to reach Lv. 80, and nothing in the free package helps with that."
-  - "Weekly boss drops are the slow part: each of them needs <b>12</b>, from two different bosses."
+  - "Log in between the Version 4.8 update and the end of Version 5.0 to get <b>Astra Yao</b> and materials to take her to Lv. 60."
+  - "She makes your team's <b>Basic ATKs</b> hit harder, so give her a damage dealer who relies on them."
+  - "She works without Ellen, but the two of them trigger an extra joint attack that no other pairing gets."
 published_at: '2026-12-22T15:49:40Z'
+updated_at: '2026-12-22T15:56:50Z'
 image: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide.jpg"
 image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/42ae7ff764a8f20c20c6e9b4fd77a331_8866129410288619794.jpg"
 image_source: "https://www.hoyolab.com/article/47867192"
@@ -30,60 +29,55 @@ image_alt: "Ellen and Astra Yao in the official Honkai: Star Rail Version 4.8 ke
 image_status: "candidate"
 ---
 
-Astra Yao joins your account for free in Honkai: Star Rail 4.8, and she brings enough materials to reach Lv. 60. Ellen doesn't, so if you're pulling for her as well, most of your Trailblaze Power is about to go in her direction. Here is what each of them needs, and the order that wastes the least.
+A free limited 5-star is easy to claim and forget, and Astra Yao deserves better than that. She's a Harmony character who rewards one particular style of play, Basic ATKs, so she can carry one of your teams and do much less for another. Here is how to get her, how she works and which teams she belongs in.
 
-## Claim Astra Yao first
+## How to claim Astra Yao
 
-Log in after the Version 4.8 update and claim Astra Yao before you spend anything. The offer stays open until the end of Version 5.0, but her materials arrive with her, and there's no point farming what you're about to be given.
+The login event is called Intersecting Melodies. It opens with the Version 4.8 update on December 23 and lasts until the end of Version 5.0, so you can miss all of 4.8 and still get her. You receive one Astra Yao and the materials to build her to Lv. 60.
 
-After that, her free package leaves you with three jobs: the last two Ascensions, her Traces and a Light Cone.
+Her Warp, The Greatest Glow, runs at the same time. That Warp only matters if you want extra copies, so claim the free one before you decide.
 
-## Materials for both characters
+## How she supports a team
 
-| Used for | Ellen (Destruction, Ice) | Astra Yao (Harmony, Quantum) |
-|---|---|---|
-| Ascension, from a Stagnant Shadow | Sea Siren's Torn Fin | Sneering Harlequin |
-| Ascension and Traces, from enemies | Thief's Instinct and its higher tiers | Extinguished Core and its higher tiers |
-| Traces, from a Crimson Calyx | Shattered Blade and its higher tiers | Harmonic Tune and its higher tiers |
-| Traces, from a weekly boss | Destroyer's Final Road | Guardian's Lament |
+Most of what she does adds up around one action: an ally using a Basic ATK.
 
-They don't share a single one of these, so you can't farm for both at once. The Calyx and enemy materials do double duty in another way, because each character's signature Light Cone is upgraded with the same two families as her Traces.
+| Ability | What it does |
+|---|---|
+| Shine for You in Every Hue (Skill) | Raises the whole team's ATK based on her own, and turns her Basic ATK into Cadenza Cascade, which hits all enemies |
+| Play the Galaxy's Message (Talent) | She gains Syncopation when allies attack, and each stack raises the team's Basic ATK damage |
+| Astral Encore (Ultimate) | Deploys a Zone that makes enemies take more damage, and she adds Quantum damage whenever an ally lands a Basic ATK |
+| An Overture in Reverie (Technique) | Uses her Skill for free at the start of the next battle |
 
-## How much you need
+That gives you a simple rhythm. Keep her Skill buff up, let your allies attack to build Syncopation, and use her Ultimate just before your damage dealer's turns, so the Zone covers as many Basic ATKs as possible.
 
-These totals take a character from Lv. 1 to Lv. 80 and max out her Traces.
+Her ATK matters more than you'd expect from a support. The Skill's buff grows with it, and one of her Traces, Fantasia Scale, turns ATK above a set amount into CRIT DMG for herself.
 
-| Material | Ellen | Astra Yao |
-|---|---|---|
-| Stagnant Shadow drops | 65 | 55 after the free Lv. 60 (65 in all) |
-| Weekly boss drops | 12 | 12 |
-| Calyx materials, low / middle / high tier | 18 / 69 / 139 | 18 / 69 / 139 |
-| Enemy drops for Traces, low / middle / high tier | 41 / 56 / 58 | 41 / 56 / 58 |
-| Enemy drops for Ascension, each tier | 15 | 15 before the free package |
-| Credits | About 3.3 million | About 3.3 million |
+## Which teams she fits
 
-The last two Ascensions take 20 and 35 of the Stagnant Shadow drops, which is why the free materials to Lv. 60 save you less than they seem to. Only 10 of the 65 are spent by then.
+Look at your main damage dealer and ask where the damage comes from. If it's an enhanced Basic ATK, Astra Yao improves nearly every turn they take. If it's a Skill, an Ultimate or follow-up attacks, they still benefit from the team ATK and the Zone, but the Syncopation bonus and her extra hits go to waste, and another Harmony character may serve them better.
 
-## Where to farm
+You may already own someone who qualifies. Dan Heng • Imbibitor Lunae, one of the free picks in Version 4.7, is built around enhanced Basic ATKs, and our [Imbibitor Lunae build](/hub/builds/honkai-star-rail-imbibitor-lunae-build.html) covers him in detail.
 
-- **Sea Siren's Torn Fin:** Stagnant Shadow, Shape of Sirens, in "Warbling Shores" Styxia
-- **Sneering Harlequin:** Stagnant Shadow, Shape of Devour, in Inkford Hermitage
-- **Guardian's Lament:** Echo of War, End of the Eternal Freeze
-- **Shattered Blade and Harmonic Tune:** Calyx (Crimson), under Destruction and Harmony
+## Do you need Ellen?
 
-If you can't find one, tap the material in your inventory and the game takes you to a place that drops it.
+No. When Ellen isn't in the team, Astra Yao gets extra Energy back after her Ultimate, so she reaches the next one sooner.
 
-## The order to farm in
+With Ellen, that bonus is replaced by a joint attack called Zoned In on Zero. Either character's Ultimate sets it off, it clears Crowd Control debuffs from the other one, and after Ellen's Ultimate, Astra Yao also gets an extra turn in which she can use her own. If you like how that sounds, Ellen is worth your Warps. If you were only considering her to make Astra Yao work, save them.
 
-1. Weekly bosses, starting now. You get three rewarded Echo of War runs a week, shared between all bosses. That makes these drops the only ones you can't speed up by spending more Trailblaze Power, so use all three every week.
-2. Astra Yao's key Traces. She's guaranteed, and at Lv. 60 she's ready to use. Her Skill and Talent carry most of her support, since the Skill raises the whole team's ATK and the Talent builds the Syncopation that strengthens your team's Basic ATKs.
-3. Ellen's Stagnant Shadow drops, but only once you have her. Her Warp is open until January 31 at 19:59 UTC, so there's plenty of time to farm after you pull.
-4. Relics and Planar Ornaments last. Planar Ornament drops are doubled from January 4 to January 18, and anything you farm before that costs twice the Trailblaze Power.
+## What to upgrade, and when
 
-## Is it worth building both?
+Her Traces are where your own resources go, because the free package is about her level. She uses these materials, and Ellen shares none of them:
 
-They were made for the same team. Astra Yao strengthens Basic ATKs, which is what Ellen's own Light Cone rewards, and when either of them uses her Ultimate with the other on the field, they follow up with a joint attack called Zoned In on Zero.
+- **Ascension:** Extinguished Core and Sneering Harlequin
+- **Traces:** Extinguished Core, Harmonic Tune and Guardian's Lament
+- **Signature Light Cone:** Extinguished Core and Harmonic Tune
 
-Astra Yao holds up without Ellen too. She gets extra Energy after her Ultimate even when Ellen isn't there, so building her is safe if you end up losing the 50/50.
+Version 4.8's events decide the best time for the rest.
 
-The [Honkai: Star Rail banners page](/hub/banners/honkai-star-rail-banners.html) has the Warp end times for your server, and the [events schedule](/hub/events/honkai-star-rail-events.html) shows where this version's Stellar Jade comes from.
+| Dates | What to spend Trailblaze Power on |
+|---|---|
+| December 23 to January 3 | Her Skill and Talent, which hold the ATK buff and Syncopation |
+| January 4 to 17 | Planar Ornaments, while Planar Fissure doubles the drops |
+| January 20 to 31 | Whatever is left, using the extra 120 Trailblaze Power a day from Ready to Move Out |
+
+HoYoverse published these abilities before launch without their numbers, and details can still change in the live version. The [events schedule](/hub/events/honkai-star-rail-events.html) has the exact times for each event, and the [banners page](/hub/banners/honkai-star-rail-banners.html) shows when Ellen's Warp ends.
