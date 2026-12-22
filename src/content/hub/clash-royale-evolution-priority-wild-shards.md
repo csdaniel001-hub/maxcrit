@@ -42,7 +42,7 @@ For Giant beatdown players, Giant is the obvious candidate. Royal Ghost and Gobl
 
 ## How to get and spend Wild Shards
 
-An Evolution unlocks once you have six Shards assigned to its card. Wild Shards let you fill the remaining requirement for an Evolution of your choice. You can earn them through the Shop and Pass Royale. You can hold only six unassigned Wild Shards, and any extra overflow, so sitting at six while more are due from the Shop or Pass Royale wastes them.
+An Evolution unlocks once you have six Shards assigned to its card. Wild Shards let you fill the remaining requirement for an Evolution of your choice. You can earn them through the Shop and Pass Royale. The storage limit is six unassigned Wild Shards, but extras overflow into your inventory instead of being converted or lost, so there's no need to rush a decision just because you're full.
 
 Card-specific Evolution Shards have additional sources, including challenges, events, Trophy Road, Evolution Boxes, Magic Lucky Chests and Seasonal Lucky Chests. Once a card's Evolution is unlocked, additional Shards specific to that card convert into copies at an Arena-dependent rate.
 
@@ -92,6 +92,6 @@ Its value depends on how frequently you can afford to repeat a useful play. A de
 
 Start with the three or four cards you deploy most often in meaningful situations, then narrow the options to cards you would keep in your deck even without an Evolution. Compare their available Shards, current levels and the role each would occupy. A card needing two more Shards may be an excellent investment when a six-Shard alternative provides only a small improvement.
 
-Check what's still to come on your Pass Royale track before you use flexible Shards. Saving them keeps your options open, but only up to six: if you're already at six and more are due, assign some before they overflow.
+Check what's still to come on your Pass Royale track before you use flexible Shards. Saving them keeps your options open, and going over six doesn't cost you any.
 
 Heroes use a different currency altogether. The [Hero Coins guide](/hub/guides/clash-royale-hero-coins-guide.html) explains how to earn those.

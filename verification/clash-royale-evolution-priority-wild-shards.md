@@ -7,3 +7,5 @@ Added after review: six-Shard cap consequence for "save" advice (agent issue A).
 
 ## Refresh 2026-12-22
 Read: December balance changes, Holiday Spirit season post, Card Evolution support page. The Battle Ram nerf is final (573 to 286), so the wait-and-see advice is replaced. Archer Queen Evolution added. November Pass, Shop and Royal Market lines removed as expired. The six-Wild-Shard limit was not rechecked today.
+
+Correction, same day: the six-Shard limit was then checked on Supercell's conversion page. Extras overflow into the inventory and are not lost, so the old advice to spend at six was wrong and is replaced.
