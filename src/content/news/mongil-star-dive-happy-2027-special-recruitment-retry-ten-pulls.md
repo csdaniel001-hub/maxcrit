@@ -1,7 +1,7 @@
 ---
-title: "MONGIL: STAR DIVE lets you reroll a ten-pull until you like it, but you only keep it if you pay"
+title: "MONGIL: STAR DIVE lets you reroll a ten-pull until you like it, then buy the result you want"
 seo_title: "MONGIL: STAR DIVE Happy 2027 Special Recruitment"
-summary: "MONGIL: STAR DIVE's Happy 2027 Special Recruitment lets you repeat a ten-pull for free, save the best result and buy it. How it works and what to aim for."
+summary: "MONGIL: STAR DIVE's Happy 2027 Special Recruitment lets you repeat a ten-pull at no cost, save the best result and buy it. How it works and what to roll for."
 keyword: "MONGIL STAR DIVE Special Recruitment"
 tier: 1
 genres: [rpg]
@@ -13,7 +13,7 @@ sources:
   - { title: "MONGIL: STAR DIVE on the App Store", url: "https://apps.apple.com/us/app/mongil-star-dive/id6483252725" }
 tldr:
   - "You can repeat the ten-pull <b>without spending currency</b> and save the result you like best."
-  - "You only receive the characters and Artifacts <b>after buying</b> the result."
+  - "You only receive the characters and Artifacts <b>after purchasing</b> the result."
   - "It's available until the <b>February 2 maintenance</b>, so there's no rush."
 published_at: '2026-12-23T20:34:00Z'
 image: "/assets/img/mongil-star-dive-happy-2027-special-recruitment-retry-ten-pulls.jpg"
@@ -24,7 +24,7 @@ image_alt: "Official MONGIL: STAR DIVE store art of a character scene"
 image_status: "approved"
 ---
 
-MONGIL: STAR DIVE has added a ten-pull you can redo as often as you like. The Happy 2027 Special Recruitment came with the Version 1.6 update on December 22, and it shows you exactly what you'd get before any money changes hands.
+MONGIL: STAR DIVE has added a ten-pull you can redo as often as you like. The Happy 2027 Special Recruitment came with the Version 1.6 update on December 22, and it shows you exactly what you'd get before you commit to anything.
 
 That last part matters. These aren't free summons: rolling costs nothing, but nothing lands on your account until you buy a result.
 
@@ -35,7 +35,7 @@ That last part matters. These aren't free summons: rolling costs nothing, but no
 3. Keep rolling. Your saved result stays put while you try for a better one.
 4. When you decide to buy, choose between the saved result and the one on screen.
 
-The first nine pulls follow fixed rates, and the tenth is always a standard 5★ character. You can see the full rates in the game, under Rates and then View Details. Look at the price as well before you spend your evening rolling.
+The first nine pulls follow fixed rates, and the tenth is always a standard 5★ character. You can see the full rates in the game, under Rates and then View Details. Netmarble's notice says you claim a result "upon purchase" without naming the cost, so check the purchase screen for the price and the currency before you spend your evening rolling.
 
 ## What to roll for
 
