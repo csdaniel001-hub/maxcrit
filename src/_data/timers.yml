@@ -146,3 +146,7 @@
 - { label: "Epic Seven: Fluffy Socks expire", game: epic-seven, ends: "2026-12-31T02:59:00Z", url: "/hub/events/epic-seven-events.html", kind: event }
 - { label: "VAMPIR: 100 Gold Class Change ends", game: vampir, ends: "2026-12-29T19:59:00Z", url: "/news/vampir-event-class-change-100-gold-december-29.html", kind: event }
 - { label: "MIR4: Legendary Spirit Treasure Challenge ends", game: mir4, ends: "2026-12-30T15:59:00Z", url: "/hub/guides/mir4-legendary-spirit-treasure-challenge-guide.html", kind: event }
+- { label: "Umamusume Japan: Team Stadium rewards for November 30 week", game: umamusume-pretty-derby, ends: "2026-12-27T14:59:00Z", url: "/news/umamusume-japan-returns-5000-jewels-compensation-deadlines.html", kind: claim }
+- { label: "Umamusume Japan: compensation claim ends", game: umamusume-pretty-derby, ends: "2027-01-23T14:59:00Z", url: "/news/umamusume-japan-returns-5000-jewels-compensation-deadlines.html", kind: claim }
+- { label: "Tower of God: Khun Edahn Advent Summon ends", game: tower-of-god-new-world, ends: "2027-01-05T23:49:59Z", url: "/news/tower-of-god-new-world-sealed-blade-hatz-khun-edahn-rerun.html", kind: banner }
+- { label: "Chaos Zero Nightmare: code ROAD2027MAP expires", game: chaos-zero-nightmare, ends: "2026-12-31T14:59:00Z", url: "/hub/codes/chaos-zero-nightmare-codes.html", kind: claim }

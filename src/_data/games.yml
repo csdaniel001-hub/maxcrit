@@ -1178,7 +1178,8 @@ umamusume-pretty-derby:
   name: "Umamusume: Pretty Derby (Japan)"
   publisher: "Cygames"
   official: "https://umamusume.jp/"
-  status: "Japanese version in emergency maintenance since December 7, 2026; return planned for December 23"
+  appstore: "https://apps.apple.com/jp/app/id1325457827"
+  status: "Japanese version live again since December 23, 2026"
 granblue-fantasy:
   name: "Granblue Fantasy"
   publisher: "Cygames"
@@ -1581,3 +1582,17 @@ gigabash-mobile:
   appstore: "https://apps.apple.com/us/app/gigabash-mobile/id6755032915"
   status: "Live"
   noicon: true
+gundam-blitz-order:
+  name: "Gundam Blitz Order"
+  noicon: true
+  publisher: "Bandai Namco Entertainment"
+  official: "https://gundam-blitzorder.ggame.jp/en/"
+  appstore: "https://apps.apple.com/jp/app/id6809359760"
+  status: "Pre-registration open, no release date"
+restory-chill-repair-shop:
+  name: "ReStory: Chill Repair Shop"
+  noicon: true
+  publisher: "tinyBuild"
+  appstore: "https://apps.apple.com/us/app/restory-chill-repair-shop/id6831212598"
+  googleplay: "https://play.google.com/store/apps/details?id=com.tinybuild.restory"
+  status: "Live"
