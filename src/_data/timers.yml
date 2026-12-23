@@ -142,3 +142,7 @@
 - { label: "Solo Leveling:ARISE: free daily draws end", game: solo-leveling-arise, ends: "2027-01-01T00:00:00Z", url: "/hub/guides/solo-leveling-arise-holiday-free-rewards-guide.html", kind: claim }
 - { label: "Solo Leveling:ARISE: code 2026_YEAR3ND ends", game: solo-leveling-arise, ends: "2027-01-13T23:59:00Z", url: "/hub/codes/solo-leveling-arise-codes.html", kind: claim }
 - { label: "Skylore: World Creation event ends", game: skylore, ends: "2027-01-12T09:00:00Z", url: "/news/skylore-2-11-world-creation-ice-fishing-abyss-season-4.html", kind: event }
+- { label: "Epic Seven: free summon event ends (Global)", game: epic-seven, ends: "2026-12-31T09:59:00Z", url: "/news/epic-seven-77-free-covenant-summons-christmas-2026.html", kind: claim }
+- { label: "Epic Seven: Fluffy Socks expire", game: epic-seven, ends: "2026-12-31T02:59:00Z", url: "/hub/events/epic-seven-events.html", kind: event }
+- { label: "VAMPIR: 100 Gold Class Change ends", game: vampir, ends: "2026-12-29T19:59:00Z", url: "/news/vampir-event-class-change-100-gold-december-29.html", kind: event }
+- { label: "MIR4: Legendary Spirit Treasure Challenge ends", game: mir4, ends: "2026-12-30T15:59:00Z", url: "/hub/guides/mir4-legendary-spirit-treasure-challenge-guide.html", kind: event }

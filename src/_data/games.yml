@@ -1567,3 +1567,17 @@ skylore:
   appstore: "https://apps.apple.com/us/app/skylore-online/id6444102541"
   status: "Live"
   noicon: true
+vampir:
+  name: "VAMPIR"
+  publisher: "Netmarble"
+  official: "https://forum.netmarble.com/vampir_gb"
+  appstore: "https://apps.apple.com/us/app/vampir/id6738163891"
+  status: "Live"
+  noicon: true
+gigabash-mobile:
+  name: "GigaBash Mobile"
+  publisher: "Passion Republic Games"
+  official: "https://passionrepublicgames.com/gigabash-mobile/"
+  appstore: "https://apps.apple.com/us/app/gigabash-mobile/id6755032915"
+  status: "Live"
+  noicon: true
