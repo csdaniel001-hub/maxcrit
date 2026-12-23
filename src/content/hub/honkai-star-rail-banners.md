@@ -66,7 +66,7 @@ If Ellen is the only one you're after, leave the other two Warps alone, even for
 
 Any pity you built on Aeon ★ Aha, Acheron, Dan Heng • Imbibitor Lunae or Jing Yuan counts toward these characters. Light Cone Warps have a counter of their own, which carries over in the same way and never mixes with the character one. Our [Warp pity guide](/hub/guides/honkai-star-rail-warp-pity-stellar-jade-guide.html) works out the most a featured character or Light Cone can still cost you.
 
-You also get 300 Stellar Jade by in-game mail for the maintenance, provided you reached Trailblaze Level 4 before it began. Claim it before Version 4.8 ends.
+You also get 600 Stellar Jade by in-game mail, provided you reached Trailblaze Level 4 before the maintenance began. Half is for the maintenance and can be claimed until Version 4.8 ends. The other half is for bug fixes and has to be claimed by January 22 at 23:59 (UTC+8).
 
 ## Next: Phase 2 on January 13
 

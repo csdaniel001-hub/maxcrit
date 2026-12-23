@@ -28,7 +28,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4
 image_source: "https://store.steampowered.com/app/4126040/Aniimo/"
 image_credit: "Pawprint Studio"
 image_alt: "Official Aniimo screenshot of the Emberpup evolution line"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Aniimo has changed a lot since it launched in September, and most of the changes help people who start now. Catches are more reliable, tests of skill are easier, and mistakes in training can be undone. Here is what to do in your first weeks, in the order that gets you the most out of Season 2 before it turns over on January 20.

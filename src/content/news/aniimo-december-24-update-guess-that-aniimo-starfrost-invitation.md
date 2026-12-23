@@ -21,7 +21,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4
 image_source: "https://store.steampowered.com/app/4126040/Aniimo/"
 image_credit: "Pawprint Studio"
 image_alt: "Two Aniimo trade blows in an official Aniimo screenshot"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you were planning a Christmas Eve session in Aniimo, make it an evening one. The servers are down on December 24 from 06:00 to 11:00 UTC in every region, and when they come back, Astra has a quiz show on the big screen and nine Pathfinders waiting for a fight.

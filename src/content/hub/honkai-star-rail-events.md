@@ -65,4 +65,4 @@ From January 20, Ready to Move Out gives you 120 extra Trailblaze Power a day an
 | Pure Fiction | January 11 | February 22 |
 | Forgotten Hall | January 25 | March 8 |
 
-Everyone at Trailblaze Level 4 or higher before the maintenance also gets 300 Stellar Jade by in-game mail, which you need to claim before Version 4.8 ends. For Ellen, Astra Yao and the reruns, see the [banners page](/hub/banners/honkai-star-rail-banners.html).
+Everyone at Trailblaze Level 4 or higher before the maintenance also gets 600 Stellar Jade in two mails. Claim the bug-fix one by January 22 at 23:59 (UTC+8), because the maintenance one lasts until Version 4.8 ends. For Ellen, Astra Yao and the reruns, see the [banners page](/hub/banners/honkai-star-rail-banners.html).

@@ -9,3 +9,6 @@ Daniel approved publishing without a preview once checked against HoYoverse's no
 
 ## 2026-12-22
 Phase 2 opening (January 13, 12:00 server time) now confirmed directly on HoYoverse's Version 4.8 Preview page. Cover approved by Daniel.
+
+## 2026-12-23
+Stellar Jade compensation corrected from 300 to 600: HoYoverse's update details (HoYoLAB 47911800) add 300 for bugs, claim by January 22, 23:59 (UTC+8).
