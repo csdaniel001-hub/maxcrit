@@ -17,10 +17,10 @@ tldr:
   - "The costume <b>won't be added to the Powder of Hope shop</b>, although November's schedule said it would."
 published_at: '2026-12-23T20:34:00Z'
 image: "/assets/img/browndust2-sage-of-blue-clouds-olstein-rerun-powder-of-hope.jpg"
-image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/27/da/c3/27dac370-2fe3-0302-b26d-dbce15a51576/250909_BD2__Uc2a4_Ud06c_Ub9b0_Uc0f704_EN_2208x1242.jpg/2600x2600bb.jpg"
+image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/36/a5/3e36a54a-5758-23bb-81eb-cd1d793b1114/_Uc778_Uac8c_Uc784_Uc2a4_Ud06c_Ub9b0_Uc0f7_1.png/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/browndust2-full-burst-rpg/id6450099588"
 image_credit: "NEOWIZ"
-image_alt: "Official BrownDust2 store art showing a turn-based battle"
+image_alt: "Official BrownDust2 store screenshot of a town square with a fountain"
 image_status: "candidate"
 ---
 
