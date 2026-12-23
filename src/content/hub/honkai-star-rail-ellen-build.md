@@ -77,7 +77,7 @@ So every point you add makes the others worth a little more, and a full dive get
 | Sharkboo attacks, with the Dining Etiquette Trace | 1 point |
 | Astra Yao's Ultimate and the joint attack it starts | 4 points |
 | Ice Sea Diving | No points |
-| Anything else | No points for buffs, heals, Elation Skills, or a teammate's follow-up and memosprite attacks |
+| What doesn't count | Buffs, heals, Elation Skills, or a teammate's follow-up and memosprite attacks |
 
 That last row matters when you pick a team. Robin • Summeretto, Hyacine and the Trailblazer (Remembrance) all fight alongside a memosprite, and its attacks don't count.
 
