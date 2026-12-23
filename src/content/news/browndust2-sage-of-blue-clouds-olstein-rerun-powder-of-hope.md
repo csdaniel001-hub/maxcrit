@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3e/36/a5
 image_source: "https://apps.apple.com/us/app/browndust2-full-burst-rpg/id6450099588"
 image_credit: "NEOWIZ"
 image_alt: "Official BrownDust2 store screenshot of a town square with a fountain"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you were going to skip Olstein's banner and pick him up with Powder of Hope later, that plan no longer works. Sage of Blue Clouds Olstein returns to BrownDust2 on December 24 at 00:00 UTC, and once the pickup ends the costume will not be added to the Powder of Hope shop.

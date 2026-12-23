@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cc/75/d3
 image_source: "https://apps.apple.com/us/app/gigabash-mobile/id6755032915"
 image_credit: "Passion Republic Games"
 image_alt: "Official GigaBash Mobile store screenshot of a Titan in a city arena"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Giant monsters, breakable cities and no gacha: GigaBash Mobile is now on iPhone and iPad. Passion Republic Games brought its kaiju brawler to Android in November, and with the iOS version on the App Store since December 21, players on both can fight each other.

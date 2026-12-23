@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/23/4c/08
 image_source: "https://apps.apple.com/us/app/epic-seven/id1322399438"
 image_credit: "Smilegate"
 image_alt: "Official Epic Seven store art of the hero growth screen"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Epic Seven's Christmas present is seven days of free pulls. The daily free Covenant Summon goes up from 1 to 11, which adds up to 77 if you log in every day of the week.

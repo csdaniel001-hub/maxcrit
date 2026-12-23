@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/7f/87
 image_source: "https://apps.apple.com/us/app/mongil-star-dive/id6483252725"
 image_credit: "Netmarble"
 image_alt: "Official MONGIL: STAR DIVE store art of a character scene"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 MONGIL: STAR DIVE has added a ten-pull you can redo as often as you like. The Happy 2027 Special Recruitment came with the Version 1.6 update on December 22, and it shows you exactly what you'd get before any money changes hands.

@@ -24,7 +24,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/56/7d
 image_source: "https://apps.apple.com/us/app/mir4/id1566500955"
 image_credit: "Wemade"
 image_alt: "Official MIR4 store art of a battle"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Legendary Spirit Treasure Challenge promises a guaranteed Legendary Spirit Treasure at 300 points, and anyone with enough Darksteel can get there. The trouble is that you can't do it in one evening, and the points disappear when the event closes. Work out whether you can finish before you spend the first million.

@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/98/0a
 image_source: "https://apps.apple.com/us/app/vampir/id6738163891"
 image_credit: "Netmarble"
 image_alt: "Official VAMPIR store art of the five classes: Bloodstained, Carnage, Akasha, Grim Reaper and Viper"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you've regretted your class in VAMPIR since launch, this is the cheap week to fix it. Netmarble's event Class Change costs 100 Gold, where the normal price is 2,000 Diamonds. The catch is on the confirmation screen: anything you forget to select can't be recovered afterwards.

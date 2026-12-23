@@ -112,7 +112,7 @@ Copies from The Greatest Glow only add Eidolons. HoYoverse hadn't shown what tho
 
 ## What to upgrade, and when
 
-Her Traces are where your own resources go, because the free package is about her level. Start with her Skill, which sets the size of the ATK buff, then her Talent, then her Ultimate. Her Basic ATK can wait. These are the materials, and Ellen shares none of them:
+Her Traces are where your own resources go, because the free package is about her level. Start with her Skill, which sets the size of the ATK buff, then her Ultimate, then her Talent. Her Basic ATK can wait. These are the materials, and Ellen shares none of them:
 
 - **Ascension:** Extinguished Core and Sneering Harlequin
 - **Traces:** Extinguished Core, Harmonic Tune and Guardian's Lament
