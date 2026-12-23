@@ -1,7 +1,7 @@
 ---
 title: 'Solo Leveling:Arise codes (December 2026): every reported code and reward'
 seo_title: 'Solo Leveling:Arise codes: December 2026 rewards'
-summary: 9 Solo Leveling:Arise codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+summary: Five Solo Leveling:Arise codes to try in December 2026, led by Netmarble's own 2026_YEAR3ND, with rewards, end dates and how to redeem them.
 keyword: Solo Leveling:Arise codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -27,8 +27,8 @@ sources:
 - title: coupon.netmarble.com
   url: https://coupon.netmarble.com/sololv
 tldr:
-- <b>8 codes</b> were reported as active on December 1, 2026.
-- '25THANNIV has a listed deadline: Dec 16.'
+- <b>2026_YEAR3ND</b> comes from Netmarble's own developer note and works until January 13, 23:59 UTC.
+- Four more were reported active on December 1 with no end date. The four anniversary codes ended on December 16.
 - Redeem through the official page (Netmarble's coupon portal) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/solo-leveling-arise-codes.jpg"
@@ -39,9 +39,9 @@ image_alt: "Official App Store screenshot of Solo Leveling:Arise"
 image_status: "candidate"
 ---
 
-The latest Hunter update brings another batch of reported coupon codes. Start with the three November releases, then check the anniversary rewards to strengthen your roster without spending Essence Stones.
+Redeem 2026_YEAR3ND first, because Netmarble published it itself and it has the longest list of rewards. Then try the four older codes below, which have no end date. For the free daily draws and the Christmas frame, see our [holiday rewards guide](/hub/guides/solo-leveling-arise-holiday-free-rewards-guide.html).
 
-Trackers provided the coupons for this December 1, 2026 list. Coupons may be deactivated at short notice, region-locked per server or used up once the claim cap fills, so if one is refused, carry on with the next. Enter them with the exact capitals in Redeem Code or on Netmarble's portal.
+The four older codes come from public trackers, last checked on December 1, 2026. Coupons may be deactivated at short notice, region-locked per server or used up once the claim cap fills, so if one is refused, carry on with the next. Enter them with the exact capitals in Redeem Code or on Netmarble's portal.
 
 ## Latest Solo Leveling:Arise codes
 
@@ -52,20 +52,16 @@ Trackers provided the coupons for this December 1, 2026 list. Coupons may be dea
 | `NOVUDCOUP` | 10 Custom Draw Tickets | No end date given |
 | `DALUGOPLAYNOW` | 100 Dungeon Entry Keys; 200 Polish of Change | No end date given |
 | `HUNT3RGU1DE` | Starter rewards (exact contents vary across reports) | No end date given |
-| `25THANNIV` | Anniversary hunter/SSR reward; exact item description disputed | Dec 16 |
-| `WITHYOUHUNTERS` | Transcendent Blessing Stone and Skill Rune selection chests | Dec 16 |
-| `ENDLESSAR1SE` | 10,000,000 Gold; 200 Dungeon Entry Keys; 3 Mystery Chests | Dec 16 |
-| `BEYONDUPD4TE` | Update celebration rewards (reported 2,500 Essence Stones; 25,000,000 Gold; 1,000 Advanced Mana Crystal) | Dec 16 |
 
 Some sources carry dozens of legacy coupons, including ones with conflicting expiry dates. Those have been excluded from the main table.
 
 ## How to use this list
 
-The four Dec 16 codes have the only listed deadline, so claim them before the open-ended ones. A coupon is a one-time reward per account; switching servers doesn't allow a second redemption. Rewards are sent to the Mailbox.
+Only 2026_YEAR3ND has a listed deadline. A coupon is a one-time reward per account; switching servers doesn't allow a second redemption. Rewards are sent to the Mailbox.
 
 ## Expired or retired codes
 
-`VELVETYFIROWEEN`, `GOATGUNHEE`.
+`25THANNIV`, `WITHYOUHUNTERS`, `ENDLESSAR1SE` and `BEYONDUPD4TE` (all Dec 16), `VELVETYFIROWEEN`, `GOATGUNHEE`.
 
 ## How to redeem Solo Leveling:Arise codes
 

@@ -1560,3 +1560,10 @@ the-ragnarok:
   appstore: "https://apps.apple.com/sg/app/the-ragnarok/id6575353957"
   status: "Live"
   noicon: true
+skylore:
+  name: "Skylore"
+  publisher: "Titulum Enterprises"
+  official: "https://forum.skylore.com/"
+  appstore: "https://apps.apple.com/us/app/skylore-online/id6444102541"
+  status: "Live"
+  noicon: true

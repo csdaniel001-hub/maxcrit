@@ -1,0 +1,3 @@
+# Verification: seven-deadly-sins-grand-cross-mael-escanor-new-year-fes-2027
+Checked 2026-12-23. From Mira's December 23 sweep; written by Claude.
+App Store 2.120.0 notes read directly. Hero, draw and event facts from Netmarble's English release in two copies (GameVu, Capsule Computers). Inven Global says allies take half damage at max stacks; both release copies say the enemy's damage reduction is halved, so that is used. Mira's draw end (January 27 maintenance), Solar Brand, Afterglow and Re-Rising Draw could not be read on the Netmarble forum and are left out. Festival end January 28 from the release.

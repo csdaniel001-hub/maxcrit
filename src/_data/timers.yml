@@ -139,3 +139,6 @@
 - { label: "Neverness to Everness: Nitsa and Iroi boards end", game: neverness-to-everness, ends: "2027-01-12T21:59:00Z", url: "/news/neverness-to-everness-1-6-maintenance-600-annulith-10-solid-dice.html", kind: banner }
 - { label: "Neverness to Everness: 10 Solid Dice login event ends", game: neverness-to-everness, ends: "2027-02-02T21:59:00Z", url: "/news/neverness-to-everness-1-6-maintenance-600-annulith-10-solid-dice.html", kind: event }
 - { label: "The Ragnarok: MVP Challenge ends", game: the-ragnarok, ends: "2026-12-28T21:00:00Z", url: "/news/the-ragnarok-christmas-mvp-challenge-login-sp-card.html", kind: event }
+- { label: "Solo Leveling:ARISE: free daily draws end", game: solo-leveling-arise, ends: "2027-01-01T00:00:00Z", url: "/hub/guides/solo-leveling-arise-holiday-free-rewards-guide.html", kind: claim }
+- { label: "Solo Leveling:ARISE: code 2026_YEAR3ND ends", game: solo-leveling-arise, ends: "2027-01-13T23:59:00Z", url: "/hub/codes/solo-leveling-arise-codes.html", kind: claim }
+- { label: "Skylore: World Creation event ends", game: skylore, ends: "2027-01-12T09:00:00Z", url: "/news/skylore-2-11-world-creation-ice-fishing-abyss-season-4.html", kind: event }
