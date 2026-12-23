@@ -108,7 +108,7 @@ Her signature Light Cone, Shine Bright Like Her, raises her ATK by 36%. After he
 
 For most players it's the wrong place to spend. A new damage dealer who uses Basic ATKs gives her someone to support, and that changes your account more than making her buffs bigger. Until then, use any Harmony Light Cone you own that gives her ATK or Energy.
 
-Copies from The Greatest Glow only add Eidolons. HoYoverse hadn't shown what those do in its preview, so read them in the game before you pull for one.
+Copies from The Greatest Glow only add Eidolons. The first one is the best of them, and our [Astra Yao build](/hub/builds/honkai-star-rail-astra-yao-build.html) explains what each one does.
 
 ## What to upgrade, and when
 
