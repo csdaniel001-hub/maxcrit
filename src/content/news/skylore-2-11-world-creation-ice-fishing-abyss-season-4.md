@@ -19,7 +19,7 @@ image_url: "https://forum.skylore.com/uploads/monthly_2026_12/winter_fishing_192
 image_source: "https://forum.skylore.com/index.php?/topic/35982-20261221-skylore-211-world-creation-ice-fishing-and-abyss-season-4-changelog/"
 image_credit: "Skylore"
 image_alt: "Official Skylore art of ice fishing beside a Dreadbear mount"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Skylore's winter update turns the lake into the best place to be. Version 2.11 opens a second fishing season with an armored bear as its big catch, alongside the World Creation winter event and a new Abyss season that starts on Christmas Day.

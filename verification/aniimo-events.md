@@ -4,3 +4,6 @@ Rebuilt for Season 2 from the December 10 Update Notice (official Steam announce
 
 ## Update 2026-12-10 (Claude)
 Gracewing reset removed from the calendar and marked closed (deadline December 10, 20:00 UTC, passed). No other change.
+
+## 2026-12-23
+December 24 events added, ended November events removed.

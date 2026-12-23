@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ca/c8/df
 image_source: "https://apps.apple.com/us/app/nemesis-online-fps/id6835643821"
 image_credit: "Roblox Corporation"
 image_alt: "Official App Store screenshot of NEMESIS: Online FPS"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Five Roblox games now have their own icons on Google Play, and none of them needs the Roblox app to run. They arrived without any announcement: a shooter, an extraction game, an action RPG, a horde survival game and a restaurant puzzler, all published by Roblox Corporation itself.

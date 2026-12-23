@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/0a/dc
 image_source: "https://apps.apple.com/us/app/the-seven-deadly-sins/id1475440231"
 image_credit: "Netmarble"
 image_alt: "Mael and Escanor in official New Year Fes 2027 art for The Seven Deadly Sins: Grand Cross"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Mael and Escanor each held the power of the Sun, and in Seven Deadly Sins: Grand Cross you no longer have to pick one. [Oath of the Sun] Mael & Escanor is a single UR hero with both of them inside, and the new Tag Ability lets you swap between the two in the middle of a fight. They headline New Year Fes 2027: Celestial Sunshine, which runs until January 28.

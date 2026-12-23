@@ -4,10 +4,10 @@ seo_title: "Aniimo Events Calendar: December 2026"
 summary: "Aniimo events for Season 2 in December 2026: Tempestra, Starfrost Wishes, Vein Abundance and the season end date, with Europe, Americas and APAC times."
 keyword: "Aniimo events"
 published_at: 2026-11-26T20:28:00Z
-updated_at: '2026-12-10T20:05:00Z'
+updated_at: '2026-12-23T12:39:11Z'
 hub_type: events
 tier: 2
-review_by: 2026-12-18
+review_by: '2027-01-02'
 genres: [rpg]
 platforms: [ios, android, pc]
 titles: [aniimo]
@@ -15,8 +15,9 @@ tldr:
   - "Season 2 Part I ends on every server at once: <b>January 20, 2027, 23:59 UTC</b>."
   - "Tempestra and Starfrost Wishes both open on December 18 at 10:00 server time."
   - "The Gracewing reset closed on December 10 at 20:00 UTC."
-  - "Fantasy Resonance runs until December 17 at 03:59 server time."
+  - "The next update lands on <b>December 24</b>, with Guess That Aniimo until January 2 and nine festive duels."
 sources:
+  - { title: "Aniimo: December 24 Update Notes", url: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750392" }
   - { title: "Aniimo: Season 2: Echoes of the Singing Sea, Part I, December 10 Update Notice", url: "https://store.steampowered.com/news/app/4126040/view/1851095567591655", primary: true }
   - { title: "Aniimo: November 26 update notice", url: "https://aniimo.com/newslist/detail/100312" }
 image: "/assets/img/aniimo-events.jpg"
@@ -39,7 +40,8 @@ This calendar covers Season 2, Echoes of the Singing Sea, Part I, which starts w
 | Vein Abundance | Dec 11, 04:00 server time | Jan 18, 2027, 03:59 server time | Student II; weekend Nurture bonus, +50% Prismatic Energy from Veinfruit, rotating Prismana Forms |
 | Legendary Journey: Echoes of the Singing Sea (Tempestra) | Dec 18, 10:00 server time | Mar 4, 2027, 07:59 server time | Student I; Legendary Aniipod: Tempestra and Gift of Blessings |
 | Starfrost Wishes | Dec 18, 10:00 server time | Jan 20, 2027, 23:59 UTC | Student I; Starfrost Flowers for the Starfrost Shop |
-| Fantasy Resonance | After the Nov 26 update | Dec 17, 03:59 server time | Student I; Jaguaraun tasks, Offering Recipe and Fantasy Token |
+| Guess That Aniimo | After the Dec 24 update | Jan 2, 2027, 23:59 server time | Student I; quiz in Astra's Central Plaza, daily from 18:00 to 23:59 server time |
+| Starfrost Invitation | After the Dec 24 update | Jan 20, 2027, 23:59 UTC | Student I; nine duels, with a Starfrost Festival Profile for clearing all of them on Advanced |
 
 Legendary Journey: A Legendary Reunion and Field Research: Investigate the Anomaly also start with the update, and both are permanent.
 
@@ -73,8 +75,6 @@ The winter festival has seven parts, and most of them pay out Starfrost Flowers,
 
 From December 18, new ways to earn Echoes of the Sea open, up to a weekly limit, and you spend them on a Legendary Aniipod: Tempestra. Crafting it opens Tempestra's Rift Realm. Because the currency is capped each week and the event runs until March 4, starting in the first week leaves the most room. Our [Season 2 story](/news/aniimo-season-2-echoes-of-the-singing-sea-tempestra-69-new-aniimo.html) explains the second stage, Gift of Blessings.
 
-## Still running from November
-
-Fantasy Resonance spawns Jaguaraun daily at 04:00 until December 17. The Gracewing reset closed on December 10 at 20:00 UTC. The Egg Heist drop bonus is listed until December 9 at 23:59 server time, but maintenance starts at 23:00 UTC, so on the Europe and Americas servers it stops when the servers go down.
+The servers close for the next update on December 24 from 06:00 to 11:00 UTC. Our [December 24 story](/news/aniimo-december-24-update-guess-that-aniimo-starfrost-invitation.html) has the details, and the [new player guide](/hub/guides/aniimo-season-2-new-player-guide.html) explains how to reach Student I in time for these events.
 
 Related: [Season 2 overview](/news/aniimo-season-2-echoes-of-the-singing-sea-tempestra-69-new-aniimo.html), [Aniimo patch tracker](/hub/patch-trackers/aniimo-patch-notes.html) and [Aniimo codes](/hub/codes/aniimo-codes.html).

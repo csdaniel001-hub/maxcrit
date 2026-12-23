@@ -22,7 +22,7 @@ image_url: "https://i.ytimg.com/vi/JwmIRZAW1VQ/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=JwmIRZAW1VQ"
 image_credit: "Hypergryph / Yostar"
 image_alt: "Official Arknights trailer art for The Black Flow of the Drowning Seekers"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Black Flow of the Drowning Seekers, the seventh Integrated Strategies theme in Arknights, went live on December 23 at 12:30 UTC. It sends you into a rainforest so dense that the sun never reaches the ground, and it brings a new way of getting around that will trip up anyone who plays it like the older themes.

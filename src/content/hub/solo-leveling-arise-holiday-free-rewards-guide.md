@@ -24,7 +24,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ba/dd/8a
 image_source: "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277"
 image_credit: "Netmarble"
 image_alt: "Official App Store screenshot of Solo Leveling:Arise"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Solo Leveling:ARISE is giving away two draws a day until the new year, and you take them from the normal Draw menu, so they're easy to forget. Here is everything free this holiday season, sorted by what runs out first.

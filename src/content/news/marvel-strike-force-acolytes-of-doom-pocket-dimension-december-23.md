@@ -22,7 +22,7 @@ image_url: "https://assets.marvelstrikeforce.com/www/img/share/msf-share-en.jpg"
 image_source: "https://marvelstrikeforce.com/en/updates/blog-update-12-18-26"
 image_credit: "Scopely / MARVEL"
 image_alt: "Doctor Doom fights MARVEL heroes in official MARVEL Strike Force art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you've been putting off the last member of the Acolytes of Doom, MARVEL Strike Force now has a good reason to finish the job. Their Pocket Dimension opens on December 23 at 21:00 UTC, and only a full team of all five gets through the door.

@@ -4,10 +4,10 @@ seo_title: "Aniimo Patch Notes Tracker: Season 2 Update"
 summary: "Follow Aniimo updates in one patch history: the December 10 Season 2 patch, item and balance changes, progression requirements and mobile fixes."
 keyword: "Aniimo patch notes"
 published_at: 2026-11-26T20:28:00Z
-updated_at: '2026-12-09T19:05:00Z'
+updated_at: '2026-12-23T12:39:11Z'
 hub_type: patch-trackers
 tier: 2
-review_by: 2026-12-23
+review_by: '2027-01-08'
 genres: [rpg]
 platforms: [ios, android, pc]
 titles: [aniimo]
@@ -34,6 +34,7 @@ Aniimo's December 10 update starts Season 2, Echoes of the Singing Sea. This tra
 
 | Date | Key change | Reference |
 |---|---|---|
+| Dec 24 | Guess That Aniimo, Starfrost Invitation, Snowfield Bouldus Alpha in Egg Heist, Malevsera and Erlath fixes | [Update notes](https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750392) |
 | Dec 10 | Season 2 Part I: 69 new Aniimo, four areas, Aniipod Ultra change, Egg Heist reset | [Update notice](https://store.steampowered.com/news/app/4126040/view/1851095567591655) |
 | Nov 26 | Lower island entry thresholds, map and boss levels, progression reset and mobile fixes | [Update notice](https://aniimo.com/newslist/detail/100312) |
 | Nov 17 | Egg Heist rewards and Giga-Egg movement | [Fix log](https://aniimo.com/newslist/detail/100275) |
