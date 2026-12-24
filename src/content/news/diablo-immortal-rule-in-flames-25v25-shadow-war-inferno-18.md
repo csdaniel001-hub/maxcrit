@@ -1,7 +1,7 @@
 ---
 title: "Diablo Immortal Rule in Flames: 25v25 Shadow War, Inferno 18 and the end of Inferno 13 farming"
 seo_title: "Diablo Immortal Rule in Flames: Shadow War goes 25v25"
-summary: "Diablo Immortal's Rule in Flames arrives December 17 to 18 with Inferno 16 to 18 and a 1800 Paragon cap. Shadow War switches to 25v25 battles on December 24."
+summary: "Diablo Immortal's Rule in Flames arrived on December 17 with Inferno 16 to 18 and a 1800 Paragon cap. Shadow War switches to 25v25 battles on December 24."
 keyword: "Diablo Immortal Rule in Flames"
 genres: [action]
 platforms: [ios, android]
@@ -11,7 +11,7 @@ published_at: "2026-12-14T19:29:08Z"
 sources:
   - { title: "Blizzard: Confront the Aspects of Pain and Anguish in Rule in Flames", url: "https://news.blizzard.com/en-gb/article/24315207/confront-the-aspects-of-pain-and-anguish-in-rule-in-flames", primary: true }
 tldr:
-  - "Maintenance runs December 18, 00:00 to 02:00 UTC for Oceania, Asia and Europe, and 08:00 to 10:00 UTC for the Americas."
+  - "Maintenance ran December 17, 00:00 to 02:00 UTC for Oceania, Asia and Europe, and 08:00 to 10:00 UTC for the Americas."
   - "From December 24, each Shadow War tier is one 25v25 battle over capture points and a flag, replacing three 8v8 battles."
   - "Inferno 16, 17 and 18 arrive and the Paragon cap rises to 1800."
   - "Inferno 13 and 14 stop dropping Ancient Legendary items and Ancient Fragments; Inferno 15 keeps them."
@@ -25,7 +25,7 @@ image_status: "approved"
 
 Patch 5.2, Rule in Flames, closes Diablo Immortal's year-long Nation in Agony story in the sewers and Undercity of Lut Gholein, with Duriel and Andariel waiting at the bottom. The bigger change for most clans comes a week later, when Shadow War moves to a new format.
 
-Maintenance starts on December 17 at 4:00 p.m. PST for Oceania, East Asia, Southeast Asia and Europe, which is December 18 from 00:00 to 02:00 UTC, and on December 18 at midnight PST for the Americas, from 08:00 to 10:00 UTC.
+Maintenance took place on December 17, from 00:00 to 02:00 UTC for Oceania, East Asia, Southeast Asia and Europe, and from 08:00 to 10:00 UTC for the Americas.
 
 ## Shadow War becomes 25v25 from December 24
 

@@ -152,3 +152,4 @@
 - { label: "Chaos Zero Nightmare: code ROAD2027MAP expires", game: chaos-zero-nightmare, ends: "2026-12-31T14:59:00Z", url: "/hub/codes/chaos-zero-nightmare-codes.html", kind: claim }
 - { label: "NIKKE Players' Choice voting (2 Recruit Vouchers)", game: nikke, ends: "2027-01-03T14:59:00Z", url: "/news/nikke-players-choice-voting-two-free-recruit-vouchers.html", kind: event }
 - { label: "Seven Knights Re:BIRTH: Lucky Pouch milestone rewards claim ends", game: seven-knights-rebirth, ends: "2027-01-24T00:00:00Z", url: "/hub/guides/seven-knights-rebirth-lucky-pouch-guide.html", kind: claim }
+- { label: "P5X: Elizabeth contract and login bonus end", game: persona-5-the-phantom-x, ends: "2027-02-02T01:59:00Z", url: "/news/persona-5-the-phantom-x-elizabeth-banner-version-5-1-free-tickets.html", kind: banner }
