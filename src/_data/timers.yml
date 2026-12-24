@@ -30,7 +30,7 @@
 - { label: "Themed Promo Card Events", game: pokemon-tcg-pocket, ends: "2026-12-26T05:59:00Z", url: "/hub/guides/pokemon-tcg-pocket-december-ranked-c1-events.html", kind: event }
 - { label: "Banners of Asgard open beta closes", game: banners-of-asgard, ends: "2026-12-07T11:00:00Z", url: "/news/banners-of-asgard-mobile-beta-launch.html", kind: event }
 - { label: "BrownDust2 December coupon 2026BD2DEC", game: brown-dust-2, ends: "2026-12-31T14:59:00Z", url: "/hub/codes/brown-dust-2-codes.html", kind: event }
-- { label: "Clash Royale Naughty or Nice gifts: last chance to claim", game: clash-royale, ends: "2026-12-27T09:00:00Z", url: "/news/clash-royale-barbarian-king-archer-queen-evolution.html", kind: event }
+- { label: "Clash Royale Naughty or Nice gifts: last chance to claim", game: clash-royale, ends: "2026-12-27T09:00:00Z", url: "/news/clash-royale-clashmas-gifts-open-december-25-deadline.html", kind: event }
 - { label: "Petit Planet Archiboo Top team-up closes", game: petit-planet, ends: "2026-12-25T02:00:00Z", url: "/news/petit-planet-launch-december-4.html", kind: event }
 - { label: "Zenless Zone Zero 3.4 issue-fix Polychromes: claim deadline", game: zenless-zone-zero, ends: "2027-01-01T15:59:00Z", url: "/news/zenless-zone-zero-3-4-december-2-honkai-star-rail-crossover.html", kind: event }
 - { label: "Monster Hunter Now Season 12 Wave 1 ends", game: monster-hunter-now, ends: "2027-01-17T14:59:00Z", url: "/news/monster-hunter-now-season-12-wave-1-december-17.html", kind: event }
@@ -150,3 +150,5 @@
 - { label: "Umamusume Japan: compensation claim ends", game: umamusume-pretty-derby, ends: "2027-01-23T14:59:00Z", url: "/news/umamusume-japan-returns-5000-jewels-compensation-deadlines.html", kind: claim }
 - { label: "Tower of God: Khun Edahn Advent Summon ends", game: tower-of-god-new-world, ends: "2027-01-05T23:49:59Z", url: "/news/tower-of-god-new-world-sealed-blade-hatz-khun-edahn-rerun.html", kind: banner }
 - { label: "Chaos Zero Nightmare: code ROAD2027MAP expires", game: chaos-zero-nightmare, ends: "2026-12-31T14:59:00Z", url: "/hub/codes/chaos-zero-nightmare-codes.html", kind: claim }
+- { label: "NIKKE Players' Choice voting (2 Recruit Vouchers)", game: nikke, ends: "2027-01-03T14:59:00Z", url: "/news/nikke-players-choice-voting-two-free-recruit-vouchers.html", kind: event }
+- { label: "Seven Knights Re:BIRTH: Lucky Pouch milestone rewards claim ends", game: seven-knights-rebirth, ends: "2027-01-24T00:00:00Z", url: "/hub/guides/seven-knights-rebirth-lucky-pouch-guide.html", kind: claim }

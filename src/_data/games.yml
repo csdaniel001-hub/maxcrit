@@ -1596,3 +1596,23 @@ restory-chill-repair-shop:
   appstore: "https://apps.apple.com/us/app/restory-chill-repair-shop/id6831212598"
   googleplay: "https://play.google.com/store/apps/details?id=com.tinybuild.restory"
   status: "Live"
+seven-knights-rebirth:
+  name: "Seven Knights Re:BIRTH"
+  publisher: "Netmarble"
+  official: "https://forum.netmarble.com/sk_rebirth_gl"
+  appstore: "https://apps.apple.com/us/app/seven-knights-re-birth/id6479595079"
+  googleplay: "https://play.google.com/store/apps/details?id=com.netmarble.tskgb"
+  status: "Live"
+potion-craft:
+  name: "Potion Craft"
+  publisher: "tinyBuild"
+  appstore: "https://apps.apple.com/us/app/potion-craft-alchemist-sim/id1481379939"
+  googleplay: "https://play.google.com/store/apps/details?id=com.niceplaygames.PotionCraft"
+  status: "Live"
+zoominoes:
+  name: "Zoominoes"
+  publisher: "Starlight Games"
+  official: "https://www.playzoominoes.com/"
+  appstore: "https://apps.apple.com/us/app/zoominoes-zoo-deckbuilder/id6813116408"
+  googleplay: "https://play.google.com/store/apps/details?id=com.starlightgames.zoominoes"
+  status: "Live"
