@@ -25,7 +25,7 @@ image_url: "https://monstervine.com/wp-content/uploads/2026/12/Chaos-Zero-Nightm
 image_source: "https://monstervine.com/2026/12/chaos-zero-nightmare-2027-roadmap-season-6-multiplayer/"
 image_credit: "Smilegate"
 image_alt: "The eight Season 6 Combatants and Partners in Chaos Zero Nightmare"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Chaos Zero Nightmare's sixth season, Immortality: A Hypothesis, started on December 23 with a new Chaos, a cooking system and a harder difficulty called Disaster. It runs until the March 17 maintenance, so there's time. The banner is the part with a deadline.

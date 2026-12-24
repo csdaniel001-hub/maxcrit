@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/6c/50
 image_source: "https://apps.apple.com/us/app/tower-of-god-new-world/id1599435437"
 image_credit: "Netmarble"
 image_alt: "Characters and the Teammate list in Tower of God: New World"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Hatz has never managed to draw Donghae, so in his new version he has chained the sword shut. [Sealed Blade] Hatz joined Tower of God: New World on December 23 as an SSR+ tank, and the same update reopens the Advent Summon for [Family Head] Khun Edahn.

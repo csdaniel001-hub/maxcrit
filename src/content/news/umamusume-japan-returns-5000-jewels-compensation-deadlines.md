@@ -22,7 +22,7 @@ image_url: "https://umamusume.jp/assets/images/ogp.jpg"
 image_source: "https://umamusume.jp/news/detail?id=3607"
 image_credit: "Cygames"
 image_alt: "Official Umamusume: Pretty Derby key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Japanese version of Umamusume: Pretty Derby is running again. It came back on December 23 at about 11:00 in Japan, on the day Cygames had promised, after 16 days of emergency maintenance. This concerns the Japanese game only, so nothing here applies to the English version.

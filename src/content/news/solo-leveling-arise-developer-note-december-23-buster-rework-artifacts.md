@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/91/88/b8
 image_source: "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277"
 image_credit: "Netmarble"
 image_alt: "Sung Jinwoo in a boss fight in Solo Leveling:ARISE"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The December 17 update to Solo Leveling:ARISE went badly enough that its developers have written an apology. In a note posted on December 23, they admit to missing rewards and content that didn't work, and they describe three changes that should affect how you spend resources in the next few months.

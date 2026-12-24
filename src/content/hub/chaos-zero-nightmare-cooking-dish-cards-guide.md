@@ -28,7 +28,7 @@ image_url: "https://monstervine.com/wp-content/uploads/2026/12/Chaos-Zero-Nightm
 image_source: "https://monstervine.com/2026/12/chaos-zero-nightmare-2027-roadmap-season-6-multiplayer/"
 image_credit: "Smilegate"
 image_alt: "Three Dish Cards and a cooking pot in Chaos Zero Nightmare"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Cooking is Season 6's special power in Chaos Zero Nightmare. You collect ingredients, turn them into dishes, and each finished dish becomes a card that you add to your Save Data. The rules are spread over several screens, but it comes down to three questions: where the ingredients come from, where you cook, and when to use the rare ones.

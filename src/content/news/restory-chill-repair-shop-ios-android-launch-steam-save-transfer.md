@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1a/f5/9a
 image_source: "https://apps.apple.com/us/app/restory-chill-repair-shop/id6831212598"
 image_credit: "tinyBuild"
 image_alt: "A handheld taken apart on the workbench in ReStory: Chill Repair Shop"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you've been fixing old handhelds in ReStory on PC, you can now do it on the bus. The electronics repair sim came out on iOS and Android on December 21, and your Steam save can come along.

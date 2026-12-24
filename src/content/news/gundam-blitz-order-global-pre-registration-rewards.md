@@ -23,7 +23,7 @@ image_url: "https://prcdn.freetls.fastly.net/release_image/51316/2440/51316-2440
 image_source: "https://prtimes.com/main/html/rd/p/000002440.000051316.html"
 image_credit: "SUNRISE / Bandai Namco Entertainment"
 image_alt: "The 14 mobile suits planned for the launch of Gundam Blitz Order"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 You can now sign up for Gundam Blitz Order, the first idle game in the Gundam series. Bandai Namco opened pre-registration on December 23 for iOS and Android, and every sign-up in the world counts toward the same rewards.

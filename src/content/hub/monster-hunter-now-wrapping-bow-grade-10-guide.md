@@ -22,7 +22,7 @@ image_url: "https://lh3.googleusercontent.com/nDUp1Exv6aoVtfqerTiy-luhf4khbjPjzU
 image_source: "https://monsterhunternow.com/en/news/holidays2026-2027"
 image_credit: "Scopely Explore / Capcom"
 image_alt: "Hunters sledding through snow with the event weapons in Monster Hunter Now"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Getting a weapon to Grade 10 normally takes a lot of farming in Monster Hunter Now. Until January, one of them is nearly free: the Wrapping Bow, a thunder bow that goes to Grade 10, Lv. 1 with tickets you get just for logging in. All you need is to have finished the prologue, so new players can do it too.
