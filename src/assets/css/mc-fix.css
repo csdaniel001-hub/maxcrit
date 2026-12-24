@@ -75,6 +75,14 @@ html[data-gz] body .gz-abody .gz-tldr li::before{background:#1d2f7a!important}
 html[data-gz] body .gz-abody .gz-tldr li::marker{color:#1d2f7a!important}
 html[data-gz] body .gz-abody .gz-prose :is(td,tr):not(#mc-x):not(#mc-y):not(.gv *){background:transparent!important;color:#141b38!important}
 html[data-gz] body .gz-abody .gz-prose tr:nth-child(even) td:not(#mc-x):not(#mc-y):not(.gv *){background:rgba(20,27,56,.04)!important}
+/* phone tables: each row is one clean card, no stripes on single lines, long titles wrap (Daniel, 2026-12-24) */
+@media (max-width:640px){
+html[data-gz] body .gz-abody .gz-prose tbody tr:nth-child(n) td:not(#mc-x):not(#mc-y):not(.gv *){background:transparent!important;width:auto!important;max-width:none!important;white-space:normal!important;overflow-wrap:anywhere}
+html[data-gz] body .gz-abody .gz-prose tbody tr:nth-child(even):not(#mc-x):not(#mc-y):not(.gv *){background:rgba(20,27,56,.04)!important}
+html[data-gz] body .gz-abody .gz-prose tbody tr:last-child:not(#mc-x){border-bottom:0!important}
+html[data-gz] body .gz-abody .gz-prose tbody td:not(:first-child):not(#mc-x):not(#mc-y){font:inherit!important}
+html[data-gz] body .gz-abody .gz-prose td[data-th]:not(#mc-x)::before{content:attr(data-th) ": ";font-weight:600;color:#56607c}
+}
 html[data-gz] body .gz-abody .gz-prose th:not(#mc-x):not(#mc-y):not(.gv *){background:#d3dbe9!important;color:#141b38!important}
 html[data-gz] body .gz-abody .gz-prose code:not(.gv *){background:#d3dbe9!important;color:#141b38!important}
 html[data-gz] body .gz-arail .gz-box-h h2:not(#mc-x):not(#mc-y){color:#fff!important;font-style:normal!important}

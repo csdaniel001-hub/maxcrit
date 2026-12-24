@@ -161,6 +161,16 @@ export default function (eleventyConfig) {
     });
     return html.slice(0, start) + body + html.slice(end);
   });
+  // Phones stack article tables and hide the heading row, so every cell after the first carries its column heading (2026-12-24)
+  eleventyConfig.addTransform("tableLabels", function (html) {
+    const out = (this.page && this.page.outputPath) || "";
+    if (!out.endsWith(".html") || !html.includes('<div class="gz-prose">')) return html;
+    return html.replace(/<table>\s*<thead>([\s\S]*?)<\/thead>([\s\S]*?)<\/table>/g, (m, head) => {
+      const th = [...head.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((x) => x[1].replace(/<[^>]+>/g, "").replace(/"/g, "&quot;").trim());
+      if (th.length < 3) return m;
+      return m.replace(/<tr>([\s\S]*?)<\/tr>/g, (row) => { let i = -1; return row.replace(/<td(?=[\s>])/g, (td) => { i++; return i && th[i] ? `<td data-th="${th[i]}"` : td; }); });
+    });
+  });
   eleventyConfig.addFilter("gameDesc", (d, name) => { if (d.length >= 110) return d; for (const x of [` The latest ${name} news, codes, guides and patch notes in one place.`, ` The latest ${name} news, codes and guides.`, " News, codes and guides on MaxCrit."]) if ((d + x).length <= 160) return d + x; return d; });
   // Meta description from longer text: whole sentences up to 160 characters, never a cut word or an ellipsis (2026-12-12)
   eleventyConfig.addFilter("sentences160", (t) => { const ss = String(t || "").replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]; let out = ""; for (const x of ss) { if ((out + x).trim().length > 160) break; out += x; } out = out.trim(); if (out) return out; const w = String(t).slice(0, 158); return w.slice(0, w.lastIndexOf(" ")).replace(/[,;:]$/, "") + "."; });

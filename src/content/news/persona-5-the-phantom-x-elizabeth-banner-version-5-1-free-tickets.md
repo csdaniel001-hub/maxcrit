@@ -20,7 +20,7 @@ image_url: "https://clan.akamai.steamstatic.com/images/45621326/461d5a22d5c8ff11
 image_source: "https://steamcommunity.com/games/3061570/announcements/detail/475856316619819164"
 image_credit: "SEGA / ATLUS / Perfect World"
 image_alt: "Elizabeth in the Visions in Velvet event art for Persona5: The Phantom X"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Elizabeth has arrived in Persona5: The Phantom X, and you have almost six weeks to decide about her. The Persona 3 Reload attendant is a 5★ on the Most Wanted Phantom Idol Contracts until February 2 at 01:59 UTC, on every server at once. Her story event, Visions in Velvet, stays open just as long.
