@@ -6,7 +6,7 @@
 {% macro dmy(iso) %}{{ iso.slice(8,10) | int }} {{ MONTHS[(iso.slice(5,7) | int) - 1] }}{% endmacro %}
 {% macro pic(x, cls='') %}<img class="gv-pic {{ cls }}" src="{{ ('/assets/img/genshin/c/' + x.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy" decoding="async">{% endmacro %}
 {% macro el(x) %}{% if x.element %}<img class="gv-el" src="{{ ('/assets/img/genshin/el/' + (x.element | lower) + '.webp') | rel }}" alt="{{ x.element }}" width="64" height="64" loading="lazy">{% endif %}{% endmacro %}
-<link rel="stylesheet" href="{{ '/assets/css/genshin-wish-v4.css' | rel }}">
+<link rel="stylesheet" href="{{ '/assets/css/genshin-wish-v4.css' | rel }}?v={{ site.build }}">
 <div class="gv" data-gv data-end="{{ c.end_local }}">
 
 <section class="gs" aria-labelledby="gs-h">
