@@ -20,7 +20,7 @@ image_url: "https://snkcrossover.indexg.net/news/launch-1225/1.webp"
 image_source: "https://snkcrossover.indexg.net/news/service-start.html"
 image_credit: "INDEXG / SNK"
 image_alt: "SNK Crossover art with Kula Diamond, Mai Shiranui, Terry Bogard and other fighters"
-image_status: "candidate"
+image_status: approved
 ---
 
 Fighters from The King of Fighters, Fatal Fury and Samurai Shodown have a new home on phones. SNK Crossover, an officially licensed RPG from INDEXG, launched in Japan on December 25 with a roster of more than 50 characters, including Kyo Kusanagi, Iori Yagami, Terry Bogard, Mai Shiranui and Nakoruru.

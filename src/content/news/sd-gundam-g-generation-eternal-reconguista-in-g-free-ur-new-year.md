@@ -21,7 +21,7 @@ image_url: "https://gget.ggame.jp/assets/newyear2027/meta/ogp_en.png"
 image_source: "https://gget.ggame.jp/en/newyear2027/"
 image_credit: "Bandai Namco Entertainment / SOTSU, SUNRISE"
 image_alt: "SD Gundam G Generation ETERNAL holiday website art with Earth seen from space"
-image_status: "candidate"
+image_status: approved
 ---
 
 SD Gundam G Generation ETERNAL is closing the year with a gacha you can't really lose. Until January 12, every player gets a free ten-pull with a guaranteed UR unit, and you can keep trying until you like what you see. On December 31, the game adds its next big story, Gundam Reconguista in G.

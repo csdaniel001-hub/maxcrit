@@ -21,7 +21,7 @@ image_url: "https://priconne-redive.jp/ogp.jpg"
 image_source: "https://priconne-redive.jp/news/77011753/"
 image_credit: "Cygames"
 image_alt: "Princess Connect! Re:Dive key art with Pecorine and her guild"
-image_status: "candidate"
+image_status: approved
 ---
 
 Princess Connect! Re:Dive is playable in Japan again. The servers reopened on December 24, 17 days after a breach at Cygames' hosting provider took five of the company's games offline, and returning players have a large pile of make-up rewards waiting. There's one thing to do before you spend any of it, though: check how your account is protected.

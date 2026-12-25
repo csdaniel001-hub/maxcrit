@@ -21,7 +21,7 @@ image_url: "https://webusstatic.yo-star.com/web-cms-test/upload/content/2026/12/
 image_source: "https://store.steampowered.com/news/app/4813850/view/756205396310361819"
 image_credit: "Yostar"
 image_alt: "Snowish Nazuna in a red winter coat on her Stella Sora banner"
-image_status: "candidate"
+image_status: approved
 ---
 
 Stella Sora's winter update puts Nazuna in a Christmas coat and gives you 20 limited tickets to try for her. Version 2.3 went live on December 22 with a murder mystery set in the Monolith Theater, and the event shop has a five-star Runic Disc that costs nothing but playtime.
