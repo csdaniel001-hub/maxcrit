@@ -1021,7 +1021,7 @@ silver-palace:
   official: "https://silverpalace.elementagames.com/en-us"
   appstore: "https://apps.apple.com/us/app/silver-palace/id6758292278"
   googleplay: "https://play.google.com/store/apps/details?id=com.elementagames.silverpalace.google"
-  status: "Launches December 14, 2026"
+  status: "Live"
 stella-sora:
   name: "Stella Sora"
   publisher: "Yostar"
@@ -1660,4 +1660,25 @@ ark-liberation:
   official: "https://www.kemco.jp/game/arkchronicle/en/"
   appstore: "https://apps.apple.com/us/app/rpg-ark-liberation/id6776096156"
   status: "Pre-order, expected January 7, 2027"
+  noicon: true
+rainbow-six-mobile:
+  name: "Rainbow Six Mobile"
+  publisher: "Ubisoft"
+  official: "https://www.ubisoft.com/en-us/game/rainbow-six/mobile"
+  status: "Shuts down January 15, 2027, removed from stores"
+  noicon: true
+miside:
+  name: "MiSide"
+  publisher: "AIHASTO"
+  official: "https://store.steampowered.com/app/2527500/MiSide/"
+  appstore: "https://apps.apple.com/us/app/miside/id6464297796"
+  googleplay: "https://play.google.com/store/apps/details?id=com.aihasto.miside.android"
+  status: "Pre-registration open, App Store date January 6, 2027"
+  noicon: true
+medabots-s:
+  name: "Medabots S"
+  publisher: "Imagineer"
+  official: "https://medarotsha.jp/ms/"
+  appstore: "https://apps.apple.com/us/app/medabots-s/id6784058691"
+  status: "Pre-registration open, App Store date January 21, 2027"
   noicon: true

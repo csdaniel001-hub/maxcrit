@@ -54,6 +54,8 @@ Elementa has now published the rules for the first two limited banners, and both
 
 The guarantee counter is the part to plan around. Every Limited-Time Repertoire shares one counter that carries over when the banner changes, and every Limited-Time Monologue shares another, separate one, so if Cinderella's banner ends before you reach the guarantee, your count moves on to the next limited character banner. Neither Cinderella nor her Motive joins the standard pools afterwards. Red Rose and The Bloodbath Mystery, shown in the launch preview, don't have banners open yet.
 
+Soft pity starts at pull 66 on every banner, and all players can now claim [a free 5-star character and Motive of their choice](/news/silver-palace-free-5-star-selectors-30-shots-soft-pity.html).
+
 ## Free rewards and the launch code
 
 A separate Welcome Gift arrives by mail over three days: 10 Judgement Shots on December 15, 10 Deduction Shots on December 16 and 10 more Judgement Shots on December 17, each at 10:00 server time. You don't have to log in on each of those days, only to create a character and unlock the mailbox before January 25, 2027 at 05:59:59 UTC+8, which is January 24 at 21:59 UTC.
