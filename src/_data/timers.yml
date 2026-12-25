@@ -153,3 +153,6 @@
 - { label: "NIKKE Players' Choice voting (2 Recruit Vouchers)", game: nikke, ends: "2027-01-03T14:59:00Z", url: "/news/nikke-players-choice-voting-two-free-recruit-vouchers.html", kind: event }
 - { label: "Seven Knights Re:BIRTH: Lucky Pouch milestone rewards claim ends", game: seven-knights-rebirth, ends: "2027-01-24T00:00:00Z", url: "/hub/guides/seven-knights-rebirth-lucky-pouch-guide.html", kind: claim }
 - { label: "P5X: Elizabeth contract and login bonus end", game: persona-5-the-phantom-x, ends: "2027-02-02T01:59:00Z", url: "/news/persona-5-the-phantom-x-elizabeth-banner-version-5-1-free-tickets.html", kind: banner }
+- { label: "hololive Dreams: free pulls expire", game: hololive-dreams, ends: "2027-01-11T19:59:00Z", url: "/news/hololive-dreams-100-free-pulls-variety-battle-perfect-plus.html", kind: claim }
+- { label: "Frostpunk: Beyond the Ice servers close", game: frostpunk-beyond-the-ice, ends: "2027-01-27T02:00:00Z", url: "/news/frostpunk-beyond-the-ice-shutdown-january-2027-refund-steps.html", kind: event }
+- { label: "Solo Leveling:ARISE Christmas check-in ends", game: solo-leveling-arise, ends: "2026-12-28T23:59:00Z", url: "/hub/guides/solo-leveling-arise-holiday-free-rewards-guide.html", kind: claim }

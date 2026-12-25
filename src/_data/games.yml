@@ -1616,3 +1616,35 @@ zoominoes:
   appstore: "https://apps.apple.com/us/app/zoominoes-zoo-deckbuilder/id6813116408"
   googleplay: "https://play.google.com/store/apps/details?id=com.starlightgames.zoominoes"
   status: "Live"
+hololive-dreams:
+  name: "hololive Dreams"
+  noicon: true
+  publisher: "QualiArts / COVER"
+  appstore: "https://apps.apple.com/us/app/hololive-dreams/id6756641249"
+  googleplay: "https://play.google.com/store/apps/details?id=game.qualiarts.hololive.dreams.com"
+  status: "Live"
+frostpunk-beyond-the-ice:
+  name: "Frostpunk: Beyond the Ice"
+  noicon: true
+  publisher: "Com2uS"
+  appstore: "https://apps.apple.com/ph/app/frostpunk-beyond-the-ice/id6450759796"
+  status: "Closing January 27, 2027"
+gangstar-mirage-city:
+  name: "Gangstar Mirage City"
+  noicon: true
+  publisher: "Level Infinite / Gameloft"
+  official: "https://www.gangstarmiragecity.com/en/"
+  status: "Closing February 22, 2027"
+gintama-smartphone-battle-chronicle:
+  name: "Gintama Smartphone Battle Chronicle"
+  noicon: true
+  publisher: "SEGA / NextNinja"
+  official: "https://gintama-battle.jp/"
+  status: "Closing February 24, 2027 (Japan only)"
+game-of-thrones-conquest:
+  name: "Game of Thrones: Conquest"
+  noicon: true
+  publisher: "Warner Bros. Games"
+  official: "https://www.gotconquest.com/"
+  googleplay: "https://play.google.com/store/apps/details?id=com.wb.goog.got.conquest"
+  status: "Live"
