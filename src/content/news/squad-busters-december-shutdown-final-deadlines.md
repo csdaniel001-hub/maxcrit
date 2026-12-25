@@ -1,8 +1,7 @@
 ---
-title: Squad Busters leaves app stores December 1 before its final shutdown
-seo_title: 'Squad Busters Shutdown: Final December Dates'
-summary: Squad Busters leaves mobile stores December 1 and closes December 14. Find
-  out what existing players can still do before the servers go offline.
+title: 'Squad Busters has shut down: when it closed, why you can''t log in and what happened to purchases'
+seo_title: 'Is Squad Busters Shut Down? Yes, Since December 14'
+summary: 'Squad Busters shut down on December 14, 2026 and can no longer be played. What happened to accounts and purchases, and who to contact at Supercell.'
 keyword: Squad Busters shutdown
 genres:
 - action
@@ -15,9 +14,12 @@ sources:
 - title: Supercell final timeline and FAQ
   url: https://supercell.com/en/news/squad-busters-faq/
   primary: true
+- title: 'Supercell: Squad Busters development is ending'
+  url: https://supercell.com/en/news/squad-development-ending/
 tier: 1
-review_by: '2026-12-14'
+review_by: '2027-06-14'
 published_at: '2026-11-30T12:20:00Z'
+updated_at: '2026-12-25T11:37:00Z'
 type: short
 image: "/assets/img/squad-busters-december-shutdown-final-deadlines.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/95/92/e29592f0-d4d1-417f-ca45-44215f1a139d/7ca81c6b-503f-4de0-9b13-5a02db4df06d_07_MODS_EN_2208x1242.jpg/2600x2600bb.jpg"
@@ -27,15 +29,21 @@ image_alt: "Official App Store screenshot of Squad Busters"
 image_status: "candidate"
 ---
 
-Squad Busters has reached its final stretch: Supercell is pulling the game from Google Play and the App Store on December 1, 2026, but anyone who already has it installed can keep playing until the servers close on December 14.
+Yes, Squad Busters is gone. Supercell switched off the servers on December 14, 2026, two and a half years after the game's worldwide launch, and it can't be played anymore. If the app is still on your phone, you can delete it.
 
-Those two dates do different things, and the gap between them matters if you want a last few matches. Once the store listings are gone you shouldn't count on being able to reinstall, so keep the app on your device until the end.
-
-| Date | What changes |
+| Date | What happened |
 |---|---|
-| December 1 | Mobile store listings are removed. |
-| December 14 | The game becomes unplayable and its events end. |
+| October 30, 2025 | In-app purchases ended |
+| End of 2025 | Last chance to move purchase value to another Supercell game |
+| December 1, 2026 | Removed from the App Store and Google Play |
+| December 14, 2026 | Servers closed, all events ended |
 
-The money side of the shutdown wrapped up long ago, with in-app purchases ending on October 30, 2025 and the window to move purchase value into another Supercell game closing at the end of 2025, and the final timeline adds no new refund or transfer.
+## What happened to accounts and purchases
 
-Profiles and statistics disappear with the servers, and Supercell has no offline version or official private server planned, so screenshots of your favourite squads, achievements and matches are the only way to keep them. No account action is needed before the closure, squadbusters@supercell.com remains the contact for anything unresolved, and since Supercell hasn't named a shutdown hour, a farewell session with friends is safest before December 14 itself.
+Profiles, squads and statistics went offline with the servers. There's no offline version, and Supercell has no plans for official private servers, so screenshots are the only record left of your matches.
+
+The option to transfer the value of old purchases closed a year before the game did, and the shutdown didn't bring a new refund or transfer. If you have an open question about your account, the contact address is squadbusters@supercell.com.
+
+## Where its characters live on
+
+Squad Busters was a crossover, so everyone in it still has a home. The Barbarian King and the Archer Queen are in [Clash of Clans](/games/clash-of-clans.html), and with the King's arrival in December you can now play both in [Clash Royale](/news/clash-royale-barbarian-king-archer-queen-evolution.html) too. For quick matches with familiar faces, Brawl Stars is the closest thing Supercell still runs.

@@ -36,6 +36,8 @@ image_alt: "Official Honkai: Star Rail Version 4.7 Phase II Event Warp art with 
 image_status: "candidate"
 ---
 
+Update, December 25: Version 4.7 ended on December 22, so these two free picks can no longer be claimed. The advice below still helps you decide how to build the character you chose, and [our Version 4.8 banners page](/hub/banners/honkai-star-rail-banners.html) shows what's available now.
+
 Version 4.7 hands Honkai: Star Rail players two free choices, and they are easy to mistake for one. Magic Invitation gives you a limited 5-star character, either Acheron, Dan Heng • Imbibitor Lunae or Jing Yuan, together with the materials to take them straight to Lv. 60. Affinitive Starveil gives you an Affinitive Eidolon for one of the same three, a new kind of upgrade that adds an ability on top of a character's regular Eidolons.
 
 The short answer: an account starting from nothing should put both picks on Acheron, and anyone with a built Jing Yuan should give him the Affinitive Eidolon, because it changes his kit more than any other upgrade here. The rest of this guide explains when the other options make more sense.

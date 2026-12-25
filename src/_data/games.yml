@@ -816,7 +816,7 @@ squad-busters:
   name: "Squad Busters"
   publisher: "Supercell"
   official: "https://supercell.com/en/news/squad-busters-faq/"
-  status: "Removed from stores December 1, 2026; servers close December 14, 2026"
+  status: "Shut down on December 14, 2026"
 dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle:
   name: "DRAGON QUEST RPG The Cursed Tree and the Chosen Isle"
   # temporary icon cropped from the official key art; replace with the store icon once the game is listed
@@ -855,7 +855,7 @@ dispatch:
   official: "https://adhocstudio.com/"
   appstore: "https://apps.apple.com/us/app/dispatch/id6803199638"
   googleplay: "https://play.google.com/store/apps/details?id=com.adhoc.dispatch"
-  status: "Launches December 9, 2026"
+  status: "Live"
 solitaire-ish:
   name: "solitaire(ish)"
   publisher: "Playstack"
