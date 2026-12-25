@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/03/b1/32
 image_source: "https://apps.apple.com/us/app/silver-palace/id6758292278"
 image_credit: "Elementa"
 image_alt: "Official App Store screenshot of Silver Palace"
-image_status: "candidate"
+image_status: approved
 ---
 
 Silver Palace's developers have apologized for a shaky launch, and the apology comes with something worth logging in for. Every player who gets through the opening of the story receives two 5-star selectors by in-game mail, along with 30 Shots that make up for a bug in the banner guarantee.

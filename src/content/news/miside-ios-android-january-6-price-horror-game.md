@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/46/89
 image_source: "https://apps.apple.com/us/app/miside/id6464297796"
 image_credit: "AIHASTO / Yaozuo Games"
 image_alt: "Official App Store screenshot of MiSide"
-image_status: "candidate"
+image_status: approved
 ---
 
 MiSide looks like a sweet game about caring for an anime girl, right up until it isn't. The psychological horror hit from developer AIHASTO came out on PC in December 2024, and its phone version now has a date on the App Store: January 6, 2027, for $9.99. Pre-registration is open for [iPhone](https://apps.apple.com/us/app/miside/id6464297796) and [Android](https://play.google.com/store/apps/details?id=com.aihasto.miside.android).

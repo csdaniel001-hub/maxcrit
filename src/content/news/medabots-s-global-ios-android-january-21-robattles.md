@@ -21,7 +21,7 @@ image_url: "https://medarotsha.jp/ms/t_img/ogp.png"
 image_source: "https://medarotsha.jp/ms/"
 image_credit: "Imagineer"
 image_alt: "Medabots S key art with Arase Osumi and the Medabot Cross Messiah"
-image_status: "candidate"
+image_status: approved
 ---
 
 Medabots S, the series' first RPG made for phones, is coming out of Japan. The US App Store lists it for January 21, 2027, almost seven years to the day after it launched at home on January 23, 2020. Imagineer opened pre-registration for the global version in September on the App Store and Google Play.

@@ -22,7 +22,7 @@ image_url: "https://staticctf.ubisoft.com/J3yJr34U2pZ2Ieem48Dwy9uqj5PNUQTn/72GjU
 image_source: "https://www.ubisoft.com/en-us/game/rainbow-six/mobile"
 image_credit: "Ubisoft"
 image_alt: "Rainbow Six Mobile key art with an Operator aiming a rifle"
-image_status: "candidate"
+image_status: approved
 ---
 
 Rainbow Six Mobile has three weeks left. Its online services end on January 15, 2027, the game has been taken off the App Store and Google Play, and the final season is already running. If you spent money on it this autumn, there's a refund to claim, and it won't come to you by itself.
