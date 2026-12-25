@@ -1,7 +1,7 @@
 ---
-title: "Where Winds Meet's Jiangnan expansion launches December 25 with the Panlong Staff, a 15-hour Campaign and Game of Fates"
+title: "Where Winds Meet's Jiangnan expansion: the 15-hour Campaign, Game of Fates and the Panlong Staff"
 seo_title: "Where Winds Meet Jiangnan Expansion: December 25"
-summary: "Where Winds Meet's Jiangnan expansion arrives December 25 with Hangzhou, Gusu and Jinling, a 15-hour Campaign, the Panlong Staff and the Game of Fates mode."
+summary: "What Jiangnan brings to Where Winds Meet: Hangzhou from December 25, a 15-hour Campaign and Game of Fates, with the Panlong Staff and 2027 crossovers planned."
 keyword: "Where Winds Meet Jiangnan expansion"
 tier: 1
 genres: [rpg]
@@ -10,8 +10,8 @@ titles: [where-winds-meet]
 sources:
   - { title: "Where Winds Meet: Dev Letter, A New Era Beyond: Setting Sail from Jiangnan (December 16, 2026)", url: "https://www.wherewindsmeetgame.com/news/official/1216devletter.html", primary: true }
 tldr:
-  - "Jiangnan, the game's biggest expansion so far, launches on December 25."
-  - "It adds the Panlong Staff, the first weapon with different movesets for different physiques, plus a 15-hour Campaign called Blood and Silk."
+  - "Jiangnan, the game's biggest expansion so far, launched on December 25, starting with Hangzhou."
+  - "The new Campaign, Blood and Silk, runs for roughly 15 hours. The Panlong Staff was announced with the expansion but isn't in the December 25 update notes."
   - "Game of Fates, a 23-identity deduction mode, also arrives on December 25; a Saga Mode and three crossovers follow in 2027."
 figures:
   - src: /assets/img/where-winds-meet-jiangnan-expansion-december-25-panlong-staff-game-of-fates-f1.jpg
@@ -27,6 +27,7 @@ figures:
     alt: "A snowy bamboo forest in the Jiangnan expansion of Where Winds Meet"
     status: approved
 published_at: '2026-12-19T20:07:57Z'
+updated_at: '2026-12-25T15:40:00Z'
 image: "/assets/img/where-winds-meet-jiangnan-expansion-december-25-panlong-staff-game-of-fates.jpg"
 image_url: "https://r.res.easebar.com/pic/20261216/33e8d9d6-3cd8-4b2e-9447-34122b62f222.png"
 image_source: "https://www.wherewindsmeetgame.com/news/official/1216devletter.html"
@@ -35,7 +36,9 @@ image_alt: "Where Winds Meet Beyond key art announcing the annual expansion on D
 image_status: "approved"
 ---
 
-Where Winds Meet's biggest expansion yet, Jiangnan, launches on December 25. Everstone Studio laid it out in a developer letter on December 16 under a single theme, "Beyond", and it changes more than the map: a branching story with multiple endings, a new weapon tied to your character's body type, a social deduction mode and better graphics on PC and mobile.
+Where Winds Meet's biggest expansion yet, Jiangnan, launched on December 25. Everstone Studio laid it out in a developer letter on December 16 under a single theme, "Beyond", and it changes more than the map: a branching story with multiple endings, a new weapon tied to your character's body type, a social deduction mode and better graphics on PC and mobile.
+
+The expansion is now live and opens with Hangzhou. The Panlong Staff, Gusu and Jinling aren't in the update notes and have no dates yet. See [how to unlock Jiangnan](/news/where-winds-meet-jiangnan-how-to-unlock-hangzhou-game-of-fates.html).
 
 ## The new region
 
