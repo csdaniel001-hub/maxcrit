@@ -21,7 +21,7 @@ image_url: "https://sgimage.netmarble.com/common/brandsite/assets/games/arthdal/
 image_source: "https://arthdal.netmarble.com/en/prereg"
 image_credit: "Netmarble / Studio Dragon"
 image_alt: "Arthdal Chronicles pre-registration key art with a giant in a wide-brimmed hat towering over warriors"
-image_status: "candidate"
+image_status: approved
 ---
 
 Netmarble's MMORPG Arthdal Chronicles is going worldwide, more than two and a half years after its April 2024 launch in South Korea, Taiwan, Hong Kong and Macao. Global pre-registration opened on December 23 for iOS, Android and PC. The game shares its universe with the Korean fantasy drama of the same name.

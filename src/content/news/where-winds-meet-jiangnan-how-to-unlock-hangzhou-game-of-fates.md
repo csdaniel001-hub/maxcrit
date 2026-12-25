@@ -21,7 +21,7 @@ image_url: "https://r.res.easebar.com/pic/20261216/f5452595-1888-4d70-a95a-73c2c
 image_source: "https://www.wherewindsmeetgame.com/news/official/1216devletter.html"
 image_credit: "NetEase / Everstone Studio"
 image_alt: "Chen Zixi holding a fan among willow branches in Where Winds Meet"
-image_status: "candidate"
+image_status: approved
 ---
 
 Jiangnan is open. Version 2.5.2 arrived in Where Winds Meet on December 25, and you have to log out and back in to install it if you were playing through the update. The new region sits behind a story requirement, but several of the events that came with it are open to much lower levels.

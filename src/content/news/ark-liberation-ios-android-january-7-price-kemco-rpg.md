@@ -18,7 +18,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/53/91/d8
 image_source: "https://apps.apple.com/us/app/rpg-ark-liberation/id6776096156"
 image_credit: "KEMCO / EXE-CREATE"
 image_alt: "Official App Store screenshot of RPG Ark Liberation"
-image_status: "candidate"
+image_status: approved
 ---
 
 Ark Liberation, a pixel-art RPG from KEMCO and EXE-CREATE, is up for pre-order on the App Store at $9.99 with an expected release date of January 7, 2027. Pre-registration is open on Google Play too. KEMCO's announcement on December 22 gave no date, so the App Store listing is the one to go by for now. Pre-order dates there can still change.
