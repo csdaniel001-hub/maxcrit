@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b8/b7/5f
 image_source: "https://apps.apple.com/ph/app/frostpunk-beyond-the-ice/id6450759796"
 image_credit: "Com2uS / 11 bit studios"
 image_alt: "A survivor in front of a frozen valley in Frostpunk: Beyond the Ice"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The generator is going out. Com2uS is closing Frostpunk: Beyond the Ice, the official mobile version of the survival city-builder, on January 27, 2027 at 02:00 UTC. In-app purchases have been off since December 23.

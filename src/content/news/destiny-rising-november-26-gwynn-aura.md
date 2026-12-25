@@ -20,6 +20,8 @@ sources:
   primary: true
 ---
 
+Update, December 25: the game closes in February. Our [shutdown story](/news/destiny-rising-shutdown-february-2027-season-of-afterglow.html) covers the dates and the final season.
+
 Gwynn players, this one's for you. Destiny: Rising's November 26 update doubles the damage on two of her core abilities, gives her a new Character Aura built around marking enemies, and puts her on the limited Memento Mori draw until December 24.
 
 The numbers are big. Void Dance goes from 2,400 to 4,800 at max level and Void Spirit from 2,000 to 4,000. Soul Harvest climbs from 3,200 to 5,000, a 56.25% jump, and level 5 Penetrating Shot rises from 60% to 80%.

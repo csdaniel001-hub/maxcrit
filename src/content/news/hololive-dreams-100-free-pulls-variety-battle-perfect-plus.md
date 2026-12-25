@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/22/8e
 image_source: "https://apps.apple.com/us/app/hololive-dreams/id6756641249"
 image_credit: "COVER / QualiArts"
 image_alt: "A song being played in hololive Dreams with a 169 combo"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 hololive Dreams is handing out up to 100 pulls over the holidays, and it's unusually relaxed about how you take them. From December 26 at 02:00 UTC, the game adds a free 10-pull every day for ten days. If you don't open it for a while, they pile up and wait for you.

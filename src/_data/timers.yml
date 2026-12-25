@@ -156,3 +156,4 @@
 - { label: "hololive Dreams: free pulls expire", game: hololive-dreams, ends: "2027-01-11T19:59:00Z", url: "/news/hololive-dreams-100-free-pulls-variety-battle-perfect-plus.html", kind: claim }
 - { label: "Frostpunk: Beyond the Ice servers close", game: frostpunk-beyond-the-ice, ends: "2027-01-27T02:00:00Z", url: "/news/frostpunk-beyond-the-ice-shutdown-january-2027-refund-steps.html", kind: event }
 - { label: "Solo Leveling:ARISE Christmas check-in ends", game: solo-leveling-arise, ends: "2026-12-28T23:59:00Z", url: "/hub/guides/solo-leveling-arise-holiday-free-rewards-guide.html", kind: claim }
+- { label: "Destiny: Rising servers close", game: destiny-rising, ends: "2027-02-22T07:00:00Z", url: "/news/destiny-rising-shutdown-february-2027-season-of-afterglow.html", kind: event }

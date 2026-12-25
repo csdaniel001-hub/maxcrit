@@ -23,7 +23,7 @@ image_url: "https://www.4gamer.net/games/960/G096075/20261224019/SS/001.jpg"
 image_source: "https://www.4gamer.net/games/960/G096075/20261224019/"
 image_credit: "SEGA / NextNinja"
 image_alt: "Gintoki, Kagura, Shinpachi and Sadaharu in the Gintama Smartphone Battle Chronicle key art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Gintama Smartphone Battle Chronicle won't live to see much more than its first birthday. Sega is closing the Japanese command RPG on February 24, 2027 at 03:00 UTC, a little over a year after it launched on February 4, 2026. Sales of Ginsho, the premium currency, stopped on December 23.

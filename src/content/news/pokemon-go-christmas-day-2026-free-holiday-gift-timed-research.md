@@ -21,7 +21,7 @@ image_url: "https://lh3.googleusercontent.com/DeMWFKDLWkSmVTJCesyqs8nOdymfEpd9mB
 image_source: "https://pokemongo.com/en/news/winter-holiday-2026"
 image_credit: "Niantic / The Pokémon Company"
 image_alt: "Pokémon in holiday attire in the Pokémon GO Winter Holiday 2026 art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Open Pokémon GO before midnight today, even if it's only for a minute between presents and dinner. Everyone who logs in on December 25 gets a free Timed Research called Holiday Gift, and its five tasks are already complete when it arrives.

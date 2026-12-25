@@ -22,7 +22,7 @@ image_url: "https://www.gangstarmiragecity.com/static/images/index/share.webp"
 image_source: "https://www.gangstarmiragecity.com/en/"
 image_credit: "Level Infinite / Gameloft"
 image_alt: "The main crew and their cars in Gangstar Mirage City"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Gangstar Mirage City never got its worldwide release, and now it won't. Level Infinite and Gameloft are closing the open-world crime game on February 22, 2027, about six months after it opened in five test regions. Their reason is short: the game couldn't offer the long-term experience they had planned for it.

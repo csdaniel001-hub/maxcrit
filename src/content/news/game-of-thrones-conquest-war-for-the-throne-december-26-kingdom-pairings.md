@@ -20,7 +20,7 @@ image_url: "https://cdn-prod.gotconquest.com/wp/uploads/2021/04/21131908/En3lbIB
 image_source: "https://www.gotconquest.com/news/2026/12/16/upcoming-sop-unlocks-december-war-for-the-throne-and-rebellion-weekends"
 image_credit: "Warner Bros. Games"
 image_alt: "Kingdom vs Kingdom: War for the Throne art from Game of Thrones: Conquest"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Twelve kingdoms in Game of Thrones: Conquest go to war the day after Christmas. War for the Throne lets you teleport into a rival kingdom and take its Seats of Power, and this time it begins on Saturday, December 26, at around 19:00 UTC.

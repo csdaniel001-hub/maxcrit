@@ -732,8 +732,9 @@ destiny-rising:
     Destiny: Rising is NetEase's sci-fi shooter and the first mobile game in the Destiny series. You play as characters with their own skills, in first-person or third-person view, defending a future Earth.
   rows:
     - { k: "Publisher on the App Store", v: "NETEASE INTERACTIVE ENTERTAINMENT PTE. LTD" }
-    - { k: "Price", v: "Free to download" }
+    - { k: "Price", v: "Free to play; removed from the app stores in December 2026" }
     - { k: "App Store version", v: "1.0.13 (updated August 27, 2026)" }
+    - { k: "Servers close", v: "February 22, 2027, 07:00 UTC" }
     - { k: "Age rating", v: "12+ on the App Store" }
     - { k: "Text languages", v: "English, Chinese, Japanese, Spanish" }
   checked: "2026-12-11"

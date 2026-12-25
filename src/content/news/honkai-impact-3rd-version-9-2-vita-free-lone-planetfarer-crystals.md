@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/eb/f4
 image_source: "https://apps.apple.com/us/app/honkai-impact-3rd/id1336342304"
 image_credit: "HoYoverse"
 image_alt: "Vita in the Honkai Impact 3rd version 9.2 art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Vita can now fight at your side in Honkai Impact 3rd. Version 9.2, "Alone in the Vast Beyond", went live on December 24 and runs until February 25, and there's quite a lot in it that you can collect without pulling at all.
