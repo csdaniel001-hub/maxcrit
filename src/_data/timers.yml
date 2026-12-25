@@ -158,3 +158,7 @@
 - { label: "Solo Leveling:ARISE Christmas check-in ends", game: solo-leveling-arise, ends: "2026-12-28T23:59:00Z", url: "/hub/guides/solo-leveling-arise-holiday-free-rewards-guide.html", kind: claim }
 - { label: "Destiny: Rising servers close", game: destiny-rising, ends: "2027-02-22T07:00:00Z", url: "/news/destiny-rising-shutdown-february-2027-season-of-afterglow.html", kind: event }
 - { label: "Silver Palace: 30 compensation Shots stop being sent", game: silver-palace, ends: "2027-01-24T21:59:00Z", url: "/news/silver-palace-free-5-star-selectors-30-shots-soft-pity.html", kind: claim }
+- { label: "Princess Connect! Re:Dive (Japan): free daily 10-pulls end", game: princess-connect-re-dive, ends: "2027-01-06T19:59:00Z", url: "/news/princess-connect-re-dive-returns-17070-jewels-140-free-pulls.html", kind: claim }
+- { label: "G Generation ETERNAL: free guaranteed UR ten-pull ends", game: sd-gundam-g-generation-eternal, ends: "2027-01-12T02:59:00Z", url: "/news/sd-gundam-g-generation-eternal-reconguista-in-g-free-ur-new-year.html", kind: claim }
+- { label: "Stella Sora: Suspect X event ends (shop open until January 12)", game: stella-sora, ends: "2027-01-04T19:59:00Z", url: "/news/stella-sora-2-3-snowish-nazuna-banner-free-tickets-curtain-call.html", kind: event }
+- { label: "Stella Sora: Snowish Nazuna banner ends", game: stella-sora, ends: "2027-01-12T02:59:00Z", url: "/news/stella-sora-2-3-snowish-nazuna-banner-free-tickets-curtain-call.html", kind: banner }

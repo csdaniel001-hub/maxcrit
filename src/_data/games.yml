@@ -1187,7 +1187,7 @@ princess-connect-re-dive:
   name: "Princess Connect! Re:Dive (Japan)"
   publisher: "Cygames"
   official: "https://priconne-redive.jp/"
-  status: "Japanese version in emergency maintenance since December 7, 2026; return planned for December 24"
+  status: "Live in Japan (back online since December 24, 2026)"
 invokers-titan-legacy:
   name: "Invokers: Titan Legacy"
   publisher: "HitZone Games"
@@ -1681,4 +1681,19 @@ medabots-s:
   official: "https://medarotsha.jp/ms/"
   appstore: "https://apps.apple.com/us/app/medabots-s/id6784058691"
   status: "Pre-registration open, App Store date January 21, 2027"
+  noicon: true
+snk-crossover:
+  name: "SNK Crossover"
+  publisher: "INDEXG"
+  official: "https://snkcrossover.indexg.net/"
+  appstore: "https://apps.apple.com/jp/app/id6779082914"
+  googleplay: "https://play.google.com/store/apps/details?id=com.indexg.snkcoagp"
+  status: "Live in Japan"
+  noicon: true
+sd-gundam-g-generation-eternal:
+  name: "SD Gundam G Generation ETERNAL"
+  publisher: "Bandai Namco Entertainment"
+  official: "https://gget.ggame.jp/en/"
+  appstore: "https://apps.apple.com/us/app/sd-gundam-g-generation-eternal/id6692615881"
+  status: "Live"
   noicon: true

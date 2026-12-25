@@ -27,7 +27,7 @@ image_alt: "Official Granblue Fantasy key art"
 image_status: "approved"
 ---
 
-Update, December 24: the Japanese Umamusume is back online. See [what players get and the deadlines to claim it](/news/umamusume-japan-returns-5000-jewels-compensation-deadlines.html).
+Update, December 25: Granblue Fantasy, Umamusume and Princess Connect are all back online in Japan. Rage of Bahamut and Starlight Stage are still offline with no date. See [what Cygames found and what Princess Connect players get](/news/princess-connect-re-dive-returns-17070-jewels-140-free-pulls.html), and [the Umamusume compensation deadlines](/news/umamusume-japan-returns-5000-jewels-compensation-deadlines.html).
 
 Five of Cygames' games have been offline since December 7, and the three biggest now have target dates to come back. The company found unauthorized access to servers managed by its hosting provider, NHN Techorus, and put Umamusume: Pretty Derby, Granblue Fantasy, Princess Connect! Re:Dive, Rage of Bahamut and The Idolmaster Cinderella Girls Starlight Stage into emergency maintenance. Shadowverse: Worlds Beyond runs on other servers and was not affected.
 
