@@ -12,7 +12,7 @@ platforms: [ios, android, pc]
 titles: [warframe]
 tldr:
 - <b>Six Rare Specimens</b> are worth 500 to 5,000 Cleaving Glaive Standing each.
-- The two most valuable, Apexis Gouger and Vespidae Lashalus, only drop from later rotations of Ooid, Coral and Basalt.
+- '<b>Vespidae Lashalus</b> is worth the most. It drops from Rotations B and C of Ooid, Coral and Basalt, and the Ancient Thumper guarantees one on the Steel Path.'
 - Catulast sells Prime Legends relics and Perita Arcanes for Standing, and Aya bundles for Distilled Lashali.
 sources:
 - title: "Warframe: Update 45: Tau (iOS patch notes)"
@@ -43,6 +43,14 @@ Standing is what buys the [Prime Legends relics](/hub/guides/warframe-prime-lege
 | Mantodea Imperatrix | 2,500 |
 | Apexis Gouger | 2,500 |
 | Vespidae Lashalus | 5,000 |
+
+## How to get Vespidae Lashalus
+
+This is the 5,000-Standing specimen, and there are three ways to it:
+
+- **For free, from December 26 to January 3:** a holiday Gift of the Lotus Alert in the Tau System includes one, along with 150 Distilled Lashali. It opens at 16:00 UTC on December 26 and needs the Tau quest completed. Our [Alert story](/news/warframe-holiday-gift-of-the-lotus-alerts-umbra-forma-vespidae-lashalus.html) has the other rewards.
+- **Guaranteed:** defeat the Ancient Thumper on Garnet on the Steel Path.
+- **By staying longer:** Ooid, Coral and Basalt can drop it from Rotation B, with a 7.55% chance, and from Rotation C, with 6.67%.
 
 ## Where each one drops
 
