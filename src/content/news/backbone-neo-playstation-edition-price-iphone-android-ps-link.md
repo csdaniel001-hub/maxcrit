@@ -21,7 +21,7 @@ image_url: "https://blog.playstation.com/tachyon/2048/12/1434aa84de0cd9b18f0c95b
 image_source: "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/"
 image_credit: "Backbone / Sony Interactive Entertainment"
 image_alt: "White Backbone Neo PlayStation Edition controller holding a phone that shows PS Remote Play"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you want to play your PS5 on a phone, the Backbone Neo - PlayStation Edition is now the controller built for exactly that. It costs $99.99, Backbone designed it together with Sony, and it's the first licensed device outside Sony's own range with PlayStation Link, the wireless audio used by the Pulse headsets.

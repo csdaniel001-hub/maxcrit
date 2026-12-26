@@ -23,7 +23,7 @@ image_url: "https://seino-prince.com/games/lab01/ogp.png"
 image_source: "https://seino-prince.com/en/games/lab01"
 image_credit: "The Prince Pixel Lab / map © OpenStreetMap contributors, GSI Japan"
 image_alt: "Pixel-art shop owner with a crown and yen coins for eyes on a winner's podium in Resale Kingdom"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 A customer puts a handbag on your counter and asks what you'll give them for it. Go too low and they walk out. Go too high and you may not make rent. That's Resale Kingdom, a free pixel-art sim for iPhone and iPad about running a second-hand luxury shop, released on December 21 by the Japanese studio The Prince Pixel Lab. On the App Store, it's listed as LAB 01: Resale Kingdom.

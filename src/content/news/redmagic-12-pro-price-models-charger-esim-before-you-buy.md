@@ -23,7 +23,7 @@ image_url: "https://global.redmagic.gg/cdn/shop/files/92dd515308fad22f100c4e2c9d
 image_source: "https://global.redmagic.gg/pages/redmagic-12-pro"
 image_credit: "REDMAGIC"
 image_alt: "Hands holding a silver REDMAGIC 12 Pro sideways, showing its fan ring and cameras"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The REDMAGIC 12 Pro has the hardware you'd expect from a gaming phone: liquid cooling with a fan, shoulder triggers and an 8,400mAh battery. The compromises are easier to miss, and a couple of them could rule it out for you.
