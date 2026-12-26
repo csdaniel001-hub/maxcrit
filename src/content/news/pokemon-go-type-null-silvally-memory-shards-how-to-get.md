@@ -19,7 +19,7 @@ image_url: "https://lh3.googleusercontent.com/NCL1kW8htN12kfIOm8fpyJZVWEaScVG1eY
 image_source: "https://pokemongo.com/news/type-null-and-silvally"
 image_credit: "Pokémon / Nintendo / Creatures / GAME FREAK / Scopely Explore"
 image_alt: "Type: Null and Silvally on either side of the Pokémon GO Tour 2027 logo"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Pokémon GO is about to get a Pokémon that can be nearly anything. Type: Null and its evolution, Silvally, debut during Pokémon GO Tour: Alola in February 2027, and Silvally can change from Normal into any of the 17 other types.

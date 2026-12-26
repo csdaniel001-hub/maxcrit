@@ -19,7 +19,7 @@ image_url: "https://lh3.googleusercontent.com/t9DqxYgJ-rsBUB9SJUj0J-pqPSRw9jX5cg
 image_source: "https://pokemongo.com/news/communityday-january-2027-charcadet"
 image_credit: "Pokémon / Nintendo / Creatures / GAME FREAK / Scopely Explore"
 image_alt: "Pokémon GO Community Day artwork with Charcadet in front of snowy mountains"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Charcadet gets its own Community Day in Pokémon GO on Saturday, January 16, 2027. For three hours the little Fire type will be everywhere, and for longer than that it'll be far easier to evolve. If you're missing Armarouge or Ceruledge, this is your day.

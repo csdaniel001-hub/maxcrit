@@ -21,7 +21,7 @@ image_url: "https://avelta.no/assets/games/kopple/og.png?v=95f606323d"
 image_source: "https://avelta.no/press/"
 image_credit: "Avelta AS"
 image_alt: "Kopple artwork with domino creatures holding hands"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Every domino in Kopple has a small creature at each end, and its dots are eyes. Put two ends with the same number of eyes together and they hold hands. Your job is to link them all until every square on the board is covered.

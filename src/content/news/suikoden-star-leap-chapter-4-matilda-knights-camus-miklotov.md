@@ -21,7 +21,7 @@ image_url: "https://www.konami.com/games/suikoden/star_leap/s/images/sns_suikode
 image_source: "https://www.konami.com/games/suikoden/star_leap/us/en-us/story/chap_4"
 image_credit: "Konami Digital Entertainment"
 image_alt: "Suikoden STAR LEAP key art with the hero and companions under cherry trees"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If Suikoden II is your game, Chapter 4 of STAR LEAP was made with you in mind. Konami has revealed the story and cast on its English site, and it goes straight to Rockaxe Castle, home of the Matilda Knights. This article covers the setup of the chapter, so stop here if you want to go in fresh.

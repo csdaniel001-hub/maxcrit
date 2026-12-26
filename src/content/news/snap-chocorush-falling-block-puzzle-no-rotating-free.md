@@ -20,7 +20,7 @@ image_url: "https://snapchocorush.com/presskit/files/snapchocorush_key_art_en.pn
 image_source: "https://snapchocorush.com/presskit/en/"
 image_credit: "Little Chunk Studio"
 image_alt: "Snap! Chocorush key art with falling chocolate bars"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Falling-block games have asked the same question for forty years: which way do I turn this? Snap! Chocorush doesn't let you turn anything. Each piece is a chocolate bar, and you tap it on the way down to break off the squares that won't fit.

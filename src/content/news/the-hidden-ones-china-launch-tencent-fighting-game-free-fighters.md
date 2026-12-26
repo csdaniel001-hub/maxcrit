@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/d0/7a
 image_source: "https://apps.apple.com/cn/app/id6754126913"
 image_credit: "Tencent"
 image_alt: "Two fighters trading blows at night in The Hidden Ones"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Fighting games on phones usually hide a leveling system behind the fists. The Hidden Ones leaves it out of its duels, which is the best reason to pay attention to it. Tencent's 3D fighter, called 异人之下 at home, launched in mainland China on December 17 and is based on the comic 一人之下, known in English as The Outcast.
