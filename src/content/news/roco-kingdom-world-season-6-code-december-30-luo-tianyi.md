@@ -22,7 +22,7 @@ image_url: "https://img-tc.tapimg.com/market/images/1c6fbb0d0192930589b98816784f
 image_source: "https://www.taptap.cn/forum/g228326?type=official"
 image_credit: "Tencent"
 image_alt: "Roco Kingdom: World artwork with a purple dragon and two trainers"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Tencent's creature-catching game Roco Kingdom: World (洛克王国：世界) gets its sixth season on New Year's Eve. There's a free code to use before then:

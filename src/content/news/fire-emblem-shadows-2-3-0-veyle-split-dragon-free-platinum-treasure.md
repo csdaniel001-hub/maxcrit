@@ -21,7 +21,7 @@ image_url: "https://i.ytimg.com/vi/oYQkXf9xl04/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=oYQkXf9xl04"
 image_credit: "Nintendo / Intelligent Systems"
 image_alt: "Fire Emblem Shadows Split Dragon Season Pass art with Veyle"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you've let Fire Emblem Shadows slide, this is a good week to open it again. Version 2.3.0 hands out a Platinum Treasure for each of seven log-ins, and it's not only for beginners.

@@ -22,7 +22,7 @@ image_url: "https://play-lh.googleusercontent.com/H4RgXh_SenaZtQkh20npFAV8fWsiZf
 image_source: "https://play.google.com/store/apps/details?id=com.genmugame.warpknights"
 image_credit: "Genmugame"
 image_alt: "Warp Knights: Tower Offense artwork with a squad of Operatives"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 In most tower defense games you build the wall. In Warp Knights: Tower Offense, you're the one who has to get through it.

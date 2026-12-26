@@ -21,7 +21,7 @@ image_url: "https://i.ytimg.com/vi/EhLFuesdALE/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=EhLFuesdALE"
 image_credit: "Shift Up / Level Infinite"
 image_alt: "GODDESS OF VICTORY: NIKKE New Year Special Livestream art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 NIKKE saves its big New Year news for one show, and this year's is on Sunday, December 27. New Year Messages from the Ark streams on the game's [YouTube channel](https://www.youtube.com/watch?v=EhLFuesdALE).

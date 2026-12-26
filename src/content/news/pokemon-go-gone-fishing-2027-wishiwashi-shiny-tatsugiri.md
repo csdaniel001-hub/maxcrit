@@ -19,7 +19,7 @@ image_url: "https://lh3.googleusercontent.com/NWr8Iy0Oru3Vh0DSN--snAKL3_rCS5OV15
 image_source: "https://pokemongo.com/news/gone-fishing-2027"
 image_credit: "Pokémon / Nintendo / Creatures / GAME FREAK / Scopely Explore"
 image_alt: "Pokémon GO Gone Fishing event art with Wishiwashi"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Wishiwashi is tiny alone and terrifying in a crowd, so it makes sense that you can't catch it by yourself. The fish makes its Pokémon GO debut in Party Play encounters during Gone Fishing, which means you'll want at least one friend with you.

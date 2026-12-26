@@ -22,7 +22,7 @@ image_url: "https://i3.gamebiz.jp/media/dcc55fad-6443-407b-8d12-c92fd739aa59.jpg
 image_source: "https://gamebiz.jp/news/437166"
 image_credit: "SUNRISE/PROJECT L-GEASS"
 image_alt: "Code Geass: Orders from Zero key art with Zero in his mask"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Zero has a message for you, and it's in code. That's the idea behind コードギアス 反逆のルルーシュ ゼロからの指令, or Code Geass: Orders from Zero, which came out in Japan on December 24.
