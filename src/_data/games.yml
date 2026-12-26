@@ -1503,7 +1503,7 @@ grisaia-s100:
   name: "グリザイア 集結の百果"
   publisher: "Frontwing / CLYRE / GOOD SMILE COMPANY"
   official: "https://grisaia-s100.com/"
-  status: "Live on iOS in Japan"
+  status: "Live on iOS and Android in Japan"
   noicon: true
 dc-dark-legion:
   name: "DC: Dark Legion"
@@ -1696,4 +1696,11 @@ sd-gundam-g-generation-eternal:
   official: "https://gget.ggame.jp/en/"
   appstore: "https://apps.apple.com/us/app/sd-gundam-g-generation-eternal/id6692615881"
   status: "Live"
+  noicon: true
+resale-kingdom:
+  name: "Resale Kingdom"
+  publisher: "The Prince Pixel Lab"
+  official: "https://seino-prince.com/en/games/lab01"
+  appstore: "https://apps.apple.com/us/app/lab-01-resale-kingdom/id6849516029"
+  status: "Live on iPhone and iPad"
   noicon: true

@@ -6,3 +6,6 @@ Verified: iOS service start December 21 (site says 21:00, no time zone stated, s
 "Yuuji Kazami" is the romanisation used in the series' official English releases; the site itself shows only 風見雄二.
 Not stated on the site: company roles, how rewards are delivered. Recheck when Android goes live.
 Image: the site's og:image, candidate.
+
+## 2026-12-26
+Rechecked against the official news list: Android service from December 24, Android-only free pack until 12/31 23:59 JST (contents not listed in the notice), all pre-registration rewards confirmed.

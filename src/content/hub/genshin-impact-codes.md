@@ -1,7 +1,7 @@
 ---
 title: 'Genshin Impact codes (December 2026): every reported code and reward'
 seo_title: 'Genshin Impact codes: December 2026 rewards'
-summary: Five Genshin Impact codes with no published end date, their rewards and redemption steps; the Version 7.3 livestream codes expired on December 7.
+summary: Six Genshin Impact codes, their rewards and how to redeem them. TsaritsasCallToArms gives 40 Primogems and works until January 15, 2027.
 keyword: Genshin Impact codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -15,6 +15,8 @@ titles:
 - genshin-impact
 updated_at: '2026-12-11T23:21:03Z'
 sources:
+- title: "HoYoverse: Event Now Available: Tsaritsa's Call to Arms (December 16, 2026)"
+  url: https://genshin.hoyoverse.com/en/news/detail/167688
 - title: 'Genshin Impact (official X): Version 7.3 Special Program codes and deadline'
   url: https://x.com/GenshinImpact/status/2128836742530666818
   primary: true
@@ -27,7 +29,8 @@ sources:
 - title: hoyolab.com
   url: https://www.hoyolab.com/article/47478244?reply=1
 tldr:
-- <b>5 codes</b> with no published end date are on the list, including two worth 60 Primogems each.
+- <b>TsaritsasCallToArms</b> gives 40 Primogems and works until January 15 at 15:59 UTC.
+- Two more codes on the list are worth 60 Primogems each.
 - The three 7.3 livestream codes expired on December 7 at 04:00 UTC.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/genshin-impact-codes.jpg"
@@ -37,21 +40,22 @@ image_credit: "HoYoverse"
 image_alt: "Official App Store screenshot of Genshin Impact"
 image_status: "candidate"
 ---
-The three Version 7.3 livestream codes expired on December 7, so the list below is the five codes with no published end date. HoYoverse adds new codes with Version 7.3 on December 16 and its events.
+Start with `TsaritsasCallToArms`, which HoYoverse released with Version 7.3 on December 16. It gives 40 Primogems, and it's the only code here with a published end date. The event it belongs to closed on December 21, but the code works until January 15 at 15:59 UTC.
 
-The list was last compared against public trackers on December 12, 2026. Any code may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
+`TsaritsasCallToArms` was checked against HoYoverse's own notice on December 26, 2026. The other five were last compared against public trackers on December 12. Any code may have been deactivated or used up, or may be region-locked to another server. Paste them into Redeem Code in the game or on HoYoverse's gift page, keeping the capitals as shown.
 
 ## Latest Genshin Impact codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `TsaritsasCallToArms` | 40 Primogems; 3 Hero's Wit; 20,000 Mora | January 15, 2027, 15:59 UTC |
 | `AZHGG7H2ZQZS` | 10,000 Mora; 10 Adventurer’s Experience; 5 Fine Enhancement Ore; 5 Jueyun Chili Chicken; 5 Stir-Fried Fish Noodles | No end date given |
 | `POYMANSXF877` | 20 Primogems; 160 Geode of Replication | No end date given |
 | `QYJWFB784MFL` | 60 Primogems; 5 Adventurer’s Experience | No end date given |
 | `CDOF4X83H7X2` | 10,000 Mora; 10 Adventurer’s Experience; 5 Fine Enhancement Ore; 5 Stir-Fried Fish Noodles; 5 Jueyun Chili Chicken | No end date given |
 | `PJ2KEBRAYSRM` | 60 Primogems; 5 Adventurer’s Experience | No end date given |
 
-None of these five has a published end date.
+The three Version 7.3 livestream codes expired on December 7.
 
 ## How to use this list
 
