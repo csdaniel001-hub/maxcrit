@@ -1741,3 +1741,16 @@ calico:
   official: "https://store.epicgames.com/p/calico-android-83faf9"
   status: "Live on the Epic Games Store"
   noicon: true
+sanguozhi-wangdao-tianxia:
+  name: "三国志：王道天下"
+  publisher: "Bilibili"
+  official: "https://game.bilibili.com/sgz/tycs/"
+  appstore: "https://apps.apple.com/cn/app/id6758007435"
+  status: "Live in mainland China"
+  noicon: true
+brotato-china:
+  name: "Brotato (土豆兄弟, China)"
+  publisher: "Hangzhou Xingfan"
+  appstore: "https://apps.apple.com/cn/app/id1672897666"
+  status: "Live in mainland China"
+  noicon: true
