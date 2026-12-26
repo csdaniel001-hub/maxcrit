@@ -1704,3 +1704,40 @@ resale-kingdom:
   appstore: "https://apps.apple.com/us/app/lab-01-resale-kingdom/id6849516029"
   status: "Live on iPhone and iPad"
   noicon: true
+burn-nor-blaze:
+  name: "Burn Nor Blaze"
+  publisher: "KURO GAMES"
+  official: "https://burnnorblaze.kurogames.com/en/"
+  status: "Pre-registration open"
+  noicon: true
+wobbly-life:
+  name: "Wobbly Life"
+  publisher: "Curve Digital"
+  appstore: "https://apps.apple.com/us/app/wobbly-life/id6764310415"
+  status: "Live; China version January 28, 2027"
+  noicon: true
+lineage-bloodline-china:
+  name: "天堂：血统 (Lineage, China)"
+  publisher: "Tencent"
+  appstore: "https://apps.apple.com/cn/app/id6756477120"
+  status: "Launches January 6, 2027 in China"
+  noicon: true
+bonkers:
+  name: "BONKERS"
+  publisher: "Cloudberrix"
+  appstore: "https://apps.apple.com/us/app/bonkers/id6809127723"
+  status: "Live on iOS"
+  noicon: true
+assoluto-racing-2:
+  name: "Assoluto Racing 2"
+  publisher: "Infinity Vector"
+  appstore: "https://apps.apple.com/ca/app/id6503110149"
+  googleplay: "https://play.google.com/store/apps/details?id=com.infinityvector.assolutoracing2"
+  status: "Early access in five countries"
+  noicon: true
+calico:
+  name: "Calico"
+  publisher: "Whitethorn Games"
+  official: "https://store.epicgames.com/p/calico-android-83faf9"
+  status: "Live on the Epic Games Store"
+  noicon: true

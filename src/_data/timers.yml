@@ -164,3 +164,4 @@
 - { label: "Stella Sora: Snowish Nazuna banner ends", game: stella-sora, ends: "2027-01-12T02:59:00Z", url: "/news/stella-sora-2-3-snowish-nazuna-banner-free-tickets-curtain-call.html", kind: banner }
 - { label: "Genshin Impact: code TsaritsasCallToArms (40 Primogems) expires", game: genshin-impact, ends: "2027-01-15T15:59:00Z", url: "/hub/codes/genshin-impact-codes.html", kind: claim }
 - { label: "Grisaia (Japan): free Android pack claim ends", game: grisaia-s100, ends: "2026-12-31T14:59:00Z", url: "/news/grisaia-mobile-game-ios-japan-launch-android-delayed-pre-registration-rewards.html", kind: claim }
+- { label: "Calico free on Epic Games Store mobile", game: calico, ends: "2026-12-31T16:00:00Z", url: "/news/calico-free-epic-games-store-mobile-december-31.html", kind: claim }
