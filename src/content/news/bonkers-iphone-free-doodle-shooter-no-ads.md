@@ -19,7 +19,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/01/57
 image_source: "https://apps.apple.com/us/app/bonkers/id6809127723"
 image_credit: "Cloudberrix"
 image_alt: "BONKERS ship fighting The Bighead, a purple one-eyed boss with a crown"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Free games with no catch are rare on the App Store, and BONKERS is one of them. The whole game is unlocked from the start: every level, every ship, no ads, no energy timer and no account. It came out on December 23 from Cloudberrix, and it's smaller than a handful of photos.

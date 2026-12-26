@@ -18,7 +18,7 @@ image_url: "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3
 image_source: "https://store.epicgames.com/p/calico-android-83faf9"
 image_credit: "Whitethorn Games / Peachy Keen Games"
 image_alt: "Calico key art with a pink-haired girl surrounded by cats and forest animals"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Calico, a cozy game about running a cat café in a village of magical girls, is this week's free game on the Epic Games Store for phones. It normally costs $4.99. Claim it by December 31 at 16:00 UTC and it's yours to keep.

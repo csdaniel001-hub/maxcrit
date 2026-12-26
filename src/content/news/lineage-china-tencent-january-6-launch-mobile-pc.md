@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/df/96/77
 image_source: "https://apps.apple.com/cn/app/id6756477120"
 image_credit: "NCSOFT / Tencent"
 image_alt: "Red-haired swordsman beside a crowded castle battle in 天堂：血统"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 One of Korea's biggest MMORPGs is about to get another run in China. 天堂：血统 opens there on January 6, 2027, with Tencent as publisher. It's the Chinese version of NCSoft's Lineage M, and you can move between phone and PC on the same character.

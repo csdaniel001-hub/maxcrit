@@ -16,7 +16,7 @@ image_url: "https://fastcdn.hoyoverse.com/content-v2/nap/168478/cd8e2e0f26fbbeb2
 image_source: "https://zenless.hoyoverse.com/en-us/news/168478"
 image_credit: "HoYoverse"
 image_alt: "Zenless Zone Zero 3.5 special program poster: December 30, 19:30 (UTC+8)"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Zenless Zone Zero will show off Version 3.5, In Our Times, on Wednesday, December 30 at 11:30 UTC. HoYoverse will share an exclusive redemption code during the show, so it's worth keeping an eye on even if you skip the rest.

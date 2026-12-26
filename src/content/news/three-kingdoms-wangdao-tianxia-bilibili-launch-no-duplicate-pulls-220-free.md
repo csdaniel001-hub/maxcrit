@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/08/43/74
 image_source: "https://apps.apple.com/cn/app/id6758007435"
 image_credit: "Bilibili / KOEI TECMO GAMES"
 image_alt: "Zhao Yun in armor beside armies marching on a city in 三国志：王道天下"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Pulling a duplicate of a general you already own is one of the oldest frustrations in Three Kingdoms strategy games. Bilibili's new one, 三国志：王道天下 (roughly "Three Kingdoms: The Kingly Way"), tries to get rid of it. The game launched in mainland China on December 24 with an official license from Koei Tecmo.

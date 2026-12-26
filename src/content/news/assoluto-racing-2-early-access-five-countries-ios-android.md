@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c6/0a/8b
 image_source: "https://apps.apple.com/ca/app/id6503110149"
 image_credit: "Infinity Vector"
 image_alt: "Mazda Roadster racing alongside a white coupe in Assoluto Racing 2"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Assoluto Racing earned its fans by taking driving seriously, with real cars, real tracks and tuning that changes how a car behaves. Ten years on, the sequel is here, at least for some. Assoluto Racing 2 opened in early access on iOS and Android just before Christmas.

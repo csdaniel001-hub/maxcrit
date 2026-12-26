@@ -19,7 +19,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/62/c0
 image_source: "https://apps.apple.com/cn/app/id1672897666"
 image_credit: "Blobfish / Hangzhou Xingfan"
 image_alt: "Brotato heroes and three combat scenes from the Chinese mobile edition"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 What if you didn't have to choose just one potato? The Chinese mobile edition of Brotato, 土豆兄弟, has added a mode that fuses several heroes into a single fighter. It arrived with the holiday update on December 21, and it's a beta, so expect some rough edges.

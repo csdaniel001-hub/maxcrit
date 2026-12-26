@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/28/be
 image_source: "https://apps.apple.com/cn/app/id6827376919"
 image_credit: "RubberBandGames / Xiamen Kuaibaoyou"
 image_alt: "Wobbly Life character in explorer gear beside a jungle scene with a jeep, from the Chinese App Store"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Your grandma has had enough and throws you out of the house. That's how Wobbly Life begins, and from January 28, 2027, players in mainland China can live it on their phones. The local version is called 晃晃人生, and the Chinese App Store lists it as free.

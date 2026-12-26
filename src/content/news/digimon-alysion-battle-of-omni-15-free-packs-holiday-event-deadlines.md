@@ -20,7 +20,7 @@ image_url: "https://www.digimon-alysion.com/ogp.jpg"
 image_source: "https://www.digimon-alysion.com/en/news/015.php"
 image_credit: "Akiyoshi Hongo, Toei Animation / BANDAI"
 image_alt: "Digimon Alysion key art with tamers and their Digimon partners"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Omnimon has arrived in Digimon Alysion, Bandai's free card game for phones. The new Battle of Omni set, BD-05, came out on December 23, and the game is running a worldwide challenge that can give every player 15 free packs of it. That challenge ends first, so start there.

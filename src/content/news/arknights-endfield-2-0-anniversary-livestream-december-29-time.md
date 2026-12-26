@@ -17,7 +17,7 @@ image_url: "https://i.ytimg.com/vi/-VuvS4nX5qs/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=-VuvS4nX5qs"
 image_credit: "GRYPHLINE"
 image_alt: "Arknights: Endfield 2.0 The Pallid's End special program card, December 29, 19:30"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Arknights: Endfield turns one soon, and its biggest update so far is coming with it. The Anniversary Celebration and Version 2.0 Preview Special Program airs on Tuesday, December 29 at 11:30 UTC on the game's YouTube channel. The new version is called The Pallid's End.

@@ -22,7 +22,7 @@ image_url: "https://burnnorblaze.kurogames.com/assets/static-9a5d3208.webp"
 image_source: "https://burnnorblaze.kurogames.com/en/"
 image_credit: "KURO GAMES"
 image_alt: "Burn Nor Blaze characters facing a giant boss crackling with purple lightning"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The studio behind Wuthering Waves wants you to bring friends this time. Burn Nor Blaze (不完全燃烧 in Chinese) is Kuro Games' first multiplayer action game, and it's built around teams of four taking down enormous bosses. Its first technical test began in China on December 25, and pre-registration is open worldwide.
