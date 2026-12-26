@@ -77,8 +77,8 @@ For December Community Day, evolving the featured Pokémon between Saturday 9:00
 | January 5 to January 11 | Winter Marathon: Warming Up |
 | January 6 to February 2 | Shadow Palkia in Shadow Raids (Shadow Dialga until January 5) |
 | Saturday, January 9 | Super Mega Raid Day |
-| Saturday, January 16 | Community Day |
-| January 19 to January 25 | Gone Fishing |
+| Saturday, January 16 | Community Day: Charcadet ([guide]({{ '/news/pokemon-go-charcadet-community-day-january-16-armarouge-ceruledge.html' | rel }})) |
+| January 19 to January 25 | Gone Fishing: Wishiwashi debut and Shiny Tatsugiri |
 | Saturday, January 23 | Max Battle Day |
 | Saturday, January 30 | Super Mega Raid Day |
 | Saturday, February 6 | Community Day |

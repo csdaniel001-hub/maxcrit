@@ -1754,3 +1754,24 @@ brotato-china:
   appstore: "https://apps.apple.com/cn/app/id1672897666"
   status: "Live in mainland China"
   noicon: true
+the-hidden-ones:
+  name: "The Hidden Ones (异人之下)"
+  publisher: "Tencent"
+  official: "https://yirenzhixia.qq.com/"
+  appstore: "https://apps.apple.com/cn/app/id6754126913"
+  status: "Live in mainland China"
+  noicon: true
+kopple:
+  name: "Kopple: Domino Puzzle"
+  publisher: "Avelta AS"
+  official: "https://avelta.no/kopple/"
+  appstore: "https://apps.apple.com/us/app/id6842949633"
+  status: "Live on iOS and Android"
+  noicon: true
+snap-chocorush:
+  name: "Snap! Chocorush"
+  publisher: "Little Chunk Studio"
+  official: "https://snapchocorush.com/"
+  appstore: "https://apps.apple.com/us/app/id6842755129"
+  status: "Live on iOS and Android"
+  noicon: true

@@ -41,6 +41,7 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - IndexNow (Bing and partners, not Google): after each successful upload the deploy runs `node lib/indexnow.js <previous commit>` and submits the pages whose source changed. The key is `site.indexnowKey`, served at `/<key>.txt`; it is public by design. To submit the whole sitemap once, run the deploy workflow by hand with "indexnow_all" ticked. The step never blocks a deploy.
 
 ## Publishing workflow
+- Every batch is a healthy mix of global topics (Daniel, 2026-12-26): global games lead, and regional releases (Chinese, Japanese, Korean) get one or two slots per batch, never a block of them. Verified regional stories beyond that wait for the next batches.
 - One build, commit and push per batch. Report a batch as "pushed, live in about 8 minutes", never as "live". At the start of the next batch, check the previous deploy once (`gh run list -L 1`) and fix it if it failed. Mira and Daniel confirm live pages in the browser.
 - Tier 3 pushes wait for Daniel's approval until the delegation criteria in the standard are met.
 - Standing rule (Daniel, 2026-12-03): Tier 1 and Tier 2 batches are pushed by Claude without waiting for Daniel's "push", once the build and `node lib/check.js` end with 0 errors; Daniel is told afterwards. Images still need Daniel's look: he approves them in chat (`image_status: approved` only after that), and a batch whose images he hasn't seen waits for him.
