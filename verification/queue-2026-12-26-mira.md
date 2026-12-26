@@ -14,7 +14,7 @@ Daniel's instruction the same day: a healthy mix of global topics, no blocks of 
 | The Hidden Ones (CN) | Published | |
 | Asphalt Legends | Duplicate | Christmas Spotlight and its dates are in our Shell and Snow season story |
 | Punishing: Gray Raven (CN) | Duplicate | The Chinese 7.0 patch, 愿你生于明日, is the version in our existing 7.0 story |
-| Roco Kingdom: World (CN) | Scheduled, first | Season 6 on December 31. Code 梦回童年 ends December 30 |
+| Roco Kingdom: World (CN) | Published in the afternoon batch | Season 6 on December 31. Code 梦回童年 ends December 30 |
 | Reverse: 1999 (CN) | Scheduled | Lead corrected: 湖的礼遇 guarantees two chosen 金纺锭 selectors within 60 pulls, one within 30. December 24 to January 11 |
 | Where Winds Meet (CN) | Scheduled | 3.0 confirmed on yysls.cn. Angle: the 红楼梦 crossover from December 27 |
 | Justice Mobile (CN) | Scheduled | 4.2.3 confirmed in the official TapTap notice |

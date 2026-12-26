@@ -167,3 +167,5 @@
 - { label: "Calico free on Epic Games Store mobile", game: calico, ends: "2026-12-31T16:00:00Z", url: "/news/calico-free-epic-games-store-mobile-december-31.html", kind: claim }
 - { label: "Digimon Alysion: 15 free BD-05 tickets challenge ends", game: digimon-alysion, ends: "2026-12-31T04:59:00Z", url: "/news/digimon-alysion-battle-of-omni-15-free-packs-holiday-event-deadlines.html", kind: claim }
 - { label: "Digimon Alysion: holiday event ends", game: digimon-alysion, ends: "2027-01-05T04:59:00Z", url: "/news/digimon-alysion-battle-of-omni-15-free-packs-holiday-event-deadlines.html", kind: event }
+- { label: "Roco Kingdom: World (China): code 梦回童年 ends", game: roco-kingdom-world, ends: "2026-12-30T16:00:00Z", url: "/news/roco-kingdom-world-season-6-code-december-30-luo-tianyi.html", kind: claim }
+- { label: "Roco Kingdom: World (China): egg event ends", game: roco-kingdom-world, ends: "2026-12-31T20:00:00Z", url: "/news/roco-kingdom-world-season-6-code-december-30-luo-tianyi.html", kind: event }
