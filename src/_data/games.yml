@@ -1477,7 +1477,6 @@ tougen-anki-crimson-inferno:
   googleplay: "https://play.google.com/store/apps/details?id=com.com2us.tougenanki.android.google.global.normal"
   steam: "https://store.steampowered.com/app/3779470/TOUGEN_ANKI_Crimson_Inferno/"
   status: "Live in Japan; Steam version coming soon"
-  noicon: true
 amenochi-hareonna:
   name: "Amenochi Hareonna"
   publisher: "GAME FREAK"
@@ -1490,7 +1489,6 @@ minecraft-dungeons:
   official: "https://www.minecraft.net/en-us/article/minecraft-dungeons-now-available-on-ios"
   appstore: "https://apps.apple.com/us/app/minecraft-dungeons/id6841177668"
   status: "Live on iOS"
-  noicon: true
 marfusha:
   name: "Marfusha"
   publisher: "PLAYISM"
@@ -1523,73 +1521,62 @@ wizardry-variants-daphne:
   appstore: "https://apps.apple.com/us/app/wizardry-variants-daphne/id1663423521"
   steam: "https://store.steampowered.com/app/2379740/Wizardry_Variants_Daphne/"
   status: "Live"
-  noicon: true
 majo:
   name: "MAJO - Apocalypse Tactics RPG"
   publisher: "DarkWind Ltd."
   official: "https://majo-official.com/en/"
   appstore: "https://apps.apple.com/us/app/majo-apocalypse-tactics-rpg/id6742809054"
   status: "Live"
-  noicon: true
 street-kart-racing:
   name: "Street Kart Racing"
   publisher: "Fat Cigar Productions"
   official: "https://www.streetkart.me/"
   appstore: "https://apps.apple.com/us/app/sk26-street-kart-racing-game/id727544019"
   status: "Live on iOS"
-  noicon: true
 bang-dream-our-notes:
   name: "BanG Dream! Our Notes"
   publisher: "Bilibili Game"
   official: "https://x.com/bangdreamon_EN"
   appstore: "https://apps.apple.com/us/app/bang-dream-our-notes/id6757695187"
   status: "Live"
-  noicon: true
 trickcal-chibi-go:
   name: "Trickcal: Chibi Go"
   publisher: "Bilibili Game"
   official: "https://trickcal.biligames.com/en/"
   appstore: "https://apps.apple.com/us/app/trickcal-chibi-go/id6479391944"
   status: "Live"
-  noicon: true
 the-ragnarok:
   name: "The Ragnarok"
   publisher: "Gravity Game Tech"
   official: "http://theragnaroksea.com/"
   appstore: "https://apps.apple.com/sg/app/the-ragnarok/id6575353957"
   status: "Live"
-  noicon: true
 skylore:
   name: "Skylore"
   publisher: "Titulum Enterprises"
   official: "https://forum.skylore.com/"
   appstore: "https://apps.apple.com/us/app/skylore-online/id6444102541"
   status: "Live"
-  noicon: true
 vampir:
   name: "VAMPIR"
   publisher: "Netmarble"
   official: "https://forum.netmarble.com/vampir_gb"
   appstore: "https://apps.apple.com/us/app/vampir/id6738163891"
   status: "Live"
-  noicon: true
 gigabash-mobile:
   name: "GigaBash Mobile"
   publisher: "Passion Republic Games"
   official: "https://passionrepublicgames.com/gigabash-mobile/"
   appstore: "https://apps.apple.com/us/app/gigabash-mobile/id6755032915"
   status: "Live"
-  noicon: true
 gundam-blitz-order:
   name: "Gundam Blitz Order"
-  noicon: true
   publisher: "Bandai Namco Entertainment"
   official: "https://gundam-blitzorder.ggame.jp/en/"
   appstore: "https://apps.apple.com/jp/app/id6809359760"
   status: "Pre-registration open, no release date"
 restory-chill-repair-shop:
   name: "ReStory: Chill Repair Shop"
-  noicon: true
   publisher: "tinyBuild"
   appstore: "https://apps.apple.com/us/app/restory-chill-repair-shop/id6831212598"
   googleplay: "https://play.google.com/store/apps/details?id=com.tinybuild.restory"
@@ -1616,14 +1603,12 @@ zoominoes:
   status: "Live"
 hololive-dreams:
   name: "hololive Dreams"
-  noicon: true
   publisher: "QualiArts / COVER"
   appstore: "https://apps.apple.com/us/app/hololive-dreams/id6756641249"
   googleplay: "https://play.google.com/store/apps/details?id=game.qualiarts.hololive.dreams.com"
   status: "Live"
 frostpunk-beyond-the-ice:
   name: "Frostpunk: Beyond the Ice"
-  noicon: true
   publisher: "Com2uS"
   appstore: "https://apps.apple.com/ph/app/frostpunk-beyond-the-ice/id6450759796"
   status: "Closing January 27, 2027"
@@ -1653,14 +1638,12 @@ arthdal-chronicles:
   appstore: "https://apps.apple.com/us/app/arthdal-chronicles/id1639287909"
   googleplay: "https://play.google.com/store/apps/details?id=com.netmarble.arthdal"
   status: "Pre-registration open, App Store date February 25, 2027"
-  noicon: true
 ark-liberation:
   name: "Ark Liberation"
   publisher: "KEMCO"
   official: "https://www.kemco.jp/game/arkchronicle/en/"
   appstore: "https://apps.apple.com/us/app/rpg-ark-liberation/id6776096156"
   status: "Pre-order, expected January 7, 2027"
-  noicon: true
 rainbow-six-mobile:
   name: "Rainbow Six Mobile"
   publisher: "Ubisoft"
@@ -1674,14 +1657,12 @@ miside:
   appstore: "https://apps.apple.com/us/app/miside/id6464297796"
   googleplay: "https://play.google.com/store/apps/details?id=com.aihasto.miside.android"
   status: "Pre-registration open, App Store date January 6, 2027"
-  noicon: true
 medabots-s:
   name: "Medabots S"
   publisher: "Imagineer"
   official: "https://medarotsha.jp/ms/"
   appstore: "https://apps.apple.com/us/app/medabots-s/id6784058691"
   status: "Pre-registration open, App Store date January 21, 2027"
-  noicon: true
 snk-crossover:
   name: "SNK Crossover"
   publisher: "INDEXG"
@@ -1689,21 +1670,18 @@ snk-crossover:
   appstore: "https://apps.apple.com/jp/app/id6779082914"
   googleplay: "https://play.google.com/store/apps/details?id=com.indexg.snkcoagp"
   status: "Live in Japan"
-  noicon: true
 sd-gundam-g-generation-eternal:
   name: "SD Gundam G Generation ETERNAL"
   publisher: "Bandai Namco Entertainment"
   official: "https://gget.ggame.jp/en/"
   appstore: "https://apps.apple.com/us/app/sd-gundam-g-generation-eternal/id6692615881"
   status: "Live"
-  noicon: true
 resale-kingdom:
   name: "Resale Kingdom"
   publisher: "The Prince Pixel Lab"
   official: "https://seino-prince.com/en/games/lab01"
   appstore: "https://apps.apple.com/us/app/lab-01-resale-kingdom/id6849516029"
   status: "Live on iPhone and iPad"
-  noicon: true
 burn-nor-blaze:
   name: "Burn Nor Blaze"
   publisher: "KURO GAMES"
@@ -1715,26 +1693,22 @@ wobbly-life:
   publisher: "Curve Digital"
   appstore: "https://apps.apple.com/us/app/wobbly-life/id6764310415"
   status: "Live; China version January 28, 2027"
-  noicon: true
 lineage-bloodline-china:
   name: "天堂：血统 (Lineage, China)"
   publisher: "Tencent"
   appstore: "https://apps.apple.com/cn/app/id6756477120"
   status: "Launches January 6, 2027 in China"
-  noicon: true
 bonkers:
   name: "BONKERS"
   publisher: "Cloudberrix"
   appstore: "https://apps.apple.com/us/app/bonkers/id6809127723"
   status: "Live on iOS"
-  noicon: true
 assoluto-racing-2:
   name: "Assoluto Racing 2"
   publisher: "Infinity Vector"
   appstore: "https://apps.apple.com/ca/app/id6503110149"
   googleplay: "https://play.google.com/store/apps/details?id=com.infinityvector.assolutoracing2"
   status: "Early access in five countries"
-  noicon: true
 calico:
   name: "Calico"
   publisher: "Whitethorn Games"
@@ -1747,31 +1721,26 @@ sanguozhi-wangdao-tianxia:
   official: "https://game.bilibili.com/sgz/tycs/"
   appstore: "https://apps.apple.com/cn/app/id6758007435"
   status: "Live in mainland China"
-  noicon: true
 brotato-china:
   name: "Brotato (土豆兄弟, China)"
   publisher: "Hangzhou Xingfan"
   appstore: "https://apps.apple.com/cn/app/id1672897666"
   status: "Live in mainland China"
-  noicon: true
 the-hidden-ones:
   name: "The Hidden Ones (异人之下)"
   publisher: "Tencent"
   official: "https://yirenzhixia.qq.com/"
   appstore: "https://apps.apple.com/cn/app/id6754126913"
   status: "Live in mainland China"
-  noicon: true
 kopple:
   name: "Kopple: Domino Puzzle"
   publisher: "Avelta AS"
   official: "https://avelta.no/kopple/"
   appstore: "https://apps.apple.com/us/app/id6842949633"
   status: "Live on iOS and Android"
-  noicon: true
 snap-chocorush:
   name: "Snap! Chocorush"
   publisher: "Little Chunk Studio"
   official: "https://snapchocorush.com/"
   appstore: "https://apps.apple.com/us/app/id6842755129"
   status: "Live on iOS and Android"
-  noicon: true

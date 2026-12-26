@@ -568,3 +568,6 @@ html[data-gz] body .hz-rt small{white-space:normal;text-overflow:clip}
 
 /* In-article images ({% figure n %}) */
 .mc-fig{margin:26px 0}.mc-fig img{display:block;width:100%;height:auto;border:1px solid var(--line)}.mc-fig figcaption{margin-top:8px;font-size:13px;line-height:1.45;color:var(--mut)}.mc-fig-cr{font:500 11px var(--mono);letter-spacing:.03em;white-space:nowrap}.mc-fig-cr a{color:inherit}
+
+/* Games without an app icon: a letter tile keeps the list columns aligned */
+html[data-gz] body .mx-rel .mx-ph{display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:44px;height:44px;background:#17232f!important;color:#cfe0f2!important;font:700 20px/1 'Barlow',sans-serif}
