@@ -19,7 +19,7 @@ image_url: "https://prcdn.freetls.fastly.net/release_image/14827/9969/14827-9969
 image_source: "https://prtimes.com/main/html/rd/p/000009969.000014827.html"
 image_credit: "BanG Dream! Project"
 image_alt: "Dream Festival card art of Kokoro Tsurumaki in Girls Band Party"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Girls Band Party saves one of its biggest gachas for New Year's Eve. In the Japanese version, the Dream Festival opens on December 31 at 15:00 Japan time (06:00 UTC) with six featured members.

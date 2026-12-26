@@ -21,7 +21,7 @@ image_url: "https://assets.arkpedia.net/arkpedia/arkpedia-image-assets/7631e563f
 image_source: "https://www.arkpedia.net/events/[Rerun]%20Act%20or%20Die%20Rerun"
 image_credit: "Hypergryph / Yostar"
 image_alt: "Arknights Dithyramb Unending Rerun banner art with Tragodia"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Miss.Christine is a cat, a 5-star Caster and free, which is reason enough to come back to Arknights this week. The Act or Die rerun opened on the Global server on December 26, and she's yours once you clear AD-4.

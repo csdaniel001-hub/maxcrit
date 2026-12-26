@@ -22,7 +22,7 @@ image_url: "https://i.ytimg.com/vi/FHZ6eWB0rRw/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=FHZ6eWB0rRw"
 image_credit: "Level Infinite / TiMi Studio Group / HMCH"
 image_alt: "Liang in his Legend of Hei skin in Honor of Kings"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you have Honor of Kings on your phone, open it this weekend. Liang's skin from the Legend of Hei collaboration is free on December 26 and 27, and logging in is all it takes.
