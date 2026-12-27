@@ -728,7 +728,7 @@ monster-hunter-rise:
   official: "https://help.netflix.com/en/node/728129439873636"
   appstore: "https://apps.apple.com/us/app/monster-hunter-rise-netflix/id6740350229"
   googleplay: "https://play.google.com/store/apps/details?id=com.netflix.NGP.MonsterHunterRise"
-  status: "Live"
+  status: "Leaving Netflix on December 29, 2026"
 shard-squad:
   name: "Shard Squad"
   publisher: "Nuntius Games"
@@ -1806,3 +1806,14 @@ heaven-burns-red:
   official: "https://heaven-burns-red.com/"
   appstore: "https://apps.apple.com/us/app/heaven-burns-red/id6630372362"
   status: "Live"
+crazy-park:
+  name: "Crazy Park"
+  publisher: "RUSHEIGHT"
+  status: "In development; closed beta planned for the first half of 2027"
+  noicon: true
+angry-birds-classic-returns:
+  name: "愤怒的小鸟：经典归来 (Angry Birds, China)"
+  publisher: "Rovio / Kingsoft Shiyou"
+  official: "https://www.taptap.cn/app/35"
+  status: "Launches in mainland China on December 30, 2026"
+  noicon: true

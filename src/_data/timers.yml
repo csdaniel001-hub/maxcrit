@@ -179,3 +179,4 @@
 - { label: "Granblue Fantasy: daily free-pull roulette ends", game: granblue-fantasy, ends: "2027-01-04T19:59:00Z", url: "/news/granblue-fantasy-fes-2026-shangri-la-frontier-shaman-king-2027.html", kind: claim }
 - { label: "Heaven Burns Red (Japan): cheat mode ends", game: heaven-burns-red, ends: "2027-01-11T14:59:00Z", url: "/news/heaven-burns-red-final-chapter-march-2027-cheat-mode.html", kind: event }
 - { label: "Heaven Burns Red (Japan): 1,000 Quartz missions end", game: heaven-burns-red, ends: "2027-02-28T01:59:00Z", url: "/news/heaven-burns-red-final-chapter-march-2027-cheat-mode.html", kind: claim }
+- { label: "Puzzle & Dragons (Japan): Naruto crossover ends", game: puzzle-and-dragons, ends: "2027-01-11T00:59:00Z", url: "/news/puzzle-and-dragons-naruto-collab-free-team-7-japan.html", kind: event }

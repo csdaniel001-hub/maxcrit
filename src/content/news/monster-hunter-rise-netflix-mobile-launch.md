@@ -30,6 +30,8 @@ image_alt: "Official App Store screenshot of MONSTER HUNTER RISE NETFLIX"
 image_status: "candidate"
 ---
 
+*Update, December 27: the game [leaves Netflix on December 29](/news/monster-hunter-rise-leaving-netflix-december-29-wwe-2k25.html).*
+
 Capcom's Monster Hunter Rise is now available on phones and tablets through Netflix Games. The mobile edition brings the main game's hunt-and-craft loop to iPhone, iPad and Android devices, with access included in an active Netflix subscription.
 
 The essential gameplay is unchanged in concept: take on quests, hunt monsters, collect materials and craft weapons and armor. The mobile version supports solo hunts and online co-op with up to three other players. The mobile version has redesigned weapon-specific touch controls, a Recovery Button that selects a suitable item based on your hunter’s health and status, and access through progression to previously paid or time-limited Challenge and Event Quests. RPG Site reports that the release includes the base game's title updates, including Crimson Glow Valstrax.
