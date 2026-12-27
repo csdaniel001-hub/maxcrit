@@ -173,3 +173,9 @@
 - { label: "Arknights: Tragodia banner and Act or Die store close", game: arknights, ends: "2027-01-09T10:59:00Z", url: "/news/arknights-act-or-die-rerun-miss-christine-tragodia-deadlines.html", kind: banner }
 - { label: "Love and Deepspace: code LADSHAPPY3RD ends", game: love-and-deepspace, ends: "2027-01-20T15:59:00Z", url: "/news/love-and-deepspace-3rd-anniversary-220-free-pulls-code-to-silvered-years.html", kind: claim }
 - { label: "One Piece Treasure Cruise: 2027 Celebration Super Sugo-Fest ends", game: one-piece-treasure-cruise, ends: "2027-02-20T02:59:00Z", url: "/news/one-piece-treasure-cruise-2027-celebration-free-pulls-loki-straw-hats.html", kind: banner }
+- { label: "NIKKE: five New Year codes expire", game: nikke, ends: "2027-01-27T14:59:00Z", url: "/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html", kind: claim }
+- { label: "NIKKE: Dorothy: Goddess banner ends", game: nikke, ends: "2027-01-21T19:59:59Z", url: "/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html", kind: banner }
+- { label: "STRIKE WORLD: 5 free orbs", game: strike-world, ends: "2027-01-21T23:59:00Z", url: "/news/strike-world-relaunch-monster-strike-asia-pacific-free-orbs.html", kind: claim }
+- { label: "Granblue Fantasy: daily free-pull roulette ends", game: granblue-fantasy, ends: "2027-01-04T19:59:00Z", url: "/news/granblue-fantasy-fes-2026-shangri-la-frontier-shaman-king-2027.html", kind: claim }
+- { label: "Heaven Burns Red (Japan): cheat mode ends", game: heaven-burns-red, ends: "2027-01-11T14:59:00Z", url: "/news/heaven-burns-red-final-chapter-march-2027-cheat-mode.html", kind: event }
+- { label: "Heaven Burns Red (Japan): 1,000 Quartz missions end", game: heaven-burns-red, ends: "2027-02-28T01:59:00Z", url: "/news/heaven-burns-red-final-chapter-march-2027-cheat-mode.html", kind: claim }

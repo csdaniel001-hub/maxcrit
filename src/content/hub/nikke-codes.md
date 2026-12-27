@@ -1,7 +1,7 @@
 ---
-title: 'Goddess of Victory: NIKKE codes (December 2026): active and expired codes'
-seo_title: 'Goddess of Victory: NIKKE codes: December 2026 rewards'
-summary: 'Goddess of Victory: NIKKE codes for December 2026: which anniversary codes have ended, how to redeem the next CD key and why a code fails.'
+title: 'Goddess of Victory: NIKKE codes (January 2027): five active codes'
+seo_title: 'NIKKE codes (January 2027): 10 Advanced Recruit Vouchers'
+summary: 'Five NIKKE codes from the New Year livestream give 10 Advanced Recruit Vouchers until January 27. See every reward and how to redeem a CD key.'
 keyword: 'Goddess of Victory: NIKKE codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,8 +13,13 @@ platforms:
 - pc
 titles:
 - nikke
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-27T16:33:51Z'
 sources:
+- title: 'NIKKE on X: New Year Special Livestream rewards'
+  url: https://x.com/NIKKE_en/status/2137142034402324489
+  primary: true
+- title: 'Inven Global: rewards of each code'
+  url: https://www.invenglobal.com/articles/30500/nikke-reveals-dorothy-goddess-and-at-least-115-new-year-pulls
 - title: keygold.gg
   url: https://keygold.gg/blog/detail/goddess-of-victory-nikke-latest-codes
 - title: animonlifeofficial.com
@@ -24,9 +29,9 @@ sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/nikke/codes/
 tldr:
-- <b>No codes</b> are reported as active on December 1, 2026; the anniversary codes have all ended.
-- New CD keys usually arrive through NIKKE's official X account and livestreams.
-- Some codes may already be deactivated, used up or region-locked.
+- <b>Five codes</b> are active, all from the December 27 New Year livestream.
+- Together they give 10 Advanced Recruit Vouchers plus upgrade materials.
+- They expire on January 27, 2027, at 14:59 UTC.
 image: "/assets/img/nikke-codes.jpg"
 image_url: "https://nikke-en.com/pc/ossweb-img/og_image.jpg"
 image_source: "https://nikke-en.com/"
@@ -35,13 +40,19 @@ image_alt: "Official Goddess of Victory: NIKKE key visual"
 image_status: "candidate"
 ---
 
-The fourth-anniversary codes have run their course: the last of them, NIKKENOWAND4EVER and 4ANNIVVICTORY, ended on November 30 and December 1. As of December 1, 2026, public trackers list no working NIKKE codes, so this page keeps the redemption steps ready for the next one.
-
-When a new key arrives, it may be deactivated early, region-locked to a server you don't play on or capped by a claim limit, so redeem it quickly and keep the capitals exactly as shown.
+NIKKE's New Year livestream brought five new CD keys, and each one gives two Advanced Recruit Vouchers. Redeem them before January 27, 2027, at 14:59 UTC. The vouchers work on [Dorothy: Goddess](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html), who arrives on December 31.
 
 ## Latest Goddess of Victory: NIKKE codes
 
-No active codes right now. GachaFeed (checked December 1) lists NIKKENOWAND4EVER, 4ANNIVVICTORY and TOMONICHIJOUE as expired, and KeyGold gives MEMORIESWITHYOU a November 24 end.
+| Code | Rewards |
+|---|---|
+| `DOROTHY2027GIFT` | 2 Advanced Recruit Vouchers, 1 Grow Set: 24H |
+| `MATIS2027GIFT` | 2 Advanced Recruit Vouchers, 2 Skill Manual Boxes |
+| `EDEN2027GIFT` | 2 Advanced Recruit Vouchers, 50 Module High Boosts |
+| `COUNTERS2027GIFT` | 2 Advanced Recruit Vouchers, 2 Burst Manual Boxes |
+| `GODDESS2027GIFT` | 2 Advanced Recruit Vouchers, 20 Code Manual Selection Boxes, 3 Commander Free Passes |
+
+Keep the capitals exactly as shown. Some codes may not work for you if they were already used on your account or are limited to another server.
 
 ## How to use this list
 

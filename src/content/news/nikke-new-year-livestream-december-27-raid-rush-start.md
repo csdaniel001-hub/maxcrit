@@ -24,6 +24,8 @@ image_alt: "GODDESS OF VICTORY: NIKKE New Year Special Livestream art"
 image_status: "approved"
 ---
 
+*The stream has aired. Here's [everything it revealed, with five codes](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html).*
+
 NIKKE saves its big New Year news for one show, and this year's is on Sunday, December 27. New Year Messages from the Ark streams on the game's [YouTube channel](https://www.youtube.com/watch?v=EhLFuesdALE).
 
 | Where you are | Start time |

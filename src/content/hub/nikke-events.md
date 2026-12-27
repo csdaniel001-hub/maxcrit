@@ -57,6 +57,17 @@ Level Infinite gives every time in UTC+9; the table converts them to UTC. Events
 | Costumes: Rosanna - Veiled Peony gacha, HIDDEN BADGE PASS | Dec 3, after maintenance | Dec 30, 19:59 UTC | UTC | Rosanna - Veiled Peony; Poli - Hidden Badge |
 | Costume reruns: Noir, Blanc, Bready | Dec 3, after maintenance | Dec 30, 19:59 UTC | UTC | Black Rabbit, White Rabbit, Frosty Bite in the Cash Shop |
 
+New Year events take over on December 31:
+
+| Event | Starts | Ends |
+|---|---|---|
+| New Year mail, at least 35 pulls | Dec 28 | Jan 3 |
+| FAIRY TALE'S END story event | Dec 31, after maintenance | Jan 20, 19:59 UTC |
+| Raid Rush | Dec 31 | Jan 27 |
+| Dorothy: Goddess recruitment | Dec 31, 15:00 UTC | Jan 21, 19:59 UTC |
+
+The [New Year update news](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html) explains the banners and the free pulls.
+
 ## Event details
 
 ### Two 21-day login events

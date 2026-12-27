@@ -1182,7 +1182,7 @@ granblue-fantasy:
   name: "Granblue Fantasy"
   publisher: "Cygames"
   official: "https://granbluefantasy.com/ja/"
-  status: "In emergency maintenance since December 7, 2026; return planned for December 21"
+  status: "Live"
 princess-connect-re-dive:
   name: "Princess Connect! Re:Dive (Japan)"
   publisher: "Cygames"
@@ -1781,4 +1781,28 @@ one-piece-treasure-cruise:
   publisher: "Bandai Namco Entertainment"
   appstore: "https://apps.apple.com/us/app/one-piece-treasure-cruise-rpg/id943690848"
   googleplay: "https://play.google.com/store/apps/details?id=com.namcobandaigames.spmoja010E"
+  status: "Live"
+off-the-grid:
+  name: "Off The Grid"
+  publisher: "Gunzilla Games"
+  official: "https://mobile.gameoffthegrid.com/"
+  status: "Mobile early access; full release planned for January 2027"
+  noicon: true
+strike-world:
+  name: "STRIKE WORLD"
+  publisher: "MIXI"
+  official: "https://strike-world.com/"
+  appstore: "https://apps.apple.com/in/app/strike-world/id6738163529"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.co.mixi.strikeworld"
+  status: "Soft launch in most of Asia-Pacific"
+whisperborne:
+  name: "Whisperborne"
+  publisher: "Neptune Corp."
+  appstore: "https://apps.apple.com/us/app/whisperborne/id6779527511"
+  status: "Release planned for Q1 2027"
+heaven-burns-red:
+  name: "Heaven Burns Red"
+  publisher: "WFS / Key (Japan), Yostar (English)"
+  official: "https://heaven-burns-red.com/"
+  appstore: "https://apps.apple.com/us/app/heaven-burns-red/id6630372362"
   status: "Live"
