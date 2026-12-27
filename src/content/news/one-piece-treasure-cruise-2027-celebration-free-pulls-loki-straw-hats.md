@@ -24,7 +24,7 @@ image_url: "https://i.ytimg.com/vi/bEgsneEMSL0/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=bEgsneEMSL0"
 image_credit: "Eiichiro Oda/Shueisha, Toei Animation / Bandai Namco Entertainment"
 image_alt: "One Piece Treasure Cruise 2027 Celebration art with the Straw Hat Pirates, Shamrock, Gunko and Loki"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 One Piece Treasure Cruise is starting the new year early. The 2027 Celebration Super Sugo-Fest went live worldwide on December 26 at 19:00 PST, and it comes with ten free multi-pulls of 10+1 each.

@@ -21,7 +21,7 @@ image_url: "https://cimg.kgl-systems.io/camion/files/98613/thumbnail_Htuo.jpg"
 image_source: "https://www.famitsu.com/article/202612/98613"
 image_credit: "Cygames"
 image_alt: "Priconne Fes 2027 key visual with Pecorine and four other characters on stage"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Princess Connect! Re:Dive has been back online for only a few days, and it's already filling the calendar. Cygames announced three limited characters for the Japanese version in its year-end show on December 26.

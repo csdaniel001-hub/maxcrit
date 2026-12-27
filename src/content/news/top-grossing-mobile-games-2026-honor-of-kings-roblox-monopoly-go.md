@@ -20,7 +20,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fd/db/ce
 image_source: "https://apps.apple.com/us/app/honor-of-kings/id1619254071"
 image_credit: "Level Infinite / TiMi Studio Group"
 image_alt: "Honor of Kings key art with Meowsen"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Honor of Kings is back on top. Tencent's MOBA earned just over $1.2 billion on phones in 2026, 3.9% more than last year, when it finished fourth.

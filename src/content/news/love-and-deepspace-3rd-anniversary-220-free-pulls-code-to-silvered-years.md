@@ -23,7 +23,7 @@ image_url: "https://i.ytimg.com/vi/BhPBund8bqM/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=BhPBund8bqM"
 image_credit: "Infold Games"
 image_alt: "The five love interests in red wedding robes for To Silvered Years"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Love and Deepspace is throwing a wedding for its third birthday, and all five love interests are dressed for it. The To Silvered Years version arrives on December 29, and it brings 220 free pulls.

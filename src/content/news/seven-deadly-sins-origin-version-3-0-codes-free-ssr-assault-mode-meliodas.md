@@ -25,7 +25,7 @@ image_url: "https://i.ytimg.com/vi/FnRKZuAjX5o/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=FnRKZuAjX5o"
 image_credit: "Netmarble"
 image_alt: "Assault Mode Meliodas in The Seven Deadly Sins: Origin New Year's Festival art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Seven Deadly Sins: Origin closes the year with its biggest log-in rewards since launch. Version 3.0 comes out on December 30, but you can already claim some of them.
