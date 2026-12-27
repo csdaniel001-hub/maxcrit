@@ -195,13 +195,15 @@
 })();
 
 /* Cookie consent: asks only when site.consent lists an optional service. Gated scripts are written as
-   <script type="text/plain" data-consent="analytics|ads" ...> and start only after consent. */
+   <script type="text/plain" data-consent="analytics|ads" ...> and start only after consent.
+   Google's own message (AdSense > Privacy & messaging) comes first: it asks about ads and Analytics in the EEA, UK and
+   Switzerland, and googlefc tells us the answer. Our banner is the fallback when Google's message is not set up or blocked. */
 (function(){
   var KEY='mc-consent',DAYS=365;
   function read(){try{var v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&Date.now()-v.t<DAYS*864e5)return v;}catch(e){}return null;}
   function run(c){
     // the choice goes out before the tags start, so the first page view already carries it
-    if(window.gtag)gtag('consent','update',{analytics_storage:c.analytics?'granted':'denied',ad_storage:c.ads?'granted':'denied',ad_user_data:c.ads?'granted':'denied',ad_personalization:c.ads?'granted':'denied'});
+    if(window.gtag)gtag('consent','update',c.google?{analytics_storage:c.analytics?'granted':'denied'}:{analytics_storage:c.analytics?'granted':'denied',ad_storage:c.ads?'granted':'denied',ad_user_data:c.ads?'granted':'denied',ad_personalization:c.ads?'granted':'denied'});
     document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(function(s){
       if(!c[s.dataset.consent]||s.dataset.done)return;s.dataset.done='1';var n=document.createElement('script');
       [].slice.call(s.attributes).forEach(function(a){if(a.name!=='type'&&a.name!=='data-consent')n.setAttribute(a.name,a.value);});n.text=s.text;s.parentNode.insertBefore(n,s.nextSibling);});
@@ -218,9 +220,35 @@
       boxes.forEach(function(b){c[b.dataset.cat]=k==='accept'?true:k==='reject'?false:b.checked;});save(c);});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden&&!p.dataset.auto)close();});
     document.querySelectorAll('.kx-cookie-open').forEach(function(b){b.addEventListener('click',open);});
-    // Global Privacy Control: treat as a refusal, don't ask
-    if(!saved&&navigator.globalPrivacyControl===true){var g={};boxes.forEach(function(b){g[b.dataset.cat]=false;});g.gpc=true;save(g);return;}
-    if(saved)run(saved);else if(p.dataset.auto)open();
+    if(!p.dataset.auto){if(saved)run(saved);return;}
+    var fc=window.googlefc=window.googlefc||{},gpc=navigator.globalPrivacyControl===true,eu=false,told=false,done=false,last=0,timer;
+    fc.callbackQueue=fc.callbackQueue||[];
+    // Our own question: outside the EEA, UK and Switzerland, or when Google's message is missing or doesn't cover Analytics
+    function own(){
+      if(done)return;done=true;clearTimeout(timer);
+      if(saved)run(saved);
+      else if(gpc){var g={};boxes.forEach(function(b){g[b.dataset.cat]=false;});g.gpc=true;save(g);}
+      else if(!/\/privacy(\.html)?$/.test(location.pathname))open(); // the privacy page stays readable before a choice
+    }
+    // Google's answer for Analytics: 1 granted, 2 denied, 3 not applicable here, 4 not covered by the message, 0 not known yet
+    function answer(){try{return fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus;}catch(e){return 0;}}
+    function google(){
+      var s=answer();
+      if(s===1||s===2){if(s===last)return;last=s;done=true;clearTimeout(timer);if(!p.hidden)close();run({analytics:s===1&&!gpc,google:true});}
+      else if(s===3)own();
+      else if(s===4)setTimeout(function(){if(!eu||told)own();},1500); // never two questions on screen at once
+    }
+    timer=setTimeout(function(){if(!eu)own();},6000);
+    fc.callbackQueue.push({CONSENT_API_READY:function(){
+      if(typeof window.__tcfapi==='function')try{window.__tcfapi('addEventListener',2,function(d,ok){
+        if(ok&&d&&d.gdprApplies){eu=true;if(d.eventStatus==='useractioncomplete'||d.eventStatus==='tcloaded'){told=true;setTimeout(google,300);}}});}catch(e){}
+    }});
+    fc.callbackQueue.push({CONSENT_MODE_DATA_READY:google});
+    // Footer link: opens Google's message again where it applies, then follows the new answer
+    document.querySelectorAll('.kx-cookie-open').forEach(function(b){b.addEventListener('click',function(e){
+      if(!eu||typeof fc.showRevocationMessage!=='function')return;
+      e.stopImmediatePropagation();close();last=0;fc.showRevocationMessage();
+      var asked=false,n=0,w=setInterval(function(){var s=answer();if(s!==1&&s!==2)asked=true;else if(asked){clearInterval(w);google();}if(++n>600)clearInterval(w);},1000);},true);});
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();

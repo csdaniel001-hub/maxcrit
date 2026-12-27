@@ -113,7 +113,7 @@
 </footer>
 {% set cs = site.consent %}<div class="kx-consent" id="kxConsent" role="dialog" aria-modal="false" aria-labelledby="kxcT" hidden data-auto="{{ 'y' if (cs.analytics or cs.ads) else '' }}"><div class="nf"><div class="nf-in">
 <p class="kx-cc-t" id="kxcT">Cookie settings</p>
-{% if cs.analytics or cs.ads %}<p>We would like to use the optional services below. They only run if you agree, and the site works the same either way. Details in the <a href="{{ '/cookies.html' | rel }}">Cookie policy</a>.</p>
+{% if cs.analytics or cs.ads %}<p>We would like to use the optional services below. They only run if you agree, and the site works the same either way. Ads have their own privacy choices, explained in the <a href="{{ '/cookies.html' | rel }}">Cookie policy</a>.</p>
 <label class="kx-cc-row"><input type="checkbox" checked disabled><span><b>Strictly necessary</b><small>Remembers this choice. Always on.</small></span></label>
 {% if cs.analytics %}<label class="kx-cc-row"><input type="checkbox" data-cat="analytics"><span><b>Analytics: {{ cs.analytics.name }}</b><small>Helps us {{ cs.analytics.purpose }}.</small></span></label>{% endif %}
 {% if cs.ads %}<label class="kx-cc-row"><input type="checkbox" data-cat="ads"><span><b>Advertising: {{ cs.ads.name }}</b><small>Used to {{ cs.ads.purpose }}.</small></span></label>{% endif %}

@@ -34,7 +34,7 @@ export default {
     tax: "", // only for a company or sole trader
     host: { name: "Rackhost Zrt.", address: "6722 Szeged, Tisza Lajos körút 41., Hungary", email: "info@rackhost.hu" },
     logDays: 30, // how long the host keeps server logs; confirm with the host
-    updated: "2026-11-24",
+    updated: "2026-12-27",
   },
   // Analytics IDs. A tag is only output once its ID is filled in.
   //  - Cloudflare Web Analytics: cookieless, runs for everyone (token from the Cloudflare dashboard)
