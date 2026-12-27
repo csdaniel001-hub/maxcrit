@@ -22,7 +22,7 @@ image_url: "https://heaven-burns-red.com/main-story-final/assets/meta/ogp.jpg"
 image_source: "https://heaven-burns-red.com/main-story-final/"
 image_credit: "WFS / VISUAL ARTS / Key"
 image_alt: "Official Heaven Burns Red final chapter artwork announcing March 2027"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Five years of Heaven Burns Red are heading for an ending, and nobody has to miss it because of a boss they couldn't beat. The Japanese version has switched on an official cheat mode for the main story.

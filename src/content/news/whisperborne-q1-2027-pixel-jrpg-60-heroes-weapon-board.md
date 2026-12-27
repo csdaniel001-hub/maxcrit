@@ -22,7 +22,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5
 image_source: "https://store.steampowered.com/app/5235910/Whisperborne/"
 image_credit: "Neptune Corp."
 image_alt: "Official Whisperborne screenshot: pixel-art heroes meeting in a weapon-lined room"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you like Octopath Traveler's pixel towns but want something to log in to every day, keep an eye on Whisperborne. Neptune Corp. plans to release the free-to-play JRPG in the first quarter of 2027, and pre-orders are open on the App Store.

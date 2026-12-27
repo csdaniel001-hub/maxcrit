@@ -23,7 +23,7 @@ image_url: "https://i.ytimg.com/vi/HtpVpGi-nxk/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=HtpVpGi-nxk"
 image_credit: "SHIFT UP / Level Infinite"
 image_alt: "Official NIKKE New Year artwork: Dorothy: Goddess flies above the crowd with the Goddess Squad"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Dorothy finally walks into the Ark. NIKKE's New Year stream on December 27 showed the Goddess Squad's welcome party, a new version of its leader to recruit and a long list of free pulls to do it with.

@@ -24,7 +24,7 @@ image_url: "https://strike-world.com/assets_mt/uploads/09231c8e0c0ac749c8b72fc87
 image_source: "https://strike-world.com/"
 image_credit: "MIXI"
 image_alt: "Official STRIKE WORLD key art with the game's logo and characters in battle"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 STRIKE WORLD launched in India in April as a simplified version of Monster Strike. By December MIXI had taken it offline for two months, thrown out the characters and rebuilt it to feel like the original.

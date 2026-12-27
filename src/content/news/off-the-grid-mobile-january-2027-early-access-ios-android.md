@@ -22,7 +22,7 @@ image_url: "https://mobile.gameoffthegrid.com/social/otg-mobile.jpg"
 image_source: "https://mobile.gameoffthegrid.com/"
 image_credit: "Gunzilla Games"
 image_alt: "Official Off The Grid Mobile picture: a firefight running on a phone"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 In Off The Grid you can shoot off a rival's legs, attach them to yourself and run away on them. PC and console players have been doing it since 2024, and in January the game comes to phones.

@@ -22,7 +22,7 @@ image_url: "https://cimg.kgl-systems.io/camion/files/98729/thumbnail_bULG.jpg"
 image_source: "https://www.famitsu.com/article/202612/98729"
 image_credit: "Cygames / Shangri-La Frontier Production Committee"
 image_alt: "Official Granblue Fantasy artwork of Sunraku from Shangri-La Frontier"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 A man in a bird mask is about to join the skies. Sunraku, the hero of Shangri-La Frontier, appeared on the second day of Granblue Fantasy Fes 2026 in Tokyo, and his crossover with the RPG is planned for July 2027.
