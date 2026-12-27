@@ -21,7 +21,7 @@ image_url: "https://i.17173cdn.com/0561y4/YWxqaGBf/gamebase/game-cover-horizonta
 image_source: "https://news.17173.com/content/12022026/104612109.shtml"
 image_credit: "Rovio Entertainment / Kingsoft Shiyou"
 image_alt: "Official key art of the new Angry Birds game for China with the flock in flight"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Red, Chuck and Bomb are going back to China. 愤怒的小鸟：经典归来 (roughly "Angry Birds: The Classic Returns") opens there on December 30, and it has something Angry Birds players everywhere would like to get their hands on: a level editor.

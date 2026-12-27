@@ -21,7 +21,7 @@ image_url: "https://prcdn.freetls.fastly.net/release_image/25063/2225/25063-2225
 image_source: "https://prtimes.com/main/html/rd/p/000002225.000025063.html"
 image_credit: "GungHo Online Entertainment / Masashi Kishimoto, Shueisha, TV TOKYO, Pierrot"
 image_alt: "Official Puzzle & Dragons and NARUTO collaboration art with Naruto surrounded by orbs"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Puzzle & Dragons has been collecting anime crossovers for years, and somehow never had Naruto. That ended on December 25 in Japan. The best part is free.

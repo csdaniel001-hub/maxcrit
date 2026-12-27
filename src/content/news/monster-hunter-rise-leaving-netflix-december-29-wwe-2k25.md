@@ -22,7 +22,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e5/27/83
 image_source: "https://apps.apple.com/us/app/monster-hunter-rise-netflix/id6740350229"
 image_credit: "Capcom"
 image_alt: "Official Monster Hunter Rise screenshot: a hunter rides a Palamute through shallow water"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Monster Hunter Rise reached phones on November 24. It will be gone before the year is.

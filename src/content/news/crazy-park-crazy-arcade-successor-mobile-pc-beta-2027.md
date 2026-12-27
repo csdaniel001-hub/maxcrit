@@ -22,7 +22,7 @@ image_url: "https://cdn.gamemeca.com/gmdata/0001/785/741/gm631246_thumb___.webp"
 image_source: "https://www.gamemeca.com/en/view.php?gid=1785741"
 image_credit: "RUSHEIGHT / NEXON"
 image_alt: "Official Crazy Park key art: characters run beside a train with water balloons"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 For 25 years, Crazy Arcade was the Korean game where you trapped your friends in water balloons and laughed at them. Nexon closed it in August. Four months later, Dao and Bazzi are back in a game made by another studio.
