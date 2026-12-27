@@ -171,3 +171,5 @@
 - { label: "Roco Kingdom: World (China): egg event ends", game: roco-kingdom-world, ends: "2026-12-31T20:00:00Z", url: "/news/roco-kingdom-world-season-6-code-december-30-luo-tianyi.html", kind: event }
 - { label: "Arknights: Act or Die stages close", game: arknights, ends: "2027-01-05T10:59:00Z", url: "/news/arknights-act-or-die-rerun-miss-christine-tragodia-deadlines.html", kind: event }
 - { label: "Arknights: Tragodia banner and Act or Die store close", game: arknights, ends: "2027-01-09T10:59:00Z", url: "/news/arknights-act-or-die-rerun-miss-christine-tragodia-deadlines.html", kind: banner }
+- { label: "Love and Deepspace: code LADSHAPPY3RD ends", game: love-and-deepspace, ends: "2027-01-20T15:59:00Z", url: "/news/love-and-deepspace-3rd-anniversary-220-free-pulls-code-to-silvered-years.html", kind: claim }
+- { label: "One Piece Treasure Cruise: 2027 Celebration Super Sugo-Fest ends", game: one-piece-treasure-cruise, ends: "2027-02-20T02:59:00Z", url: "/news/one-piece-treasure-cruise-2027-celebration-free-pulls-loki-straw-hats.html", kind: banner }

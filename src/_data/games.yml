@@ -1171,7 +1171,7 @@ seven-deadly-sins-origin:
   official: "https://store.steampowered.com/app/3679080/"
   appstore: "https://apps.apple.com/us/app/the-seven-deadly-sins-origin/id6744205088"
   googleplay: "https://play.google.com/store/apps/details?id=com.netmarble.nanaori"
-  status: "Live; Version 2.5 since December 9, 2026"
+  status: "Live; Version 3.0 on December 30, 2026"
 umamusume-pretty-derby:
   name: "Umamusume: Pretty Derby (Japan)"
   publisher: "Cygames"
@@ -1776,3 +1776,9 @@ bang-dream-girls-band-party:
   official: "https://bang-dream.bushimo.jp/"
   appstore: "https://apps.apple.com/jp/app/id1195834442"
   status: "Live in Japan"
+one-piece-treasure-cruise:
+  name: "One Piece Treasure Cruise"
+  publisher: "Bandai Namco Entertainment"
+  appstore: "https://apps.apple.com/us/app/one-piece-treasure-cruise-rpg/id943690848"
+  googleplay: "https://play.google.com/store/apps/details?id=com.namcobandaigames.spmoja010E"
+  status: "Live"
