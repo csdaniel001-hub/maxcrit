@@ -1817,3 +1817,38 @@ angry-birds-classic-returns:
   official: "https://www.taptap.cn/app/35"
   status: "Launches in mainland China on December 30, 2026"
   noicon: true
+torchlight-infinite:
+  name: "Torchlight: Infinite"
+  publisher: "XD"
+  official: "https://torchlight.xd.com/en"
+  appstore: "https://apps.apple.com/us/app/torchlight-infinite/id1593130084"
+  googleplay: "https://play.google.com/store/apps/details?id=com.xd.TLglobal"
+  status: "Live"
+shadowverse-worlds-beyond:
+  name: "Shadowverse: Worlds Beyond"
+  publisher: "Cygames"
+  official: "https://shadowverse-wb.com/en/"
+  appstore: "https://apps.apple.com/us/app/shadowverse-worlds-beyond/id6472019540"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.co.cygames.ShadowverseWorldsBeyond"
+  status: "Live"
+whispers-from-the-star:
+  name: "Whispers from the Star"
+  publisher: "Anuttacon"
+  official: "https://store.steampowered.com/app/3730100/"
+  status: "Closed on December 24, 2026"
+wailing-lotus:
+  name: "Wailing Lotus"
+  publisher: "BREYES GAME"
+  googleplay: "https://play.google.com/store/apps/details?id=kr.heukryeon.wailinglotus"
+  status: "Live"
+ghost-hunt-co-op-horror:
+  name: "Ghost Hunt: Co-op Horror"
+  publisher: "Denys Dertwinkel"
+  appstore: "https://apps.apple.com/us/app/ghost-hunt-co-op-horror/id6850555497"
+  status: "Live"
+eggy-party:
+  name: "Eggy Party"
+  publisher: "NetEase Games"
+  official: "https://www.eggyparty.com/"
+  googleplay: "https://play.google.com/store/apps/details?id=com.netease.partyglobal"
+  status: "Live"

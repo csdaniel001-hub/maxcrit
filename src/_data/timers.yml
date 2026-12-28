@@ -180,3 +180,6 @@
 - { label: "Heaven Burns Red (Japan): cheat mode ends", game: heaven-burns-red, ends: "2027-01-11T14:59:00Z", url: "/news/heaven-burns-red-final-chapter-march-2027-cheat-mode.html", kind: event }
 - { label: "Heaven Burns Red (Japan): 1,000 Quartz missions end", game: heaven-burns-red, ends: "2027-02-28T01:59:00Z", url: "/news/heaven-burns-red-final-chapter-march-2027-cheat-mode.html", kind: claim }
 - { label: "Puzzle & Dragons (Japan): Naruto crossover ends", game: puzzle-and-dragons, ends: "2027-01-11T00:59:00Z", url: "/news/puzzle-and-dragons-naruto-collab-free-team-7-japan.html", kind: event }
+- { label: "Blue Archive: SNOWYTEAPARTY26 (300 Pyroxene)", game: blue-archive, ends: "2026-12-31T14:59:00Z", url: "/news/blue-archive-600-free-pyroxene-snowyteaparty26-shiro-kuro-grand-assault.html", kind: claim }
+- { label: "Blue Archive: Shiro & Kuro Grand Assault ends", game: blue-archive, ends: "2027-01-04T18:59:00Z", url: "/news/blue-archive-600-free-pyroxene-snowyteaparty26-shiro-kuro-grand-assault.html", kind: event }
+- { label: "Whispers from the Star: refund requests close", game: whispers-from-the-star, ends: "2027-02-23T15:59:00Z", url: "/news/whispers-from-the-star-shut-down-full-refund-february-23.html", kind: claim }
