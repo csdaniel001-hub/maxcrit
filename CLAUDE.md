@@ -20,9 +20,17 @@ Articles without `image` are dropped from the build automatically. Order of pref
 
 ## Menus and data
 - Sidebar: Home, Latest news, Games A–Z, Player Hub (hub types), Genres. A hub type or genre only appears once it has content.
-- Top bar: games that have coverage (`games.yml` + `titles`).
+- Top menu: `base.njk`. Game display under it: the 24 most-covered games that have an icon.
 - `games.yml` holds official store links for the "Get the game" box; store URLs must be the real listings. New games get a 128x128 webp icon in `src/assets/img/icons/`.
 - `src/_data/timers.yml`: every batch adds each new exact, verified UTC deadline (event end, banner end, claim deadline) for the homepage "Events Ending Soon" panel. Local-time or unconverted server-time deadlines stay out.
+
+## Cockpit design data (2026-12-28)
+- `src/assets/css/cockpit.css` loads last and holds the approved design; `src/assets/js/cockpit.js` runs countdowns, copy buttons, the game display, timeline, genre tabs and the "Ending soon" box in articles (fed by `/timers.json`).
+- `src/_data/hotbar.yml`: the HOT bar, exactly four pages. Review weekly; an entry whose page is out of date comes off. Changing it rewrites every page.
+- `src/_data/codes.yml`: "Codes that work today". Official codes only, with an exact UTC expiry. Every batch with a new dated code adds it.
+- `src/_data/timers.yml`: a banner with `line`, `pic` and `pic_y` (and `opens` if it has not started) also appears on the gacha banner timeline. Pictures come from approved covers.
+- The first column of a code table must be headed "Code" for the copy buttons to appear; rows or tables marked expired stay plain text.
+- One accent colour: #ef542d.
 
 ## Builds
 `/hub/builds.html` is generated from each build's front matter. Every `hub_type: builds` page sets `character`, `build_meta` (game-specific labels from the article's verified text), `game_version`, and, only when the official wish notice confirms it, `banner_ends` (UTC, earliest server) and `banner_name`. The game filter appears with builds for 2+ games; a game's own hub (`/hub/builds/<game>.html`) appears with 2+ games and 5+ builds for that game. Section requirements: `docs/build-page-spec.md` (errors for new builds and `build_spec: 1`, warnings for older builds; `spec_omit` must be a list).

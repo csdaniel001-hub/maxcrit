@@ -1,5 +1,5 @@
 {%- set tlist = timers | sort(false, false, 'ends') -%}
-<section class="mc-timers" aria-labelledby="h-timers">
+<section class="mc-timers" data-max="{{ timersMax or 6 }}" aria-labelledby="h-timers">
 <header class="hz-sh mt-h"><p class="kl">Ticking down</p><h2 id="h-timers">Events ending <em>soon</em></h2></header>
 <ol class="mt-list">{% for t in tlist %}{% set g = games[t.game] %}
 <li class="mt-it mt-{{ t.kind }}" data-end="{{ t.ends }}"><a href="{{ t.url | rel }}">
@@ -8,6 +8,6 @@
 <span class="mt-left"><span class="mt-cd" data-cd>{{ t.ends | shortDate }}</span><span class="mt-bar"><i></i></span></span>
 </a></li>{% endfor %}</ol>
 </section>
-<script>(function(){var W=14*864e5,MAX=6;function fmt(ms){var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);return d>0?d+'d '+h+'h left':h>0?h+'h '+m+'m left':m+'m left'}
+<script>(function(){var W=14*864e5,MAX=+document.querySelector(".mc-timers").dataset.max;function fmt(ms){var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);return d>0?d+'d '+h+'h left':h>0?h+'h '+m+'m left':m+'m left'}
 function tick(){var now=Date.now(),shown=0;document.querySelectorAll('.mc-timers .mt-it').forEach(function(li){var ms=Date.parse(li.dataset.end)-now;if(ms<=0||shown>=MAX){li.hidden=true;return}shown++;li.hidden=false;li.querySelector('[data-cd]').textContent=fmt(ms);li.querySelector('.mt-bar i').style.width=Math.max(4,Math.min(100,ms/W*100))+'%';li.classList.toggle('mt-urgent',ms<864e5)});var s=document.querySelector('.mc-timers');if(s)s.hidden=shown===0}
 tick();setInterval(tick,30000)})()</script>

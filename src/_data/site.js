@@ -1,7 +1,7 @@
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync } from "node:fs";
 // Cache-buster: a hash of every stylesheet and the script source (a file left out here stays cached on phones for a year), so pages only change when the CSS does.
-const cssHash = createHash("sha1").update([...readdirSync("src/assets/css").filter((f) => f.endsWith(".css")).sort().map((f) => `css/${f}`), "js/site.js"].map((f) => readFileSync(`src/assets/${f}`)).join("")).digest("hex").slice(0, 8);
+const cssHash = createHash("sha1").update([...readdirSync("src/assets/css").filter((f) => f.endsWith(".css")).sort().map((f) => `css/${f}`), "js/site.js", "js/cockpit.js"].map((f) => readFileSync(`src/assets/${f}`)).join("")).digest("hex").slice(0, 8);
 // Site settings. `today` is computed at build time (UTC), so "Today / Yesterday" labels never go stale.
 export default {
   name: "MaxCrit",

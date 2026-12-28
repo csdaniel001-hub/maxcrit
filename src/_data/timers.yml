@@ -1,4 +1,5 @@
 # Live countdowns. Only deadlines with an exact, verified time; ends in UTC.
+# line, pic, pic_y (and opens, if it has not started): put a banner on the gacha banner timeline; line is the short name, pic an approved cover.
 # label: what ends; game: games.yml slug; url: our page with the details; note: server/region if it matters.
 - { label: "Indelible Coterie warps (Silver Wolf LV.999, Yao Guang)", game: honkai-star-rail, ends: "2026-12-02T03:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner }
 - { label: "Aniimo Annual Carnival free gift box", game: aniimo, ends: "2026-12-01T12:00:00Z", url: "/news/aniimo-november-26-update-whisperwake-isles-events.html", note: "Europe server", kind: event }
@@ -8,7 +9,7 @@
 - { label: "BLEACH: Thousand-Year Blood War collab", game: puzzle-and-dragons, ends: "2026-12-07T01:59:00Z", url: "/news/puzzle-and-dragons-bleach-thousand-year-blood-war-collab.html", kind: event }
 - { label: "Harvest Treasures", game: diablo-immortal, ends: "2026-12-08T10:59:00Z", url: "/hub/events/diablo-immortal-events.html", kind: event }
 - { label: "Gracewing reset", game: aniimo, ends: "2026-12-10T20:00:00Z", url: "/news/aniimo-november-26-update-whisperwake-isles-events.html", note: "all servers", kind: event }
-- { label: "Anastasya and Danica banners (Genshin 7.3 Phase I)", game: genshin-impact, ends: "2027-01-05T09:59:00Z", url: "/hub/banners/genshin-impact-banners.html", note: "Asia server, earliest", kind: banner }
+- { label: "Anastasya and Danica banners (Genshin 7.3 Phase I)", game: genshin-impact, ends: "2027-01-05T09:59:00Z", url: "/hub/banners/genshin-impact-banners.html", note: "Asia server, earliest", kind: banner, line: "Anastasya and Danica", pic: "/assets/img/genshin-impact-7-3-the-world-she-loves-anastasya-danica.jpg", pic_y: "42%" }
 - { label: "A Comedy of Stars warp (Aeon ★ Aha)", game: honkai-star-rail, ends: "2026-12-22T07:00:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner }
 - { label: "Black Friday sale and TennoGen discount", game: warframe, ends: "2026-11-30T16:00:00Z", url: "/hub/events/warframe-events.html", kind: event }
 - { label: "Harvest Festival events and Kasia's Wish House", game: whiteout-survival, ends: "2026-11-30T23:59:59Z", url: "/news/whiteout-survival-thanksgiving-2026-harvest-festival.html", kind: event }
@@ -41,7 +42,7 @@
 - { label: "Clone Special Raid Day: Remote Raid limit 20", game: pokemon-go, ends: "2026-12-20T09:59:00Z", url: "/hub/events/pokemon-go-events.html", kind: event }
 - { label: "NIKKE Bready: Santa Stollen banner ends", game: nikke, ends: "2026-12-23T19:59:59Z", url: "/news/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.html", kind: banner }
 - { label: "NIKKE A.C.P.U.! HO HO HOLD IT! event and shop close", game: nikke, ends: "2026-12-30T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
-- { label: "NIKKE Quiry: Blind Rudolph banner ends", game: nikke, ends: "2026-12-31T14:59:59Z", url: "/news/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.html", kind: banner }
+- { label: "NIKKE Quiry: Blind Rudolph banner ends", game: nikke, ends: "2026-12-31T14:59:59Z", url: "/news/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.html", kind: banner, line: "Quiry: Blind Rudolph", pic: "/assets/img/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.jpg", pic_y: "40%" }
 - { label: "NIKKE Union Raid ends", game: nikke, ends: "2026-12-09T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
 - { label: "Wuthering Waves 3.8 Phase I banners end (Asia server)", game: wuthering-waves, ends: "2026-12-03T01:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
 - { label: "Wuthering Waves 3.8 Phase II banners end (Asia server)", game: wuthering-waves, ends: "2026-12-21T03:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
@@ -124,15 +125,15 @@
 - { label: "Monster Hunter Outlanders: Yumia Featured Recruitment ends", game: monster-hunter-outlanders, ends: "2027-01-22T02:59:59Z", url: "/news/monster-hunter-outlanders-season-1-molten-sun-spark-of-blue-magma-lake-yumia.html", kind: banner }
 - { label: "Monster Hunter Outlanders: Zinogre event When Lightning Trembles ends", game: monster-hunter-outlanders, ends: "2027-01-07T14:59:59Z", url: "/news/monster-hunter-outlanders-season-1-molten-sun-spark-of-blue-magma-lake-yumia.html", kind: event }
 - { label: "Blue Archive: 480 Pyroxene compensation expires", game: blue-archive, ends: "2026-12-29T14:59:59Z", url: "/news/blue-archive-december-22-kasumi-summer-skys-promise-banners-480-pyroxene.html", kind: claim }
-- { label: "Blue Archive: December 22 banners end", game: blue-archive, ends: "2027-01-05T01:59:59Z", url: "/news/blue-archive-december-22-kasumi-summer-skys-promise-banners-480-pyroxene.html", kind: banner }
+- { label: "Blue Archive: December 22 banners end", game: blue-archive, ends: "2027-01-05T01:59:59Z", url: "/news/blue-archive-december-22-kasumi-summer-skys-promise-banners-480-pyroxene.html", kind: banner, line: "December 22 banners", pic: "/assets/img/blue-archive-december-22-kasumi-summer-skys-promise-banners-480-pyroxene.jpg", pic_y: "30%" }
 - { label: "MAJO: Limited Contact Wilkin ends", game: majo, ends: "2027-01-12T21:00:00Z", url: "/news/majo-wilkin-airu-separate-banners-pity-christmas-event.html", kind: banner }
 - { label: "Wizardry Variants Daphne: Shamati featured period ends", game: wizardry-variants-daphne, ends: "2027-01-13T14:59:59Z", url: "/news/wizardry-variants-daphne-2-5-0-monk-shamati-closed-eyed-sacred-fist.html", kind: banner }
 - { label: "Limbus Company: free 4th Match Flame upgrade mails", game: limbus-company, ends: "2026-12-31T01:00:00Z", url: "/hub/guides/limbus-company-schemacraft-guide.html", kind: claim }
-- { label: "Wuthering Waves 4.0 Phase I banners end (Asia server)", game: wuthering-waves, ends: "2027-01-14T01:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
+- { label: "Wuthering Waves 4.0 Phase I banners end (Asia server)", game: wuthering-waves, ends: "2027-01-14T01:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner, line: "Anna, Aemeath and Mornye", pic: "/assets/img/wuthering-waves-4-0-embers-of-the-everbright-preview.jpg", pic_y: "85%" }
 - { label: "Wuthering Waves: Lucy and Rebecca's final rerun ends (Asia server)", game: wuthering-waves, ends: "2027-02-01T03:59:00Z", url: "/hub/banners/wuthering-waves-banners.html", kind: banner }
-- { label: "Honkai: Star Rail: Robin • Summeretto warp ends (Asia server)", game: honkai-star-rail, ends: "2027-01-13T03:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner }
-- { label: "Honkai: Star Rail: Ellen and Astra Yao warps end", game: honkai-star-rail, ends: "2027-01-31T19:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner }
-- { label: "Zenless Zone Zero: Sunbringer and Robin channels end (Asia server)", game: zenless-zone-zero, ends: "2027-01-12T06:59:00Z", url: "/hub/banners/zenless-zone-zero-banners.html", kind: banner }
+- { label: "Honkai: Star Rail: Robin • Summeretto warp ends (Asia server)", game: honkai-star-rail, ends: "2027-01-13T03:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner, line: "Robin • Summeretto", pic: "/assets/img/honkai-star-rail-robin-build.jpg", pic_y: "40%" }
+- { label: "Honkai: Star Rail: Ellen and Astra Yao warps end", game: honkai-star-rail, ends: "2027-01-31T19:59:00Z", url: "/hub/banners/honkai-star-rail-banners.html", kind: banner, line: "Ellen and Astra Yao", pic: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide.jpg", pic_y: "40%" }
+- { label: "Zenless Zone Zero: Sunbringer and Robin channels end (Asia server)", game: zenless-zone-zero, ends: "2027-01-12T06:59:00Z", url: "/hub/banners/zenless-zone-zero-banners.html", kind: banner, line: "Sunbringer and Robin", pic: "/assets/img/zenless-zone-zero-banners.jpg", pic_y: "35%" }
 - { label: "Honkai: Star Rail: Gift of Odyssey check-in ends (Asia server)", game: honkai-star-rail, ends: "2027-01-30T19:59:00Z", url: "/hub/events/honkai-star-rail-events.html", kind: event }
 - { label: "DRAGON BALL LEGENDS Twitch Drops: last day to watch", game: dragon-ball-legends, ends: "2027-01-15T06:00:00Z", url: "/hub/guides/dragon-ball-legends-twitch-drops-vol-3-guide.html", kind: claim }
 - { label: "DRAGON BALL LEGENDS: ULTRA Super Saiyan 4 Goku summon ends", game: dragon-ball-legends, ends: "2027-02-10T06:00:00Z", url: "/news/dragon-ball-legends-ultra-super-saiyan-4-goku-legends-festival-part-3.html", kind: banner }
@@ -174,7 +175,7 @@
 - { label: "Love and Deepspace: code LADSHAPPY3RD ends", game: love-and-deepspace, ends: "2027-01-20T15:59:00Z", url: "/news/love-and-deepspace-3rd-anniversary-220-free-pulls-code-to-silvered-years.html", kind: claim }
 - { label: "One Piece Treasure Cruise: 2027 Celebration Super Sugo-Fest ends", game: one-piece-treasure-cruise, ends: "2027-02-20T02:59:00Z", url: "/news/one-piece-treasure-cruise-2027-celebration-free-pulls-loki-straw-hats.html", kind: banner }
 - { label: "NIKKE: five New Year codes expire", game: nikke, ends: "2027-01-27T14:59:00Z", url: "/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html", kind: claim }
-- { label: "NIKKE: Dorothy: Goddess banner ends", game: nikke, ends: "2027-01-21T19:59:59Z", url: "/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html", kind: banner }
+- { label: "NIKKE: Dorothy: Goddess banner ends", game: nikke, ends: "2027-01-21T19:59:59Z", url: "/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html", kind: banner, line: "Dorothy: Goddess", pic: "/assets/img/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.jpg", pic_y: "40%", opens: "2026-12-31T15:00:00Z" }
 - { label: "STRIKE WORLD: 5 free orbs", game: strike-world, ends: "2027-01-21T23:59:00Z", url: "/news/strike-world-relaunch-monster-strike-asia-pacific-free-orbs.html", kind: claim }
 - { label: "Granblue Fantasy: daily free-pull roulette ends", game: granblue-fantasy, ends: "2027-01-04T19:59:00Z", url: "/news/granblue-fantasy-fes-2026-shangri-la-frontier-shaman-king-2027.html", kind: claim }
 - { label: "Heaven Burns Red (Japan): cheat mode ends", game: heaven-burns-red, ends: "2027-01-11T14:59:00Z", url: "/news/heaven-burns-red-final-chapter-march-2027-cheat-mode.html", kind: event }

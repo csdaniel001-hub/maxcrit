@@ -1,0 +1,4 @@
+{# Codes that copy on tap. Data: src/_data/codes.yml; expired ones are hidden by cockpit.js and dropped at the next build #}{% set cl = codes | live %}{% if cl.length %}<section class="mc-sec mc-band cdx" aria-labelledby="h-cod">
+<header class="hz-sh"><p class="kl">Tap to copy</p><h2 id="h-cod">Codes that work <em>today</em></h2>{% if not ownPage %}<a class="hz-link" href="{{ '/hub/codes.html' | rel }}">All codes {{ arr() }}</a>{% endif %}</header>
+<ul>{% for c in cl %}{% set g = games[c.game] %}<li data-end="{{ c.ends }}"{% if loop.index > 8 %} hidden{% endif %}><img src="{{ ('/assets/img/icons/' + c.game + '.webp') | rel }}" alt="" width="44" height="44" loading="lazy"><span><b>{{ c.reward }}</b>{{ 'NIKKE' if c.game == 'nikke' else g.name }}</span><time data-end="{{ c.ends }}">{{ c.ends | shortDate }}</time><button type="button" data-c="{{ c.code }}">{{ c.code }}</button></li>{% endfor %}</ul>
+</section>{% endif %}

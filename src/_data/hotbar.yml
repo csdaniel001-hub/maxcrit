@@ -1,0 +1,5 @@
+# HOT bar on every page: exactly four pages, hand-picked (review weekly). img: 1200x324 crop of the page's own official art, subject on the right.
+- { url: "/hub/events/free-fire-events.html", title: "Free Fire events", img: "/assets/img/hot/free-fire-events.webp" }
+- { url: "/hub/guides/warframe-prime-legends-farming-guide-perita-relics.html", title: "Warframe relic farming guide", img: "/assets/img/hot/warframe-relics.webp" }
+- { url: "/hub/guides/marvel-future-fight-war-of-kings-epic-quest-guide.html", title: "War of Kings quest guide", img: "/assets/img/hot/war-of-kings.webp" }
+- { url: "/news/honkai-star-rail-5-0-preview-firefly-afterflare-hearthlorn-trailblazer-finality.html", title: "Star Rail 5.0 preview", img: "/assets/img/hot/star-rail-5-0.webp" }

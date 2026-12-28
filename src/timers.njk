@@ -1,0 +1,5 @@
+---
+permalink: /timers.json
+eleventyExcludeFromCollections: true
+---
+[{% for t in timers | live %}{"g":{{ t.game | jsonify | safe }},"l":{{ t.label | jsonify | safe }},"e":"{{ t.ends }}","u":{{ (t.url | replace("/", "", 1) | replace(".html", "")) | jsonify | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]

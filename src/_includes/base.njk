@@ -43,7 +43,7 @@
 <link rel="preload" href="{{ '/assets/fonts/barlow-condensed-latin-700-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/barlow-latin-400-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
 {% if lcp %}<link rel="preload" as="image" href="{{ lcp | rel }}" fetchpriority="high">
-{% endif %}<link rel="stylesheet" href="{{ '/assets/css/site.css' | rel }}?v={{ site.build }}">
+{% endif %}<link rel="stylesheet" href="{{ ('/assets/css/site-' + site.build + '.css') | rel }}">
 {% if banner_tracker %}<link rel="stylesheet" href="{{ '/assets/css/genshin-banner-hub.css' | rel }}?v={{ site.build }}">{% endif %}
 {% if gaId %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});</script>
 {% endif %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ '/feed.xml' | rel }}">
@@ -60,15 +60,17 @@
 <header class="gz-head">
 <div class="gz-head-in">
 <a class="gz-logo" href="{{ '/index.html' | rel }}" aria-label="{{ site.name }} home"><span class="mc-brand">{{ logo(34) }}<span class="mc-tag" aria-hidden="true">Mobile games, maxed out</span></span></a>
-{% set hotRank = (games | gameRank(collections.everything)) %}{% set hot = [] %}{% for r in hotRank %}{% if not games[r.slug].noicon and hot.length < 24 %}{% set hot = (hot.push(r.slug), hot) %}{% endif %}{% endfor %}<nav class="gz-hot kx-apps" aria-label="Popular games"><div class="hot-track" style="--hot-dur:{{ hot.length * 3 }}s">{% for pass in [0, 1] %}{% for slug in hot %}{% set g = games[slug] %}<a href="{{ ('/games/' + slug + '.html') | rel }}" aria-label="{{ g.name }}" title="{{ g.name }}"{% if pass %} aria-hidden="true" tabindex="-1"{% endif %}><img src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="32" height="32" loading="lazy"><span>{{ g.name }}</span></a>{% endfor %}{% endfor %}</div></nav><script>if(matchMedia('(min-width:901px)').matches)document.querySelectorAll('.gz-hot img').forEach(function(i,k){if(k<{{ hot.length }})i.loading='eager'})</script>
-<form class="gz-search" action="{{ '/search.html' | rel }}" role="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><label><span class="gz-sr">Search</span><input type="search" name="q" placeholder="Search…"></label></form>
+{% set onPage = page.url | replace('.html', '') %}{% macro tm(u, t) %}<a href="{{ (u + '.html') | rel }}"{% if onPage == u %} aria-current="page"{% endif %}>{{ t }}</a>{% endmacro %}<nav class="tm-nav" aria-label="Main menu">{{ tm('/news', 'News') }}{{ tm('/hub/guides', 'Guides') }}{{ tm('/hub/codes', 'Codes') }}{{ tm('/hub/events', 'Events') }}{{ tm('/hub/builds', 'Builds') }}{{ tm('/gacha', 'Gacha') }}<div class="tm-more"><button type="button" aria-haspopup="true">More</button><div class="tm-dd">{{ tm('/hub', 'All hub pages') }}{% for h in hubTypes %}{% if h.slug not in ['guides', 'codes', 'events', 'builds'] and (collections.hub | byHubType(h.slug)).length %}{{ tm('/hub/' + h.slug, h.name) }}{% endif %}{% endfor %}{{ tm('/features', 'Features') }}{% for g in genreNav %}{% if g.section and (collections.everything | byGenre(g.slug)).length %}{{ tm('/genre/' + g.slug, g.name) }}{% endif %}{% endfor %}</div></div><div class="tm-more"><button type="button" aria-haspopup="true">Genres</button><div class="tm-dd tm-two">{% for g in genreNav %}{% if not g.section and (collections.everything | byGenre(g.slug)).length %}{{ tm('/genre/' + g.slug, g.name) }}{% endif %}{% endfor %}</div></div>{{ tm('/games', 'Games A–Z') }}</nav>
+<form class="gz-search" action="{{ '/search.html' | rel }}" role="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><label><span class="gz-sr">Search</span><input type="search" name="q" placeholder="Search games"></label></form>
 <a class="gz-ibtn gz-fb" href="{{ site.social.facebook }}" target="_blank" rel="noopener me" aria-label="MaxCrit on Facebook" title="MaxCrit on Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.1h-3V8.5c0-.9.3-1.5 1.6-1.5h1.6V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H7.9v3.1h2.6V21h3z"/></svg></a>
 <a class="gz-ibtn gz-rss" href="{{ '/feed.xml' | rel }}" aria-label="RSS"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 19h.01 M5 12a7 7 0 0 1 7 7 M5 5a14 14 0 0 1 14 14"/></svg></a>
 <label class="gz-ibtn gz-menu" for="gzMenu"><span class="gz-sr">Menu</span><span></span><span></span></label>
 </div>
-</header>
+<i class="hglow" aria-hidden="true"></i></header>
+{% set hotRank = (games | gameRank(collections.everything)) %}{% set hot = [] %}{% for r in hotRank %}{% if not games[r.slug].noicon and hot.length < 24 %}{% set hot = (hot.push(r.slug), hot) %}{% endif %}{% endfor %}{% set shortName = {'nikke': 'NIKKE', 'wild-rift': 'Wild Rift', 'raid-shadow-legends': 'RAID', 'arknights-endfield': 'Endfield', 'call-of-duty-mobile': 'COD: Mobile'} %}
+<div class="tm-strip deck"><nav class="dk" aria-label="Popular games"><div class="dkt">{% for slug in hot %}<a href="{{ ('/games/' + slug + '.html') | rel }}"><img src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="40" height="40" fetchpriority="low"><span><b>{{ shortName[slug] or games[slug].name }}</b></span></a>{% endfor %}</div></nav></div>
 
-<div class="gz-frame">
+<div class="gz-frame tm-body">
 <aside class="gz-side" aria-label="Side menu">
 <form class="gz-side-search" action="{{ '/search.html' | rel }}" role="search"><label><span class="gz-sr">Search</span><input type="search" name="q" placeholder="Search news, games and guides"></label></form>
 <nav>
@@ -92,9 +94,7 @@
 </nav>
 </aside>
 <div class="gz-col">
-<div class="gz-tick"><span class="gz-tick-l mx-tl"><img class="kx-gem" src="{{ '/assets/img/ui/el-p05.webp' | rel }}" alt="" width="22" height="22" aria-hidden="true">Latest</span>
-{# Static on the homepage; elsewhere filled from latest.json by site.js, so a news batch doesn't rewrite every page (2026-11-26) #}{% set isHome = (page.url == '/' or page.url == '/index.html') %}<div class="gz-marq" aria-label="Latest news"{% if not isHome %} data-tick="{{ '/latest.json' | rel }}" data-pre="{{ pre }}"{% endif %}><div class="gz-marq-in">{% for rep in [0,1] %}<span{% if rep %} aria-hidden="true"{% endif %}>{% if isHome %}{% for n in collections.news | fullNews | limit(8) %}<a href="{{ n.url | rel }}"{% if rep %} tabindex="-1"{% endif %}><b>{{ (n.data | pd) | shortDate }}</b>{{ n.data.title }}</a>{% endfor %}{% else %}<a href="{{ '/news.html' | rel }}"{% if rep %} tabindex="-1"{% endif %}>Latest mobile gaming news</a>{% endif %}</span>{% endfor %}</div></div>
-</div>
+<nav class="hotbar" aria-label="Most read"><b style="clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)!important">HOT</b>{% for x in hotbar %}<a href="{{ x.url | rel }}" style="clip-path:polygon(16px 0,100% 0,{% if loop.last %}100% 100%{% else %}calc(100% - 16px) 100%{% endif %},0 100%)!important"><img src="{{ x.img | rel }}" alt="" width="800" height="216" fetchpriority="low"{% if loop.index > 2 %} loading="lazy"{% endif %}><span>{{ x.title }}</span></a>{% endfor %}</nav>
 <main id="content" class="gz-main">
 {{ content | safe }}
 </main>
@@ -123,6 +123,7 @@
 </div></div></div>
 <button class="kx-top" type="button" aria-label="Back to top"><img src="{{ '/assets/img/ui/cat-pink.webp' | rel }}" alt="" width="40" height="40"><span>TOP</span></button>
 <script src="{{ '/assets/js/site.js' | rel }}?v={{ site.build }}" defer></script>
+<script src="{{ '/assets/js/cockpit.js' | rel }}?v={{ site.build }}" defer></script>
 {% if banner_tracker %}<script type="module" src="{{ '/assets/js/genshin-banner-hub.js' | rel }}?v={{ site.build }}"></script>{% endif %}
 {% if gaId %}<script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id={{ gaId }}"></script>
 <script type="text/plain" data-consent="analytics">gtag('js',new Date());gtag('config','{{ gaId }}');</script>

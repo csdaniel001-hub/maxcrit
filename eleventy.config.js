@@ -27,7 +27,7 @@ export default function (eleventyConfig) {
     const made = await buildImages(dir.output);
     if (made) console.log(`[img] encoded ${made} responsive images`);
     const r = await buildCss(dir.output);
-    console.log(`[css] site.css ${Math.round(r.before / 1024)} KB -> ${Math.round(r.after / 1024)} KB`);
+    console.log(`[css] site stylesheet ${Math.round(r.before / 1024)} KB -> ${Math.round(r.after / 1024)} KB`);
     if (!process.env.MC_PREVIEW) console.log(`[urls] clean links in ${cleanUrls(dir.output)} files`);
     if (process.env.MC_PREVIEW) console.log(`[preview] inlined game icons in ${inlineIcons(dir.output)} pages`);
   });
@@ -165,12 +165,44 @@ export default function (eleventyConfig) {
   eleventyConfig.addTransform("tableLabels", function (html) {
     const out = (this.page && this.page.outputPath) || "";
     if (!out.endsWith(".html") || !html.includes('<div class="gz-prose">')) return html;
-    return html.replace(/<table>\s*<thead>([\s\S]*?)<\/thead>([\s\S]*?)<\/table>/g, (m, head) => {
+    return html.replace(/<table>\s*<thead>([\s\S]*?)<\/thead>([\s\S]*?)<\/table>/g, (m, head, rows, at) => {
       const th = [...head.matchAll(/<th[^>]*>([\s\S]*?)<\/th>/g)].map((x) => x[1].replace(/<[^>]+>/g, "").replace(/"/g, "&quot;").trim());
       if (th.length < 3) return m;
       return m.replace(/<tr>([\s\S]*?)<\/tr>/g, (row) => { let i = -1; return row.replace(/<td(?=[\s>])/g, (td) => { i++; return i && th[i] ? `<td data-th="${th[i]}"` : td; }); });
     });
   });
+  // Redeem codes in an article's code table become tap-to-copy buttons (cockpit.js does the copying) (2026-12-28)
+  eleventyConfig.addTransform("codeButtons", function (html) {
+    const out = (this.page && this.page.outputPath) || "";
+    if (!out.endsWith(".html") || !html.includes('<div class="gz-prose">')) return html;
+    return html.replace(/<table>\s*<thead>([\s\S]*?)<\/thead>([\s\S]*?)<\/table>/g, (m, head, rows, at) => {
+      const first = ((head.match(/<th[^>]*>([\s\S]*?)<\/th>/) || [])[1] || "").replace(/<[^>]+>/g, "").trim();
+      if (!/^(redeem |active |new |cd[- ]?key|coupon )*(codes?|cd[- ]?keys?|coupons?)$/i.test(first)) return m;
+      // expired codes stay plain text
+      const over = /expired|retired|older|no longer|ended|past codes/i, heads = html.slice(0, at).match(/<h[23][^>]*>[\s\S]*?<\/h[23]>/g) || [];
+      if (over.test((heads.pop() || "").replace(/<[^>]+>/g, ""))) return m;
+      return m.replace(/<tr>[\s\S]*?<\/tr>/g, (tr) => (/\b(expired|ended|retired)\b/i.test(tr) ? tr : tr.replace(/<code>([^<\s]{4,40})<\/code>/g, (x, c) => `<button type="button" class="cpb" data-c="${c}">${c}</button>`)));
+    });
+  });
+  // Entries of a dated list (codes.yml, timers.yml) that have not ended yet, soonest first
+  const live = (arr) => (arr || []).filter((x) => new Date(x.ends) > new Date()).sort((x, y) => new Date(x.ends) - new Date(y.ends));
+  eleventyConfig.addFilter("live", live);
+  // Gacha banner timeline: five full weeks from this Monday (UTC) plus a bit. Keep the maths in step with cockpit.js.
+  eleventyConfig.addFilter("bannerLine", (arr) => {
+    const DAY = 864e5, N = 37.5, now = new Date(), s0 = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - ((now.getUTCDay() + 6) % 7));
+    const f = (d) => `${MONTHS[new Date(d).getUTCMonth()].slice(0, 3)} ${new Date(d).getUTCDate()}`, r = (x) => Math.round(x * 100) / 100;
+    const weeks = [0, 1, 2, 3, 4].map((k) => { const a = s0 + 7 * k * DAY, b = a + 6 * DAY; return { l: r(700 * k / N), w: r(700 / N), t: k < 2 ? ["This week", "Next week"][k] : f(a) + " to " + (new Date(a).getUTCMonth() === new Date(b).getUTCMonth() ? new Date(b).getUTCDate() : f(b)) }; });
+    weeks.push({ l: r(3500 / N), w: r(100 - 3500 / N), t: f(s0 + 35 * DAY).slice(0, 3) });
+    const rows = live(arr).filter((x) => x.line && x.pic).map((x) => {
+      const open = x.opens && new Date(x.opens) > now, a = open ? r(Math.max(0, (new Date(x.opens) - s0) / DAY / N * 100)) : 0;
+      const e = Math.min(35.2, (new Date(x.ends) - s0) / DAY) / N * 100;
+      return { ...x, a, w: r(Math.max(4, e - a)), label2: f(x.ends) + (open ? ", opens " + f(x.opens) : "") };
+    });
+    return { weeks, rows };
+  });
+  // The first n items not shown elsewhere on the page yet; older repeats only if there are not enough
+  eleventyConfig.addFilter("freshFirst", (arr, shown, n) => { const u = new Set((shown || []).map((x) => x.url)); const l = arr || []; return [...l.filter((x) => !u.has(x.url)), ...l.filter((x) => u.has(x.url))].slice(0, n); });
+  eleventyConfig.addFilter("cat", (x, y) => [...(x || []), ...(y || [])]);
   eleventyConfig.addFilter("gameDesc", (d, name) => { if (d.length >= 110) return d; for (const x of [` The latest ${name} news, codes, guides and patch notes in one place.`, ` The latest ${name} news, codes and guides.`, " News, codes and guides on MaxCrit."]) if ((d + x).length <= 160) return d + x; return d; });
   // Meta description from longer text: whole sentences up to 160 characters, never a cut word or an ellipsis (2026-12-12)
   eleventyConfig.addFilter("sentences160", (t) => { const ss = String(t || "").replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]; let out = ""; for (const x of ss) { if ((out + x).trim().length > 160) break; out += x; } out = out.trim(); if (out) return out; const w = String(t).slice(0, 158); return w.slice(0, w.lastIndexOf(" ")).replace(/[,;:]$/, "") + "."; });
