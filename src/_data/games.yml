@@ -1883,3 +1883,9 @@ ragnarok-the-new-world:
   official: "https://store.steampowered.com/app/4212480/Ragnarok_The_New_World/"
   appstore: "https://apps.apple.com/sg/app/ragnarok-the-new-world/id6754275005"
   status: "Live in Southeast Asia, Taiwan, Hong Kong and Macau"
+kabaneri-oathbound:
+  name: "Kabaneri of the Iron Fortress: Oathbound"
+  publisher: "CTW"
+  official: "https://g123.jp/game/kabaneri"
+  status: "Pre-registration open, browser game"
+  noicon: true

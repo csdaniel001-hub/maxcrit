@@ -191,3 +191,4 @@
 - { label: "Nyanko Mura (Japan): Snoopy album ends", game: nyanko-mura, ends: "2027-01-25T07:59:00Z", url: "/news/nyanko-mura-snoopy-peanuts-collab-japan.html", kind: event }
 - { label: "HoloJan (Japan): tournament entries close", game: hololive-mahjong, ends: "2027-01-03T14:59:00Z", url: "/news/hololive-mahjong-new-year-2027-event-free-daily-pull.html", kind: claim }
 - { label: "Fire Emblem Heroes: New Warmth banner ends", game: fire-emblem-heroes, ends: "2027-02-01T06:59:00Z", url: "/news/fire-emblem-heroes-new-year-2027-fimbulvetr-nifl-duo-new-warmth.html", kind: banner, line: "Fimbulvetr and Nifl", pic: "/assets/img/fire-emblem-heroes-new-year-2027-fimbulvetr-nifl-duo-new-warmth.jpg", pic_y: "20%", opens: "2027-01-01T07:00:00Z" }
+- { label: "MARVEL Future Fight: year-end gift ends", game: marvel-future-fight, ends: "2027-01-03T14:59:00Z", url: "/news/marvel-future-fight-2027-plans-mutants-player-vote-timeline-battle.html", kind: claim }
