@@ -586,3 +586,6 @@ html[data-gz] body .ga-nm{max-width:100%}
 html[data-gz] body .ga-nm b{font-size:16px;overflow-wrap:anywhere}
 html[data-gz] body .ga-tags{padding:10px 12px 0;margin-top:auto}
 }
+
+/* Article tables: long first-column text wraps instead of running over the next column (2026-12-28) */
+html[data-gz][data-gz][data-gz][data-gz] body .gz-abody .gz-prose td:not(#a):not(#b):not(#c):not(#d){white-space:normal!important;overflow-wrap:break-word!important}
