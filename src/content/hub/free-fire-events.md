@@ -1,57 +1,51 @@
 ---
-title: 'Free Fire events: Winterlands: Before Dawn and Ben 10, December 2026'
-seo_title: 'Free Fire events December 2026: Winterlands and Ben 10'
-summary: 'Free Fire in December 2026: Winterlands: Before Dawn from December 16 to January 5, Ben 10 until December 29, and the free rewards in each event.'
+title: 'Free Fire events: free Evo Gun, Winterlands and Ben 10'
+seo_title: 'Free Fire Events January 2027: Free Evo Gun, Winterlands'
+summary: 'Every Free Fire event running now, with end dates: Ben 10 until December 29, Winterlands until January 5, and a free Evo Gun for everyone from January 1.'
 keyword: "Free Fire events"
 published_at: 2026-11-26T20:35:00Z
-updated_at: '2026-12-14T15:19:03Z'
+updated_at: '2026-12-28T19:52:27Z'
 hub_type: events
 tier: 2
-review_by: 2026-12-26
+review_by: 2027-01-06
 genres: [shooter]
 platforms: [ios, android]
 titles: [free-fire]
 tldr:
-- 'Winterlands: Before Dawn runs from December 16 to January 5, with new character Frey and a Frost Castle in Bermuda.'
-- 'Free Fire x Ben 10 runs from November 30 to December 29.'
-- 'Missions give a free Gwen Tennyson Bundle, Rustbucket RV, Ben 10 Skyboard, Grey Matter Mask and Ben 10 Banner.'
-- 'The official item chart also marks the Heatblast and Alien X avatars as free.'
-- 'Anniversary rewards go live on December 25 as the countdown to the 10th anniversary year begins.'
+- '<b>December 29:</b> Ben 10 ends, so finish its missions first.'
+- '<b>January 1:</b> log in for the free 10th Anniversary Evo Bizon.'
+- '<b>January 5:</b> Winterlands: Before Dawn ends.'
 sources:
-- title: "Garena: Celebrate the holidays with an icy twist in Free Fire's Winterlands: Before Dawn event"
-  url: https://ff.garena.com/en/article/1750/
+- title: "Garena: Free Fire's 10th anniversary campaign"
+  url: https://ff.garena.com/en/article/1786/
   primary: true
-- title: 'Garena: Free Fire teams up with Ben 10 to unleash "Hero Time"'
+- title: "Garena: Winterlands: Before Dawn"
+  url: https://ff.garena.com/en/article/1750/
+- title: 'Garena: Free Fire teams up with Ben 10'
   url: https://ff.garena.com/en/article/1743/
 image: "/assets/img/free-fire-events.jpg"
-image_url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202611/e5e6e3a6853730f813b4c14a03cfab07.jpeg"
-image_source: "https://ff.garena.com/en/article/1743/"
-image_credit: "Garena (BEN 10 © Cartoon Network)"
-image_alt: "Official Free Fire x Ben 10 collaboration artwork"
+image_url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/c9955de73dd3e2c1b14d30d83b1788eb.jpeg"
+image_source: "https://ff.garena.com/en/article/1786/"
+image_credit: "Garena"
+image_alt: "Free Fire 10th anniversary key art with characters skydiving over Bermuda"
 image_status: "candidate"
 ---
 
-Free Fire has two December events running side by side: the Ben 10 collaboration, live since November 30 and running through December 29, and the winter event Winterlands: Before Dawn, which runs from December 16 to January 5 and starts the countdown to the game's 10th anniversary year.
+Ben 10 is almost over, Winterlands has another week, and a free Evo Gun arrives in between. Here's what to do first.
 
-Garena gives the dates without times, so the table shows dates only. Watch the in-game countdown on the last day.
+| Event | Dates | Don't miss |
+|---|---|---|
+| Free Fire x Ben 10 | November 30 to December 29 | Gwen Tennyson Bundle, free from missions |
+| Winterlands: Before Dawn | December 16 to January 5 | Woodpecker skin, free on the Winterlands Journey board |
+| 10th Anniversary Evo Bizon | From January 1 | Free for logging in |
+| 2027 Rank Year | From January 1 | Monthly chance at one of 12 Annual Prizes |
+| Create in Style | From January 1 | Booyah Passes and cash for winning designs |
 
-## Current event schedule
+Garena gives dates without times, so don't leave anything for the last evening. The countdown in the event menu shows the exact end for your region.
 
-| Event | Starts | Ends | Time basis | What you get |
-|---|---|---|---|---|
-| Free Fire x Ben 10: Hero Time | 2026-11-30 | 2026-12-29 | Date only | Free rewards from in-game missions, plus collab bundles |
-| Winterlands: Before Dawn | 2026-12-16 | 2027-01-05 | Date only | New character Frey, Frost Castle in Bermuda, Winterlands Journey board |
-| 10th anniversary countdown rewards | 2026-12-25 | Not announced | Date only | Anniversary rewards in game; more on January 1, 2027 |
+## Finish the Ben 10 missions first
 
-## Event details
-
-### Winterlands: Before Dawn
-
-Bimasakti Strip in Bermuda becomes a Frost Castle whose central objective releases rewards, and the castle collapses over time, eliminating anyone still inside. Frey, the new character, gains temporary damage reduction as his bullets land. The free Winterlands Journey works like a board game: daily tasks earn tokens, tokens roll dice, and milestones along the board pay out, with a Woodpecker skin with ice-blue crystal details as the grand prize. Our [Winterlands story](/news/free-fire-winterlands-before-dawn-frey-frost-castle.html) covers the event in full.
-
-### Ben 10: free rewards
-
-Garena lists these as earned through in-game missions:
+These rewards all come from in-game missions, without spending diamonds:
 
 - Gwen Tennyson Bundle
 - Rustbucket RV
@@ -59,12 +53,24 @@ Garena lists these as earned through in-game missions:
 - Grey Matter Mask
 - Ben 10 Banner
 
-The official item chart also tags the Heatblast Avatar and the Alien X Avatar as free.
+The Heatblast and Alien X avatars are free as well.
 
-### Ben 10: other collab items
+Everything else in the collection, such as the Ben Tennyson Bundle, the MAG-7: Ben 10 and the Alien X Power emote, isn't on the free list. Check the price in the event menu before you spend diamonds on them.
 
-The rest of the lineup is the Ben Tennyson Bundle, the Lucky Girl Bundle, a Double Look Changer, the Vilgax Mask, the MAG-7: Ben 10, the Diamondhead Machete, the Alien X Power emote and two backpacks (Ship and Omnitrix). Garena's announcement lists them without saying how each is obtained, so check the event menu in game before spending diamonds.
+## Winterlands runs until January 5
 
-## Before the events end
+The free part is Winterlands Journey, which works like a board game. Daily tasks earn tokens, tokens roll the dice, and the milestones along the board pay out. The last prize is a Woodpecker skin covered in ice-blue crystals. Because the tokens come from daily tasks, every day you skip makes it harder to reach.
 
-The Ben 10 items all come from missions, so finish them well before the collaboration ends on December 29. Winterlands Journey runs on daily tasks, so the board rewards favour logging in every day until January 5.
+In matches, Bermuda's Bimasakti Strip has become a Frost Castle. It drops rewards for whoever controls the middle, then collapses with anyone still inside. The new character Frey takes less damage for a moment when his bullets hit. There's more in our [Winterlands story](/news/free-fire-winterlands-before-dawn-frey-frost-castle.html).
+
+## Log in on January 1 for the free Evo Gun
+
+Every player can claim the 10th Anniversary Evo Bizon, Decennium Glory. It's the first Evo Gun Garena has given away, and event tokens upgrade it during 2027. Log in during the first week of January to be safe. Our [free Evo Gun story](/news/free-fire-free-evo-gun-bizon-decennium-glory-january-1.html) explains the claim window and the upgrades.
+
+The new Rank Year and the Create in Style design challenge start the same day.
+
+## Later in 2027
+
+- **April:** the anime series Free Fire: Daybreak
+- **June:** the 10th Anniversary Booyah Pass
+- **Later in the year:** a new map and seven more anniversary surprises
