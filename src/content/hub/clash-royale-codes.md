@@ -12,14 +12,14 @@ platforms:
 - android
 titles:
 - clash-royale
-updated_at: '2026-12-12T20:10:35Z'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: dexerto.com
   url: https://www.dexerto.com/gaming/clash-royale-codes-3287010/
 - title: royaleapi.com
   url: https://royaleapi.com/free
 tldr:
-- <b>8 codes</b> were reported as active on December 1, 2026.
+- <b>8 codes</b> were still listed as working in late December.
 - Redeem through the official page (Clash Royale Supercell Store) or in the game.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/clash-royale-crown-series-duels-leagues.jpg"
@@ -32,7 +32,7 @@ image_status: "candidate"
 
 Store promotions can unlock emotes and banner cosmetics without requiring a new deck or a purchase.
 
-We checked this batch against several trackers again on December 12, 2026, and all eight codes are still listed as working. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
+All eight codes were still listed as working on December 24, and we found no new ones on December 28. Store offers may be deactivated once a promotion closes, run dry after a claim cap, or be region-locked, and some may simply be used up. Type punctuation and capitals exactly, exclamation marks included.
 
 ## Latest Clash Royale reward codes
 
@@ -47,7 +47,7 @@ We checked this batch against several trackers again on December 12, 2026, and a
 | `WHENHOGSFLY!` | Flying Royal Hogs emote | No end date given |
 | `REINABARRIGA` | Snoring Dragon banner set | No end date given |
 
-Dexerto reports these codes on November 23; RoyaleAPI also tracks separate claim links. A store reward code is not a creator-support code.
+Dexerto confirmed the same eight on December 21, and RoyaleAPI also tracks separate claim links. A store reward code is not a creator-support code.
 
 ## How to use this list
 

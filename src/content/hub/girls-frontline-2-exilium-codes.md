@@ -1,7 +1,7 @@
 ---
-title: 'Girls'' Frontline 2: Exilium codes (December 2026): every reported code and reward'
+title: 'Girls'' Frontline 2: Exilium codes (December 2026): 19 codes ending this week'
 seo_title: 'Girls'' Frontline 2: Exilium codes: December 2026 rewards'
-summary: '7 reported Girls'' Frontline 2: Exilium codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+summary: '19 Girls'' Frontline 2: Exilium codes checked on December 28. All but one end on December 30, so copy them and redeem them before then.'
 keyword: 'Girls'' Frontline 2: Exilium codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - girls-frontline-2-exilium
-updated_at: '2026-12-01T21:10:00Z'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/gfl2/codes/
@@ -24,9 +24,9 @@ sources:
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/gfl2-exilium/codes/
 tldr:
-- <b>7 codes</b> were reported as active on December 1, 2026.
-- 'BKBJ7WXMD7 has a listed deadline: Dec 30.'
-- Some codes may already be deactivated, used up or region-locked.
+- '<b>19 codes</b> are listed, and 18 of them end on December 30.'
+- 'XQ2AAE9ZFQ runs one day longer, until December 31.'
+- 'The lists don''t show what each code gives.'
 image: "/assets/img/girls-frontline-2-exilium-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/3b/c1/473bc19f-7950-ae91-7760-119c3ddc6b80/4_U798f_U5229_U8863_U88c5_U9650_U65f6_U9886_U53d62732x2048.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/girls-frontline-2-exilium/id6502505286"
@@ -35,27 +35,39 @@ image_alt: "Official App Store screenshot of GIRLS' FRONTLINE 2: EXILIUM"
 image_status: "candidate"
 ---
 
-The second anniversary brings seven reported gift codes for Commanders. The same December deadline is listed for all seven, although compatibility can depend on your publisher and server.
+Girls' Frontline 2: Exilium has 19 codes on the list, and nearly all of them end on December 30. Twelve were added in December, so there's probably something here you haven't used yet.
 
-We rounded these up from public trackers on December 1, 2026. Expect gaps: any one of them may be deactivated ahead of the December 30 date, used up once its claims run out, or region-locked to one publisher's edition. Paste each string with its capitals intact.
+We checked them on December 28. Darkwinter and Haoplay run separate versions of the game, so some codes may not work in yours.
 
 ## Latest Girls' Frontline 2: Exilium codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `BKBJ7WXMD7` | Not listed | Dec 30 |
-| `HM3TFENGXU` | Not listed | Dec 30 |
-| `ZMQRQK7THD` | Not listed | Dec 30 |
-| `3C5WWWNNQ3` | Not listed | Dec 30 |
-| `3FW7K69JXR` | Not listed | Dec 30 |
-| `T8AKFT8KCY` | Not listed | Dec 30 |
-| `BBRSTP86ES` | Not listed | Dec 30 |
+| `ASNXT54HLN` | Not listed | Dec 30, 2026 |
+| `CP6C92C45N` | Not listed | Dec 30, 2026 |
+| `88E9B6HL37` | Not listed | Dec 30, 2026 |
+| `2KLNQHT9SN` | Not listed | Dec 30, 2026 |
+| `2STH8BNCKL` | Not listed | Dec 30, 2026 |
+| `KYKCS7QMXM` | Not listed | Dec 30, 2026 |
+| `KZUHHHV6W7` | Not listed | Dec 30, 2026 |
+| `TQP9ESNRNV` | Not listed | Dec 30, 2026 |
+| `6S8AVPRTDY` | Not listed | Dec 30, 2026 |
+| `FUKK9XK34K` | Not listed | Dec 30, 2026 |
+| `FRF4LVVSWV` | Not listed | Dec 30, 2026 |
+| `BKBJ7WXMD7` | Not listed | Dec 30, 2026 |
+| `HM3TFENGXU` | Not listed | Dec 30, 2026 |
+| `ZMQRQK7THD` | Not listed | Dec 30, 2026 |
+| `3C5WWWNNQ3` | Not listed | Dec 30, 2026 |
+| `3FW7K69JXR` | Not listed | Dec 30, 2026 |
+| `BBRSTP86ES` | Not listed | Dec 30, 2026 |
+| `T8AKFT8KCY` | Not listed | Dec 30, 2026 |
+| `XQ2AAE9ZFQ` | Not listed | Dec 31, 2026 |
 
-Darkwinter and Haoplay operate separate editions. Use your own edition’s redemption service and do not assume the same codes work on both. The individual reward amounts for these codes were not established.
+Some players say `88E9B6HL37` didn't work for them, so leave that one for last.
 
 ## How to use this list
 
-All seven share one deadline, so the order is up to you. The usual rule is a single redemption per Commander account, on whichever server you play. Delivery to the mailbox can take a while, so allow some time before retrying.
+With one deadline for almost everything, the order doesn't matter. Each code works once per account, and the reward can take a while to reach your mailbox.
 
 ## How to redeem Girls' Frontline 2: Exilium codes
 
@@ -70,4 +82,4 @@ Look for a wrong letter, a capital in the wrong place or an extra space first. A
 
 ## Where to find new codes
 
-New GFL2 codes come through each edition's official news, anniversary broadcasts and community groups. Anniversary codes like these have deadlines, so claim new ones soon after they appear.
+New codes come through each version's official news, anniversary broadcasts and community groups. The current ones came out every few days through November and December.

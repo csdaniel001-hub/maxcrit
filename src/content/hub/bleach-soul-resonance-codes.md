@@ -1,8 +1,7 @@
 ---
 title: 'BLEACH: Soul Resonance codes for December 2026'
 seo_title: 'BLEACH: Soul Resonance codes (December 2026)'
-summary: 'Find reported BLEACH: Soul Resonance anniversary and countdown codes, check regional restrictions, and
-  unlock Treasure Redeem to claim free rewards.'
+summary: 'Ten BLEACH: Soul Resonance codes checked on December 28, including the new Christmas code. See the rewards, how to redeem and why a code may fail.'
 keyword: bleach soul resonance codes
 published_at: '2026-11-25T16:31:00Z'
 genres:
@@ -14,10 +13,10 @@ titles:
 - bleach-soul-resonance
 hub_type: codes
 tldr:
-- <b>27JANRYUJINJAKKA</b> is reported to grant a Monthly Pass.
-- Unlock Treasure Redeem after the early story tutorial.
-- All listed rewards come from tracker reports.
-updated_at: '2026-12-01T20:30:00Z'
+- '<b>BSRMERRYXMAS26</b> is the Christmas code and gives 100 Jade.'
+- '<b>MYYQCCDPL3</b> is also new and gives 200 Jade.'
+- '27JANRYUJINJAKKA is reported to give a Monthly Pass.'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: Official regional BLEACH Soul Resonance site
   url: https://www.bleach-soulresonance.com/zh-TW?af_xp=custom&c=KOL-TW-spalive&pid=KOL-TW-spalive&shortlink=wlxynryk&source_caller=ui
@@ -44,21 +43,26 @@ image_alt: "Official App Store screenshot of BLEACH Soul Resonance"
 image_status: "candidate"
 ---
 
-BLEACH: Soul Resonance's anniversary has brought new reports of gift codes for Spiritual Jade, Gacha Tickets and a Monthly Pass. Availability can vary between regional versions of the game, so our list, last compared on December 1, 2026, keeps only codes that trackers currently report as active. A few may be deactivated already, region-locked to one regional client or used up once their claim count runs out. A failed code costs nothing, so carry on down the table.
+BLEACH: Soul Resonance has two new codes since our last check, and together they're worth 300 Jade. `MYYQCCDPL3` turned up on December 17 and the Christmas code on December 24.
+
+We compared the list on December 28. None of the codes has a published end date, and some may not work in your regional version of the game.
 
 ## Anniversary and countdown codes
 
-| Code | Reported reward | Status |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `27JANRYUJINJAKKA` | Monthly Pass | Reported active; may be region-locked |
-| `SAVEMEKUROSAKI` | 100 Jade, 2 Spiritual Pressure Nourishers | Reported active |
-| `MYYQCCDPL2` | 200 Jade | Reported active |
-| `COUNTDOWN1` | 5 Star Lock Certificates | Reported active |
-| `COUNTDOWN2` | 10 Gacha Tickets | Reported active |
-| `COUNTDOWN3` | 10 Stamp Nexus | Reported active |
+| `BSRMERRYXMAS26` | 100 Jade, 2 Spiritual Pressure Nourishers, 2 Corridor Keys | No end date given |
+| `MYYQCCDPL3` | 200 Jade | No end date given |
+| `27JANRYUJINJAKKA` | Monthly Pass | No end date given |
+| `SAVEMEKUROSAKI` | 100 Jade, 2 Spiritual Pressure Nourishers | No end date given |
+| `MYYQCCDPL2` | 200 Jade | No end date given |
+| `COUNTDOWN1` | 5 Star Lock Certificates | No end date given |
+| `COUNTDOWN2` | 10 Gacha Tickets | No end date given |
+| `COUNTDOWN3` | 10 Stamp Nexus | No end date given |
+| `GQCJQTLMRFL5` | 2 Corridor Keys | No end date given |
+| `GQCJQTLMRFL6` | 200 Stamp Ectoplasm | No end date given |
 
-AniGacha and GachaFeed list these strings. Reports differ on whether the newest anniversary code works in SEA and NA/EU at the same time, so if it fails, redeem the countdown codes first and try it again later.
-
+Reports differ on whether the anniversary code `27JANRYUJINJAKKA` works on every server, so don't be surprised if it's refused on yours.
 
 ## How to redeem BLEACH: Soul Resonance codes
 
@@ -77,6 +81,4 @@ If Treasure Redeem is missing, complete more of the early story and return to th
 
 ## Spend anniversary rewards wisely
 
-Spiritual Jade and Gacha Tickets can help with limited character summons, while Stamp Nexus and upgrade materials support other parts of account progression. Confirm the banner rules before using currency. For the anniversary character release and event context, read our [Full Hollowfication Ichigo coverage](/news/bleach-soul-resonance-full-hollowfication-ichigo.html).
-
-We'll update this hub when regional availability becomes clearer or further codes appear. The reported reward is distinct from a confirmed successful claim, especially for the newest anniversary offers.
+Spiritual Jade and Gacha Tickets can help with limited character summons, while Stamp Nexus and upgrade materials go into the characters you already have. For the anniversary character, read our [Full Hollowfication Ichigo coverage](/news/bleach-soul-resonance-full-hollowfication-ichigo.html).

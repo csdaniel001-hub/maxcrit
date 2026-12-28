@@ -1,7 +1,7 @@
 ---
 title: Monster Hunter Now codes (December 2026)
 seo_title: Monster Hunter Now codes (December 2026)
-summary: Find five reported Monster Hunter Now offer codes for Paintballs, refining parts, Tracker Scopes and more, plus web redemption instructions.
+summary: 'Six Monster Hunter Now codes checked on December 28, including the new CARNIVAL2026 for 10 Tracker Scopes, plus how to redeem them on the web.'
 keyword: monster hunter now codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -13,9 +13,9 @@ platforms:
 titles:
 - monster-hunter-now
 tldr:
-- 5 codes listed, checked December 1, 2026.
-- Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-01T21:55:00Z'
+- '<b>CARNIVAL2026</b> is new and gives 10 Tracker Scopes.'
+- 'LetsGoOsaka gives the most Zenny, with 33,333.'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: Pocket Gamer promo code tracker
   url: https://www.pocketgamer.com/monster-hunter-now/promo-codes/
@@ -32,19 +32,22 @@ image_alt: "Official Monster Hunter Now logo artwork"
 image_status: "candidate"
 ---
 
-Monster Hunter Now has five offer codes in circulation right now, and between them they cover most of the supplies a hunter burns through, from Paintballs and FriendLink Tokens to refining parts, Premium Steaks and a pile of Zenny. None of them carries a published end date. Some codes may already be deactivated, used up or region-locked.
+Monster Hunter Now has one new code, `CARNIVAL2026`, and it gives 10 Tracker Scopes. The five older codes are still on the lists we compared on December 28.
+
+None of them has a published end date, and some may not work anymore, because a few have been around for a long time.
 
 ## Current Monster Hunter Now codes
 
-| Code | Reward | Availability |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `MHNOW3333` | 3 Tracker Scopes, 3 Wander Droplets | Reported available |
-| `Brachydios` | 3 Paintballs, 3 FriendLink Tokens | Reported available |
-| `LetsGoOsaka` | 3 Premium Steaks, 3 Weapon Refining Parts, 3 Armor Refining Parts, 33,333 Zenny | Reported available |
-| `NOWNAVI1ST` | 5 FriendLink Tokens, 5 Paintballs, 3 Weapon Refining Parts, 3 Armor Refining Parts | Reported available |
-| `MHNS8YT` | 5 each of Weapon Refining Parts, Armor Refining Parts, Paintballs and Potions; 10,000 Zenny | Reported available |
+| `CARNIVAL2026` | 10 Tracker Scopes | No end date given |
+| `MHNOW3333` | 3 Tracker Scopes, 3 Wander Droplets | No end date given |
+| `LetsGoOsaka` | 3 Premium Steaks, 3 Weapon Refining Parts, 3 Armor Refining Parts, 33,333 Zenny | No end date given |
+| `MHNS8YT` | 5 each of Weapon Refining Parts, Armor Refining Parts, Paintballs and Potions; 10,000 Zenny | No end date given |
+| `NOWNAVI1ST` | 5 FriendLink Tokens, 5 Paintballs, 3 Weapon Refining Parts, 3 Armor Refining Parts | No end date given |
+| `Brachydios` | 3 Paintballs, 3 FriendLink Tokens | No end date given |
 
-If refining parts are what's holding your gear back, LetsGoOsaka and MHNS8YT are the two to redeem first, while MHNOW3333 leans towards tracking instead, with Tracker Scopes and Wander Droplets.
+If refining parts are holding your gear back, use `LetsGoOsaka` and `MHNS8YT` first.
 
 ## How to redeem Monster Hunter Now offer codes
 

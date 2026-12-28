@@ -15,9 +15,9 @@ platforms:
 titles:
 - summoners-war
 tldr:
-- 1 code listed, checked December 1, 2026.
-- Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-12T20:09:41Z'
+- '<b>DEC26REWARDS</b> gives 200 Energy and 5 Mystical Scrolls.'
+- 'DECSW2026Y5P is reported to end on December 31.'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: SWGT game code tracker
   url: https://swgt.io/gamecodes/
@@ -34,16 +34,18 @@ image_alt: "Official Summoners War App Store screenshot"
 image_status: "candidate"
 ---
 
-A second December coupon, DEC26REWARDS, appeared on December 11 with 200 Energy and 5 Mystical Scrolls. December's monthly coupon, DECSW2026Y5P, appeared on November 30 and is listed by SWGT, UCN Game and GachaFeed; UCN Game reports it valid until December 31. November's NOVSW2026T3V reached its reported November 30 end date and has dropped off SWGT's list, so it is retired here. Some codes may already be deactivated, used up or region-locked.
+Summoners War has two December coupons, and both were still listed as working on December 27. Redeem `DECSW2026Y5P` first, because UCN Game has it ending on December 31.
+
+Coupons can be switched off early, so either may not work by the time you try it.
 
 ## Current Summoners War codes
 
-| Code | Reward | Availability |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `DEC26REWARDS` | 200 Energy, 5 Mystical Scrolls, 1 Rune | New on December 11; no end date given |
-| `DECSW2026Y5P` | 100 Energy, 100 Crystals, 1 each of Water, Fire and Wind Scrolls | Reported through Dec 31, 2026 |
+| `DECSW2026Y5P` | 100 Energy, 100 Crystals, 1 each of Water, Fire and Wind Scrolls | Dec 31, 2026 (reported) |
+| `DEC26REWARDS` | 200 Energy, 5 Mystical Scrolls, 1 Rune | No end date given |
 
-Reward amounts are as players reported them on SWGT; the game's own notification shows the final quantities. No exact expiry hour is established in the sources, and the reported date should not be treated as a guarantee that the offer will remain available until midnight in your timezone.
+The rewards are the ones players reported on SWGT. A new monthly coupon usually appears around the start of the month.
 
 ## How to redeem on Android
 

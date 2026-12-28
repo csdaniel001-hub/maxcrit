@@ -1,8 +1,7 @@
 ---
 title: 'Archero 2 codes (December 2026): which ones still work'
 seo_title: 'Archero 2 codes: December 2026 rewards'
-summary: Three reported Archero 2 Gem codes passed their listed December 8 expiry; a reported Energy and Gold code has no expiry
-  listed. How to redeem.
+summary: 'Seven Archero 2 codes checked on December 28, worth up to 1,010 Gems and 320 Energy, plus the codes that ended this month and how to redeem.'
 keyword: Archero 2 codes
 genres:
 - action
@@ -10,7 +9,7 @@ platforms:
 - ios
 - android
 published_at: "2026-12-06T18:57:24Z"
-updated_at: "2026-12-09T09:07:00Z"
+updated_at: '2026-12-28T21:10:33Z'
 titles:
 - archero-2
 sources:
@@ -23,9 +22,9 @@ sources:
   url: https://www.memuplay.com/blog/archero-2-codes.html
 hub_type: codes
 tldr:
-- Arsenal2, SlySly3 and SONY are reported to grant 200 Gems each.
-- Their reported expiry, December 8, has passed, so they may no longer work.
-- Codes may be deactivated, used up or region-locked.
+- 'Seven codes are listed, worth up to <b>1,010 Gems</b>.'
+- 'A2xRM adds 300 Energy and 10,000 Gold.'
+- 'MasterRoider and Roider2 ended on December 24.'
 image: "/assets/img/archero-2-codes.jpg"
 image_url: "https://i.ytimg.com/vi/_f-mu5Zm0nw/maxresdefault.jpg"
 image_source: "https://play.google.com/store/apps/details?id=com.xq.archeroii"
@@ -34,18 +33,23 @@ image_alt: "Archero 2 key art from the official trailer on Google Play"
 image_status: "approved"
 ---
 
-Archero 2's three Gem codes, Arsenal2, SlySly3 and SONY, were listed by Pocket Gamer and MEmu as running until December 8, and that date has now passed. They were worth 200 Gems apiece, and they may no longer work, though trying them costs nothing. A fourth code, lucky2026, adds 20 Energy and 200 Gold with no expiry listed, so that is the one to redeem first.
+There are seven Archero 2 codes to try, and five of them give 200 Gems each. The two newest codes, `MasterRoider` and `Roider2`, already ended on December 24.
 
-Codes may already be deactivated, used up or region-locked.
+We compared the lists on December 28. They agree on most of these codes, but one tracker marks three of them as possibly expired, so some may not work for you.
 
 ## Current Archero 2 codes
 
-| Code | Reported reward | Reported expiry |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `Arsenal2` | 200 Gems | Dec 8 (passed) |
-| `SlySly3` | 200 Gems | Dec 8 (passed) |
-| `SONY` | 200 Gems | Dec 8 (passed) |
-| `lucky2026` | 20 Energy, 200 Gold | No expiry listed |
+| `lucky2026` | 20 Energy, 200 Gold | Dec 31, 2026 (reported) |
+| `A2xRM` | 300 Energy, 10 Gems, 10,000 Gold | No end date given |
+| `EXPKid` | 200 Gems | No end date given |
+| `koeeeWR6` | 200 Gems | No end date given |
+| `koeeeWR7` | 200 Gems | No end date given |
+| `AboveAllKlaus` | 200 Gems | No end date given |
+| `OneTeamNo1` | 200 Gems | No end date given |
+
+`koeeeWR7`, `AboveAllKlaus` and `OneTeamNo1` are the three that may have expired. `Arsenal2`, `SlySly3` and `SONY` ended on December 8.
 
 ## How to redeem Archero 2 codes
 
@@ -58,4 +62,4 @@ Redemption runs through the official gift page, and you'll need your User ID fro
 
 ## Why a code may fail
 
-Mixed-case codes such as SlySly3 are easy to mistype, so copy each one straight from the table, and if a code still fails, move on to the next, because limited offers can expire early or run out of claims before their listed date.
+Capitals matter in codes like `AboveAllKlaus`, so copy each one straight from the table. If a code still fails, move on to the next one, because limited codes can end early or run out of claims.

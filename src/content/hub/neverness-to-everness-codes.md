@@ -1,11 +1,11 @@
 ---
-title: 'Neverness to Everness codes (December 2026): the Version 1.6 codes ended December 13'
+title: 'Neverness to Everness codes (December 2026): WINTERGIFTNTE works until January 31'
 seo_title: 'Neverness to Everness codes: December 2026 rewards'
-summary: 'The three Neverness to Everness Version 1.6 codes ended on December 13, and we have no working code to list. Expired codes and how to redeem new ones.'
+summary: 'Neverness to Everness has a new code. WINTERGIFTNTE gives 30 Annulith, 50,000 Fons and 3 Senior Hunter Guides until January 31, 2027.'
 keyword: Neverness to Everness codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-11T20:11:00Z'
+updated_at: '2026-12-28T21:10:33Z'
 genres:
 - rpg
 platforms:
@@ -24,10 +24,9 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/nte/codes/
 tldr:
-- CRAZYPUKALAND, RVRomance and FINALE1223 ended on <b>December 13, 2026</b>, the end date Perfect World Games gave them.
-- We have no working code to list right now.
-- "COMEBACK has most likely ended too: trackers disagreed, and GachaFeed's own listing gave it until about December 13."
-- Some codes may already be deactivated, used up or region-locked.
+- '<b>WINTERGIFTNTE</b> is new and works until January 31, 2027.'
+- 'It gives 30 Annulith, 50,000 Fons and 3 Senior Hunter Guides.'
+- 'The three Version 1.6 broadcast codes have ended.'
 image: "/assets/img/neverness-to-everness-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/cc/48/9fcc48a5-13f0-eba0-15d2-3cbd61a02f5d/2208x1242-04.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/nte-neverness-to-everness/id6754593077"
@@ -36,15 +35,19 @@ image_alt: "Official App Store screenshot of NTE: Neverness to Everness"
 image_status: "candidate"
 ---
 
-We have no working Neverness to Everness code to list right now. The three Version 1.6 preview codes, CRAZYPUKALAND, RVRomance and FINALE1223, reached the December 13, 2026 end date that Perfect World Games gave them, so they are in the expired list below with everything older.
+Neverness to Everness has a working code again. `WINTERGIFTNTE` appeared on December 24, the day after Version 1.6 came out, and it runs until January 31.
 
-Version 1.6 itself arrives on December 23, and update broadcasts are where NTE codes usually appear, so that is the next likely moment for new ones. New codes may be deactivated early, used up or region-locked: China-server and Global codes are not interchangeable.
+We checked it on December 28. China and Global codes aren't interchangeable, so a code from another version may not work for you.
 
-`COMEBACK` (1 Fabricated Dice) has most likely ended as well. Trackers disagreed about it, and when GachaFeed last listed it as working on December 11 it gave the code only about two more days.
+## Latest Neverness to Everness code
+
+| Code | Reward | Expiry |
+| --- | --- | --- |
+| `WINTERGIFTNTE` | 30 Annulith; 50,000 Fons; 3 Senior Hunter Guides | Jan 31, 2027 |
 
 ## How to use this list
 
-Each code should pay out one time on an account, whatever server you switch to. Rewards go to the mailbox once the prologue has unlocked it.
+The code works once per account. Your mailbox opens during the prologue, so finish that first if you've just started.
 
 ## Expired or retired codes
 

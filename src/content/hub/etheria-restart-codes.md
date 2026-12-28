@@ -1,8 +1,7 @@
 ---
 title: 'Etheria: Restart codes (December 2026)'
 seo_title: 'Etheria: Restart codes (December 2026)'
-summary: 'Claim the official Etheria: Restart SS7 code for 10 Anima Prototypes and try ETHERIACYXKC before its reported December
-  23 deadline.'
+summary: 'One Etheria: Restart code is still listed for Season 7. ETHERIASS7 gives 10 Anima Prototypes, and here''s how to redeem it and what has expired.'
 keyword: 'etheria: restart codes'
 genres:
 - rpg
@@ -28,31 +27,28 @@ topics:
 - gacha
 published_at: '2026-11-26T22:36:00Z'
 tldr:
-- ETHERIASS7 gives 10 Anima Prototypes.
-- ETHERIACYXKC has a reported December 23, 15:59 UTC deadline.
-- Some codes may be deactivated, used up or region-locked.
+- '<b>ETHERIASS7</b> gives 10 Anima Prototypes.'
+- 'ETHERIACYXKC ended on December 23.'
 image: /assets/img/etheria-restart-codes.jpg
 image_url: https://play-lh.googleusercontent.com/LnK9b-StB-dr3O9Q4OwcrzWS9jRJCdKkoMR1XoPuNaXBy18X4AKwojJr4zHrGgb8DmP7gW7qrc0pOdiWuzPLzw=w1920
 image_source: https://play.google.com/store/apps/details?id=com.xd.etheria.gp.glb
 image_credit: XD Entertainment
 image_alt: 'Official Etheria: Restart Phantom Pursuit artwork'
 image_status: candidate
-updated_at: '2026-12-06T18:46:44Z'
+updated_at: '2026-12-28T21:10:33Z'
 ---
 
-Etheria: Restart's official SS7 gift code, ETHERIASS7, gives 10 Anima Prototypes, while Pocket Gamer lists ETHERIACYXKC with a reported deadline of December 23 at 15:59 UTC.
+Etheria: Restart has one code we'd trust right now. `ETHERIASS7` comes from the official Season 7 preview and gives 10 Anima Prototypes. It was still on Pocket Gamer's list on December 20, the newest check we found on December 28.
 
-Codes may already be deactivated, used up or region-locked, so enter each one exactly as shown before moving to the next.
+Older lists show many more codes, but most of them have no date and may not work anymore.
 
 ## Current Etheria: Restart codes
 
-| Code | Reward | Availability |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `ETHERIASS7` | 10 Anima Prototype | Official SS7 code; no end date listed |
-| `ETHERIACYXKC` | Gift rewards | Reported through Dec 23, 15:59 UTC |
-| `ETHERIASS6` | 10 Anima Prototype | Previously reported; no listed end date |
+| `ETHERIASS7` | 10 Anima Prototype | No end date given |
 
-Try the SS7 gift code and the December 23 code before older promotions such as ETHERIASS6, which may have closed without notice.
+`ETHERIACYXKC` ended on December 23 at 15:59 UTC, and `ETHERIASS6` belonged to the season before.
 
 ## How to redeem Etheria: Restart codes
 

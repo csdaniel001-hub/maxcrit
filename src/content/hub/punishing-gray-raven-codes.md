@@ -1,7 +1,7 @@
 ---
 title: 'Punishing: Gray Raven codes (December 2026): every reported code and reward'
 seo_title: 'Punishing: Gray Raven codes: December 2026 rewards'
-summary: '2 reported Punishing: Gray Raven codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+summary: 'Two Punishing: Gray Raven codes are still listed for the Global server, but trackers disagree on whether they work. Here''s what to try and how.'
 keyword: 'Punishing: Gray Raven codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,15 +12,19 @@ platforms:
 - android
 titles:
 - punishing-gray-raven
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/punishing-gray-raven/codes/
 - title: game.guide
   url: https://www.game.guide/punishing-gray-raven-codes
+- title: 'gacha.gg: Punishing: Gray Raven codes (December 27)'
+  url: https://www.gacha.gg/punishing-gray-raven/codes
+- title: 'LDShop: Punishing: Gray Raven codes (December 24)'
+  url: https://www.ldshop.gg/blog/news/punishing-latest-code.html
 tldr:
-- <b>2 codes</b> were reported as active on December 1, 2026.
-- Some codes may already be deactivated, used up or region-locked.
+- 'Two codes are still on one list for Global, but another says none work.'
+- 'Both are free to try.'
 image: "/assets/img/punishing-gray-raven-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/0f/8b/7e0f8b4d-a143-3032-1239-bc82b77e9873/03.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/punishing-gray-raven/id1571685286"
@@ -29,9 +33,9 @@ image_alt: "Official App Store screenshot of Punishing: Gray Raven"
 image_status: "candidate"
 ---
 
-Global Commandants have two recently reported codes to try. The Taiwan edition has separate promotions, so check the server before copying anything.
+The lists disagree about Punishing: Gray Raven right now. Pocket Gamer still had two codes for the Global server on December 20, while gacha.gg said on December 27 that no code works at all.
 
-Our list comes from public code trackers and is dated December 1, 2026. Either may already be deactivated, and either could be region-locked to an edition other than Global or used up. Type the capitals exactly.
+That means both codes below may not work, but it only takes a minute to try them. The Taiwan server has its own codes, so check which version you play.
 
 ## Latest Punishing: Gray Raven codes
 
@@ -40,15 +44,13 @@ Our list comes from public code trackers and is dated December 1, 2026. Either m
 | `PGR2026` | Not listed | No end date given |
 | `NEWROSETTA0203` | Not listed | No end date given |
 
-Both codes are reported for Global by Pocket Gamer on November 22. The reward contents and expiry dates are not verified.
-
 ## How to use this list
 
-Neither code shows a reward or expiry in the table, so try both. Expect a single redemption per Commandant account. Rewards usually reach the in-game mail.
+Try both. Each works once per account, and rewards usually go to the in-game mail.
 
 ## Expired or retired codes
 
-`NEWALPHA0602`, `FOSANNIVERSARY`.
+`HAPPY7BIRTHDAY` (Dec 16), `pbsz5dd0g`, `NEWALPHA0602`, `FOSANNIVERSARY`.
 
 ## How to redeem Punishing: Gray Raven codes
 

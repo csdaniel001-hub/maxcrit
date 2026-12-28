@@ -1,11 +1,11 @@
 ---
-title: 'Reverse: 1999 codes (December 2026): six reported codes and rewards'
+title: 'Reverse: 1999 codes (December 2026): the new Version 4.0 codes and older ones'
 seo_title: 'Reverse: 1999 codes: December 2026 rewards'
-summary: 'Six Reverse: 1999 codes reported as active in December 2026, with rewards and how to redeem them. The Version 4.0 livestream codes have expired.'
+summary: 'Nine Reverse: 1999 codes from December 2026, including four from the Version 4.0 launch. The codes with known rewards give 140 Clear Drops in total.'
 keyword: 'Reverse: 1999 codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-07T19:41:00Z'
+updated_at: '2026-12-28T21:10:33Z'
 genres:
 - rpg
 platforms:
@@ -25,10 +25,14 @@ sources:
   url: https://www.game.guide/reverse-1999-codes
 - title: gachage.win
   url: https://gachage.win/en/re1999/codes/
+- title: 'GachaFeed: Reverse: 1999 codes (December 17)'
+  url: https://gachafeed.moe/r1999/codes/
+- title: 'Pocket Gamer: Reverse: 1999 codes (December 20)'
+  url: https://www.pocketgamer.com/reverse-1999-rpg/codes/
 tldr:
-- Bluepoch's three Version 4.0 livestream codes <b>expired on December 7 at 13:00 UTC</b>.
-- Six older codes were reported as active on December 1, 2026.
-- Some codes may already be deactivated, used up or region-locked.
+- 'Four codes were added around Version 4.0, including <b>LITTLENYMPH</b> for 30 Clear Drops.'
+- '1999GIFT still gives the most, with 50 Clear Drops.'
+- 'The three Version 4.0 broadcast codes ended on December 7.'
 image: "/assets/img/reverse-1999-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e9/ba/2e/e9ba2ec8-5e11-e5cf-4207-a1539d196642/5.2732x2048.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/reverse-1999/id1672933190"
@@ -37,38 +41,29 @@ image_alt: "Official App Store screenshot of Reverse: 1999"
 image_status: "candidate"
 ---
 
-Build up your supply of Clear Drops and character-development resources before your next summons. Several older gifts are still reported on community lists, although their actual availability can change without notice.
+Reverse: 1999 got four new codes around the Version 4.0 launch on December 17. Only one of them has a known reward so far, `LITTLENYMPH`, which gives 30 Clear Drops and some growth materials.
 
-These codes come from public trackers as of December 1, 2026. Clear Drop gifts may be deactivated without warning, and a few can be region-locked or used up. Paste each one exactly, since mixed-case strings such as DaisyinRuins must match letter for letter.
+This list combines two trackers, last updated on December 17 and December 20, and none of the codes has a published end date. Launch codes often go quickly, so some may not work anymore.
 
-## Version 4.0 livestream codes (expired December 7)
-
-Bluepoch posted three exchange codes after the Mystery Box Carnival Version 4.0 Preview Program on December 5. Together they were worth 240 Clear Drops, and all three stopped working on December 7 at 08:00 (UTC-5), which is 13:00 UTC. They are kept here so you can recognise them on older lists.
+## Latest Reverse: 1999 codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `LilyainhotPursuit` | 80 Clear Drops plus growth materials | Expired Dec 7, 13:00 UTC |
-| `GunsNDrake` | 80 Clear Drops plus growth materials | Expired Dec 7, 13:00 UTC |
-| `MysteryBoxCamelot` | 80 Clear Drops plus growth materials | Expired Dec 7, 13:00 UTC |
-
-Version 4.0 itself arrives on December 17 on mobile and PC, and our [Version 4.0 preview](/news/reverse-1999-version-4-0-december-17-huntsworn-lilya-drake-40-free-summons.html) covers its 40 free summons.
-
-## Older Reverse: 1999 codes
-
-| Code | Reward | Expiry |
-| --- | --- | --- |
-| `EndlessHorn` | 30 Clear Drops; 1 Delicate Insight Casket; 3 Moment of Dissonance; Dust (amount disputed) | No end date given |
-| `DaisyinRuins` | 30 Clear Drops; 20,000 Dust; 20,000 Sharpodonty; 1 Jar of Picrasma Candy | No end date given |
-| `EchoStone` | 30 Clear Drops; 3 Enlighten III; 20,000 Sharpodonty; 2 Fine Insight Packages | No end date given |
+| `LITTLENYMPH` | 30 Clear Drops; 2 MF Polarization; 20,000 Sharpodonty; 2 Fine Insight Packages | No end date given |
+| `TempestWitch` | Not listed | No end date given |
+| `CodeofChivalry` | Not listed | No end date given |
+| `1217CarnivalUnveiled` | Not listed | No end date given |
 | `1999GIFT` | 50 Clear Drops; 19,999 Dust | No end date given |
+| `EchoStone` | 30 Clear Drops; 3 Enlighten III; 20,000 Sharpodonty; 2 Fine Insight Packages | No end date given |
+| `EndlessHorn` | 30 Clear Drops; 1 Delicate Insight Casket; 20,000 Dust; 3 Moment of Dissonance | No end date given |
 | `5YRBRF9` | 19,999 Dust; 19,999 Sharpodonty; 3 Fine Insight Packages | No end date given |
 | `Gachagaming1999` | 15,000 Dust; 3 Enlighten II; 1 Jar of Picrasma Candy; 1 Delicate Insight Casket | No end date given |
 
-These six codes were corroborated by a dated secondary roundup. GhostAlert has been dropped: game.guide lists it as expired on November 30, while gachage.win still shows it working, so try it only as a long shot.
+Pocket Gamer prints `LITTLENYMPH` in capitals. If the game refuses it, try `LittleNymph`, because the exchange box can be picky about capitals.
 
 ## How to use this list
 
-None of the six codes carries an end date, and 1999GIFT gives the most Clear Drops. Claims are normally one per account, with no second helping on another server. The rewards arrive after you confirm in Exchange Code Reward.
+Each code normally works once per account. The rewards arrive after you confirm under Exchange Code Reward.
 
 ## How to redeem Reverse: 1999 codes
 

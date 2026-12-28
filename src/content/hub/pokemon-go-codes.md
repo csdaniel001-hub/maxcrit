@@ -18,7 +18,7 @@ tldr:
 - The Pikachu Crocs code runs through December 31, 2027.
 - The adidas shoes offer ends January 15, 2027.
 - Redeem offer codes through the official Pokémon GO Web Store.
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: Pokémon GO Crocs collaboration
   url: https://pokemongo.com/news/pokemon-crocs-2026
@@ -43,7 +43,7 @@ image_alt: "Official Pokémon GO artwork for the Pokémon x Crocs avatar items"
 image_status: "candidate"
 ---
 
-Pokémon GO has two publisher-confirmed public offer codes for avatar footwear as of December 1, 2026. Both are redeemable online and have published end dates. The Gengar and Jigglypuff Crocs clogs are separate offers that come with a matching Crocs purchase. An offer may be deactivated before its end date, region-locked or used up, so a failed code is no reason to skip the other one.
+Pokémon GO has two publisher-confirmed public offer codes for avatar footwear and both were still working on the lists we compared on December 28. You redeem them online. The Gengar and Jigglypuff Crocs clogs are separate offers that come with a matching Crocs purchase. An offer may be deactivated before its end date, region-locked or used up, so a failed code is no reason to skip the other one.
 
 ## Current Pokémon GO offer codes
 
@@ -52,11 +52,11 @@ Pokémon GO has two publisher-confirmed public offer codes for avatar footwear a
 | `POKEMONGOxCROCSxELECTRIFYING` | Pikachu Classic Clog avatar item | Dec 31, 2027 | Publisher-confirmed |
 | `ADIDASxPOKEMON` | adidas avatar shoes | Jan 15, 2027 | Publisher-confirmed |
 
-The [official Crocs announcement](https://pokemongo.com/news/pokemon-crocs-2026) publishes the Pikachu string. The [adidas announcement](https://pokemongo.com/en/news/pokemon-x-adidas-2026) confirms the shoes code. We checked the published offers on November 25.
+The [official Crocs announcement](https://pokemongo.com/news/pokemon-crocs-2026) publishes the Pikachu string. The [adidas announcement](https://pokemongo.com/en/news/pokemon-x-adidas-2026) confirms the shoes code. No new public code came out over Christmas.
 
 ## Purchase-linked Crocs offers
 
-Niantic describes the Gengar Classic Clog and Jigglypuff Classic Platform Clog as offers tied to buying the matching Crocs model, with a redemption deadline of December 31, 2027. If you bought either pair, use the code supplied with your purchase.
+Niantic describes the Gengar Classic Clog and Jigglypuff Classic Platform Clog as offers tied to buying the matching Crocs model, with a redemption deadline of December 31, 2027. If you bought either pair, use the code supplied with your purchase. Two codes for these clogs are also going around on public lists, but Pokémon GO only offers them with a purchase, so we don't count them here.
 
 ## How to redeem Pokémon GO codes
 

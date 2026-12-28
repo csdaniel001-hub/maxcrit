@@ -1,7 +1,7 @@
 ---
 title: EA SPORTS FC Mobile codes (December 2026)
 seo_title: EA SPORTS FC Mobile codes (December 2026)
-summary: The latest reported FC Mobile redeem codes for December 2026, including 300 Star Shards and a 119–120 OVR player pack, with steps for the EA portal.
+summary: 'Three EA SPORTS FC Mobile codes checked on December 28. They give a 118-120 OVR Winter Wonders player, 300 Star Shards and a Draft Voucher.'
 keyword: ea sports fc mobile codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -13,9 +13,10 @@ platforms:
 titles:
 - fc-mobile
 tldr:
-- 2 codes listed, checked December 1, 2026.
-- Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-01T20:30:00Z'
+- '<b>UNDERTHETREE</b> gives a 118-120 OVR Winter Wonders player.'
+- 'FOOTBALLDAY gives 300 Star Shards.'
+- 'WINTERBREAK gives a Draft Voucher.'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: FC Mobile Squad redeem codes
   url: https://fcmobilesquad.com/redeem-code
@@ -28,6 +29,8 @@ sources:
 - title: EA Help redemption instructions
   url: https://help.ea.com/en/articles/ea-sports-fc/fc-mobile/redeem-a-code/
   primary: true
+- title: 'Mr. Believer Hub: FC Mobile codes (December 26)'
+  url: https://mrbelieverhub.com/fcmobile-redeem-codes
 image: "/assets/img/fc-mobile-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/52/65/ca/5265ca52-9aac-c643-2396-ebd36653f77f/5_Gameplay_LIVvsMCI_2688_1242_EN.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/ea-sports-fc-soccer-mobile-27/id1094930513"
@@ -36,16 +39,19 @@ image_alt: "Official App Store screenshot of EA SPORTS FC Soccer Mobile 27"
 image_status: "candidate"
 ---
 
-CYBERSHARDS is the newest reported FC Mobile redeem code, listed on December 1 for 300 Star Shards, a day after PENTACAMPEAO and its 119–120 OVR player pack. FC Mobile codes turn over fast, and trackers now disagree on whether FRIDAYFRENZY and FOOTBALLFEAST still work, so those two are left out. Some codes may already be deactivated, used up or region-locked.
+EA released three FC Mobile codes over Christmas, one a day from December 24 to 26. The best of them is `UNDERTHETREE`, which gives a Winter Wonders player rated 118 to 120.
+
+All three were still listed as active on December 28. FC Mobile codes often last only a few days and EA hasn't given end dates, so they may not work for long.
 
 ## Current EA SPORTS FC Mobile codes
 
-| Code | Reward | Availability |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `CYBERSHARDS` | 300 Star Shards (tracker-reported) | Reported available Dec 1 |
-| `PENTACAMPEAO` | 119–120 OVR player pack, reported as a Brazil player (tracker-reported) | Reported available Nov 30 |
+| `FOOTBALLDAY` | 300 Star Shards | No end date given |
+| `UNDERTHETREE` | 118-120 OVR Winter Wonders player | No end date given |
+| `WINTERBREAK` | 1 Draft Voucher | No end date given |
 
-Three specialist FC Mobile trackers list both codes as active. None of them establishes a guaranteed future deadline. Redeem them while they are listed as active instead of saving them for a later team upgrade.
+`CHILLMATCH`, `ELMINUTO116`, `WINTERWONDERFUL`, `SNOWBALLFIGHT`, `CYBERSHARDS` and `PENTACAMPEAO` have all ended.
 
 ## How to redeem FC Mobile codes
 
@@ -58,6 +64,6 @@ EA explains that delivery can take a few minutes. An accepted code and an immedi
 
 ## What the rewards offer
 
-CYBERSHARDS is a straight currency grab. PENTACAMPEAO is the more interesting one: FC Mobile Squad describes it as a Brazil player pack in the 119–120 OVR range, though another tracker calls it a Rivals player. Neither description guarantees a particular footballer, so do not plan a squad around an assumed pull.
+You can't choose the player you get from `UNDERTHETREE`, so redeem it before you spend anything on that position. Each code works once per account.
 
-If a code is rejected, check the exact string first. Most EA promotions can be claimed only once, and campaign eligibility may vary. A previously redeemed offer will not generate another pack. Use the official EA site for redemption and avoid any third-party service that requests EA Account credentials.
+If a code is refused, check the spelling first, then make sure you're signed in with the EA Account linked to your game. Only redeem codes on the official EA site, and don't give your login to anyone else.

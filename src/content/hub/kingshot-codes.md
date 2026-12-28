@@ -1,7 +1,7 @@
 ---
 title: 'Kingshot codes (December 2026): every reported code and reward'
 seo_title: 'Kingshot codes: December 2026 rewards'
-summary: 4 reported Kingshot codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.
+summary: 'Five Kingshot codes checked on December 28, including the new SAUL1228 and SANTAHEARD. VIP777 ends on December 31, so use that one soon.'
 keyword: Kingshot codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,7 +12,7 @@ platforms:
 - android
 titles:
 - kingshot
-updated_at: '2026-12-01T20:30:00Z'
+updated_at: '2026-12-28T21:10:33Z'
 sources:
 - title: Kingshot.net gift codes
   url: https://kingshot.net/gift-codes
@@ -23,10 +23,9 @@ sources:
 - title: gamesradar.com
   url: https://www.gamesradar.com/games/strategy/kingshot-codes-gift/
 tldr:
-- <b>4 codes</b> were reported as active on December 1, 2026.
-- 'VIP777 has a listed deadline: Dec 31, 2026.'
-- Redeem through the official page (Kingshot Gift Code Center) or in the game.
-- Some codes may already be deactivated, used up or region-locked.
+- '<b>SAUL1228</b> came out on December 28 and SANTAHEARD on December 25.'
+- 'SANTAHEARD gives 1,000 Gems and a Mythic General Hero Shard.'
+- 'VIP777 ends on December 31.'
 image: "/assets/img/kingshot-fishing-tournament-formations-alliance-update.jpg"
 image_url: "https://play-lh.googleusercontent.com/DnGRN1DORz-ufSd8yvQv2i9aNFsVrzTEA4XgJZDmteorjBEYXsYb3jFyxWsqX_Rv_ITizboFPRmo_UlJuOdL=w2048"
 image_source: "https://play.google.com/store/apps/details?id=com.run.tower.defense"
@@ -35,28 +34,27 @@ image_alt: "Official Kingshot feature graphic from its Google Play listing"
 image_status: "candidate"
 ---
 
-Town upgrades and hero development consume resources quickly. These gift codes can help cover part of the cost.
+Kingshot got two new gift codes over Christmas. `SANTAHEARD` is the better known one, with 1,000 Gems and a Mythic General Hero Shard, and `SAUL1228` followed on December 28.
 
-Kingshot's list is drawn from public trackers and was last compared against them on December 1, 2026. A few may be deactivated, some region-locked, the rest used up once their claim limit is reached. Type them with the capitals shown.
+Use `VIP777` soon too, because it ends on December 31. We compared several lists for this update. Codes can hit a claim limit, so some may not work if you wait.
 
 ## Latest Kingshot reward codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `SAUL1130` | 3-day Community Star Avatar Frame; 500 Gems; 10 five-minute speedups; 200 VIP XP (Kingshot.net) | No end date given |
-| `KS27TGS` | Gems; two each of Mythic Conquest Skill Book, Mythic Expedition Skill Manual and Gold Key | No end date given |
+| `SAUL1228` | Not listed | No end date given |
+| `SANTAHEARD` | 1,000 Gems; 1 Mythic General Hero Shard; 1 Mythic Conquest Skill Book; 1 Mythic Expedition Skill Manual; 30,000 Hero XP and Charm items | No end date given |
+| `VIP777` | 200 Gems; 2 Gold Keys; 2 Mythic Conquest Skill Books; 2 Mythic Expedition Skill Manuals | Dec 31, 2026 |
+| `KS27TGS` | Over 2,000 Gems; 2 Gold Keys; 2 Mythic Conquest Skill Books; 2 Mythic Expedition Skill Manuals | No end date given |
 | `FORTHEKINGDOM` | 666 Gems; 5 Gold Keys; 10 one-hour speedups; 20,000 Hero XP | No end date given |
-| `VIP777` | 200 Gems; Mythic skill items; 2 Gold Keys | Dec 31, 2026 (tracker report) |
-
-SAUL1130 is the newest code. Trackers disagree on KS27TGS's Gem count (2,207 or 2,027), so the table leaves the figure out.
 
 ## How to use this list
 
-The three undated codes can follow in any order after VIP777, which has the only listed deadline. One claim per Player ID is the normal limit. Rewards arrive as a message to claim.
+Each code works once per Player ID. The reward arrives as a message you have to open and claim.
 
 ## Recently expired or retired codes
 
-GOBBLE (Nov 30), THANKS4WORK, SAYHIHI, 1T1G2D2, KS1104, KS1102, TREAT4U, Kingshot888.
+`SAUL1130`, `GOBBLE` (Nov 30), `THANKS4WORK`, `SAYHIHI`, `1T1G2D2`, `KS1104`, `KS1102`, `TREAT4U`, `Kingshot888`.
 
 ## How to redeem Kingshot rewards
 
