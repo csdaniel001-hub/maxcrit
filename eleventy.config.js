@@ -220,6 +220,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("gameDesc", (d, name) => { if (d.length >= 110) return d; for (const x of [` The latest ${name} news, codes, guides and patch notes in one place.`, ` The latest ${name} news, codes and guides.`, " News, codes and guides on MaxCrit."]) if ((d + x).length <= 160) return d + x; return d; });
   // Meta description from longer text: whole sentences up to 160 characters, never a cut word or an ellipsis (2026-12-12)
   eleventyConfig.addFilter("sentences160", (t) => { const ss = String(t || "").replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]; let out = ""; for (const x of ss) { if ((out + x).trim().length > 160) break; out += x; } out = out.trim(); if (out) return out; const w = String(t).slice(0, 158); return w.slice(0, w.lastIndexOf(" ")).replace(/[,;:]$/, "") + "."; });
+  eleventyConfig.addFilter("onePerGame", (arr) => { const g = new Set(); return (arr || []).filter((x) => { const t = (x.data.titles || [])[0]; if (!t || g.has(t)) return false; g.add(t); return true; }); });
   eleventyConfig.addFilter("byUpdated", (arr) => [...(arr || [])].sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
   // Lead slider: the newest five items that have a real image
   eleventyConfig.addFilter("featured", (arr) => (arr || []).filter((x) => x.data.image).slice(0, 5));

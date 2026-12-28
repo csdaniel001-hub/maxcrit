@@ -37,6 +37,7 @@ image: "/assets/img/honkai-star-rail-astra-yao-build.jpg"
 image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/cbb699896e517cbc370b54651412067e_7739095578356968642.jpg"
 image_source: "https://www.hoyolab.com/article/47838044"
 image_credit: "HoYoverse"
+image_pos: "0% 30%"
 image_alt: "Astra Yao in her official Honkai: Star Rail character preview"
 image_status: "approved"
 ---

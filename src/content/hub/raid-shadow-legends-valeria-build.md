@@ -71,6 +71,7 @@ image: "/assets/img/raid-shadow-legends-valeria-build.jpg"
 image_url: "https://plarium.com/wp-content/uploads/2026/11/RAD_Top3UsesForValeria_54sec_1920x1080_English_Bnr43491-EN-LPIMG67Y8.webp"
 image_source: "https://plarium.com/en/news/conan-collaboration/"
 image_credit: "Plarium / Conan Properties International LLC"
+image_pos: "72% 20%"
 image_alt: "Official RAID artwork of Valeria wielding a sword in a desert battle"
 image_status: "candidate"
 ---

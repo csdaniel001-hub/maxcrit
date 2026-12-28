@@ -81,6 +81,7 @@ image: "/assets/img/arknights-endfield-kay-build.jpg"
 image_url: "https://endfield.wiki.gg/images/Snapshot_Kay_1.png"
 image_source: "https://endfield.wiki.gg/wiki/Kay/Gallery"
 image_credit: "GRYPHLINE (illustration: LM7)"
+image_pos: "10% 30%"
 image_alt: "Kay crouching on a golden honey background in her official Potential 1 Operator Snapshot"
 image_status: "candidate"
 ---

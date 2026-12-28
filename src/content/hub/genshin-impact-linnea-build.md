@@ -58,6 +58,7 @@ image: "/assets/img/genshin-impact-linnea-build.jpg"
 image_url: "https://fastcdn.hoyoverse.com/content-v2/hk4e/163331/1869e41e9d0dcc720c7489098d5fe352_5823145384257188259.jpg"
 image_source: "https://genshin.hoyoverse.com/en/news/detail/163331"
 image_credit: "HoYoverse"
+image_pos: "100% 30%"
 image_alt: "Official Genshin Impact art for Linnea"
 image_status: "candidate"
 ---

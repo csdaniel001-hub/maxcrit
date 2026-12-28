@@ -13,10 +13,10 @@ bodyClass: hz-home
 {% macro card(n) %}<a class="hz-card" href="{{ n.url | rel }}"><span class="hz-card-in"><span class="hz-card-pic">{{ pic(n.data.image, 480, '', true, n.data.image_pos or '50% 50%') }}<i class="hz-chip">{{ kick(n) }}</i></span><span class="hz-card-tx"><b>{{ n.data.title }}</b></span></span></a>{% endmacro %}
 {% macro adMid() %}<div class="ad-mid"></div><script>(function(){if(!matchMedia('(min-width:1181px)').matches)return;var d=document.currentScript.previousElementSibling;d.innerHTML='<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3935132633491454" data-ad-slot="6650845159" data-ad-format="horizontal" data-full-width-responsive="true"></ins>';(adsbygoogle=window.adsbygoogle||[]).push({});})();</script>{% endmacro %}{# desktop-only ad (Daniel, 2026-12-28): the unit is only created on wide screens, so phones never request it #}
 {% set rank = games | gameRank(all) %}
-{% set side = news | notGenre('hardware') | notIn(hero) | limit(3) %}
-{% set feed = news | notIn(hero) | notIn(side) | limit(24) %}
+{% set side = collections.hub | byHubType('builds') | byUpdated | onePerGame | limit(4) %}
+{% set feed = news | notIn(hero) | limit(24) %}
 {% set feats = news | features | limit(3) %}
-{# what a visitor sees above the genre browser; the feed shows its first nine #}{% set seenTop = hero | cat(side) | cat(feed | limit(9)) | cat(feats) %}
+{# what a visitor sees above the genre browser; the feed shows its first nine #}{% set seenTop = hero | cat(feed | limit(9)) | cat(feats) %}
 {% set gi = news | byTopic('gacha') | notIn(seenTop) | limit(6) %}{% set gs5 = gi.slice(1) %}
 {% set shown = seenTop | cat(gi) %}
 {% set gl = [] %}{% for slug, g in games %}{% if (all | byGame(slug)).length %}{% set gl = (gl.push(slug), gl) %}{% endif %}{% endfor %}
@@ -35,7 +35,7 @@ bodyClass: hz-home
 {% if gi.length %}{% set f = gi[0] %}<a class="cc-f cc-fg nf" href="{{ f.url | rel }}"><span class="nf-in"><img class="cc-fbg" src="{{ f.data.image | wsrc(960) | rel }}" srcset="{{ f.data.image | srcset }}" sizes="(max-width: 700px) 100vw, 640px" alt="" width="960" height="540" decoding="async"><span class="cc-tab">Gacha spotlight</span><b>{{ f.data.title }}</b><i class="cc-go">{{ arr() }}</i></span></a>{% endif %}
 {% set gd = collections.hub | byHubType('guides') %}{% if gd.length %}<div class="cc-f nf"><div class="nf-in"><header class="cc-h"><h2 class="s">Guides</h2></header>{% for n in gd | limit(4) %}{% set gs = (n.data.titles or [])[0] %}<a class="cc-li{% if gs and games[gs] and not games[gs].noicon %} has-ico{% endif %}" href="{{ n.url | rel }}">{% if gs and games[gs] and not games[gs].noicon %}<img class="cc-gico" src="{{ ('/assets/img/icons/' + gs + '.webp') | rel }}" alt="" width="36" height="36" loading="lazy">{% endif %}<span>{{ n.data.title }}</span></a>{% endfor %}<a class="cc-btn wbtn" href="{{ '/hub/guides.html' | rel }}">All guides</a></div></div>{% endif %}
 {% set pt = collections.hub | byHubType('patch-trackers') %}{% if pt.length %}<div class="cc-f nf"><div class="nf-in"><header class="cc-h"><h2 class="s">Patch tracker</h2></header>{% for n in pt | limit(4) %}{% set gs = (n.data.titles or [])[0] %}<a class="cc-li{% if gs and games[gs] and not games[gs].noicon %} has-ico{% endif %}" href="{{ n.url | rel }}">{% if gs and games[gs] and not games[gs].noicon %}<img class="cc-gico" src="{{ ('/assets/img/icons/' + gs + '.webp') | rel }}" alt="" width="36" height="36" loading="lazy">{% endif %}<span>{{ n.data.title }}</span></a>{% endfor %}<a class="cc-btn wbtn" href="{{ '/hub/patch-trackers.html' | rel }}">All patch trackers</a></div></div>{% endif %}
-</div></div><aside class="cc-news nf" aria-labelledby="h-cn"><div class="nf-in"><header class="cc-h"><h2 id="h-cn">Latest news</h2><a class="hz-link" href="{{ '/news.html' | rel }}">All news {{ arr() }}</a></header>{% for n in side %}<a class="cc-nr" href="{{ n.url | rel }}"><span class="cc-nt">{{ pic(n.data.image, 480) }}</span><span class="cc-nx"><i class="cc-tab">{{ kick(n) }}</i><b>{{ n.data.title }}</b><time datetime="{{ (n.data | pd) | isoDate }}">{{ (n.data | pd) | shortDate | capitalize }}</time></span>{{ arr() }}</a>{% endfor %}</div></aside></div>
+</div></div><aside class="cc-news nf" aria-labelledby="h-cn"><div class="nf-in"><header class="cc-h"><h2 id="h-cn">Character builds</h2><a class="hz-link" href="{{ '/hub/builds.html' | rel }}">All builds {{ arr() }}</a></header>{% for n in side %}<a class="cc-nr" href="{{ n.url | rel }}"><span class="cc-nt">{{ pic(n.data.image, 480, '', true, n.data.image_pos or '50% 30%') }}</span><span class="cc-nx"><i class="cc-tab">{{ games[n.data.titles[0]].name }}</i><b>{{ (n.data.character + ' build') if n.data.character else n.data.title }}</b></span>{{ arr() }}</a>{% endfor %}</div></aside></div>
 
 {# Latest news: one feed with genre filters #}
 <section class="hz-all mc-band" aria-labelledby="h-all">
@@ -70,7 +70,7 @@ bodyClass: hz-home
 </section>{% endif %}
 
 {# Latest guides and builds: evergreen hub content gets its own block so it never crowds the news surfaces #}
-{% set gb = collections.hub | guidesBuilds | limit(6) %}
+{% set gb = collections.hub | guidesBuilds | notIn(side) | limit(6) %}
 {% if gb.length %}<section class="mc-sec mc-gb" aria-labelledby="h-gb">
 <header class="hz-sh"><img class="nx-ic" src="{{ ui('el-guides.webp') }}" alt="" width="28" height="28"><p class="kl">From the Player Hub</p><h2 id="h-gb">Latest guides &amp; <em>builds</em></h2><span class="two-l">{% if (collections.hub | byHubType('builds')).length %}<a class="hz-link" href="{{ '/hub/builds.html' | rel }}">Character builds {{ arr() }}</a>{% endif %}{% if (collections.hub | byHubType('guides')).length %}<a class="hz-link" href="{{ '/hub/guides.html' | rel }}">Guides {{ arr() }}</a>{% endif %}</span></header>
 <div class="mc-gs">{% for n in gb %}{{ card(n) }}{% endfor %}</div>
