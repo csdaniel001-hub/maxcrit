@@ -1680,3 +1680,491 @@ racinfinity:
   sources:
     - { title: "Racinfinity official YouTube channel: announcement trailer", url: "https://www.youtube.com/watch?v=8tdEETKy_wQ" }
     - { title: "4Gamer: announcement report (Japanese)", url: "https://www.4gamer.net/games/063/G106374/20261204019/" }
+
+abyss-expedition:
+  about: >-
+    Abyss Expedition is a roguelike about packing a bag. You draw equipment with tickets, fit pieces of different shapes onto a board and choose between taking a strong item now or spending more tickets on the next reward. Items combine through recipes, and what sits next to what decides how much damage, defense and healing you carry into a run.
+  rows:
+    - { k: "Publisher on the App Store", v: "JAEHOON LEE" }
+    - { k: "On the App Store since", v: "October 14, 2026" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.24 (updated December 28, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, French, German, Indonesian, Japanese, Korean, Portuguese, Spanish, Thai, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/abyss-expedition-roguelike/id6811085449" }
+    - { title: "Official website", url: "https://abyss-expedition-ljh.web.app/share/en/" }
+
+archero-2:
+  about: >-
+    Archero 2 is Habby's follow-up to its one-thumb action roguelike. The hero of the first game has been turned by the Demon King, so you play a new archer who collects random skills during each run. Besides regular stages there is a survival mode with a countdown, best-of-three duels against other players, and dungeons such as Boss Seal Battle, Trial Tower and Gold Cave.
+  rows:
+    - { k: "Publisher on the App Store", v: "HABBY PTE. LTD." }
+    - { k: "On the App Store since", v: "January 7, 2025" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.2.0 (updated December 8, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Languages", v: "English, Japanese, Korean, Thai, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/archero-2/id6502820653" }
+    - { title: "Official website", url: "https://www.habby.com/" }
+
+chainsaw-man-devil-crush:
+  about: >-
+    Chainsaw Man Devil Crush is the first smartphone game based on the Chainsaw Man anime. It's a match-3 puzzle: you build a team from characters such as Denji, Power and Aki Hayakawa, then line up three pieces of the same colour to chain combos and drive back devils.
+  rows:
+    - { k: "Publisher on the App Store", v: "GOODROID,Inc." }
+    - { k: "Gameplay", v: "Match-3 puzzle" }
+    - { k: "Status", v: "Pre-order on the App Store in Japan" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing (Japan)", url: "https://apps.apple.com/jp/app/id6819987305" }
+    - { title: "Official website", url: "https://devilcrush.com/" }
+
+demon-slayer-mobile-kengeki:
+  about: >-
+    Kengeki is the official Demon Slayer mobile game, and you can play on either side. In Missions, up to four Demon Slayer Corps members work together towards different win conditions. In PvP, four slayers face a single demon who relies on Blood Demon Arts and raw strength.
+  rows:
+    - { k: "Publisher on the App Store", v: "Aniplex Inc." }
+    - { k: "Gameplay", v: "Co-op missions and 4 vs 1 PvP" }
+    - { k: "Status", v: "Pre-order on the App Store" }
+    - { k: "Needs", v: "iOS 18.0 or later on iPhone" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Languages", v: "English, French, German, Italian, Japanese, Korean, Spanish, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/demon-slayer-mobile-kengeki/id6802253691" }
+    - { title: "Official website", url: "https://game.kimetsu.com/app/en/" }
+
+disney-twisted-wonderland:
+  about: >-
+    Disney Twisted-Wonderland sends you to Night Raven College, a school of magic whose students are inspired by Disney villains. Yana Toboso, the creator of Black Butler, wrote the main story and designed the characters. You read the story, play rhythm games and fight simple turn-based battles while looking for a way home.
+  rows:
+    - { k: "Publisher on the App Store", v: "Aniplex Inc." }
+    - { k: "On the App Store since", v: "January 19, 2022" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.35 (updated November 13, 2026)" }
+    - { k: "Needs", v: "iOS 13.0 or later on iPhone" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Languages", v: "English" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/disney-twisted-wonderland/id1578628213" }
+    - { title: "Official website", url: "https://disneytwistedwonderland.com/" }
+
+doomsday-last-survivors:
+  about: >-
+    Doomsday: Last Survivors is a zombie strategy game in which you run a Shelter as its Commander. You expand the base, clear fog from the map to explore, and send troops against zombies and rival factions in real time. Much of the late game happens online, alongside or against other players.
+  rows:
+    - { k: "Publisher on the App Store", v: "IGG SINGAPORE PTE. LTD." }
+    - { k: "On the App Store since", v: "September 15, 2021" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.64.0 (updated December 15, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Arabic, French, German, Indonesian, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/doomsday-ls-x-dune-part-3/id1552206075" }
+    - { title: "Official website", url: "http://www.igg.com" }
+
+dragon-city:
+  about: >-
+    In Dragon City you build a floating city, fill it with habitats and farms, and breed dragons to live there. There are more than 2,000 to collect. Your strongest ones fight other players' teams, and alliances add shared goals on top of the collecting.
+  rows:
+    - { k: "Publisher on the App Store", v: "Socialpoint" }
+    - { k: "On the App Store since", v: "March 21, 2013" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "26.17.2 (updated December 22, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Languages", v: "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/dragon-city-battle-adventure/id561941526" }
+    - { title: "Official website", url: "https://www.dragoncitygame.com/" }
+
+genesis-war-idle-rpg:
+  about: >-
+    Genesis War is an idle RPG from LINE Games that tries to replace summoning with crafting. Legendary characters are made with a system that can't fail, and many of the paid shop packages can be crafted for free if you put in the time. Your team keeps fighting and growing while the game is closed.
+  rows:
+    - { k: "Publisher on the App Store", v: "LINE Games" }
+    - { k: "Status", v: "Pre-order on the App Store" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Japanese, Korean, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/genesis-war-idle-rpg/id6805117419" }
+    - { title: "Official website", url: "https://gmi.floor.line.games/us/" }
+
+harry-potter-hogwarts-mystery:
+  about: >-
+    Hogwarts Mystery gives you a student of your own at Hogwarts. You pick a house, attend classes, learn spells and potions, and follow a new story through the school years, with choices that affect friendships and rivalries. Jam City makes it under the Portkey Games label.
+  rows:
+    - { k: "Publisher on the App Store", v: "Jam City, Inc." }
+    - { k: "On the App Store since", v: "April 25, 2018" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "7.4.2 (updated December 8, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Arabic, Catalan, Danish, Dutch, Finnish, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese, Russian, Spanish, Swedish, Thai, Turkish, Vietnamese, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/harry-potter-hogwarts-mystery/id1333256716" }
+    - { title: "Official website", url: "https://harrypotterhogwartsmystery.com/" }
+
+invokers-titan-legacy:
+  about: >-
+    Invokers: Titan Legacy is a hack-and-slash action RPG. You collect Invokers from several Factions, including orcs, elves and humans, and bind Titans to them that can be called into a fight. Levels lead to dungeon bosses, which drop the better loot.
+  rows:
+    - { k: "Publisher on the App Store", v: "HitZone Games Inc." }
+    - { k: "On the App Store since", v: "July 13, 2026" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "0.63.2169 (updated December 14, 2026)" }
+    - { k: "Needs", v: "iOS 16.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Arabic, French, German, Italian, Japanese, Korean, Polish, Portuguese, Spanish, Turkish, Ukrainian, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/invokers-titan-legacy/id6755186220" }
+    - { title: "Official website", url: "https://invokers.com/" }
+
+magic-the-gathering-arena:
+  about: >-
+    Magic: The Gathering Arena is Wizards of the Coast's digital version of its trading card game. You collect cards, build decks and duel other players, and a tutorial introduces the different playstyles if you've never played Magic before.
+  rows:
+    - { k: "Publisher on the App Store", v: "Wizards of the Coast LLC" }
+    - { k: "On the App Store since", v: "March 25, 2021" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2026.66.20 (updated December 16, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/magic-the-gathering-arena/id1496227521" }
+    - { title: "Official website", url: "https://magic.wizards.com/en/mtgarena" }
+
+maplestory-idle-rpg:
+  about: >-
+    MapleStory: Idle RPG turns Nexon's MMORPG into a game that mostly plays itself. Your character fights and levels up automatically, even while you're away, with Companions at their side. You step in for growth dungeons, boss patterns, the PvP arena and the outfits.
+  rows:
+    - { k: "Publisher on the App Store", v: "NEXON Korea Corporation" }
+    - { k: "On the App Store since", v: "November 5, 2025" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.20.1 (updated December 28, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Languages", v: "English, Korean, Portuguese, Spanish, Thai, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/maplestory-idle-rpg/id6739616715" }
+    - { title: "Official website", url: "https://forum.nexon.com/maplestoryidle/" }
+
+mwt-tank-battles:
+  about: >-
+    MWT: Tank Battles is a team shooter about modern armored warfare. Besides Cold War and present-day tanks, up to the Armata and AbramsX, the battles include air defense, rocket artillery, drones, helicopters and fighter jets.
+  rows:
+    - { k: "Publisher on the App Store", v: "ARTSTORM FZE" }
+    - { k: "On the App Store since", v: "November 7, 2024" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.27.0 (updated December 18, 2026)" }
+    - { k: "Needs", v: "iOS 17.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Arabic, French, German, Greek, Indonesian, Italian, Japanese, Korean, Malay, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Ukrainian, Vietnamese, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/mwt-tank-battles-modern-war/id6469805187" }
+    - { title: "Official website", url: "https://artstorm.com/en-US/tank-battles" }
+
+persona-5-the-phantom-x:
+  about: >-
+    Persona5: The Phantom X is a Persona RPG with a new Phantom Thief in the lead. By day you live as a high school student in Tokyo, spending time with friends, clubs and part-time jobs. After school you enter the Metaverse for turn-based battles and collect characters for your team.
+  rows:
+    - { k: "Publisher on the App Store", v: "SEGA CORPORATION" }
+    - { k: "On the App Store since", v: "June 25, 2025" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "5.1.0 (updated December 23, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/id6736754647" }
+    - { title: "Official website", url: "https://persona5x.com/" }
+
+pikmin-bloom:
+  about: >-
+    Pikmin Bloom is a walking game. Your steps grow new Pikmin, plant flowers on a real-world map and bring back fruit, and Decor Pikmin wear items linked to the places where you found them. You can join friends to clear mushrooms or work towards a shared step goal each week.
+  rows:
+    - { k: "Publisher on the App Store", v: "Scopely Explore, Inc." }
+    - { k: "On the App Store since", v: "October 28, 2021" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "159.5 (updated December 15, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "9+ on the App Store" }
+    - { k: "Languages", v: "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/pikmin-bloom-walking-game/id1556357398" }
+    - { title: "Official website", url: "https://pikminbloom.com/en/" }
+
+raven2:
+  about: >-
+    RAVEN2 is Netmarble's dark fantasy MMORPG. Progress comes from hunting in open fields, collecting gear and joining large battles, and the separate Server Zero has no Mythic-grade Summons and no random player killing in the field.
+  rows:
+    - { k: "Publisher on the App Store", v: "Netmarble Corporation" }
+    - { k: "On the App Store since", v: "October 20, 2025" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.07.02 (updated December 15, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "17+ on the App Store" }
+    - { k: "Languages", v: "English, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Malay, Portuguese, Russian, Spanish, Thai, Turkish, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/raven2/id6448719154" }
+    - { title: "Official website", url: "https://ch.netmarble.com/Eng/Newsroom" }
+
+star-trek-fleet-command:
+  about: >-
+    Star Trek Fleet Command is an open-world strategy game set around a star base you command. You recruit officers from across Star Trek, among them James T. Kirk, Spock and Nero, build ships such as the U.S.S. Enterprise, and choose your side as the Federation, Klingons and Romulans fight over the Alpha and Beta quadrants.
+  rows:
+    - { k: "Publisher on the App Store", v: "Scopely, Inc." }
+    - { k: "On the App Store since", v: "November 29, 2018" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "M97.1 (updated December 17, 2026)" }
+    - { k: "Needs", v: "iOS 13.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "34, among them English, French, German, Italian, Japanese, Korean, Portuguese and Spanish" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/star-trek-fleet-command/id1427744264" }
+    - { title: "Official website", url: "https://startrekfleetcommand.com/" }
+
+star-wars-galaxy-of-heroes:
+  about: >-
+    Star Wars: Galaxy of Heroes is a turn-based RPG about collecting and upgrading characters from every era of Star Wars, from Luke Skywalker and Darth Vader to Ahsoka Tano and The Mandalorian. You build squads around how they work together and take them into story battles and online modes.
+  rows:
+    - { k: "Publisher on the App Store", v: "EA Swiss Sarl" }
+    - { k: "On the App Store since", v: "November 24, 2015" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "0.41.1 (updated November 17, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, French, German, Italian, Japanese, Korean, Portuguese, Russian, Spanish, Turkish, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/star-wars-galaxy-of-heroes/id921022358" }
+    - { title: "Official website", url: "https://www.ea.com/games/starwars/galaxy-of-heroes" }
+
+sword-art-online-integral-factor:
+  about: >-
+    In Integral Factor you are the one trapped in Sword Art Online. This online RPG retells the climb to the 100th floor of Aincrad from your own point of view, with a partner named Koharu, and lets the story turn out differently from the original. You join other players in Assault Teams for bosses and quests.
+  rows:
+    - { k: "Publisher on the App Store", v: "Bandai Namco Entertainment Inc." }
+    - { k: "On the App Store since", v: "March 27, 2018" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "3.2.6 (updated December 16, 2026)" }
+    - { k: "Needs", v: "iOS 13.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Korean, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/swordartonline-integralfactor/id1347075404" }
+
+tougen-anki-crimson-inferno:
+  about: >-
+    Crimson Inferno is a turn-based RPG based on the TV anime Tougen Anki, where descendants of demons fight descendants of Momotaro. You collect characters with different abilities, combine their skills and follow a story mode with the anime's voice cast.
+  rows:
+    - { k: "Publisher on the App Store", v: "Com2uS Corp." }
+    - { k: "On the App Store since", v: "December 14, 2026" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.0.114206 (updated December 21, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Languages", v: "Japanese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing (Japan)", url: "https://apps.apple.com/jp/app/tougenanki/id6476490037" }
+    - { title: "Official website", url: "https://tougenanki-crimsoninferno.com" }
+
+umamusume-pretty-derby:
+  about: >-
+    Umamusume: Pretty Derby is Cygames' training game about girls who carry the names and spirit of famous racehorses. As their Trainer you plan each training day, build their stats and enter them in 3D races with up to 18 runners. Winners perform a concert afterwards. This page covers the Japanese version.
+  rows:
+    - { k: "Publisher on the App Store", v: "Cygames, Inc." }
+    - { k: "On the App Store since", v: "February 21, 2021" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "2.34.0 (updated December 22, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Languages", v: "Japanese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing (Japan)", url: "https://apps.apple.com/jp/app/id1325457827" }
+    - { title: "Official website", url: "https://umamusume.jp/" }
+
+war-robots:
+  about: >-
+    War Robots is an online shooter with giant robots. You take your own mechs into battles against other players and equip them yourself. There are more than 50 robots, and weapons range from ballistic missiles to plasma cannons and oversized shotguns.
+  rows:
+    - { k: "Publisher on the App Store", v: "MYGAMES MENA FZ LLC" }
+    - { k: "On the App Store since", v: "April 15, 2014" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "12.6.0 (updated December 3, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Dutch, French, German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/war-robots-multiplayer-battles/id806077016" }
+    - { title: "Official website", url: "https://warrobots.com/" }
+
+war-thunder-mobile:
+  about: >-
+    War Thunder Mobile puts tanks, ships and aircraft on the same battlefield in online matches. More than 100 vehicles from the USSR, Germany, France, Japan and the United States are modelled on the real ones, and you unlock better machines and ammunition as you progress.
+  rows:
+    - { k: "Publisher on the App Store", v: "GAIJIN NETWORK LTD" }
+    - { k: "On the App Store since", v: "August 15, 2023" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "App Store version", v: "1.27.1.78 (updated December 28, 2026)" }
+    - { k: "Needs", v: "iOS 16.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, Czech, German, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish, Ukrainian, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/war-thunder-mobile/id1577525428" }
+    - { title: "Official website", url: "https://wtmobile.com/en" }
+
+warhammer-survivors:
+  about: >-
+    Warhammer Survivors is a bullet heaven game made by Auroch Digital with poncle, the studio behind Vampire Survivors. You pick from more than 40 characters from Warhammer 40,000 and Age of Sigmar, survive growing waves of enemies in pixel art, and build around an arsenal of over 75 weapons.
+  rows:
+    - { k: "Publisher on the App Store", v: "Auroch Digital Ltd" }
+    - { k: "On the App Store since", v: "November 10, 2026" }
+    - { k: "Price", v: "$7.19 in the US" }
+    - { k: "App Store version", v: "3.0.2 (updated December 15, 2026)" }
+    - { k: "Needs", v: "iOS 15.0 or later on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Languages", v: "English, French, German, Italian, Japanese, Korean, Polish, Portuguese, Russian, Spanish, Turkish, Ukrainian, Chinese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/warhammer-survivors/id6752607219" }
+    - { title: "Steam store page", url: "https://store.steampowered.com/app/3669620/" }
+
+yu-yu-hakusho-burning-spirit:
+  about: >-
+    Burning Spirit is a battle RPG based on the Yu Yu Hakusho anime. You build a team of up to five from characters such as Yusuke, Kuwabara, Kurama and Hiei, place them in front and back rows, and trigger their special moves once SP is full. Gear is made by combining base items with cards.
+  rows:
+    - { k: "Publisher on the App Store", v: "AKLAS LABO, Inc." }
+    - { k: "Status", v: "Pre-order on the App Store in Japan" }
+    - { k: "Needs", v: "iOS 16.0 or later on iPhone" }
+    - { k: "Languages", v: "Japanese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "App Store listing (Japan)", url: "https://apps.apple.com/jp/app/id6824487060" }
+    - { title: "Official website", url: "https://x.com/yuhaku_bs" }
+
+asvald-the-unseen:
+  about: >-
+    ASVALD: THE UNSEEN is a free-to-play MMORPG from Com2uS Holdings for people who can't play on a fixed schedule. An AI companion called Echo hunts, runs dungeons and keeps going for up to eight hours offline, while you can still dodge and parry by hand. You lead five heroes in a kingdom that has fallen to the Beasts.
+  rows:
+    - { k: "Publisher", v: "Com2uS Holdings" }
+    - { k: "Genre", v: "MMORPG" }
+    - { k: "Heroes", v: "Rose, Gareth, Sean, Eve and Luna" }
+    - { k: "Price", v: "Free to play" }
+    - { k: "Status", v: "Pre-registration open; no release date yet" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "Official website", url: "https://asvald.com2us.com/en" }
+    - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.com2usholdings.rose.android.google.global.normal" }
+
+granblue-fantasy:
+  about: >-
+    Granblue Fantasy is a turn-based RPG that began on Japanese phones and browsers in 2014. You lead a crew of skyfarers across the islands of the Sky Realm, choose from more than 70 classes and join other players in real-time raids. New players outside Japan can start on Steam, where accounts are separate from the original version.
+  rows:
+    - { k: "Developer and publisher", v: "Cygames" }
+    - { k: "Released", v: "2014 in Japan; March 10, 2026 on Steam" }
+    - { k: "Combat", v: "Turn-based" }
+    - { k: "Price", v: "Free to play" }
+    - { k: "Text languages", v: "English, Japanese" }
+    - { k: "Voice language", v: "Japanese" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "Cygames: game page", url: "https://cygames.com/en/games/granbluefantasy/" }
+    - { title: "Steam store page", url: "https://store.steampowered.com/app/767320/" }
+
+kochikame-billion-yen-beat:
+  about: >-
+    Billion-yen Beat is a pixel-art management game by Kairosoft, set in the world of the manga KochiKame. Ryo-san raises money through gambling and part-time jobs, then turns a struggling shopping district into a money-maker. More than 200 characters from the series appear, and new storylines with mini-games open up as the district grows.
+  rows:
+    - { k: "Publisher", v: "SHUEISHA GAMES" }
+    - { k: "Developer", v: "Kairosoft" }
+    - { k: "Platforms", v: "iOS, Android, Steam, Nintendo Switch and Switch 2, PS4, PS5, Xbox Series X|S" }
+    - { k: "Players", v: "1" }
+    - { k: "Languages", v: "English, Japanese, Traditional Chinese, Simplified Chinese" }
+    - { k: "Status", v: "In development; no release date or price yet" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "Official game page (Japanese)", url: "https://shueisha-games.com/games/kochikame/" }
+    - { title: "Steam store page", url: "https://store.steampowered.com/app/4201590/" }
+
+naruto-ninja-duel:
+  about: >-
+    NARUTO: Ninja Duel is the worldwide version of Naruto Mobile, which has been running in mainland China since 2016. You form a squad of three shinobi and win one-on-one fights by knocking out all three opponents, using ninjutsu, Ultimate Jutsu, Substitution and Summoning. A Story Mode follows the series from Naruto Classic to the Great Ninja War.
+  rows:
+    - { k: "Publisher", v: "Bandai Namco Entertainment" }
+    - { k: "Genre", v: "Battle action" }
+    - { k: "Platforms", v: "iOS and Android" }
+    - { k: "Release", v: "2027 (no exact date announced)" }
+    - { k: "Modes", v: "Story Mode, 1 vs 1 battles, co-op battles, alliances" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "Official teaser site", url: "https://naruto-mobilegame.bn-ent.net/en/" }
+    - { title: "Announcement trailer", url: "https://www.youtube.com/watch?v=HehT1UewLsk" }
+
+power-rangers-legacy-wars:
+  about: >-
+    Power Rangers: Legacy Wars is a fighting game by nWay in which you build a team from the Rangers and villains of the series. Its servers close on December 31, 2026, because the studio is shutting down. Until then every character is unlocked, and purchases are switched off.
+  rows:
+    - { k: "Developer and publisher", v: "nWay" }
+    - { k: "Genre", v: "Fighting" }
+    - { k: "Status", v: "Servers close on December 31, 2026" }
+    - { k: "Downloads", v: "Nearly 120 million over nine years" }
+    - { k: "Refunds", v: "Through the store where you bought the item" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "nWay: closing announcement", url: "https://playlegacywars.com/official-announcement-the-sunset-of-power-rangers-legacy-wars/" }
+    - { title: "nWay: farewell post", url: "https://playlegacywars.com/thank-you-rangers/" }
+
+princess-connect-re-dive:
+  about: >-
+    Princess Connect! Re:Dive is Cygames' anime RPG, with a large cast of princesses, voiced story chapters and animated scenes. You collect characters through the gacha, among them limited ones tied to seasons and to Princess Fes. This page covers the Japanese version, which came back online on December 24, 2026.
+  rows:
+    - { k: "Developer and publisher", v: "Cygames" }
+    - { k: "Genre", v: "Anime RPG" }
+    - { k: "Platforms", v: "iOS, Android and PC" }
+    - { k: "Price", v: "Free to play, with items for sale" }
+    - { k: "Language", v: "Japanese" }
+    - { k: "Status", v: "Online in Japan" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "Official website (Japanese)", url: "https://priconne-redive.jp/" }
+
+shard-squad:
+  about: >-
+    Shard Squad is an action roguelike in pixel art. You gather elemental creatures called Shards, combine their traits and relics, and fight through waves of enemies and bosses in the kingdom of Mellunia. The mobile version has its own touch interface and includes the free updates from the PC release.
+  rows:
+    - { k: "Developer", v: "The Root Studios" }
+    - { k: "Publisher", v: "Nuntius Games" }
+    - { k: "Genre", v: "Action roguelike" }
+    - { k: "Optional purchases", v: "Wind Character Pack and Ice Character Pack, four Shards each" }
+    - { k: "Age rating", v: "7+ on Google Play" }
+  checked: "2026-12-28"
+  sources:
+    - { title: "Nuntius Games: Shard Squad", url: "https://nuntiusgames.com/en/shard-squad/" }
+    - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.nuntiusgames.shardsquad" }
