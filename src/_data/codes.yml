@@ -1,5 +1,5 @@
 # "Codes that work today" (homepage and /hub/codes). Official codes only, each already on that game's codes page. ends: exact UTC expiry.
-# Expired codes disappear on their own. The eight that end first are shown.
+# Expired codes disappear on their own. The homepage shows the eight that end first; /hub/codes lists every working code from the codes pages' own tables plus these.
 - { game: blue-archive, code: "SNOWYTEAPARTY26", reward: "300 Pyroxene", ends: "2026-12-31T14:59:00Z" }
 - { game: chaos-zero-nightmare, code: "ROAD2027MAP", reward: "1,000 Crystals", ends: "2026-12-31T14:59:00Z" }
 - { game: outerplane, code: "OUTERLETTER26DEC", reward: "1,500 Ether", ends: "2026-12-31T14:59:00Z" }
@@ -8,3 +8,10 @@
 - { game: genshin-impact, code: "TsaritsasCallToArms", reward: "40 Primogems", ends: "2027-01-15T15:59:00Z" }
 - { game: love-and-deepspace, code: "LADSHAPPY3RD", reward: "10 Empyrean Wishes and more", ends: "2027-01-20T15:59:00Z" }
 - { game: nikke, code: "DOROTHY2027GIFT", reward: "2 Recruit Vouchers and more", ends: "2027-01-27T14:59:00Z" }
+- { game: genshin-impact, code: "HAPPYNEWYEAR", reward: "20,000 Mora and food", ends: "2027-01-09T15:59:00Z" }
+- { game: brown-dust-2, code: "2026BD2DEC", reward: "3 Draw Tickets", ends: "2026-12-31T14:59:00Z" }
+- { game: starsavior, code: "26THXCAPTAIN1ST", reward: "1st anniversary gift", ends: "2027-01-13T14:59:00Z" }
+- { game: nikke, code: "MATIS2027GIFT", reward: "2 Recruit Vouchers and more", ends: "2027-01-27T14:59:00Z" }
+- { game: nikke, code: "EDEN2027GIFT", reward: "2 Recruit Vouchers and more", ends: "2027-01-27T14:59:00Z" }
+- { game: nikke, code: "COUNTERS2027GIFT", reward: "2 Recruit Vouchers and more", ends: "2027-01-27T14:59:00Z" }
+- { game: nikke, code: "GODDESS2027GIFT", reward: "2 Recruit Vouchers and more", ends: "2027-01-27T14:59:00Z" }

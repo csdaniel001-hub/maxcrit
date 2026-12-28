@@ -1,3 +1,4 @@
+import { codeBook } from "./lib/build/codebook.js";
 import fs from "node:fs";
 import path from "node:path";
 import { cleanUrls } from "./lib/build/cleanurls.js";
@@ -220,6 +221,9 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("gameDesc", (d, name) => { if (d.length >= 110) return d; for (const x of [` The latest ${name} news, codes, guides and patch notes in one place.`, ` The latest ${name} news, codes and guides.`, " News, codes and guides on MaxCrit."]) if ((d + x).length <= 160) return d + x; return d; });
   // Meta description from longer text: whole sentences up to 160 characters, never a cut word or an ellipsis (2026-12-12)
   eleventyConfig.addFilter("sentences160", (t) => { const ss = String(t || "").replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]; let out = ""; for (const x of ss) { if ((out + x).trim().length > 160) break; out += x; } out = out.trim(); if (out) return out; const w = String(t).slice(0, 158); return w.slice(0, w.lastIndexOf(" ")).replace(/[,;:]$/, "") + "."; });
+  // the first n games that have at least two codes (the "More codes" row on the homepage)
+  eleventyConfig.addFilter("biggest", (list, n) => list.filter((b) => b.codes.length > 1).slice(0, n));
+  eleventyConfig.addFilter("codeBook", (pages, games, extra, rank) => codeBook(pages, games, extra, rank));
   eleventyConfig.addFilter("onePerGame", (arr) => { const g = new Set(); return (arr || []).filter((x) => { const t = (x.data.titles || [])[0]; if (!t || g.has(t)) return false; g.add(t); return true; }); });
   eleventyConfig.addFilter("byUpdated", (arr) => [...(arr || [])].sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
   // Lead slider: the newest five items that have a real image
@@ -272,7 +276,7 @@ export default function (eleventyConfig) {
       for (let n = 2; n <= count; n++) out.push({ base, kicker, heading, desc, skipGenre, art, n, count, items: items.slice((n - 1) * PER_PAGE, n * PER_PAGE) });
     };
     add("/hub", "Player Hub", "Player Hub", "Patch trackers and guides that stay current, so you can check what is true in the game right now. Each page shows when it was last checked.", hub);
-    for (const h of g.hubTypes || []) if (h.slug !== "builds") add(`/hub/${h.slug}`, "Player Hub", h.name, h.desc, hub.filter((n) => n.data.hub_type === h.slug).sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
+    for (const h of g.hubTypes || []) if (h.slug !== "builds" && h.slug !== "codes") add(`/hub/${h.slug}`, "Player Hub", h.name, h.desc, hub.filter((n) => n.data.hub_type === h.slug).sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
     for (const x of g.genreNav || []) add(`/genre/${x.slug}`, "Genre", x.name, x.desc, every.filter((n) => (n.data.genres || []).includes(x.slug)), x.slug, x.art || "");
     for (const x of g.platformNav || []) add(`/platform/${x.slug}`, "Platform", x.name, x.desc, every.filter((n) => (n.data.platforms || []).includes(x.slug)));
     for (const x of g.topicNav || []) add(`/${x.slug}`, "Section", x.name, x.desc, every.filter((n) => (n.data.topics || []).includes(x.slug)));
