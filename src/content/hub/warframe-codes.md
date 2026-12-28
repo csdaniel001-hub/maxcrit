@@ -1,7 +1,7 @@
 ---
 title: Warframe codes (December 2026)
 seo_title: Warframe promo codes (December 2026)
-summary: "Warframe promo codes for December 2026: KULLERVO-PRIME for a Prime display and Captura Scene until December 31, plus two glyph codes and how to redeem."
+summary: 'Five Warframe promo codes checked on December 28. KULLERVO-PRIME ends on December 31, and the others give glyphs and displays. See how to redeem.'
 keyword: warframe codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -13,10 +13,10 @@ platforms:
 titles:
 - warframe
 tldr:
-- '<b>KULLERVO-PRIME</b> gives a Prime display and a Captura Scene until December 31.'
-- 3 codes listed, checked December 12, 2026.
-- Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-12T16:01:24Z'
+- '<b>KULLERVO-PRIME</b> gives a Prime display and a Captura Scene until the end of December 31, Eastern Time.'
+- 'POTOOSAYSHI gives a glyph.'
+- 'Pride2026 runs until May 31, 2027.'
+updated_at: '2026-12-28T21:23:11Z'
 sources:
 - title: 'Warframe: Tau events and promotions'
   url: https://www.warframe.com/en/tau/events
@@ -27,6 +27,10 @@ sources:
   url: https://www.warframe.com/en/promocode
 - title: Pocket Gamer Warframe codes
   url: https://www.pocketgamer.com/warframe/codes/
+- title: 'WARFRAME Wiki: Promo Codes'
+  url: https://wiki.warframe.com/w/Promo_Codes
+- title: 'Gaming Route: Warframe codes (December 28)'
+  url: https://gamingroute.com/warframe-codes/
 image: "/assets/img/warframe-codes.jpg"
 image_url: "https://www-static.digitalextremes.com/images/uploads/newsImages/digital-extremes-and-warframe-recognized-with-industry-honors-and-nominations-1795212675.png"
 image_source: "https://www.digitalextremes.com/news/digital-extremes-and-warframe-recognized-with-industry-honors-and-nominations"
@@ -35,17 +39,21 @@ image_alt: "Official Warframe announcement artwork"
 image_status: "candidate"
 ---
 
-The newest code, KULLERVO-PRIME, gives a free Brothers In Arms Prime Display by community artist Kirdy and the Kullervo's Hold Captura Scene. Redeem it before December 31; no exact end time has been given. CARRYTHEFIRE is a permanent glyph code, and SPECIALEFFECT is reported as available by a specialist tracker. Some codes may already be deactivated, used up or region-locked.
+Redeem `KULLERVO-PRIME` first, because it's the only Warframe code here that ends this week. It gives the Brothers In Arms Prime Display by community artist Kirdy and the Kullervo's Hold Captura Scene, and it works until 11:59 p.m. Eastern Time on December 31.
+
+We checked the list on December 28 and added two codes, `POTOOSAYSHI` and `Pride2026`. Codes can be switched off early, so some may not work later.
 
 ## Current Warframe codes
 
-| Code | Reward | Availability |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `KULLERVO-PRIME` | Brothers In Arms Prime Display and Kullervo's Hold Captura Scene | Until December 31, 2026, publisher-listed |
-| `CARRYTHEFIRE` | Carry The Fire with Sprite Glyph | Permanent, publisher-listed |
-| `SPECIALEFFECT` | Glyph | Reported available |
+| `KULLERVO-PRIME` | Brothers In Arms Prime Display and Kullervo's Hold Captura Scene | Jan 1, 2027, 04:59 UTC |
+| `Pride2026` | Pride Lotus Symbol Glyph, Pride Frame Display and Pride Qorvex Fusion Display | May 31, 2027 |
+| `CARRYTHEFIRE` | Carry The Fire with Sprite Glyph | No end date given |
+| `POTOOSAYSHI` | Legendary Glyph | No end date given |
+| `SPECIALEFFECT` | Special Effect Glyph | No end date given |
 
-All three codes give cosmetics only: no combat power, Platinum or equipment upgrades. There are many creator glyph codes in circulation; this shortlist sticks to codes Digital Extremes lists and charity-related offers.
+All five codes give cosmetics only, so there's no Platinum or gear in them. Many creators also have their own glyph codes, which we don't list here.
 
 ## How to redeem Warframe promo codes
 
@@ -55,6 +63,4 @@ Use the same account on mobile that you intend to receive the cosmetic. Signing 
 
 ## Permanent codes and limited promotions
 
-A publisher designation of permanent availability means the CARRYTHEFIRE campaign has no stated end date. It does not imply unlimited repeat claims of the same cosmetic on one account. The tracker gives no expiry date for SPECIALEFFECT. Try it while it is listed as active.
-
-Warframe also runs charity campaigns and in-game item promotions that may use a different acquisition method. An item offered through the Market should not be entered as a promo code just because its announcement appears alongside a code. For mobile-specific changes and events, consult our [Warframe events tracker](/hub/events/warframe-events).
+Digital Extremes hasn't given `CARRYTHEFIRE` an end date, and each code works once per account. Warframe also hands out items through in-game alerts and the Market, and those don't need a code. For events and mobile changes, see our [Warframe events tracker](/hub/events/warframe-events).

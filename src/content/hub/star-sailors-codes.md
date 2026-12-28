@@ -1,7 +1,7 @@
 ---
 title: Star Sailors codes for December 2026
 seo_title: 'Star Sailors Codes: December 2026 Rewards'
-summary: "Star Sailors' newest coupon SAILORS202612 gives 200 Diamonds and 3 Bulging Mushrooms. Here's how to redeem it in the game or on the Coupon Exchange."
+summary: 'Two Star Sailors coupons work in late December 2026. Redeem SAILORSUPDATE1209 before December 31 and SAILORS202612 for 200 Diamonds. Here''s how.'
 keyword: Star Sailors codes
 genres:
 - rpg
@@ -25,26 +25,28 @@ sources:
 published_at: "2026-12-06T23:33:33Z"
 hub_type: codes
 tldr:
-- "<b>SAILORS202612</b> is the newest Star Sailors coupon, worth 200 Diamonds and 3 Bulging Mushrooms."
-- Redeem in the game through Menu, Account, Redeem, or on the official Coupon Exchange with your CS Code.
-- Some codes may already be deactivated, used up or region-locked.
+- '<b>SAILORSUPDATE1209</b> ends on December 31.'
+- 'SAILORS202612 gives 200 Diamonds and 3 Bulging Mushrooms.'
+- 'You can redeem in the game or on the official Coupon Exchange.'
 image: "/assets/img/star-sailors-codes.jpg"
 image_url: "https://hive-fn.qpyou.cn/webdev/minisite/real/starsailors/ms_contents_gallery/en/R9lqMVj0Lg.png"
 image_source: "https://starsailors.com2us.com/en"
 image_credit: "Com2uS Holdings"
 image_alt: "Official Star Sailors recruitment artwork"
 image_status: "approved"
+updated_at: '2026-12-28T21:23:11Z'
 ---
 
-Star Sailors' newest coupon, SAILORS202612, landed on December 6 and pays out 200 Diamonds and 3 Bulging Mushrooms, so it's the one to enter first, ahead of five older codes that Pocket Gamer still lists as active but not every code tracker agrees still work. No expiry date has been published for any of them, which makes redeeming the new code straight away the safest move.
+Star Sailors has two December coupons, and one of them is about to end. `SAILORSUPDATE1209` stops working on December 31, so redeem it before `SAILORS202612`, which has no end date.
 
-Some codes may already be deactivated, used up or region-locked.
+We checked the list on December 28. The older coupons further down may not work anymore, but they cost nothing to try.
 
 ## Current Star Sailors codes
 
-| Code | Reward | Status |
-|---|---|---|
-| `SAILORS202612` | 200 Diamonds, 3 Bulging Mushrooms | New on December 6 |
+| Code | Reward | Expiry |
+| --- | --- | --- |
+| `SAILORSUPDATE1209` | 2 Bulging Mushrooms, 3 Silver Compass | Dec 31, 2026 |
+| `SAILORS202612` | 200 Diamonds, 3 Bulging Mushrooms | No end date given |
 
 ## Older codes that may no longer work
 

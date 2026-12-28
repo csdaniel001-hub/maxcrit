@@ -40,4 +40,15 @@ Where Winds Meet (same evening): 1015QINGZHOU moved to older codes; JIANGNAN25, 
 | Pokémon GO | no change; the two purchase-linked Crocs codes stay out because the official post ties them to a purchase | timesaver.gg (Dec 25), friend-codes.com (Dec 28) |
 | Clash Royale | no change | dexerto.com (Dec 21), riggedroyale.com (Dec 24) |
 
-Still open: AFK Arena, Aniimo, Call of Dragons and Dragon Ball Legends (searched, no recent list found), Star Sailors and Warframe (not searched yet). updated_at was not changed on these.
+## Third round: the last six open pages
+
+| Page | Result | Checked against |
+| --- | --- | --- |
+| Star Sailors | SAILORSUPDATE1209 added | pocketgamer.com (Dec 20) |
+| Warframe | POTOOSAYSHI, Pride2026 added; KULLERVO-PRIME end time 11:59 p.m. ET | wiki.warframe.com, dexerto.com (Dec 21), gamingroute.com (Dec 28) |
+| AFK Arena | A7F3HZIR3Q, A7NP3SGEAV added | genzgamecode.com (Dec 8), pocketgamer.com (Dec 20) |
+| Aniimo | ANIIMOXMAS, aniimoseason2 added; ended Annual Carnival section removed | aniimoguide.com (Dec 23), aniimotools.dev (Dec 26), pocketgamer.com (Dec 27) |
+| Call of Dragons | no new code; CODHHLW888 dropped | pocketgamer.com (Dec 20) |
+| Dragon Ball Legends | TURN9511 added, M7893 to expired | gamesradar.com (Dec 22), gacha.gg (Dec 23) |
+
+Not rechecked tonight: RAID, Black Desert Mobile and StarSavior (publisher codes with published end dates); Call of Duty: Mobile, Diablo Immortal, Lords Mobile, Grand Cross, Chaos Zero Nightmare, NIKKE, Blue Archive (checked December 21-28).

@@ -1,11 +1,11 @@
 ---
 title: 'AFK Arena codes (December 2026): Classic and Companions gift codes'
 seo_title: 'AFK Arena codes: December 2026 gift codes'
-summary: 'AFK Arena codes for December 2026: the six autumn event codes have ended, with the redemption steps for Classic and Companions ready for the next.'
+summary: 'Two AFK Arena codes work until December 31, one for Classic and one for Companions. See which is yours, how to redeem it and what has expired.'
 keyword: AFK Arena codes
 hub_type: codes
 published_at: '2026-11-24T19:30:00Z'
-updated_at: '2026-12-01T21:55:00Z'
+updated_at: '2026-12-28T21:23:11Z'
 genres:
 - rpg
 topics:
@@ -20,11 +20,14 @@ sources:
   url: https://cdkey.lilith.com/afk-global
 - title: gamelootdb.com
   url: https://www.gamelootdb.com/games/afk-arena/codes/
+- title: 'GenZGameCode: AFK Arena codes'
+  url: https://genzgamecode.com/games/afk-arena/
+- title: 'Pocket Gamer: AFK Arena codes (December 20)'
+  url: https://www.pocketgamer.com/afk-arena/codes/
 tldr:
-- No active AFK Arena code is listed as of December 1, 2026.
-- The six autumn event codes ended on November 29 and 30.
-- Classic codes only work in Classic and Companions codes only in Companions.
-- New codes may be deactivated early, used up or region-locked.
+- '<b>A7F3HZIR3Q</b> works in Classic and A7NP3SGEAV in Companions.'
+- 'Both are reported to end on December 31.'
+- 'The autumn event codes have ended.'
 image: "/assets/img/afk-arena-codes.jpg"
 image_url: "https://afkarena.lilith.com/images/slogimg2_bg_pc.jpg?v=2008"
 image_source: "https://afkarena.lilith.com/"
@@ -33,13 +36,16 @@ image_alt: "Official AFK Arena key art from the game's website"
 image_status: "candidate"
 ---
 
-AFK Arena runs two editions, Classic and Companions, and each one gets its own gift codes. The six autumn event codes, one per edition for National Day, Mid-Autumn Festival and Halloween, ended on November 29 and 30. As of December 1, 2026, we have no newer code to list, so this page keeps the redemption steps ready for the next one.
+AFK Arena has one working code for each version of the game. Lilith released them with a Thanksgiving post on December 1, and both are reported to end on December 31.
 
-When a new code arrives it may be deactivated early, hit its claim cap or turn out region-locked. The Lilith portal treats lowercase letters as different characters, so paste each code exactly as given.
+Use the one for your version, because a Classic code won't work in Companions. We checked the list on December 28 and found no Christmas code. Capitals matter on Lilith's page, so a code may not work if you retype it by hand.
 
 ## Latest AFK Arena gift codes
 
-No active codes right now.
+| Code | Reward | Expiry |
+| --- | --- | --- |
+| `A7F3HZIR3Q` | Not listed (Classic) | Dec 31, 2026 |
+| `A7NP3SGEAV` | Not listed (Companions) | Dec 31, 2026 |
 
 ## Expired or retired codes
 

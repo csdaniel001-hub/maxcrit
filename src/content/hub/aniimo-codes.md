@@ -1,7 +1,7 @@
 ---
 title: Aniimo codes for December 2026 and how to redeem them
 seo_title: Aniimo codes (December 2026) and how to redeem
-summary: Two Aniimo gift codes reported active in December 2026, worth 30 Glimmer, 20,000 Credits and 5 Aniipod Pro, and how to redeem them.
+summary: 'Four Aniimo codes checked on December 28, worth 280 Glimmer in total. They include the Christmas code ANIIMOXMAS with a free Wonder Egg.'
 keyword: aniimo codes
 published_at: '2026-11-25T19:37:00Z'
 genres:
@@ -13,10 +13,10 @@ platforms:
 titles:
 - aniimo
 tldr:
-- <b>Two codes</b> are listed as active by code trackers in late November.
-- Redeem them through Settings > Account > Gift Code Redemption.
-- Codes are case-sensitive, and rewards arrive in Mail.
-updated_at: '2026-12-01T21:10:00Z'
+- '<b>ANIIMOXMAS</b> is the Christmas code, with 50 Glimmer and a Wonder Egg.'
+- 'aniimoseason2 gives 200 Glimmer.'
+- 'All four codes together give 280 Glimmer.'
+updated_at: '2026-12-28T21:23:11Z'
 sources:
 - title: GameWith Aniimo code guide, updated November 23
   url: https://gamewith.ai/aniimo/en/articles/how-to-redeem-codes
@@ -27,6 +27,10 @@ sources:
   url: https://www.pcgamer.com/games/rpg/aniimo-codes/
 - title: Official Aniimo November 26 update preview on Steam (Annual Carnival gift)
   url: https://store.steampowered.com/news/app/4126040/view/686396970470736784
+- title: 'Aniimo Guide: Aniimo codes (December 23)'
+  url: https://aniimoguide.com/codes
+- title: 'Pocket Gamer: Aniimo codes (December 27)'
+  url: https://www.pocketgamer.com/aniimo/codes/
 hub_type: codes
 image: "/assets/img/aniimo-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/32/00/e3/3200e3f9-522b-1853-1a92-27e2c51033cd/1.jpg/2600x2600bb.jpg"
@@ -36,18 +40,20 @@ image_alt: "Official App Store screenshot of Aniimo"
 image_status: "candidate"
 ---
 
-Two codes, 30 free Glimmer and 5 Aniipod Pro: that's what Aniimo has going right now, and it takes under a minute to claim.
+Aniimo has four working codes worth 280 Glimmer, and two of them came out this month. `aniimoseason2` arrived with Season 2 on December 8, and the Christmas code, `ANIIMOXMAS`, followed on December 23.
 
-These codes were rounded up on December 1, 2026, from code trackers that list them as active as of their November updates. Some codes may already be deactivated, used up or region-locked, so if one fails, move on to the next. Codes are case-sensitive: copy them exactly as written.
+We compared the lists on December 28. None of the codes has an announced end date, but a holiday code may not work for long. Copy each one exactly, because capitals matter.
 
 ## Active Aniimo codes
 
-| Code | Rewards | Status |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `ANIIMOGIFT` | 10 Glimmer, 20,000 Credits, 10 Growth Flower, 5 Aniipod Pro | Reported active Nov 23 |
-| `Aniimo2026` | 20 Glimmer | Reported active Nov 23 |
+| `ANIIMOXMAS` | 50 Glimmer, 1 Wonder Egg (Whisperwake Isles) | No end date given |
+| `aniimoseason2` | 200 Glimmer, 2 Vein Essence, 4 Tumbler | No end date given |
+| `ANIIMOGIFT` | 10 Glimmer, 20,000 Credits, 10 Growth Flower, 5 Aniipod Pro | No end date given |
+| `Aniimo2026` | 20 Glimmer | No end date given |
 
-[GameWith's code guide](https://gamewith.ai/aniimo/en/articles/how-to-redeem-codes), updated November 23, lists both codes with these exact rewards, and Aniimo Tools agrees. Redeemed together, they come to 30 Glimmer, 20,000 Credits, 10 Growth Flower and 5 Aniipod Pro. ANIIMOGIFT carries the Aniipod Pro and most of the value.
+You may also see `aniimazingfroyo` for 20 Glimmer. LDPlayer lists it as a code for US players only.
 
 ## How to redeem Aniimo gift codes
 
@@ -58,7 +64,3 @@ These codes were rounded up on December 1, 2026, from code trackers that list th
 5. Open Mail and claim your rewards.
 
 A rejected code usually means a typo, a code your account has already used, or a code that has since been switched off.
-
-## Free rewards beyond codes
-
-Gift codes are separate from event rewards. During the Annual Carnival, from November 27, 14:00 to December 1, 12:00 server time, Student I players can claim the free Aniimo Gratitude Gift Box from Shop > Pack. It holds a Departure with the Wind: Collectible Blind Box, 100 Wonder Sugar Crystal and 5 Vein Essence. Our [November 26 update coverage](/news/aniimo-november-26-update-whisperwake-isles-events.html) has the full event schedule.

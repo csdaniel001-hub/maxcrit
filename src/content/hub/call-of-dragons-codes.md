@@ -1,7 +1,7 @@
 ---
 title: 'Call of Dragons codes (December 2026): every reported gift code'
 seo_title: 'Call of Dragons codes: December 2026 gift codes'
-summary: Six reported Call of Dragons gift codes for December 2026, including the new 2026LOTY and ROWL2026F3, with dates added, expiry and how to redeem them.
+summary: 'Five Call of Dragons gift codes still listed as active, checked on December 28. See which are newest, which have ended and how to redeem them.'
 keyword: Call of Dragons codes
 hub_type: codes
 published_at: '2026-11-24T19:40:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - call-of-dragons
-updated_at: '2026-12-09T20:42:00Z'
+updated_at: '2026-12-28T21:23:11Z'
 sources:
 - title: Pocket Gamer Call of Dragons codes
   url: https://www.pocketgamer.com/call-of-dragons/redeem-codes/
@@ -22,10 +22,9 @@ sources:
 - title: codwiki.net gift codes
   url: https://codwiki.net/wiki/Gift_Codes
 tldr:
-- <b>6 codes</b> are listed as active as of December 9, 2026.
-- 2026LOTY and ROWL2026F3 are the newest, listed by Pocket Gamer by December 5.
-- 'League2026 passed its listed deadline of December 6, so it may no longer work.'
-- Some codes may already be deactivated, used up or region-locked.
+- 'Five recent codes are still listed as active.'
+- '<b>2026LOTY</b> and ROWL2026F3 are the newest.'
+- 'League2026 ended on December 6.'
 image: "/assets/img/call-of-dragons-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/c3/f5/64c3f5fa-b9cd-e1ed-78ee-9fbc0472a8b2/02.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/call-of-dragons/id1605558677"
@@ -34,26 +33,25 @@ image_alt: "Official App Store screenshot of Call of Dragons"
 image_status: "candidate"
 ---
 
-Farlight Games hands out Call of Dragons gift codes with events and leagues, usually as one-month offers. Six codes are listed as active as of December 9, and two of them, 2026LOTY and ROWL2026F3, appeared in Pocket Gamer's list by its December 5 update.
+Call of Dragons hasn't had a new gift code since early December, but five recent ones are still on Pocket Gamer's list from December 20. We looked again on December 28 and found nothing newer.
 
-All six come from public trackers. Farlight can retire a code early, a claim cap can leave one used up, and some may not work outside a given region or server. Capitals count, which matters most for League2026 with its mix of upper and lower case.
+The list doesn't say what each code gives, only that they pay out keys, resources and speedups. Farlight can end a code early, so some may not work anymore.
 
 ## Latest Call of Dragons gift codes
 
-| Code | Added | Expiry |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `2026LOTY` | By Dec 5, 2026 | No end date listed |
-| `ROWL2026F3` | By Dec 5, 2026 | No end date listed |
-| `FEASTOFCOD` | Nov 26, 2026 | No end date listed |
-| `ROWL2026F2` | Nov 22, 2026 | No end date listed |
-| `ROWL2026F1` | Nov 15, 2026 | No end date listed |
-| `CODHHLW888` | Oct 30, 2026 | No end date listed |
+| `2026LOTY` | Not listed | No end date given |
+| `ROWL2026F3` | Not listed | No end date given |
+| `FEASTOFCOD` | Not listed | No end date given |
+| `ROWL2026F2` | Not listed | No end date given |
+| `ROWL2026F1` | Not listed | No end date given |
 
-Start with the two new ones. ROWL2026F3 follows ROWL2026F1 and ROWL2026F2, which arrived a week apart in November, so it reads as the third code of the same series. Neither new code has an end date on Pocket Gamer's list. League2026 passed its listed deadline of December 6; it costs nothing to try, but it may no longer work. The earlier event codes CODMOON888 and CODFMFGIFT closed on October 25 and October 31, about a month after they were added, and CODHHLW888 has been listed since October 30.
+Start at the top, because the newest codes are the most likely to work. `2026LOTY` and `ROWL2026F3` appeared by December 5, and the other three are from November.
 
 ## Recently expired codes
 
-League2026 (listed deadline December 6), CODMOON888, CODFMFGIFT, CODLOVE777, COD2026ANN, Codnew2026, Codval2026.
+`League2026` (December 6), `CODMOON888`, `CODFMFGIFT`, `CODLOVE777`, `COD2026ANN`, `Codnew2026`, `Codval2026`. `CODHHLW888` from October is no longer on the list either.
 
 ## How to redeem Call of Dragons codes
 
