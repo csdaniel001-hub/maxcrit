@@ -1,191 +1,92 @@
 ---
-title: 'Gacha banners now: ZZZ, Arknights: Endfield, NIKKE, Arknights, Reverse: 1999 and more (November 2026)'
-seo_title: 'Gacha banner schedules: ZZZ, Endfield, NIKKE and more'
-summary: 'Current banners for Zenless Zone Zero, Arknights: Endfield, NIKKE, Arknights, Reverse: 1999, Chaos Zero Nightmare and three more gacha games.'
-keyword: gacha banners November 2026
+title: "Gacha banners now: NIKKE, Arknights, Endfield, Chaos Zero Nightmare, StarSavior and more"
+seo_title: "Gacha Banners Now: NIKKE, Arknights, Endfield and More"
+summary: "Who is on the banners in NIKKE, Arknights, Arknights: Endfield, Chaos Zero Nightmare, StarSavior, Etheria: Restart and Sword of Convallaria, with end dates."
+keyword: "gacha banners now"
 hub_type: banners
-published_at: '2026-11-24T16:00:00Z'
+tier: 2
 roundup: true
+review_by: "2026-12-31"
+published_at: '2026-11-24T16:00:00Z'
+updated_at: '2026-12-28T23:46:01Z'
 genres: []
-platforms:
-- android
-- ios
-- pc
-titles:
-- zenless-zone-zero
-- arknights-endfield
-- nikke
-- arknights
-- reverse-1999
-- chaos-zero-nightmare
-- etheria-restart
-- sword-of-convallaria
-- path-to-nowhere
-topics:
-- gacha
+topics: [gacha]
+platforms: [android, ios, pc]
+titles: [nikke, arknights, arknights-endfield, chaos-zero-nightmare, starsavior, etheria-restart, sword-of-convallaria, path-to-nowhere]
 sources:
-- title: 'Zenless Zone Zero: Official Phase II channels'
-  url: https://zenless.hoyoverse.com/en-us/news/167269
-  primary: true
-- title: 'Zenless Zone Zero: Official content overview'
-  url: https://zenless.hoyoverse.com/en-us/news/167304?page=news
-  primary: true
-- title: 'Zenless Zone Zero: Official 3.4 announcement'
-  url: https://zenless.hoyoverse.com/en-us/news/167400?catchSpider=1&page=world
-  primary: true
-- title: 'Arknights: Endfield: Official Argent Flow notice'
-  url: https://endfield.gryphline.com/en-us/news/7012
-  primary: true
-- title: 'Arknights: Endfield: Official version notes'
-  url: https://endfield.gryphline.com/en-us/news/9560
-  primary: true
-- title: 'Arknights: Endfield: Secondary banner history'
-  url: https://endfield.wiki.gg/wiki/Headhunting/Banners/2026
-- title: 'Goddess of Victory: NIKKE: Secondary patch-note mirror'
-  url: https://nikke.gg/october-29-patch-notes/
-- title: 'Goddess of Victory: NIKKE: Secondary patch-note mirror'
-  url: https://nikke.gg/november-19-patch-notes
-- title: 'Goddess of Victory: NIKKE: Official news landing page'
-  url: https://nikke-en.com/
-  primary: true
-- title: 'Arknights: Secondary banner history'
-  url: https://www.gacha.gg/arknights/banners
-- title: 'Arknights: Official news landing page'
-  url: https://www.arknights.global/
-  primary: true
-- title: 'Reverse: 1999: Official social announcement link'
-  url: https://x.com/Reverse1999_GL/status/2121075593491918990
-  primary: true
-- title: 'Reverse: 1999: Secondary calendar'
-  url: https://mafi.gg/events/?feed=banner
-- title: 'Reverse: 1999: Secondary cross-check'
-  url: https://gacha.fyi/c/r1999/brume
-- title: 'Chaos Zero Nightmare: Official social announcement link'
-  url: https://x.com/CZN_Official_EN/status/2120350813134492006
-  primary: true
-- title: 'Chaos Zero Nightmare: Secondary calendar'
-  url: https://mafi.gg/events/?feed=banner
-- title: 'Etheria: Restart: Official social announcement link'
-  url: https://x.com/etheria_restart/status/2116711827451380196
-  primary: true
-- title: 'Etheria: Restart: Secondary calendar'
-  url: https://mafi.gg/events/?feed=banner
-- title: 'Sword of Convallaria: Official social announcement link'
-  url: https://x.com/SwordofConva/status/2122298657160548411
-  primary: true
-- title: 'Sword of Convallaria: Secondary calendar'
-  url: https://mafi.gg/events/?feed=banner
-- title: 'Path to Nowhere: Official social announcement link'
-  url: https://x.com/PathtoNowhereEN/status/2120713206532280668
-  primary: true
-- title: 'Path to Nowhere: Secondary calendar'
-  url: https://mafi.gg/events/?feed=banner
+  - { title: "NIKKE New Year Special Livestream, official YouTube channel", url: "https://www.youtube.com/watch?v=EhLFuesdALE", primary: true }
+  - { title: "Level Infinite: NIKKE update on December 3", url: "https://nikke-en.com/newsdetail.html?content_id=05749a84a00e1a4a93a8007a9e0f8ec09be6" }
+  - { title: "StarSavior: December 24 update notes", url: "https://starsavior.com/en/news/01a29805-c17d-70a9-9ade-f8f426a9aa0f" }
+  - { title: "Prydwen: StarSavior banner schedule", url: "https://www.prydwen.gg/other-games/starsavior/banners" }
+  - { title: "Sword of Convallaria on X", url: "https://x.com/SwordofConva" }
+  - { title: "Arknights: Act or Die rerun announcement", url: "https://www.arknights.global/news/5435" }
+  - { title: "Chaos Zero Nightmare: 12/23 update notice", url: "https://page.onstove.com/chaoszeronightmare/en/view/14690654" }
+  - { title: "Inven Global: Chaos Zero Nightmare 2027 roadmap", url: "https://www.invenglobal.com/articles/30243/chaos-zero-nightmare-2027-roadmap-collab-coming-in-2027-season-duration-extended-to-18-weeks" }
+  - { title: "Etheria: Restart: December 23 patch note on Steam", url: "https://steamcommunity.com/app/2084970" }
+  - { title: "Arknights: Endfield: Precious Scarlet RE-Factor Headhunting notice", url: "https://endfield.gryphline.com/en-us/news/0733" }
+  - { title: "Path to Nowhere on X", url: "https://x.com/PathtoNowhereEN" }
 tldr:
-- Nine games in one place, each with its featured units, start and end dates and time basis.
-- Server times are kept exactly as each publisher wrote them.
-image: /assets/img/arknights-endfield-banners.jpg
-image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/d6/90/f6d69056-7e11-01a9-ef6b-cdd27eb055b8/5-EN.jpg/2600x2600bb.jpg
-image_source: https://apps.apple.com/us/app/arknights-endfield/id6752642477
-image_credit: GRYPHLINE
-image_alt: 'Official App Store screenshot of Arknights: Endfield'
-image_status: candidate
+  - "Quiry in NIKKE and Carnelia in StarSavior both leave on <b>December 31</b>."
+  - "<b>Dorothy: Goddess</b> arrives in NIKKE on the same day and stays until January 21."
+  - "Ethea joins the normal pool in Chaos Zero Nightmare after January 13, so she's <b>safe to skip</b>."
+image: "/assets/img/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.jpg"
+image_url: "https://i.ytimg.com/vi/HtpVpGi-nxk/maxresdefault.jpg"
+image_source: "https://www.youtube.com/watch?v=HtpVpGi-nxk"
+image_credit: "SHIFT UP / Level Infinite"
+image_alt: "Official NIKKE New Year artwork: Dorothy: Goddess flies above the crowd with the Goddess Squad"
+image_status: "approved"
 ---
 
-9 more gacha games, one page: the current banner schedules from Zenless Zone Zero to Path to Nowhere. Server times are kept as published, so a banner listed with a date and no hour switches over at the time shown in the game.
+New Year's Eve is a changeover day. Two banners below close on December 31 and a third follows a few hours into January 1, just as NIKKE brings in its biggest character of the season. If you play more than one of these games, sort out your pulls before the party.
 
-## Zenless Zone Zero
+| Game | On the banner | Ends |
+|---|---|---|
+| NIKKE | Quiry: Blind Rudolph | December 31, 14:59 UTC |
+| StarSavior | Nightfall's Eve: Carnelia | December 31 |
+| Sword of Convallaria | Perlevit | January 1, 03:59 UTC |
+| StarSavior | Roberta | January 6, 19:00 UTC |
+| Arknights | Tragodia, with Tippi and Wulfenite | January 9, 10:59 UTC |
+| Chaos Zero Nightmare | Ethea, Tonya | January 13 maintenance |
+| NIKKE | Dorothy: Goddess (from December 31) | January 21, 19:59 UTC |
+| Etheria: Restart | Getsu Rin | January 27, 07:59 UTC |
+| Arknights: Endfield | Rossi | Next version maintenance |
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Agent | Severian; Norma | 2026-11-11 12:00 | 2026-12-01 14:59 | server time | S-rank Wind Attack / Fire Stun |
-| W-Engine | Incarcerating Grip; Chief Sidekick | 2026-11-11 12:00 | 2026-12-01 14:59 | server time | S-rank Attack / Stun |
-| Agent | Sunbringer; Robin | 2026-12-02 after update || publisher schedule | Robin also available through login reward |
-| Agent | Kafka | 2027-01-01 (hour unverified) | Not verified | publisher schedule | Honkai: Star Rail crossover |
-
-
-
-The December 2 update introduces Sunbringer and Robin. HoYoverse also announced Kafka for the second half, after January 1. Robin has a free acquisition route, so look at the login reward before you spend any Encrypted Master Tapes on her. The exact crossover closing times and future W-Engine lineup have not been confirmed from accessible official text here. Use Signal Search and its Details panel for current rates and featured A-ranks.
-
-## Arknights: Endfield
-
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Chartered Headhunting | Argent Flow | 2026-11-05 12:00 | Before version maintenance Nov 24/25 | server time | Official cutoff is maintenance; Asia UTC+8, Americas/Europe UTC-5 |
-| Chartered Headhunting | Kay | 2026-11-25 12:00 | Asia Dec 23 11:59; Americas/Europe Dec 22 22:59 (reported) | server time; secondary report | Recheck official launch notice before publishing a timer |
-
-
-
-The other possible six-star operators in Argent Flow are Si, Typhoeus, Ember, Lifeng, Ardelia, Last Rite and Pogranichnik. Complete Chapter I Process I: Break the Siege to access this recruitment. The banner has bonus recruitment milestones at 30 and 60 attempts; banner-specific permits can expire. The exact maintenance cutoff is reported by the wiki as Nov 25 05:59 Asia and Nov 24 16:59 Americas/Europe; keep the publisher's maintenance-dependent cutoff authoritative. Kay as the successor comes from a tracker report and has no directly verified official notice.
+Genshin Impact, Honkai: Star Rail, Wuthering Waves, Zenless Zone Zero, Reverse: 1999 and Blue Archive have [a page of their own](/hub/banners/gacha-banners-now-genshin-honkai-star-rail-wuthering-waves-zzz.html).
 
 ## Goddess of Victory: NIKKE
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Special Recruitment | Scarlet: Goddeath | 2026-11-05 05:00 | 2026-11-26 04:59:59 | UTC+9 | Anniversary recruitment |
-| Special Recruitment | Sky | 2026-11-19 after maintenance | 2026-12-03 04:59:59 | UTC+9 | New SSR |
+Quiry won't join the standard pool, so this is the last call for her until a rerun. Pulls that didn't land still count, because Gold Mileage Tickets carry over and 200 of them buy the featured Nikke outright.
 
+Dorothy: Goddess is a Water Code Supporter who raises the whole team's attack. The New Year update hands out at least 115 free pulls, so spend those before your own Gems. The [New Year story](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html) has the sources of all 115 and five codes.
 
+## StarSavior
 
-Scarlet: Goddeath closes at 19:59:59 UTC on November 25, before Sky closes at 19:59:59 UTC on December 2. In Recruit, pick the specific recruitment pool; Ordinary Recruit is a separate pool. Check mileage eligibility and the listed rates in the game. No subsequent recruitment is verified here. The patch-note mirror is the available source; publisher text was not directly established.
+Carnelia is a Moon Striker who uses her skills in quick succession, and her Arcana, Dance of Dawn, leaves with her. Roberta is a rerun with her own Arcana, Responsibility Atop a Pile of Paperwork, and you have another week to decide on her.
+
+Two new characters, Sera and Hazel, follow from December 31. Our [StarSavior banners page](/hub/banners/starsavior-banners.html) covers who comes when.
 
 ## Arknights
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Headhunting | Weedy; Phantom | 2026-11-17 | 2026-12-01 | Global; hour unverified | Returning six-star operators|
+Tragodia is back with the Act or Die rerun. When you pull a 6-star, it's him half the time, and after 150 pulls without him the next 6-star is guaranteed to be Tragodia. The event's free Operator, Miss.Christine, comes from clearing AD-4, so you can enjoy the rerun without touching the banner. The [event story](/news/arknights-act-or-die-rerun-miss-christine-tragodia-deadlines.html) has the farming stages.
 
+## Arknights: Endfield
 
+Kay's banner ended on December 23, which leaves Rossi's rerun, Precious Scarlet. She's guaranteed within 120 attempts, once, and you get ten free attempts each at 30, 60 and 90. Both the guarantee and any unused bonus attempts carry over to her future RE-Factor banners.
 
-Weedy and Phantom come from a reported rotating headhunting pool, and the list may leave out other active Global banners. Open Headhunt and consult the specific pool's details, including the other featured operators and the closing time. No CN schedule has been substituted for Global.
-
-## Reverse: 1999
-
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Pickup summon | Brume | 2026-11-17 05:00 | 2026-12-01 04:59 | UTC-5 | Global rerun; end is 09:59 UTC Dec 1 |
-
-
-
-The Brilliance Within gives Global players another opportunity to recruit Brume. In the Summon menu, select this pickup and leave the permanent pool alone.
+Version 2.0 is shown on stream on December 29 at 11:30 UTC. Wait for it before you spend, unless Rossi is already on your list. The [stream times are here](/news/arknights-endfield-2-0-anniversary-livestream-december-29-time.html).
 
 ## Chaos Zero Nightmare
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Rate-Up Rescue | Blazebell; Vivian | 2026-11-11 after maintenance | 2026-12-02 before maintenance | maintenance-dependent ||
-
-
-
-This Rescue rotation changes at maintenance, so a midnight countdown won't line up with it. Inspect the specific Rescue pool and confirm the maintenance announcement before using a countdown.
+Ethea is a support for teams built around Void damage. She moves to the normal Combatant pool after her rate-up, and Tonya joins the normal Partner pool too, so missing them isn't final. Ratiora and Felicity take over on January 13. Our [Season 6 story](/news/chaos-zero-nightmare-season-6-ethea-tonya-disaster-difficulty.html) explains what Ethea does for a team.
 
 ## Etheria: Restart
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Apex Limited Summon | Thalos | 2026-11-04 03:00 | 2026-12-02 02:59 | UTC-5 | Eidolon Scourge |
-
-
-
-The reported deadline is December 2 at 07:59 UTC. Check the Apex Limited Summon pool for rate and eligibility details.
+Getsu Rin is a new Apex SSR with the Disorder affinity. She combines control and support, strengthening her allies' Follow-up Attacks while she stacks debuffs on the enemy. Her banner runs for five weeks, the longest dated one on this page. The Guilty Gear Strive characters Sol Badguy and Queen Dizzy can no longer be summoned.
 
 ## Sword of Convallaria
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Debut Summon | Arman | 2026-11-20 12:00 | 2026-12-03 23:59 | UTC-4 | Golden Gleam, Ironblood Code |
-
-
-
-The reported debut period runs through December 3 on the published clock (December 4 03:59 UTC). Select the named summon and review its rules; subsequent banners are unverified.
+Perlevit is on Whispers of the Oracle, a debut summon with a raised rate for her. The gear banner Astral Imprint: The Pale Mandate closes at the same moment.
 
 ## Path to Nowhere
 
-| Pool | Featured | Starts | Ends | Time basis | Notes |
-|---|---|---|---|---|---|
-| Fated Pursuit | Necresta·Hella; Milly; Thistle; Anne | 2026-11-17 14:00 | 2026-12-08 13:59 | server time | Directional Arrest rate-up roster |
-
-
-
-The reported Fated Pursuit lineup is active until December 8. Check the Arrest interface for the featured characters, rarity, eligibility and actual server countdown.
-
-Across the page, 7 of the 9 games have a banner ending between December 1 and 3, which makes that the week most of your pulls get decided. NIKKE's Scarlet: Goddeath goes earlier still, on November 25 at 19:59:59 UTC.
+A new S-Class Sinner arrives with the Mind Labyrinth event Gunsmoke, Lead and Roses, which begins on December 29.
