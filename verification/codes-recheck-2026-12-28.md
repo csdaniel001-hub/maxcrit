@@ -10,4 +10,4 @@ Reason: the pages had not been rechecked since December 11-13 (Endfield: Decembe
 | Zenless Zone Zero | SEASUNBRINGER added; 8 codes listed | gachafeed.moe |
 | Arknights: Endfield | ZWS4UNNDPZ2C4XNM added; game.guide showed no working codes on December 26, the page says so | gamesradar.com, game.guide |
 
-Not changed: Where Winds Meet. Game8 lists newer codes, but the page text does not show which reward belongs to which code, so they are not published yet.
+Where Winds Meet (same evening): 1015QINGZHOU moved to older codes; JIANGNAN25, LOCALHOST42, WWMBEYOND, WWM20261225, THANKSGOOSE and WWM66666 added. Codes: game8.co, wwmcodes.com, pocketgamer.com, thegoop.io. Rewards: arlenfuture.com (JIANGNAN25, LOCALHOST42), thegoop.io (WWMBEYOND). Lists disagree on the Coins and chests for LOCALHOST42, so the amounts are left out.
