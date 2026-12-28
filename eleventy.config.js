@@ -196,7 +196,7 @@ export default function (eleventyConfig) {
       if (t.opens) banners.push({ at: t.opens, txt: `until ${t.line} arrives in`, game: t.game, url: t.url, pic: t.pic });
       banners.push({ at: t.ends, from: t.opens, txt: `left for ${t.line} in`, game: t.game, url: t.url, pic: t.pic });
     }
-    const events = (arr || []).filter((t) => t.kind !== "banner" && !/\bcode/i.test(t.label)).map((t) => ({ at: t.ends, txt: t.label, url: t.url }));
+    const events = (arr || []).filter((t) => t.kind !== "banner" && !/\bcode/i.test(t.label)).map((t) => ({ at: t.ends, txt: t.label, game: t.game, url: t.url }));
     return { banners: banners.filter(up).sort(by).slice(0, 24), events: events.filter(up).sort(by).slice(0, 40) };
   });
   eleventyConfig.addFilter("bannerLine", (arr) => {
