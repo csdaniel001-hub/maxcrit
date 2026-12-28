@@ -1,4 +1,4 @@
-/* Cockpit design (2026-12-28): countdowns, copy buttons, game display, banner timeline, genre browser, sidebar deadlines */
+/* Cockpit design (2026-12-28): countdowns, copy buttons, header, banner timeline, genre browser, sidebar deadlines */
 (function(){
 var DAY=864e5,M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 function all(s,r){return[].slice.call((r||document).querySelectorAll(s));}
@@ -18,19 +18,22 @@ function tick(){codes();eg();}
 tick();line();setInterval(tick,30000);
 all('.cdx [data-c],.cpb').forEach(function(b){b.addEventListener('click',function(){function sel(){getSelection().selectAllChildren(b);}if(!navigator.clipboard)return sel();navigator.clipboard.writeText(b.dataset.c).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent=b.dataset.c;},1400);}).catch(sel);});});
 })();
-/* game display: runs all the time; stops under the mouse, can be dragged or swiped */
-(function(){var n=document.querySelector('.dk'),k=n&&n.querySelector('.dkt');if(!k)return;
-var N=k.children.length,still=matchMedia('(prefers-reduced-motion:reduce)').matches,x=0,v=0,hold=false,drag=null,moved=false,t0=0,half=1,SP=38;
-[].slice.call(k.children).forEach(function(e){var q=e.cloneNode(true);q.setAttribute('aria-hidden','true');q.tabIndex=-1;k.appendChild(q);});
-function size(){half=k.children[N].getBoundingClientRect().left-k.children[0].getBoundingClientRect().left||1;}
-function draw(){x=((x%half)+half)%half;k.style.transform='translate3d('+(-x)+'px,0,0)';}
-size();if(document.fonts)document.fonts.ready.then(size);window.addEventListener('load',size);window.addEventListener('resize',size);
-requestAnimationFrame(function f(t){var d=Math.min(.05,(t-t0)/1000);t0=t;if(!drag){var g=(hold||still)?0:SP;v+=(g-v)*Math.min(1,d*5);if(Math.abs(v)>.3){x+=v*d;draw();}}requestAnimationFrame(f);});
-n.addEventListener('mouseenter',function(){hold=true;});n.addEventListener('mouseleave',function(){hold=false;});
-n.addEventListener('focusin',function(e){if(!e.target.matches(':focus-visible'))return;hold=true;n.scrollLeft=0;size();x=e.target.offsetLeft-40;draw();});n.addEventListener('focusout',function(){hold=false;});
-n.addEventListener('pointerdown',function(e){if(e.button)return;drag={p:e.clientX,x:x,l:e.clientX,t:e.timeStamp};moved=false;v=0;});
-window.addEventListener('pointermove',function(e){if(!drag)return;var d=e.clientX-drag.p;if(Math.abs(d)>5)moved=true;if(moved){var q=e.timeStamp-drag.t;if(q>0)v=(drag.l-e.clientX)/q*1000;drag.l=e.clientX;drag.t=e.timeStamp;x=drag.x-d;draw();}});
-['pointerup','pointercancel'].forEach(function(w){window.addEventListener(w,function(){if(drag){drag=null;v=Math.max(-1500,Math.min(1500,v));}});});
-n.addEventListener('dragstart',function(e){e.preventDefault();});n.addEventListener('click',function(e){if(moved){e.preventDefault();e.stopPropagation();moved=false;}},true);})();
+/* header: the line follows the mouse and keyboard; the games button changes game every 3 s and opens the list */
+(function(){var h=document.querySelector('.hb'),n=h&&h.querySelector('.hb-nav'),L=window.hbLine;if(!n||!L)return;
+var ws=[].slice.call(n.querySelectorAll(':scope>a,.hb-more>button'));
+function hov(w){ws.forEach(function(x){x.classList.toggle('hv',x===w);});if(w)L.go(w);else L.rest();}
+ws.forEach(function(w){var z=w.parentElement.classList.contains('hb-more')?w.parentElement:w;z.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hov(w);});z.addEventListener('focusin',function(){hov(w);});});
+n.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'&&!n.contains(document.activeElement))hov(null);});n.addEventListener('focusout',function(e){if(!n.contains(e.relatedTarget))hov(null);});
+var q=h.querySelector('.hb-search');q.addEventListener('focusin',function(){L.go(null);});q.addEventListener('focusout',function(){L.rest();});
+var g=h.querySelector('.hb-g'),b=g.querySelector('.hb-b'),s=g.querySelector('.hb-s'),as=[].slice.call(g.querySelectorAll('.hb-gl a:not(.hb-all)')),i=0,over=false,cur=s.firstElementChild;
+function open(v){g.classList.toggle('open',v);b.setAttribute('aria-expanded',v);}
+b.addEventListener('click',function(){open(!g.classList.contains('open'));});
+document.addEventListener('pointerdown',function(e){if(!g.contains(e.target))open(false);});g.addEventListener('focusout',function(e){if(e.relatedTarget&&!g.contains(e.relatedTarget))open(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&g.classList.contains('open')){open(false);b.focus();}});
+b.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')over=true;});b.addEventListener('pointerleave',function(){over=false;});
+function make(k){var a=as[k],o=document.createElement('span'),m=new Image(34,34),t=document.createElement('b');o.className='hb-o dn';m.src=a.querySelector('img').getAttribute('src');m.alt='';t.textContent=a.textContent.trim();o.appendChild(m);o.appendChild(t);s.appendChild(o);return o;}
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||!as.length)return;
+var next=null;setInterval(function(){if(over||document.hidden||!b.offsetWidth||g.classList.contains('open')||b===document.activeElement)return;if(!next){next=make(i=(i+1)%as.length);return;}var o=cur;o.classList.add('up');next.classList.remove('dn');cur=next;setTimeout(function(){o.remove();},700);next=make(i=(i+1)%as.length);},3000);
+})();
 /* browse by genre */
 (function(){var T=[].slice.call(document.querySelectorAll('.bgt button'));T.forEach(function(b,k){b.tabIndex=k?-1:0;b.addEventListener('click',function(){T.forEach(function(o){var s=o===b;o.classList.toggle('on',s);o.setAttribute('aria-selected',s);o.tabIndex=s?0:-1;document.getElementById(o.getAttribute('aria-controls')).hidden=!s;});});b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();var n=T[(k+d+T.length)%T.length];n.focus();n.click();}});});})();

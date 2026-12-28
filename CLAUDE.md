@@ -20,12 +20,12 @@ Articles without `image` are dropped from the build automatically. Order of pref
 
 ## Menus and data
 - Sidebar: Home, Latest news, Games A–Z, Player Hub (hub types), Genres. A hub type or genre only appears once it has content.
-- Top menu: `base.njk`. Game display under it: the 24 most-covered games that have an icon.
+- Top menu: `base.njk`, styles in `header.css`, the orange line in `src/_includes/header.js` (inlined). It rests on the section a page belongs to. The games button (desktop) lists the 24 most-covered games that have an icon; phones use the side menu.
 - `games.yml` holds official store links for the "Get the game" box; store URLs must be the real listings. New games get a 128x128 webp icon in `src/assets/img/icons/`.
 - `src/_data/timers.yml`: every batch adds each new exact, verified UTC deadline (event end, banner end, claim deadline) for the homepage "Events Ending Soon" panel. Local-time or unconverted server-time deadlines stay out.
 
 ## Cockpit design data (2026-12-28)
-- `src/assets/css/cockpit.css` loads last and holds the approved design; `src/assets/js/cockpit.js` runs countdowns, copy buttons, the game display, timeline, genre tabs and the "Ending soon" box in articles (fed by `/timers.json`).
+- `src/assets/css/cockpit.css` and `header.css` load last and hold the approved design; `src/assets/js/cockpit.js` runs countdowns, copy buttons, the menu line and games button, timeline, genre tabs and the "Ending soon" box in articles (fed by `/timers.json`).
 - `src/_data/hotbar.yml`: the HOT bar, exactly four pages. Review weekly; an entry whose page is out of date comes off. Changing it rewrites every page.
 - `src/_data/codes.yml`: "Codes that work today". Official codes only, with an exact UTC expiry. Every batch with a new dated code adds it.
 - `src/_data/timers.yml`: a banner with `line`, `pic` and `pic_y` (and `opens` if it has not started) also appears on the gacha banner timeline. Pictures come from approved covers.
