@@ -276,7 +276,7 @@ export default function (eleventyConfig) {
       for (let n = 2; n <= count; n++) out.push({ base, kicker, heading, desc, skipGenre, art, n, count, items: items.slice((n - 1) * PER_PAGE, n * PER_PAGE) });
     };
     add("/hub", "Player Hub", "Player Hub", "Patch trackers and guides that stay current, so you can check what is true in the game right now. Each page shows when it was last checked.", hub);
-    for (const h of g.hubTypes || []) if (h.slug !== "builds" && h.slug !== "codes") add(`/hub/${h.slug}`, "Player Hub", h.name, h.desc, hub.filter((n) => n.data.hub_type === h.slug).sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
+    for (const h of g.hubTypes || []) if (h.slug !== "builds") add(`/hub/${h.slug}`, "Player Hub", h.name, h.desc, hub.filter((n) => n.data.hub_type === h.slug).sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
     for (const x of g.genreNav || []) add(`/genre/${x.slug}`, "Genre", x.name, x.desc, every.filter((n) => (n.data.genres || []).includes(x.slug)), x.slug, x.art || "");
     for (const x of g.platformNav || []) add(`/platform/${x.slug}`, "Platform", x.name, x.desc, every.filter((n) => (n.data.platforms || []).includes(x.slug)));
     for (const x of g.topicNav || []) add(`/${x.slug}`, "Section", x.name, x.desc, every.filter((n) => (n.data.topics || []).includes(x.slug)));
