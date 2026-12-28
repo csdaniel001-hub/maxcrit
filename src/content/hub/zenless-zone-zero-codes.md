@@ -1,7 +1,7 @@
 ---
 title: 'Zenless Zone Zero codes (December 2026): every reported code and reward'
 seo_title: 'Zenless Zone Zero codes: December 2026 rewards'
-summary: 8 reported Zenless Zone Zero codes for December 2026, including RETURN2ZZZ, with rewards, redemption steps and what to do when a code fails.
+summary: Eight Zenless Zone Zero codes checked on December 28, including the new SEASUNBRINGER, with rewards, redemption steps and help for codes that fail.
 keyword: Zenless Zone Zero codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - zenless-zone-zero
-updated_at: '2026-12-11T23:24:02Z'
+updated_at: '2026-12-28T20:47:59Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/zzz/codes/
@@ -24,10 +24,9 @@ sources:
 - title: beebom.com
   url: https://beebom.com/zenless-zone-zero-codes/
 tldr:
-- <b>8 codes</b> were reported as active on December 7, 2026, including RETURN2ZZZ.
-- The Version 3.3 codes expired on December 1.
-- Redeem through the official page (the official ZZZ redemption page) or in the game.
-- Some codes may already be deactivated, used up or region-locked.
+- <b>SEASUNBRINGER</b> has been out since December 27 and gives 1 W-Engine Energy Module and 20,000 Denny.
+- The other codes add up to <b>220 Polychrome</b> if you haven't used them.
+- The Version 3.5 broadcast on December 30 normally brings a new code.
 image: "/assets/img/zenless-zone-zero-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/c8/33/2cc8335e-f6ee-7582-d999-ba1a3d99c43e/EN-2688-3.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/zenless-zone-zero/id1606356401"
@@ -36,28 +35,24 @@ image_alt: "Official App Store screenshot of Zenless Zone Zero"
 image_status: "candidate"
 ---
 
-Stock up on Polychrome for your next Signal Search and pick up a few extra Denny and upgrade materials while you are at it.
+There's one new code since our last check. `SEASUNBRINGER` appeared on December 27 and gives a W-Engine Energy Module and 20,000 Denny. If you're after Polychrome, the older codes are still worth 220 in total.
 
-We built this list from what public code trackers reported on December 7 and checked it again on December 12, 2026. Several may be deactivated, others used up, and a few region-locked by server. Paste them into Redemption Code, matching every capital.
+The list was compared with code trackers on December 28. None of these codes has a published end date, so some may not work by the time you try them.
 
 ## Latest Zenless Zone Zero codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `SEASUNBRINGER` | 1 W-Engine Energy Module; 20,000 Denny | No end date given |
+| `ZZZ34SUNBRINGER` | 60 Polychrome; 6,666 Denny | No end date given |
+| `RETURN2ZZZ` | 60 Polychrome; 6,666 Denny (can't be combined with ZZZ34SUNBRINGER) | No end date given |
+| `ZZZHSRCOLLAB` | 50 Polychrome | No end date given |
+| `ZENLESSGIFT` | 50 Polychrome; 2 Official Investigator Logs; 3 W-Engine Power Supplies; 1 Bangboo Algorithm Module | No end date given |
 | `HOLLOWRUN34` | 20 Polychrome; 2,222 Denny | No end date given |
 | `LEVELUP34` | 20 Polychrome; 2,222 Denny | No end date given |
 | `INKSHIFT34` | 20 Polychrome; 2,222 Denny | No end date given |
-| `RETURN2ZZZ` | 60 Polychrome; 6,666 Denny (can't be redeemed together with ZZZ34SUNBRINGER) | No end date given |
-| `SUNBRINGERCOMBAT34` | 50 Polychrome (America server only) | No end date given |
-| `ZZZ34SUNBRINGER` | 60 Polychrome; 6,666 Denny | No end date given |
-| `ZZZHSRCOLLAB` | 50 Polychrome | No end date given |
-| `ZENLESSGIFT` | 50 Polychrome; 2 Official Investigator Logs; 3 W-Engine Power Supplies; 1 Bangboo Algorithm Module | No end date given |
 
-The version 3.4 codes are the most recent entries. The SUNCHASER livestream code has already reached its end date.
-
-## How to use this list
-
-None of the nine has a listed end date; ZZZ34SUNBRINGER gives the most Polychrome, so start there. Each one works once per account, and the same account can't redeem it again on another server. The Polychrome and Denny come through Mail, ready for your next Signal Search.
+Two more are tied to a server: `SUNBRINGERCOMBAT34` (America) and `SUNBRINGERBANGBOO34` (America and Europe) are each reported to give 50 Polychrome.
 
 ## Expired or retired codes
 

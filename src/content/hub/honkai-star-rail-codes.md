@@ -1,7 +1,7 @@
 ---
 title: 'Honkai: Star Rail codes (December 2026): active codes, rewards and what expired'
 seo_title: 'Honkai: Star Rail codes: December 2026 rewards'
-summary: 'Honkai: Star Rail codes for December 2026: nine codes reported active and worth 430 Stellar Jade, the 4.8 broadcast codes that expired, and how to redeem.'
+summary: 'Eight Honkai: Star Rail codes checked on December 28, worth up to 370 Stellar Jade, including the new 5A5VAMGNBAV3. Rewards and how to redeem.'
 keyword: 'Honkai: Star Rail codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,10 +13,12 @@ platforms:
 - pc
 titles:
 - honkai-star-rail
-updated_at: '2026-12-13T16:15:00Z'
+updated_at: '2026-12-28T20:47:59Z'
 sources:
 - title: 'HoYoLAB: A Brief on the Version 4.8 Special Program (official, with the three codes and their expiry)'
   url: https://www.hoyolab.com/article/47758481
+- title: 'TimeSaver: Star Rail codes compared across five lists (December 25)'
+  url: https://timesaver.gg/blog/honkai-star-rail-codes
 - title: 'Game8: Honkai: Star Rail redeem codes'
   url: https://game8.co/games/Honkai-Star-Rail/archives/410296
 - title: 'Sportskeeda: HSR 4.8 livestream codes'
@@ -28,10 +30,9 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/hsr/codes/
 tldr:
-- The three Version 4.8 broadcast codes <b>expired on December 13 at 16:00 UTC</b>, as HoYoverse announced.
-- <b>9 older codes</b> were reported active on December 7, 2026, eight of them by at least two trackers.
-- <b>NS4DU8AAGXBP</b> was marked expired on December 2, so we have moved it out of the active list.
-- Redeem on the official Star Rail gift page or through Redemption Code in the game.
+- <b>5A5VAMGNBAV3</b> is the newest code and gives 50 Stellar Jade and 10,000 Credit.
+- <b>STARRAILZZZERO</b> came with the Zenless Zone Zero crossover and has no Stellar Jade.
+- The three 4.8 broadcast codes ended on December 13.
 image: "/assets/img/honkai-star-rail-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/48/bc/e5/48bce57e-b3d7-559c-0edf-60390e94ec37/EN-2622_U00d71206-0-4.7KV.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/honkai-star-rail/id1599719154"
@@ -40,35 +41,30 @@ image_alt: "Official App Store screenshot of Honkai: Star Rail"
 image_status: "candidate"
 ---
 
-Honkai: Star Rail's code list changed twice in December: the three Version 4.8 broadcast codes ran out on December 13, and earlier in the month one 50 Stellar Jade code dropped out, a new one with the same reward was reported in its place, and the long-running 60 Stellar Jade codes are all still listed. HoYoverse doesn't publish a master list of active codes, so this page is built from three code trackers, each read on December 7, 2026, and it says plainly where they disagree.
+Two codes have been added since Version 4.8 launched on December 23. `5A5VAMGNBAV3` gives 50 Stellar Jade, and `STARRAILZZZERO` is a small gift for the Zenless Zone Zero crossover.
 
-None of the trackers gives an end date for any active code, and any code here may already have been deactivated by the time you try it. Treat every row as "reported active", enter the capitals exactly as written, and redeem early, because codes are withdrawn without notice.
+The list was compared with code trackers on December 28. None of these codes has a published end date, and HoYoverse can switch them off at any time, so some may not work anymore. Redeem the ones you haven't used now.
 
 ## Active Honkai: Star Rail codes
 
-| Code | Reward | Listed as active by |
+| Code | Reward | Expiry |
 | --- | --- | --- |
-| `STARRAILGIFT` | 50 Stellar Jade, 10,000 Credit, 2 Traveler's Guide, 5 Bottled Soda | All three trackers |
-| `OMEGA` | 60 Stellar Jade, 1 Fuel | All three trackers |
-| `CREATIONNYMPH` | 60 Stellar Jade, 1 Fuel | All three trackers |
-| `FAREWELL` | 60 Stellar Jade, 1 Fuel | All three trackers |
-| `IFYOUAREREADINGTHIS` | 60 Stellar Jade, 1 Fuel | All three trackers |
-| `AEONAHA` | 3 Traveler's Guide, 2 Aeon Balloon | All three trackers |
-| `5S6ZHRWTDNJB` | 60 Stellar Jade | Two trackers |
-| `4TKSX77Y58QK` | 30 Stellar Jade, 3 Traveler's Guide, 5 Condensed Aether, 4 Lost Gold Fragment, 20,000 Credit | Two trackers |
-| `7B4VU9SSYEVT` | 50 Stellar Jade, 10,000 Credit | One tracker (the newest code, added December 2) |
+| `5A5VAMGNBAV3` | 50 Stellar Jade; 10,000 Credit | No end date given |
+| `STARRAILZZZERO` | 3 Traveler's Guide; 2 Fluffy Multi-Functional Fan Glowstick | No end date given |
+| `OMEGA` | 60 Stellar Jade; 1 Fuel | No end date given |
+| `CREATIONNYMPH` | 60 Stellar Jade; 1 Fuel | No end date given |
+| `FAREWELL` | 60 Stellar Jade; 1 Fuel | No end date given |
+| `IFYOUAREREADINGTHIS` | 60 Stellar Jade; 1 Fuel | No end date given |
+| `STARRAILGIFT` | 50 Stellar Jade; 10,000 Credit; 2 Traveler's Guide; 5 Bottled Soda | No end date given |
+| `4TKSX77Y58QK` | 30 Stellar Jade; 3 Traveler's Guide; 20,000 Credit and materials | No end date given |
 
-If every code works on your account, the list is worth 430 Stellar Jade in total, which is a little under three Warps at 160 Stellar Jade each. The five codes at the top have been around the longest, some since 2025 or earlier, so a returning account may find it has already used them.
+That adds up to 370 Stellar Jade if all eight work for you. The older codes have been around for a long time, so a returning account may have used them already.
 
-## What changed in December
-
-`NS4DU8AAGXBP` (50 Stellar Jade, 10,000 Credit) was marked expired by Gachafeed on December 2. The other two trackers still show it, one of them with a note about the disagreement, but Gachafeed's list is the most recently checked of the three, so we have moved the code to the expired list instead of leaving it among the working ones. `7B4VU9SSYEVT` appeared the same day with an identical reward. So far only Gachafeed has reported it on its own account, which is why it sits at the bottom of the table.
-
-A tenth string, `CTK5DRQVT48F`, appears on two trackers without any reward attached. We have left it out of the table until someone can say what it gives.
+`5S6ZHRWTDNJB` (60 Stellar Jade) is worth one try. Two lists call it active and two call it expired.
 
 ## Expired codes
 
-`HT4DV8SBYFTB`, `7SLDDQTSZESF`, `4A5DU8BBHXT3`, `NS4DU8AAGXBP`, `AHABLESSYOU`, `NEVERGONNAGIVE`, `NEVERGONNAMAKE`, `RT4BPNA8FBS3`, `DSLSPNBREASP`, `PEARLAPPRAISE`.
+`7B4VU9SSYEVT`, `AEONAHA`, `REDVELVETFR1`, `2026HYFXOXO`, `HT4DV8SBYFTB`, `7SLDDQTSZESF`, `4A5DU8BBHXT3`, `NS4DU8AAGXBP`, `AHABLESSYOU`, `NEVERGONNAGIVE`, `NEVERGONNAMAKE`, `RT4BPNA8FBS3`, `DSLSPNBREASP`, `PEARLAPPRAISE`.
 
 The three Version 4.8 broadcast codes (`HT4DV8SBYFTB`, `7SLDDQTSZESF` and `4A5DU8BBHXT3`, 100 Stellar Jade each) aired on December 11 and expired on December 13 at 16:00 UTC, the time HoYoverse gave in its official post. The three Version 4.7 broadcast codes on that list (`AHABLESSYOU`, `NEVERGONNAGIVE` and `NEVERGONNAMAKE`, 100 Stellar Jade each) ended on October 31, a day after the broadcast. That is the usual pattern for broadcast codes, and it is the reason to redeem those on the day they are shown.
 
@@ -93,4 +89,4 @@ Each code works once per account, so the commonest cause is that you redeemed it
 
 ## When to expect new codes
 
-HoYoverse gives out three codes during each version broadcast, and they last roughly a day. The next scheduled reveal is the Version 5.0 character preview on December 12, which HoYoverse announced in its [Terra Innominata teaser](/news/honkai-star-rail-5-0-terra-innominata-teaser-free-astra-yao.html), although it hasn't said whether that segment will carry codes.
+HoYoverse gives out three codes during each version broadcast, and they last roughly a day. The next set should come with the Version 5.0 broadcast.

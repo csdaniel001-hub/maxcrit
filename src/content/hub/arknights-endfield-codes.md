@@ -1,11 +1,11 @@
 ---
 title: 'Arknights: Endfield codes (December 2026): every reported code and reward'
 seo_title: 'Arknights: Endfield codes: December 2026 rewards'
-summary: '3 reported Arknights: Endfield codes for December 2026, with rewards, expiry dates, redemption steps and what to do when a code fails.'
+summary: 'Four Arknights: Endfield codes checked in late December, including the new ZWS4UNNDPZ2C4XNM, with rewards, redemption steps and help when one fails.'
 keyword: 'Arknights: Endfield codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-01T21:55:00Z'
+updated_at: '2026-12-28T20:47:59Z'
 genres:
 - rpg
 platforms:
@@ -17,12 +17,14 @@ titles:
 sources:
 - title: prydwen.gg
   url: https://www.prydwen.gg/arknights-endfield/codes
+- title: 'GamesRadar: Arknights: Endfield codes (December 23)'
+  url: https://www.gamesradar.com/games/rpg/arknights-endfield-codes/
 - title: gachafeed.moe
   url: https://gachafeed.moe/endfield/codes/
 - title: game.guide
   url: https://www.game.guide/arknights-endfield-codes
 tldr:
-- <b>3 codes</b> were reported as active on December 1, 2026, all listed as permanent.
+- <b>ZWS4UNNDPZ2C4XNM</b> is the newest code, added in December.
 - ENDFIELDSTEAM ended on November 25.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/arknights-endfield-codes.jpg"
@@ -33,23 +35,22 @@ image_alt: "Official App Store screenshot of Arknights: Endfield"
 image_status: "candidate"
 ---
 
-Claim some extra T-Creds and Operator development materials before heading back into Talos-II. The Steam celebration code has ended, but three permanent ones are still listed.
+Claim some extra T-Creds and Operator development materials before heading back into Talos-II. The Steam celebration code has ended, but a new code has been added and three older ones are still listed.
 
-Our tracker sweep for this list ran on December 1, 2026. Each may be deactivated by now, used up by a claim cap or region-locked outside your server. Type them into Exchange Code with the same capitals shown here.
+The list was checked again on December 28. Code lists disagree about this game: GamesRadar lists all four as working, while game.guide showed none on December 26, so some may not work for you. Type them into Exchange Code with the same capitals shown here.
 
 ## Latest Arknights: Endfield codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `ZWS4UNNDPZ2C4XNM` | 5,000 T-Creds; 10 Intermediate Combat Records | No end date given |
 | `ZAU2SYXHWX5L4ZH` | 5,000 T-Credits; 10 Arms INSP Kits | No end date given |
 | `ENDFIELD4PC` | 13,000 T-Credits; 2 Advanced Combat Records; 2 Arms INSP Kits (PC) | No end date given |
 | `ENDFIELDGIFT` | 150 Oroberyl; 10,000 T-Credits; 20 Intermediate Combat Records; 20 Arms INSP Kits | No end date given |
 
-game.guide (checked December 1) lists these three as active and marks ENDFIELDGIFT and ENDFIELD4PC as permanent. GachaFeed doesn't list these three and shows no working codes, so treat them as likely but not certain.
-
 ## How to use this list
 
-None of the three has an end date, and ENDFIELD4PC can only be redeemed on PC. A code normally pays out once for each account; a character elsewhere can't stack a second claim. Rewards travel by in-game mail, which stays locked until the main story has progressed far enough.
+None of the four has a published end date, and ENDFIELD4PC can only be redeemed on PC. A code normally pays out once for each account; a character elsewhere can't stack a second claim. Rewards travel by in-game mail, which stays locked until the main story has progressed far enough.
 
 ## Expired or retired codes
 

@@ -61,7 +61,7 @@ Codes may already be deactivated, used up or region-locked, so match the capital
 | `BELLSRINGFORNIKKISBDAY` | 500 Diamonds (reported) | Dec 31 (reported) |
 | `ONEANDONLYNIKKI` | 100 Diamonds (reported) | Dec 31 (reported) |
 | `HAPPINESSISAWARMCIRCLE` | 100 Diamonds (reported) | Dec 31 (reported) |
-| `BIRTHDAYWISHESFORNIKKI` | 126 Diamonds (Pocket Tactics) | Dec 31, 15:59 UTC |
+| `BIRTHDAYWISHESFORNIKKI` | 126 Diamonds | Dec 31, 15:59 UTC |
 | `EYESONTHEGOLDENFEAST` | Flavorful Moments headwear | Aug 9, 2027 (reported) |
 
 The four official Version 3.0 codes together award 10 Revelation Crystals, 300 Diamonds, 50,000 Bling, 150 Threads of Purity and 150 Shiny Bubbles. Claim the whole batch to receive the full set of rewards before the earliest deadline.
