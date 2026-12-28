@@ -2,7 +2,7 @@ import { codeBook } from "./lib/build/codebook.js";
 import fs from "node:fs";
 import path from "node:path";
 import { cleanUrls } from "./lib/build/cleanurls.js";
-import { buildImages, WIDTHS } from "./lib/build/images.js";
+import { buildImages, buildSmall, WIDTHS } from "./lib/build/images.js";
 import { buildCss } from "./lib/build/css.js";
 import { inlineIcons } from "./lib/build/preview-inline.js";
 import * as yaml from "js-yaml";
@@ -26,6 +26,7 @@ export default function (eleventyConfig) {
   // One stylesheet per page: joined, unused rules removed, minified (lib/build/css.js)
   eleventyConfig.on("eleventy.after", async ({ dir }) => {
     const made = await buildImages(dir.output);
+    await buildSmall(dir.output);
     if (made) console.log(`[img] encoded ${made} responsive images`);
     const r = await buildCss(dir.output);
     console.log(`[css] site stylesheet ${Math.round(r.before / 1024)} KB -> ${Math.round(r.after / 1024)} KB`);
@@ -70,6 +71,8 @@ export default function (eleventyConfig) {
   // Responsive article images (see lib/build/images.js)
   const wbase = (img) => String(img || "").replace(/^\/assets\/img\//, "/assets/img/w/").replace(/\.[^.]+$/, "");
   eleventyConfig.addFilter("wsrc", (img, w) => `${wbase(img)}-${WIDTHS.find((x) => x >= (w || 960)) || WIDTHS.at(-1)}.webp`);
+  // homepage thumbnails: extra 240 and 640 px copies, made only for pictures the homepage uses (buildSmall)
+  eleventyConfig.addFilter("thumbset", function (img, widths) { return widths.map((w) => `${eleventyConfig.getFilter("rel").call(this, wbase(img) + "-" + w + ".webp")} ${w}w`).join(", "); });
   eleventyConfig.addFilter("srcset", function (img) { return WIDTHS.map((w) => `${eleventyConfig.getFilter("rel").call(this, wbase(img) + "-" + w + ".webp")} ${w}w`).join(", "); });
   // In-article images: {% figure 1 %} renders the page's figures[0] (front matter) with caption and credit.
   // Official images only, from the article's own sources, at most 3 per article; lib/check.js enforces this.
