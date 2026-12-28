@@ -20,7 +20,7 @@ image_url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena
 image_source: "https://ff.garena.com/en/article/1786/"
 image_credit: "Garena"
 image_alt: "Free Fire 10th anniversary art with four characters holding the free Evo Bizon"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Evo Guns are the Free Fire skins that change and grow as you level them up, and they've never been given away before. On January 1 that changes. Garena is handing every player the 10th Anniversary Evo Bizon, called Decennium Glory, to open the game's anniversary year.

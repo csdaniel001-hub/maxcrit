@@ -17,7 +17,7 @@ image_url: "https://prcdn.freetls.fastly.net/release_image/30268/1303/30268-1303
 image_source: "https://prtimes.com/main/html/rd/p/000001303.000030268.html"
 image_credit: "COVER / Aiming"
 image_alt: "HoloJan New Year 2027 key art with hololive talents in kimono at a snowy shrine"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 ホロライブ麻雀 -ホロじゃん- (HoloJan), the mahjong game with hololive's VTubers, starts its New Year event on December 29 in Japan. It's worth logging in even if you don't plan to spend, because there's one free pull a day during the holiday campaign.

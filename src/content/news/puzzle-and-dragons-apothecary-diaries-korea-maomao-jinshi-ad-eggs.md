@@ -22,7 +22,7 @@ image_url: "https://img-pad.neocyon.com/mobile/kusuriyanohitorigoto_NJ8IJKNZX/im
 image_source: "https://pad.neocyon.com/m/promotions/kusuriyanohitorigoto_NJ8IJKNZX/"
 image_credit: "GungHo Online Entertainment / Gravity NeoCyon / Natsu Hyuuga, Imagica Infos, The Apothecary Diaries Project"
 image_alt: "Maomao and Jinshi in the Korean Puzzle & Dragons collaboration art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Puzzle & Dragons players in Korea can now recruit Maomao and Jinshi. The Apothecary Diaries crossover opened on December 28 and lasts nine days, two months after its run in Japan.

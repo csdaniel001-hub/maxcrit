@@ -22,7 +22,7 @@ image_url: "https://images.ctfassets.net/vfkpgemp7ek3/4iSBAPqFxNSVlLt8Mef9bF/73f
 image_source: "https://sensortower.com/ko/blog/mobile-games-holiday-season-growth-2026-KR"
 image_credit: "Sensor Tower"
 image_alt: "Cover of Sensor Tower's Korean report on seasonal mobile game events in 2026"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 People are installing far fewer mobile games than they did five years ago, yet they're spending almost as much.

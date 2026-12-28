@@ -28,7 +28,7 @@ image_url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena
 image_source: "https://ff.garena.com/en/article/1786/"
 image_credit: "Garena"
 image_alt: "Free Fire 10th anniversary key art with characters skydiving over Bermuda"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Ben 10 is almost over, Winterlands has another week, and a free Evo Gun arrives in between. Here's what to do first.

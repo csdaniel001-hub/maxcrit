@@ -23,7 +23,7 @@ image_url: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4
 image_source: "https://store.steampowered.com/app/4212480/Ragnarok_The_New_World/"
 image_credit: "Gravity Game Vision"
 image_alt: "A party of Ragnarok: The New World characters in front of a ship"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you've been waiting for Ragnarok: The New World outside Asia, you'll be waiting a bit longer. In May, Gravity had the global version down for the fourth quarter of 2026. Its latest schedule says "within 2027", and some regions, which it doesn't name, are left out.

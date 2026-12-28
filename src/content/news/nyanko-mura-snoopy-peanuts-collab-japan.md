@@ -11,13 +11,13 @@ sources:
   - { title: "PONOS: Peanuts collaboration press release (Japanese)", url: "https://prtimes.com/main/html/rd/p/000000821.000036495.html", primary: true }
 published_at: '2026-12-28T19:44:34Z'
 figures:
-  - { src: "/assets/img/nyanko-mura-snoopy-peanuts-collab-japan-fig1.jpg", url: "https://prcdn.freetls.fastly.net/release_image/36495/821/36495-821-dfb8fccc1b1c84c7466193a1565bc655-1280x720.png", source: "https://prtimes.com/main/html/rd/p/000000821.000036495.html", credit: "PONOS / Peanuts Worldwide LLC", alt: "The Snoopy Collection screen with nine card sets and the rewards for finishing the album", status: candidate }
+  - { src: "/assets/img/nyanko-mura-snoopy-peanuts-collab-japan-fig1.jpg", url: "https://prcdn.freetls.fastly.net/release_image/36495/821/36495-821-dfb8fccc1b1c84c7466193a1565bc655-1280x720.png", source: "https://prtimes.com/main/html/rd/p/000000821.000036495.html", credit: "PONOS / Peanuts Worldwide LLC", alt: "The Snoopy Collection screen with nine card sets and the rewards for finishing the album", status: approved }
 image: "/assets/img/nyanko-mura-snoopy-peanuts-collab-japan.jpg"
 image_url: "https://prcdn.freetls.fastly.net/release_image/36495/821/36495-821-963367f48ff8bbb63a1d1eb0d6b6507f-1200x675.jpg"
 image_source: "https://prtimes.com/main/html/rd/p/000000821.000036495.html"
 image_credit: "PONOS / Peanuts Worldwide LLC"
 image_alt: "Nyanko Mura and Peanuts collaboration art with snow statues of Snoopy and friends"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Snoopy has turned up in a snowy corner of パズルで豊作！にゃんこ村 (Nyanko Mura), the Japanese match-3 game where the Battle Cats characters run a farm village. Peanuts characters now appear on some of the game's collectible cards, and a full album earns an outfit made for the crossover.

@@ -55,3 +55,6 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - Standing rule (Daniel, 2026-12-03): Tier 1 and Tier 2 batches are pushed by Claude without waiting for Daniel's "push", once the build and `node lib/check.js` end with 0 errors; Daniel is told afterwards. Images still need Daniel's look: he approves them in chat (`image_status: approved` only after that), and a batch whose images he hasn't seen waits for him.
 - Standing approval (Daniel): Claude resolves minor, evidence-backed corrections directly and records them in the verification record; substantive factual disagreements go to Daniel.
 - Packages should reach Claude through a shared staging channel instead of through Daniel (to be set up). An automated publisher was assessed on 2026-11-26 and parked.
+
+## Keeping publishing fast
+`src/_data/menuGames.yml` is the fixed list of 24 games behind the menu's blue games button. It sits on every page, so any change re-uploads the whole site (12+ minutes instead of 1 or 2). Review it about once a month, together with another site-wide change. Never put anything in the header, side menu or footer that changes with each batch (rankings, counts, latest items); load it from a small file instead.

@@ -25,7 +25,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/00/4b/b4004
 image_source: "https://apps.apple.com/us/app/mementomori-afkrpg/id1611490041"
 image_credit: "Bank of Innovation"
 image_alt: "A white-haired MementoMori character standing in a battle scene"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Apple and Google used to handle most of the money MementoMori made, but that's changing fast. Bank of Innovation, the Japanese company behind the idle RPG, now gets 72.4% of its revenue through the two stores, down from 85.1% a year earlier.

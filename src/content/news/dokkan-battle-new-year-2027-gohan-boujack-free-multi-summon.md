@@ -23,7 +23,7 @@ image_url: "https://i.ytimg.com/vi/4_BaJZcqFMo/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=4_BaJZcqFMo"
 image_credit: "Bandai Namco Entertainment / Bird Studio, Shueisha, Toei Animation"
 image_alt: "Official Dokkan Battle art with Super Saiyan 2 Gohan (Youth) and Full Power Boujack"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Dragon Ball Z Dokkan Battle has started its New Year Dual Dokkan Festival with two new characters: Gohan (Youth) and Full Power Boujack. Both banners hand out free multis for the first 350 hours, but there's one easy way to miss them.
