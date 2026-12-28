@@ -4,7 +4,7 @@ pagination: { data: collections.listMore, size: 1, alias: lp }
 permalink: "{{ lp.base }}/page/{{ lp.n }}.html"
 eleventyComputed:
   title: "{{ lp.heading }}: page {{ lp.n }} of {{ lp.count }}"
-  seo_title: "{{ lp.heading }}, page {{ lp.n }}"
+  seo_title: "{{ 'Shooter' if lp.heading == 'Shooters' else lp.heading }}{% if lp.heading == 'Player Hub' %}: codes, builds and guides{% elif lp.kicker == 'Player Hub' %} for mobile games{% elif lp.heading != 'Gacha games' and lp.heading != 'Latest news' %}{{ '' if lp.heading == 'MMORPG' else ' game' }} news and guides{% endif %}, page {{ lp.n }}"
   summary: "{{ lp.desc }}"
   activeSection: "{{ 'hub' if lp.kicker == 'Player Hub' else ('genres' if lp.kicker == 'Genre' else '') }}"
 ---

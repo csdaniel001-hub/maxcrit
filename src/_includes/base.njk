@@ -4,6 +4,8 @@
 {%- set ogTitle = (title or (site.name + ': ' + site.tagline)) | unent -%}
 {%- set desc = (summary or site.description) | unent -%}
 {%- set docTitle = ((seo_title or title) | unent) -%}
+{#- Titles carry only the topic. The site name is added on these pages alone, because their titles mean nothing without it (Daniel, 2026-12-29). -#}
+{%- set brandUrls = ['/about.html','/contact.html','/privacy.html','/cookies.html','/terms.html','/search.html','/404.html','/hub.html'] -%}
 {%- set gaId = site.analytics.ga4 if (site.analytics.ga4 and site.analytics.ga4.startsWith('G-')) else '' -%}
 {%- set cfTok = site.analytics.cloudflare if (site.analytics.cloudflare and not site.analytics.cloudflare.startsWith('[')) else '' -%}
 <!DOCTYPE html>
@@ -11,7 +13,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if docTitle %}{{ docTitle }}{% if (docTitle | length) <= 48 %} · {{ site.name }}{% endif %}{% else %}{{ site.name }}: {{ site.tagline }}{% endif %}</title>
+<title>{% if docTitle %}{{ docTitle }}{% if page.url in brandUrls and site.name not in docTitle %} | {{ site.name }}{% endif %}{% else %}{{ site.name }}: {{ site.tagline }}{% endif %}</title>
 <meta name="description" content="{{ desc }}">
 <meta name="robots" content="{% if noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{% endif %}">
 <meta name="theme-color" content="#0e0924">
