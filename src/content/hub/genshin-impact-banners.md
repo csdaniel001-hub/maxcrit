@@ -1,11 +1,11 @@
 ---
 title: "Genshin Impact next banner: Nicole and Varka rerun after January 5, plus the 7.3 schedule"
 seo_title: "Next Genshin Banner: Nicole and Varka (7.3 Phase II)"
-summary: "Genshin Impact 7.3 banners: Anastasya and Danica from December 16 with Alyosha, Layla and Sucrose until January 5, then Nicole and Varka. Plus a rerun tracker."
+summary: "Anastasya and Danica are on Genshin Impact's banners until January 5, then Nicole and Varka rerun. See your countdown and who has waited longest for a rerun."
 keyword: next Genshin banner
 hub_type: banners
 published_at: '2026-11-24T16:00:00Z'
-updated_at: '2026-12-16T01:30:00Z'
+updated_at: '2026-12-28T22:26:41Z'
 genres:
 - rpg
 platforms:
@@ -74,60 +74,13 @@ image_source: https://apps.apple.com/us/app/genshin-impact/id1517783697
 image_credit: HoYoverse
 image_alt: Official App Store screenshot of Genshin Impact
 image_status: approved
-banner_tracker:
-  version: '7.2'
-  phase: Phase II
-  server_window: 24 November, 18:00 to 15 December 2026, 14:59 server time
-  servers:
-  - id: asia
-    label: Asia / TW, HK, MO
-    offset: UTC+8
-    starts: '2026-11-24T10:00:00Z'
-    ends: '2026-12-15T06:59:00Z'
-    start_label: 24 Nov 2026, 10:00 UTC
-    end_label: 15 Dec 2026, 06:59 UTC
-  - id: europe
-    label: Europe
-    offset: UTC+1
-    starts: '2026-11-24T17:00:00Z'
-    ends: '2026-12-15T13:59:00Z'
-    start_label: 24 Nov 2026, 17:00 UTC
-    end_label: 15 Dec 2026, 13:59 UTC
-  - id: america
-    label: America
-    offset: UTC-5
-    starts: '2026-11-24T23:00:00Z'
-    ends: '2026-12-15T19:59:00Z'
-    start_label: 24 Nov 2026, 23:00 UTC
-    end_label: 15 Dec 2026, 19:59 UTC
-  pools:
-  - kind: Character Event Wish
-    name: Harmonious Abundance
-    featured: Zibai
-    detail: 5-star · Geo
-    link: /hub/builds/genshin-impact-zibai-build.html
-    link_label: Zibai build
-  - kind: Character Event Wish-2
-    name: Ya-hoho! Compendium
-    featured: Linnea
-    detail: 5-star · Geo
-    link: /hub/builds/genshin-impact-linnea-build.html
-    link_label: Linnea build
-  - kind: Weapon Event Wish
-    name: Epitome Invocation
-    featured: Lightbearing Moonshard / Golden Frostbound Oath
-    detail: 5-star · Sword / Bow
-  - kind: Chronicled Wish
-    name: Names Forged Beneath Blazing Skies
-    featured: Varesa / Chasca / Xilonen / Mualani / Kinich
-    detail: 5-star characters · 5-star weapons also available
-    link: /hub/guides/genshin-impact-names-forged-beneath-blazing-skies-pull-guide.html
-    link_label: Natlan pull guide
 ---
 
 ## Next Genshin Impact banners
 
-The current Genshin Impact banners are Anastasya and Danica, the two new 5-stars of Version 7.3. Both open after the update on December 16 and run until January 5, 2027 at 17:59 server time, and Nicole and Varka rerun after them in Phase II. The tracker below covers every banner since Luna IV, so you can see who is overdue a rerun.
+Nicole and Varka are next. Their reruns start once Anastasya and Danica leave on January 5 at 17:59 server time. HoYoverse hasn't posted the wish notice for that phase yet, so the boosted 4-stars and weapons are still open.
+
+Below you can check the countdown for your server, every banner since Luna IV and who has waited longest for a rerun.
 
 {% include "genshin-wish-v4.njk" %}
 
@@ -147,7 +100,7 @@ Silverdawn, a bow, raises ATK and Stellar Glimmer reaction CRIT DMG and restores
 
 Breezeborne Refrain (Bow) is the event-exclusive 4-star weapon, boosted alongside Lion's Roar, Rainslasher, Favonius Lance and Sacrificial Fragments. Claymore users who don't want to pull also get Blazing Lionfang, a free 4-star from the "The Wind's Refrain, the Flower's Name" event.
 
-The Phase I notice lists no Chronicled Wish, and the Version 7.2 pools, including Zibai, Linnea and the Natlan Chronicled Wish, stay in the history above with links to their official notices.
+There's no Chronicled Wish in this phase. Zibai, Linnea and the Natlan Chronicled Wish ended with Version 7.2 on December 15.
 
 ## Planning your next pulls
 

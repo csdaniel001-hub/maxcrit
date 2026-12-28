@@ -37,7 +37,9 @@
     sort(cur);
   }
 
-  let cur = 'wait';
+  let cur = 'wait', open = rows.length <= 14;
+  const more = root.querySelector('[data-gv-more]');
+  if (more) { more.hidden = open; more.addEventListener('click', () => { open = true; more.remove(); sort(cur); }); }
   function sort(k) {
     cur = k;
     const by = {
@@ -48,7 +50,8 @@
     // live rows first when sorting by wait
     const live = k === 'wait' ? rows.filter((r) => r.dataset.days === '-1') : [];
     const rest = rows.filter((r) => !live.includes(r)).sort(by);
-    [...live, ...rest].forEach((r) => rr.appendChild(r));
+    const all = [...live, ...rest];
+    all.forEach((r, i) => { rr.appendChild(r); r.hidden = !open && i >= 12; });
     root.querySelectorAll('[data-gv-sort]').forEach((b) => {
       const th = b.closest('th');
       th.setAttribute('aria-sort', b.dataset.gvSort === k ? (k === 'az' ? 'ascending' : 'descending') : 'none');
