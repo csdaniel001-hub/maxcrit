@@ -60,3 +60,5 @@ Articles without `image` are dropped from the build automatically. Order of pref
 
 ## Keeping publishing fast
 `src/_data/menuGames.yml` is the fixed list of 24 games behind the menu's blue games button. It sits on every page, so any change re-uploads the whole site (12+ minutes instead of 1 or 2). Review it about once a month, together with another site-wide change. Never put anything in the header, side menu or footer that changes with each batch (rankings, counts, latest items); load it from a small file instead.
+
+`src/_data/styleVersion.js` names the stylesheet and scripts. Leave it alone for CSS or JS tweaks (one small upload, live in a minute, visitors have it within about 10). Raise it only when new markup and new CSS must arrive together; put it in the same push as the markup. Rules needed by the homepage alone can go in a `<style>` in `index.njk`.
