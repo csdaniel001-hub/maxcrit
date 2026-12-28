@@ -146,3 +146,25 @@ html[data-gz] body .gz-abody .gv:not(#mc-x):not(#mc-y){margin-left:-12px!importa
 .gv .gr-tab td:nth-child(4){grid-row:1/3;grid-column:2;padding-left:10px!important}
 .gv .gr-who{align-items:flex-start;gap:12px;font-size:16px;min-height:50px}.gv .gr-who img{width:62px;height:50px}
 }
+
+/* December 28, 2026 (2): article rules for pictures and lists reached into this panel; reset them, and let the panel fill the card */
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) li,html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) li+li{margin-top:0!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gh-w li{margin-top:6px!important;font-size:14px!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-art,html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gh-art img,html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gn-c img,html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gr-who img,html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-weps img,html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gh-w img{border-radius:0!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-half{margin:0!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-stage{background:#0f1922;gap:3px}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-half figcaption{padding-left:22px;padding-right:22px}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gr-sp li{font-size:15px!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) :is(.gr-note,.gn p,.gs-when,.gh-sp,.gh-hint){font-size:15px!important;line-height:1.5!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gn>p{font-size:16px!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c)>p:last-child{font-size:13px!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-weps span{max-width:none}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-bar{align-items:center}html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-when{margin:0!important}
+@media (min-width:701px){
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c){margin-left:-30px!important;margin-right:-30px!important;padding:28px 30px 24px!important;border-left:0!important;border-right:0!important}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-stage{height:clamp(360px,32vw,480px)}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gh-col{flex-basis:calc((100% - 20px)/3)!important;min-width:230px}
+html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gh-art{height:200px}
+}
+@media (min-width:1600px){html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c){margin-left:-48px!important;margin-right:-48px!important;padding-left:48px!important;padding-right:48px!important}}
+@media (max-width:700px){html[data-gz][data-gz][data-gz] body .gz-abody .gv:not(#a):not(#b):not(#c) .gs-half figcaption{padding-left:10px;padding-right:10px}}

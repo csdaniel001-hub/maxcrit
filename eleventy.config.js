@@ -1,4 +1,5 @@
 import { codeBook } from "./lib/build/codebook.js";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { cleanUrls } from "./lib/build/cleanurls.js";
@@ -35,6 +36,8 @@ export default function (eleventyConfig) {
   });
 
   // Relative links, so the built site works from any folder (preview or host root)
+  // version tag from the file's own content: a changed page-specific CSS or JS file gets a new address, so no browser mixes old styles with new HTML
+  eleventyConfig.addFilter("fileHash", (f) => createHash("sha1").update(fs.readFileSync("src/assets/" + f)).digest("hex").slice(0, 8));
   eleventyConfig.addFilter("rel", function (target) {
     const from = (this.page && this.page.url) || "/";
     const depth = from.split("/").length - 2;

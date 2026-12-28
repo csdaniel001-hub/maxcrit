@@ -68,12 +68,12 @@ sources:
   url: https://genshin.hoyoverse.com/en/news/detail/165901
 - title: 'Version 7.1 Event Wishes Notice - Phase I'
   url: https://www.hoyolab.com/article/46771531
-image: /assets/img/genshin-impact-banners.jpg
-image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7a/e3/50/7ae35092-74f7-883b-1e8f-f88ca1784493/3.jpg/2600x2600bb.jpg
-image_source: https://apps.apple.com/us/app/genshin-impact/id1517783697
-image_credit: HoYoverse
-image_alt: Official App Store screenshot of Genshin Impact
-image_status: approved
+image: "/assets/img/genshin-impact-7-3-the-world-she-loves-anastasya-danica.jpg"
+image_url: "https://www.sakuraindex.jp/wp-content/uploads/2026/12/Genshin-Impact-Version-7.3-KV.jpg"
+image_source: "https://www.sakuraindex.jp/press-releases/genshin-impact-version-7-3-no-turning-back-as-teyvats-final-battle-begins/"
+image_credit: "HoYoverse"
+image_alt: "Official Genshin Impact Version 7.3 The World She Loves key visual"
+image_status: "approved"
 ---
 
 ## Next Genshin Impact banners

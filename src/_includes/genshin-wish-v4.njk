@@ -6,7 +6,7 @@
 {% macro dmy(iso) %}{{ iso.slice(8,10) | int }} {{ MONTHS[(iso.slice(5,7) | int) - 1] }}{% endmacro %}
 {% macro pic(x, cls='') %}<img class="gv-pic {{ cls }}" src="{{ ('/assets/img/genshin/c/' + x.slug + '.webp') | rel }}" alt="" width="144" height="144" loading="lazy" decoding="async">{% endmacro %}
 {% macro el(x) %}{% if x.element %}<img class="gv-el" src="{{ ('/assets/img/genshin/el/' + (x.element | lower) + '.webp') | rel }}" alt="{{ x.element }}" width="64" height="64" loading="lazy">{% endif %}{% endmacro %}
-<link rel="stylesheet" href="{{ '/assets/css/genshin-wish-v4.css' | rel }}?v={{ site.build }}">
+<link rel="stylesheet" href="{{ '/assets/css/genshin-wish-v4.css' | rel }}?v={{ 'css/genshin-wish-v4.css' | fileHash }}">
 <div class="gv" data-gv data-end="{{ c.end_local }}">
 
 <section class="gs" aria-labelledby="gs-h">
@@ -45,7 +45,7 @@
 
 <section class="gh">
 <h2>Every banner since Luna IV</h2>
-<div class="gh-tools"><label><span class="gz-sr">Find a character or weapon</span><input type="search" placeholder="Find a character or weapon" data-gv-q></label><div class="gh-els" role="group" aria-label="Highlight an element">{% for e in G.elements %}<button type="button" data-gv-el="{{ e.slug }}" aria-pressed="false" title="{{ e.name }}"><img src="{{ ('/assets/img/genshin/el/' + e.slug + '.webp') | rel }}" alt="{{ e.name }}" width="64" height="64"></button>{% endfor %}</div><span class="gh-hint">Newest first, swipe for older ones</span></div>
+<div class="gh-tools"><label><span class="gz-sr">Find a character or weapon</span><input type="search" placeholder="Find a character or weapon" data-gv-q></label><div class="gh-els" role="group" aria-label="Highlight an element">{% for e in G.elements %}<button type="button" data-gv-el="{{ e.slug }}" aria-pressed="false" title="{{ e.name }}"><img src="{{ ('/assets/img/genshin/el/' + e.slug + '.webp') | rel }}" alt="{{ e.name }}" width="64" height="64"></button>{% endfor %}</div><span class="gh-hint">Newest first, scroll sideways for older ones</span></div>
 <ol class="gh-track" data-gv-tl tabindex="0" aria-label="Banner history, newest first">
 {% for p in G.phases | reverse %}
 <li class="gh-col{% if p.id == c.id %} gh-now{% endif %}">
@@ -71,4 +71,4 @@
 <p class="gr-note">Character art, weapon art and element icons © HoYoverse.</p>
 </section>
 </div>
-<script src="{{ '/assets/js/genshin-wish-v4.js' | rel }}" defer></script>
+<script src="{{ '/assets/js/genshin-wish-v4.js' | rel }}?v={{ 'js/genshin-wish-v4.js' | fileHash }}" defer></script>
