@@ -196,8 +196,11 @@ export default function (eleventyConfig) {
     const rows = live(arr).filter((x) => x.line && x.pic).map((x) => {
       const open = x.opens && new Date(x.opens) > now, a = open ? r(Math.max(0, (new Date(x.opens) - s0) / DAY / N * 100)) : 0;
       const e = Math.min(35.2, (new Date(x.ends) - s0) / DAY) / N * 100;
-      return { ...x, a, w: r(Math.max(4, e - a)), label2: f(x.ends) + (open ? ", opens " + f(x.opens) : "") };
+      return { ...x, a, w: r(Math.max(4, e - a)), day: f(x.ends), openDay: open ? f(x.opens) : "" };
     });
+    // phones: banners grouped by the week they end in; wk is set on the first banner of each week
+    let last = "";
+    for (const x of rows) { const k = Math.min(5, Math.floor((new Date(x.ends) - s0) / DAY / 7)), t = k < 2 ? ["Ends this week", "Ends next week"][k] : "Ends " + (k === 5 ? "later" : weeks[k].t); x.wk = t === last ? "" : t; last = t; }
     return { weeks, rows };
   });
   // The first n items not shown elsewhere on the page yet; older repeats only if there are not enough
