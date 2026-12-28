@@ -66,3 +66,6 @@ html body:not(#a):not(#b) .gz-mchk:checked~.hb .hb-m i:first-of-type{transform:t
 @media(min-width:1181px){html[data-gz][data-gz][data-gz][data-gz] body .hotbar:not(#a):not(#b):not(#c):not(#d):not(#e){height:52px!important;margin:10px 0!important}}
 @media(min-width:761px) and (max-width:1180px){html body:not(#a):not(#b) .hotbar{margin-bottom:12px!important}}
 @media(prefers-reduced-motion:reduce){html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb :is(.hb-o,.hb-nav a,.hb-more button){transition:none!important}}
+/* HOT bar on phones: one whole story at a time; cockpit.js slides it on (2026-12-28) */
+@media(max-width:760px){html body:not(#a):not(#b) .hotbar a{flex:0 0 calc(100% - 85px)!important}html body:not(#a):not(#b) .hotbar span{max-width:170px!important;font-size:19px!important}}
+@media(max-width:1180px){html body:not(#a):not(#b) .hotbar{overscroll-behavior-x:contain}}
