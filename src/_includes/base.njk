@@ -95,7 +95,7 @@
 </nav>
 </aside>
 <div class="gz-col">
-<nav class="hotbar" aria-label="Most read"><b style="clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)!important">HOT</b>{% for x in hotbar %}<a href="{{ x.url | rel }}" style="clip-path:polygon(16px 0,100% 0,{% if loop.last %}100% 100%{% else %}calc(100% - 16px) 100%{% endif %},0 100%)!important"><img src="{{ x.img | rel }}" alt="" width="800" height="216" fetchpriority="low"{% if loop.index > 2 %} loading="lazy"{% endif %}><span>{{ x.title }}</span></a>{% endfor %}</nav>
+<nav class="hotbar" aria-label="Most read"><b style="clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)!important"><i>Hot</i></b>{% for x in hotbar %}<a href="{{ x.url | rel }}" style="clip-path:polygon(16px 0,100% 0,{% if loop.last %}100% 100%{% else %}calc(100% - 16px) 100%{% endif %},0 100%)!important"><img src="{{ x.img | rel }}" alt="" width="800" height="216" fetchpriority="low"{% if loop.index > 2 %} loading="lazy"{% endif %}><span>{{ x.title }}</span></a>{% endfor %}</nav>
 <main id="content" class="gz-main">
 {{ content | safe }}
 </main>

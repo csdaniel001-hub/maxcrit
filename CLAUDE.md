@@ -56,5 +56,7 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - Standing approval (Daniel): Claude resolves minor, evidence-backed corrections directly and records them in the verification record; substantive factual disagreements go to Daniel.
 - Packages should reach Claude through a shared staging channel instead of through Daniel (to be set up). An automated publisher was assessed on 2026-11-26 and parked.
 
+- Homepage tiles (`.bn`, `src/index.njk`): two top stories, then working codes (`codes.yml`), the next banner moment and the next deadline (both `timers.yml`), kept current by cockpit.js. For every likely top story look at both crops: `image_pos` for the wide tile (default `50% 0%`) and `image_tall` for the tall one (default `50% 30%`), both CSS object-position values in the front matter. Prefer art without logos or text in the crop.
+
 ## Keeping publishing fast
 `src/_data/menuGames.yml` is the fixed list of 24 games behind the menu's blue games button. It sits on every page, so any change re-uploads the whole site (12+ minutes instead of 1 or 2). Review it about once a month, together with another site-wide change. Never put anything in the header, side menu or footer that changes with each batch (rankings, counts, latest items); load it from a small file instead.

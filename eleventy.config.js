@@ -188,6 +188,17 @@ export default function (eleventyConfig) {
   const live = (arr) => (arr || []).filter((x) => new Date(x.ends) > new Date()).sort((x, y) => new Date(x.ends) - new Date(y.ends));
   eleventyConfig.addFilter("live", live);
   // Gacha banner timeline: five full weeks from this Monday (UTC) plus a bit. Keep the maths in step with cockpit.js.
+  // Homepage tiles: the next moments worth knowing. A banner counts twice: until it opens, then until it ends.
+  eleventyConfig.addFilter("heroMoments", (arr) => {
+    const now = Date.now(), up = (x) => Date.parse(x.at) > now, by = (a, b) => Date.parse(a.at) - Date.parse(b.at), banners = [];
+    for (const t of arr || []) {
+      if (!t.line || !t.pic) continue;
+      if (t.opens) banners.push({ at: t.opens, txt: `until ${t.line} arrives in`, game: t.game, url: t.url, pic: t.pic });
+      banners.push({ at: t.ends, from: t.opens, txt: `left for ${t.line} in`, game: t.game, url: t.url, pic: t.pic });
+    }
+    const events = (arr || []).filter((t) => t.kind !== "banner" && !/\bcode/i.test(t.label)).map((t) => ({ at: t.ends, txt: t.label, url: t.url }));
+    return { banners: banners.filter(up).sort(by).slice(0, 24), events: events.filter(up).sort(by).slice(0, 40) };
+  });
   eleventyConfig.addFilter("bannerLine", (arr) => {
     const DAY = 864e5, N = 37.5, now = new Date(), s0 = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - ((now.getUTCDay() + 6) % 7));
     const f = (d) => `${MONTHS[new Date(d).getUTCMonth()].slice(0, 3)} ${new Date(d).getUTCDate()}`, r = (x) => Math.round(x * 100) / 100;

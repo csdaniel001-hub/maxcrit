@@ -23,6 +23,7 @@ image_url: "https://i.ytimg.com/vi/4_BaJZcqFMo/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=4_BaJZcqFMo"
 image_credit: "Bandai Namco Entertainment / Bird Studio, Shueisha, Toei Animation"
 image_alt: "Official Dokkan Battle art with Super Saiyan 2 Gohan (Youth) and Full Power Boujack"
+image_tall: "13% 0%"
 image_status: "approved"
 ---
 
