@@ -24,7 +24,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/d6/75
 image_source: "https://apps.apple.com/cn/app/id1544884479"
 image_credit: "NetEase Games"
 image_alt: "Eggy Party key art from the Chinese App Store with Eggies in a fantasy world"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Eggy Party is best known for shoving round little characters off obstacle courses. On December 30, its Chinese version gives them somewhere to live.

@@ -22,7 +22,7 @@ image_url: "https://i.ytimg.com/vi/VkJowm40dnM/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=VkJowm40dnM"
 image_credit: "XD / Ubisoft"
 image_alt: "Torchlight: Infinite and Assassin's Creed logos with the season preview and launch dates"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 The Assassins are heading for the Netherrealm. Torchlight: Infinite's crossover with Ubisoft's Assassin's Creed now has a date, and it arrives as part of a whole new season instead of a small side event.

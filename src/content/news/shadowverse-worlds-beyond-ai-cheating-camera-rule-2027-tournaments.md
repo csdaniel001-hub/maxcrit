@@ -21,7 +21,7 @@ image_url: "https://shadowverse.gg/wp-content/uploads/sites/37/2026/12/179749926
 image_source: "https://shadowverse.gg/tournament-announcements-for-2027"
 image_credit: "Cygames"
 image_alt: "Shadowverse World Grand Prix 27-28 banner with its 100 million yen grand prize"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 In early December, a player from Taiwan climbed to first place in four of Shadowverse: Worlds Beyond's seven ranked classes in about three days. Then they admitted that a homemade AI had been helping.

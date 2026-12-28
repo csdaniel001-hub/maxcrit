@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ea/92/af
 image_source: "https://apps.apple.com/us/app/blue-archive/id1571873795"
 image_credit: "NEXON"
 image_alt: "Blue Archive store art with three students at a tea party"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 It takes about two minutes to pick up 600 Pyroxene in Blue Archive right now, and half of it needs nothing more than logging in.

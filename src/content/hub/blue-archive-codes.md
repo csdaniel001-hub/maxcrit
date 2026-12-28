@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/00/fb/51
 image_source: "https://apps.apple.com/us/app/blue-archive/id1571873795"
 image_credit: "NEXON"
 image_alt: "Blue Archive store art with a street battle and a student holding a shield"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 One Blue Archive code works right now: SNOWYTEAPARTY26, a Christmas gift worth 300 Pyroxene. You have until December 31 at 14:59 UTC.

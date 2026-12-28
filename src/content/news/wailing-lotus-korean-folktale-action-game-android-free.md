@@ -20,7 +20,7 @@ image_url: "https://play-lh.googleusercontent.com/pcsb/AEecphapmfTMFgtFVv8qnzhDg
 image_source: "https://play.google.com/store/apps/details?id=kr.heukryeon.wailinglotus&hl=en"
 image_credit: "BREYES GAME"
 image_alt: "Wailing Lotus screenshot of a boss fight against the Twin Shadows"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Two sisters used to race each other home from the shore when the evening bell rang. One night, neither came back, and somebody wiped their names from the court records.

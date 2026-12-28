@@ -21,7 +21,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3
 image_source: "https://store.steampowered.com/app/3730100/"
 image_credit: "Anuttacon"
 image_alt: "Key art of astronaut Stella sitting in front of a planet"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Stella isn't answering anymore. Whispers from the Star, the game where you talked a stranded astronaut through survival on an alien planet, went offline on December 24.

@@ -19,7 +19,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/53/8e/08
 image_source: "https://apps.apple.com/us/app/ghost-hunt-co-op-horror/id6850555497"
 image_credit: "Denys Dertwinkel"
 image_alt: "Ghost Hunt gameplay with four investigators searching a dark living room by flashlight"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you've ever wanted a game like Phasmophobia for your phone, have a look at this one. Ghost Hunt: Co-op Horror arrived on the App Store on December 22, and it plays from above, so you see your little investigator, a cone of light and a lot of darkness.
