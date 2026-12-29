@@ -6,9 +6,11 @@ ErrorDocument 404 /404.html
 
 RewriteEngine On
 
-# HTTPS and no www
+# One address only: HTTPS and maxcrit.com. www., mail. and any other name the host points here go to it.
+# /.well-known/ is left alone so the host can renew the certificates of those names.
+RewriteCond %{REQUEST_URI} !^/\.well-known/
 RewriteCond %{HTTPS} !=on [OR]
-RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteCond %{HTTP_HOST} !^maxcrit\.com(:\d+)?$ [NC]
 RewriteRule ^ https://maxcrit.com%{REQUEST_URI} [R=301,L]
 
 # Old addresses: /index.html -> /, /name.html -> /name (permanent)
