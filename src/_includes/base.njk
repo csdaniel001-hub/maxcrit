@@ -97,7 +97,8 @@
 </nav>
 </aside>
 <main id="content" class="gz-main">
-{{ content | safe }}
+{% set tr = page.url | trail({ article: published_at, hubType: hub_type, genres: genres, topics: topics, games: games, hubTypes: hubTypes, genreNav: genreNav, topicNav: topicNav, platformNav: platformNav, title: title }) %}{% if tr.length %}<nav class="crumbs" aria-label="Breadcrumb">{% for c in tr %}{% if c[1] %}<a href="{{ c[1] | rel }}">{{ c[0] }}</a>{% else %}<span aria-current="page">{{ c[0] }}</span>{% endif %}{% endfor %}</nav>
+{% endif %}{{ content | safe }}
 </main>
 <nav class="hotbar" aria-label="Most read"><b>Hot</b>{% for x in hotbar %}<a href="{{ x.url | rel }}"><img src="{{ x.img | rel }}" alt="" width="800" height="216" loading="lazy" decoding="async"><span>{{ x.title }}</span></a>{% endfor %}</nav>
 </div>

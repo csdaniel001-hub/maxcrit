@@ -66,6 +66,7 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - Packages should reach Claude through a shared staging channel instead of through Daniel (to be set up). An automated publisher was assessed on 2026-11-26 and parked.
 
 - The box beside the shortcuts shows the newest build of four different games (`character` + `image_pos`, so point `image_pos` at the face on every new build).
+- Breadcrumbs stand above the header on every page except the homepage and 404 (`trail` filter in `eleventy.config.js`, output in `base.njk`). A new kind of page needs its trail there. Keep them in any redesign (Daniel, 2026-12-29).
 - Homepage tiles (`.bn`, `src/index.njk`): two top stories, then working codes (`codes.yml`), the next banner moment and the next deadline (both `timers.yml`), kept current by rd.js. For every likely top story look at both crops: `image_pos` for the wide tile (default `50% 0%`) and `image_tall` for the tall one (default `50% 30%`), both CSS object-position values in the front matter. Prefer art without logos or text in the crop.
 
 ## Keeping publishing fast

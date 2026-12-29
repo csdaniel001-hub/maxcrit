@@ -166,6 +166,21 @@ export default function (eleventyConfig) {
     });
   });
   eleventyConfig.addFilter("dayPart", (s, p) => new Date(s).toLocaleDateString("en-US", { timeZone: "UTC", ...(p === "d" ? { day: "numeric" } : p === "m" ? { month: "short" } : { weekday: "long" }) }));
+  // Breadcrumbs above every page header (base.njk): [name, link]; the page you are on has no link. Articles end with their genre, the headline follows right below
+  eleventyConfig.addFilter("trail", (url, d) => {
+    const u = String(url || "").replace(/\/page\/\d+(?=\.html$)/, "").replace(/\.html$/, ""), nm = (l, s) => ((l || []).find((x) => x.slug === s) || {}).name, hub = ["Player Hub", "/hub.html"], end = (...x) => [["Home", "/index.html"], ...x];
+    if (d.article) return end(...(d.hubType ? [hub, [nm(d.hubTypes, d.hubType), `/hub/${d.hubType}.html`]] : [["News", "/news.html"]]), ...(d.genres || []).map((g) => [nm(d.genreNav, g), `/genre/${g}.html`]), ...(d.topics || []).map((t) => [nm(d.topicNav, t), `/${t}.html`]));
+    const s = u.split("/").filter(Boolean);
+    if (!s.length || ["index", "404"].includes(s[0])) return [];
+    if (s[0] === "games") return s[1] ? end(["Games A–Z", "/games.html"], [gname(s[1], d.games)]) : end(["Games A–Z"]);
+    if (s[0] === "hub") return s[2] ? end(hub, [nm(d.hubTypes, s[1]), `/hub/${s[1]}.html`], [gname(s[2], d.games)]) : s[1] ? end(hub, [nm(d.hubTypes, s[1])]) : end(["Player Hub"]);
+    if (s[0] === "genre") return end([nm(d.genreNav, s[1])]);
+    if (s[0] === "platform") return end([nm(d.platformNav, s[1])]);
+    if (s[0] === "news") return end(["News"]);
+    if (s[0] === "features") return end(["News", "/news.html"], ["Features"]);
+    if (s[0] === "releases") return end(["Release calendar"]);
+    return end([nm(d.topicNav, s[0]) || d.title]);
+  });
   eleventyConfig.addFilter("firstSentence", (t) => (String(t || "").match(/^.*?[.!?](?=\s|$)/s) || [t])[0]);
   // Best picture for a game tile: newest piece about that game alone, not a multi-game roundup
   eleventyConfig.addFilter("gamePic", (arr, g) => { const l = (arr || []).filter((n) => (n.data.titles || []).includes(g) && n.data.image); const solo = l.find((n) => !n.data.roundup && (n.data.titles || []).length <= 2); return (solo || l[0] || {}).data?.image; });
