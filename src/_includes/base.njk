@@ -45,7 +45,7 @@
 <link rel="preload" href="{{ '/assets/fonts/barlow-condensed-latin-600-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/barlow-latin-400-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
 {% if lcp %}<link rel="preload" as="image" href="{{ lcp | rel }}" fetchpriority="high">
-{% endif %}<link rel="stylesheet" href="{{ ('/assets/css/rd-' + ('css/rd.css' | fileHash) + '.css') | rel }}">
+{% endif %}<link rel="stylesheet" href="{{ '/assets/css/rd.css' | rel }}">
 {% if banner_tracker %}<link rel="stylesheet" href="{{ '/assets/css/genshin-banner-hub.css' | rel }}?v=2">{% endif %}
 {% if gaId %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});</script>
 {% endif %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ '/feed.xml' | rel }}">
@@ -122,7 +122,7 @@
 <div class="kx-cc-btns"><button type="button" class="kx-mbtn pri" data-cc="close">Got it</button></div>{% endif %}
 </div></div>
 <button class="kx-top" type="button" aria-label="Back to top"><img src="{{ '/assets/img/ui/cat-pink.webp' | rel }}" alt="" width="40" height="40"><span>TOP</span></button>
-<script src="{{ '/assets/js/rd.js' | rel }}?v={{ 'js/rd.js' | fileHash }}" defer></script>
+<script src="{{ '/assets/js/rd.js' | rel }}" defer></script>
 {% if banner_tracker %}<script type="module" src="{{ '/assets/js/genshin-banner-hub.js' | rel }}?v={{ site.build }}"></script>{% endif %}
 {% if gaId %}<script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id={{ gaId }}"></script>
 <script type="text/plain" data-consent="analytics">gtag('js',new Date());gtag('config','{{ gaId }}');</script>
