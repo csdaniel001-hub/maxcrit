@@ -1889,3 +1889,27 @@ kabaneri-oathbound:
   official: "https://g123.jp/game/kabaneri"
   status: "Pre-registration open, browser game"
   noicon: true
+girls-frontline-the-lunasia-covenant:
+  name: "Girls' Frontline: The Lunasia Covenant"
+  publisher: "Sunborn"
+  official: "https://gfllc.sunborngame.com/en"
+  status: "Pre-registration open; planned for 2027"
+  noicon: true
+the-agent-baseball-agency-tycoon:
+  name: "The Agent: Baseball Agency Tycoon"
+  publisher: "The Rookie Lab"
+  official: "https://theagentbaseball.com/"
+  status: "Coming early March 2027"
+  noicon: true
+tiny-turf:
+  name: "Tiny Turf: Claim the Land"
+  publisher: "Lucas Hesseldieck"
+  official: "https://apps.apple.com/us/app/tiny-turf-claim-the-land/id6839531334"
+  appstore: "https://apps.apple.com/us/app/tiny-turf-claim-the-land/id6839531334"
+  status: "Live"
+adventurequest-worlds-infinity:
+  name: "AdventureQuest Worlds: Infinity"
+  publisher: "Artix Entertainment"
+  official: "https://aq2d.com/"
+  status: "Alpha for Kickstarter backers; closed beta planned for early 2027"
+  noicon: true

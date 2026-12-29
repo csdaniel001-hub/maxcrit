@@ -2168,3 +2168,56 @@ shard-squad:
   sources:
     - { title: "Nuntius Games: Shard Squad", url: "https://nuntiusgames.com/en/shard-squad/" }
     - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.nuntiusgames.shardsquad" }
+
+girls-frontline-the-lunasia-covenant:
+  about: >-
+    The Lunasia Covenant is the first PvE shooter in the Girls' Frontline series. You control one Tactical Doll from a third-person view and fight machines together with other players, on battlefields rebuilt by a virtual reality system called SEED. In Japan and Korea it's called Girls' Frontline: Blue Covenant.
+  rows:
+    - { k: "Developer", v: "Hecate Team (Sunborn)" }
+    - { k: "Genre", v: "Co-op third-person shooter" }
+    - { k: "Platforms", v: "PC, iOS and Android" }
+    - { k: "Release", v: "2027" }
+    - { k: "Status", v: "Pre-registration open on the official website" }
+  checked: "2026-12-29"
+  sources:
+    - { title: "Official website", url: "https://gfllc.sunborngame.com/en" }
+    - { title: "Game*Spark: pre-registration report", url: "https://en.gamespark.jp/article/2026/12/29/3805.html" }
+the-agent-baseball-agency-tycoon:
+  about: >-
+    The Agent is a management game about the people behind baseball contracts. You run an agency in South Korea, Japan, Taiwan or the United States, scout prospects, help them train and negotiate with clubs. The club decides who plays, and the player decides whether to sign.
+  rows:
+    - { k: "Developer", v: "The Rookie Lab" }
+    - { k: "Genre", v: "Sports management" }
+    - { k: "Platforms", v: "iOS and Android" }
+    - { k: "Release", v: "Early March 2027, worldwide" }
+    - { k: "Demo", v: "Free negotiation in the browser" }
+  checked: "2026-12-29"
+  sources:
+    - { title: "Official website", url: "https://theagentbaseball.com/" }
+tiny-turf:
+  about: >-
+    Tiny Turf is a territory game with rounds of exactly two minutes. You steer a clay figure with one thumb, circle land to claim it and try to cut rivals off from their base. It works offline and needs no account.
+  rows:
+    - { k: "Developer", v: "Lucas Hesseldieck" }
+    - { k: "Price", v: "Free, with optional purchases" }
+    - { k: "Ads", v: "Only when you start one for a bonus" }
+    - { k: "On the App Store since", v: "November 29, 2026" }
+    - { k: "Needs", v: "iOS 18.0 or later on iPhone" }
+    - { k: "Languages", v: "English, French, German, Italian, Japanese, Korean, Portuguese, Spanish, Chinese" }
+  checked: "2026-12-29"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/tiny-turf-claim-the-land/id6839531334" }
+adventurequest-worlds-infinity:
+  about: >-
+    AdventureQuest Worlds: Infinity is Artix Entertainment's rebuilt version of AdventureQuest Worlds, its 2D browser MMORPG from 2008. You switch between classes, collect gear and fight monsters and seasonal bosses with other players, now on phones as well as PC.
+  rows:
+    - { k: "Developer", v: "Artix Entertainment" }
+    - { k: "Platforms", v: "iOS, Android and PC" }
+    - { k: "Price", v: "Free to play" }
+    - { k: "Android alpha", v: "Kickstarter backers only" }
+    - { k: "Closed beta", v: "Planned for early 2027" }
+    - { k: "Open beta", v: "Planned by October 2027" }
+  checked: "2026-12-29"
+  sources:
+    - { title: "Battleon Briefing Vol. 24", url: "https://aq2d.com/quick-posts/battleon-briefing-vol-24/" }
+    - { title: "Steam store page", url: "https://store.steampowered.com/app/1979810/AdventureQuest_Worlds_Infinity/" }
