@@ -5,8 +5,6 @@ title: Contact
 seo_title: "Contact MaxCrit"
 summary: "How to reach MaxCrit for corrections, tips, rights holder requests and privacy questions, plus who runs the site."
 ---
-## Contact
-
 Email [{{ site.email }}](mailto:{{ site.email }}) for anything:
 
 - **Corrections:** link the article and tell us what is wrong. We fix confirmed mistakes and note the change on the page.
@@ -28,7 +26,7 @@ Information required by Hungarian law on information society services (Act CVIII
 {% endif %}| Hosting provider | {{ site.legal.host.name }}, {{ site.legal.host.address }}, {{ site.legal.host.email }} |
 {% else %}## Who runs MaxCrit
 
-MaxCrit is a non-commercial, independent site run by {{ site.legal.operator }}, who also edits it. It carries no advertising, affiliate links or paid content.
+MaxCrit is an independent site run by {{ site.legal.operator }}, who also edits it. Ads from Google AdSense help pay for it. There are no affiliate links and no paid articles.
 
 | | |
 |---|---|
@@ -36,4 +34,4 @@ MaxCrit is a non-commercial, independent site run by {{ site.legal.operator }}, 
 | Email | [{{ site.email }}](mailto:{{ site.email }}) |
 | Hosting provider | {{ site.legal.host.name }}, {{ site.legal.host.address }}, {{ site.legal.host.email }} |
 {% endif %}
-More: [About](about.html) · [Terms of use](terms.html) · [Cookie policy](cookies.html)
+

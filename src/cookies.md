@@ -13,8 +13,8 @@ Cookies and similar technologies such as local storage are small pieces of data 
 |---|---|---|---|---|
 | mc-consent | MaxCrit (local storage) | Remembers your cookie choice | 12 months | Strictly necessary |
 | FCCDCF, FCNEC | Google's consent message | Remember your answer to Google's message | Up to 13 months | Strictly necessary |
-| _ga | Google Analytics | Tells visits apart so pages and sessions can be counted | 2 years | Analytics, only with consent |
-| _ga_&lt;ID&gt; | Google Analytics | Keeps the state of the current session | 2 years | Analytics, only with consent |
+| \_ga | Google Analytics | Tells visits apart so pages and sessions can be counted | 2 years | Analytics, only with consent |
+| \_ga\_&lt;ID&gt; | Google Analytics | Keeps the state of the current session | 2 years | Analytics, only with consent |
 
 We also count visits with Cloudflare Web Analytics, which stores nothing in your browser and needs no consent. We use no social media buttons or embedded videos, and fonts are hosted on our own domain.
 
