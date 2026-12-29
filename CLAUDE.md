@@ -4,7 +4,7 @@ Read this at the start of every session.
 
 **Editorial rules live in one place: `docs/maxcrit-editorial-standard.md`** (adopted 2026-11-30). It is authoritative for everything about sourcing, accuracy, writing, formats, workflow, tiers and quality. This file covers only how the site is built and published. Superseded editorial documents are in `docs/archive/` for history; they carry no authority.
 
-MaxCrit is an English mobile gaming site: News (newest first) and the Player Hub (evergreen pages with a "last checked" date). Built with Eleventy 3 on the Geekzone design (`gz.css`, the "magazin-szerkezet" version from 2026-11-23). `src/assets/css/mc.css` holds MaxCrit additions; never edit `gz.css` for MaxCrit-only needs.
+MaxCrit is an English mobile gaming site: News (newest first) and the Player Hub (evergreen pages with a "last checked" date). Built with Eleventy 3. The design is from 2026-12-29: `src/assets/css/rd.css` is the only stylesheet, `src/assets/js/rd.js` the only page script (the Genshin banner page adds its own two files).
 
 ## Front matter
 Required: `title`, `seo_title` (30–60 chars), `summary` (120–160), `keyword`, `published_at` (UTC, set by Claude at actual publication), `genres` (one main genre from `genreNav.yml`; only multi-game roundups set `roundup: true` and may leave it empty), `platforms` (from `platformNav.yml`, only what the source confirms), `titles` (game slugs from `games.yml`), `sources` (one entry with `primary: true`), image fields. Hub pages also need `hub_type` (from `hubTypes.yml`). Optional: `type: short` or `type: feature`, `tldr`, `topics` (from `topicNav.yml`; `gacha` per the standard), `tier`, `review_by`, `status: reported`, `hands_on: true`. Dates on the site are shown in UTC.
@@ -30,7 +30,10 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - `src/_data/timers.yml`: every batch adds each new exact, verified UTC deadline (event end, banner end, claim deadline) for the homepage "Events Ending Soon" panel. Local-time or unconverted server-time deadlines stay out.
 
 ## Cockpit design data (2026-12-28)
-- `src/assets/css/cockpit.css` and `header.css` load last and hold the approved design; `src/assets/js/cockpit.js` runs countdowns, copy buttons, the menu line and games button, timeline, genre tabs and the "Ending soon" box in articles (fed by `/timers.json`).
+- `rd.css` holds the whole design (rules at the top of the file); `rd.js` runs countdowns, copy buttons, filters, the homepage slider, sidebar boxes, ads, the menu and cookie consent. Shared pieces (story card, icon corner, game info row, ad spots) are macros in `src/_includes/macros.njk`.
+- "Games to try" slider: `src/_data/slider.yml`, only games people can play today. Sidebar boxes with a clock read `/side.json`, so article pages don't change with every batch.
+- Ads: `{{ ad('ba') }}` banner, `ad('bx')` box, in-article spots come from the `articleAds` transform. Google's side rails are the only Auto ads format in use. Never add the loader twice.
+- Optional front matter: `lead: true` opens Latest news with that story while it is among the newest nine; `image_zoom: "92% 42%"` for art with a wide empty side in Features.
 - `src/_data/hotbar.yml`: the HOT bar, exactly four pages. Review weekly; an entry whose page is out of date comes off. Changing it rewrites every page.
 - `src/_data/codes.yml`: "Codes that work today". Official codes only, with an exact UTC expiry. Every batch with a new dated code adds it.
 - `src/_data/timers.yml`: a banner with `line`, `pic` and `pic_y` (and `opens` if it has not started) also appears on the gacha banner timeline. Pictures come from approved covers.
@@ -62,9 +65,9 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - Packages should reach Claude through a shared staging channel instead of through Daniel (to be set up). An automated publisher was assessed on 2026-11-26 and parked.
 
 - The box beside the shortcuts shows the newest build of four different games (`character` + `image_pos`, so point `image_pos` at the face on every new build).
-- Homepage tiles (`.bn`, `src/index.njk`): two top stories, then working codes (`codes.yml`), the next banner moment and the next deadline (both `timers.yml`), kept current by cockpit.js. For every likely top story look at both crops: `image_pos` for the wide tile (default `50% 0%`) and `image_tall` for the tall one (default `50% 30%`), both CSS object-position values in the front matter. Prefer art without logos or text in the crop.
+- Homepage tiles (`.bn`, `src/index.njk`): two top stories, then working codes (`codes.yml`), the next banner moment and the next deadline (both `timers.yml`), kept current by rd.js. For every likely top story look at both crops: `image_pos` for the wide tile (default `50% 0%`) and `image_tall` for the tall one (default `50% 30%`), both CSS object-position values in the front matter. Prefer art without logos or text in the crop.
 
 ## Keeping publishing fast
 `src/_data/menuGames.yml` is the fixed list of 24 games behind the menu's blue games button. It sits on every page, so any change re-uploads the whole site (12+ minutes instead of 1 or 2). Review it about once a month, together with another site-wide change. Never put anything in the header, side menu or footer that changes with each batch (rankings, counts, latest items); load it from a small file instead.
 
-`src/_data/styleVersion.js` names the stylesheet and scripts. Leave it alone for CSS or JS tweaks (one small upload, live in a minute, visitors have it within about 10). Raise it only when new markup and new CSS must arrive together; put it in the same push as the markup. Rules needed by the homepage alone can go in a `<style>` in `index.njk`.
+`rd.css` and `rd.js` get their address from their own content (`fileHash` filter), so any change to them renames the file and re-uploads every page (about 15 minutes). Collect small style changes into one push. `src/legacy/site-v1.css`, `src/assets/js/site.js` and `cockpit.js` only serve pages cached before the redesign; delete them in February 2027.
