@@ -23,10 +23,14 @@ bodyClass: home
 <div class="bn-t bn-d bn-g">{% for m in hm.banners %}<a href="{{ m.url | rel }}" data-at="{{ m.at }}"{% if m.from %} data-from="{{ m.from }}"{% endif %}{% if not loop.first %} hidden{% endif %}>{% if not games[m.game].noicon %}<img src="{{ ('/assets/img/icons/' + m.game + '.webp') | rel }}" alt="" width="38" height="38">{% endif %}<b>{{ m.at | shortDate }}</b><small>{{ m.txt }} {{ 'NIKKE' if m.game == 'nikke' else games[m.game].name }}</small></a>{% endfor %}</div>
 <div class="bn-t bn-d bn-e">{% for m in hm.events %}<a href="{{ m.url | rel }}" data-at="{{ m.at }}"{% if not loop.first %} hidden{% endif %}>{% if games[m.game] and not games[m.game].noicon %}<img src="{{ ('/assets/img/icons/' + m.game + '.webp') | rel }}" alt="" width="38" height="38" loading="lazy">{% endif %}<b>{{ m.at | shortDate }}</b><small>{{ m.txt }}</small></a>{% endfor %}</div></section>
 {{ ad('ba') }}
+{# New guides stand beside the news on wide screens and in a swipe row above it on phones. The list takes the height of the news box;
+   rows that do not fit stay hidden (CSS wraps them out, rd.js takes them out of the tab order) #}
+<div class="nwg"><section class="ng" aria-labelledby="h-ng"><header><h2 id="h-ng">New <em>guides</em></h2><a href="{{ '/hub/guides.html' | rel }}">All guides</a></header>
+<ol>{% for n in collections.hub | byHubType('guides') | newGuides(24) %}{% set g = n.data | storyGame(games) %}<li><a href="{{ n.url | rel }}"><span class="ng-p"><img src="{{ n.data.image | wsrc(480) | rel }}" alt="" width="480" height="270" loading="lazy" decoding="async" style="object-position:{{ n.data.image_pos or '50% 40%' }}"></span>{{ ico(g, pre) }}<b>{{ n.data.title }}</b><small>{% if g %}<em>{{ g | gname(games) }}</em> {% endif %}<time data-rel datetime="{{ n.data.published_at | isoDate }}">{{ n.data.published_at | monthDay }}</time></small></a></li>{% endfor %}</ol></section>
 <section class="pn news" aria-labelledby="h-all">{{ sh('h-all', 'Latest', 'news', '', '', 'Fresh from today') }}
-<div class="tabs" data-for="gzAll"><button type="button" class="on" data-f="all">All</button>{% for g in genreNav %}{% if (feed | byGenre(g.slug)).length %}<button type="button" data-f="{{ g.slug }}">{{ g.name }}</button>{% endif %}{% endfor %}</div>
+<div class="tabs" data-for="gzAll"><button type="button" class="on" data-f="all">All</button>{% for g in genreNav %}{% if (feed | byGenre(g.slug)).length %}<button type="button" data-f="{{ g.slug }}">{{ g.name | replace(' & management', '') | replace('Action & adventure', 'Action') | replace('Card & board', 'Card') }}</button>{% endif %}{% endfor %}</div>
 {{ cards(feed, pre, 9, '', 'gzAll') }}
-<button type="button" class="btn mo" data-more="gzAll" data-step="8">Load more</button></section>
+<button type="button" class="btn mo" data-more="gzAll" data-step="9">Load more</button></section></div>
 {{ ad('ba') }}
 {# Next releases: src/_data/releases.yml, rd.js hides the days that have passed #}
 {% set nxt = releases | relDated | limit(8) %}{% if nxt.length > 2 %}<section class="pn rcs" aria-labelledby="h-rel">{{ sh('h-rel', 'Release', 'calendar', '/releases.html', 'Every date', 'New games on the way') }}
@@ -36,7 +40,7 @@ bodyClass: home
 {% include "timeline.njk" %}
 {{ ad('ba') }}
 {# Player hub: the newest page of five games per type #}
-{% set types = [['guides','Guides'],['codes','Codes'],['builds','Builds'],['events','Events'],['patch-trackers','Patches'],['banners','Banners']] %}
+{% set types = [['builds','Builds'],['guides','Guides'],['codes','Codes'],['events','Events'],['patch-trackers','Patches'],['banners','Banners']] %}
 <section class="hub" aria-labelledby="h-hub"><div class="hub-s"><h2 id="h-hub">Player <em>hub</em></h2><div role="tablist" aria-label="Player hub">{% for x in types %}{% set li = collections.hub | byHubType(x[0]) %}{% if li.length %}<button type="button" role="tab" id="ht-{{ x[0] }}" aria-controls="hp-{{ x[0] }}" aria-selected="{{ 'true' if loop.first else 'false' }}"><b>{{ x[1] }}</b><i>{{ li.length }}</i></button>{% endif %}{% endfor %}</div></div>
 <div class="hub-p">{% for x in types %}{% set li = collections.hub | byHubType(x[0]) | byUpdated %}{% if li.length %}<div class="hub-n" role="tabpanel" id="hp-{{ x[0] }}" aria-labelledby="ht-{{ x[0] }}"{% if not loop.first %} hidden{% endif %}>{% set five = li | onePerGame | limit(5) %}{% for n in five %}{% if loop.first %}{{ nc(n, pre, true) }}<div>{% else %}<a class="hr" href="{{ n.url | rel }}"><img src="{{ n.data.image | wsrc(480) | rel }}" alt="" width="150" height="92" loading="lazy" decoding="async" style="object-position:{{ n.data.image_pos or '50% 40%' }}"><span><b>{{ n.data.title }}</b><small>{{ n.data | storyGame(games) | gname(games) }}</small></span></a>{% endif %}{% endfor %}<a class="btn" href="{{ ('/hub/' + x[0] + '.html') | rel }}">All {{ li.length }} {{ 'patch trackers' if x[0] == 'patch-trackers' else (x[1] | lower) }}</a></div></div>{% endif %}{% endfor %}</div></section>
 {# Find your game: the search reads /games.json, everything else stays plain links #}

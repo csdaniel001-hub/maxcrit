@@ -33,6 +33,8 @@ var grids={},ready=false;
 function grid(id){if(grids[id])return grids[id];var o=document.getElementById(id);if(!o)return null;var li=all(':scope>li',o),g={f:'all',k:'s',show:+o.dataset.show||1e4,step:0};g.first=g.show;g.more=one('[data-more="'+id+'"]');
 g.paint=function(){var n=0,t=0;li.forEach(function(x){var ok=g.f==='all'||x.dataset[g.k]===g.f;if(ok)t++;var v=ok&&n<g.show;x.hidden=!v;if(!o.classList.contains('flat'))x.classList.toggle('lead',v&&n===0);if(v)n++;});if(g.more)g.more.hidden=n>=t;if(ready)hug();};return grids[id]=g;}
 all('.tabs[data-for],.fi[data-for]').forEach(function(t){var g=grid(t.dataset.for);if(!g)return;t.hidden=false;var ic=t.classList.contains('fi');all('button',t).forEach(function(b){b.addEventListener('click',function(){all('button',t).forEach(function(x){if(ic)x.setAttribute('aria-pressed',x===b);else x.classList.toggle('on',x===b);});g.k=ic?'g':'s';g.f=(ic?b.dataset.g:b.dataset.f)||'all';g.show=g.first;g.paint();});});});
+/* new guides: rows wrapped out of the box are not reachable by keyboard */
+var ngl=one('.ng ol');if(ngl&&window.ResizeObserver)new ResizeObserver(function(){var w=matchMedia('(min-width:1001px)').matches;all('li',ngl).forEach(function(l){l.style.visibility=w&&l.offsetLeft-ngl.offsetLeft>20?'hidden':'';});}).observe(ngl);
 all('[data-more]').forEach(function(b){var g=grid(b.dataset.more);if(!g)return;g.paint();b.addEventListener('click',function(){g.show+=+b.dataset.step;g.paint();});});
 
 /* text cut into a picture: the box is exactly as wide as its longest line, so no empty corner is left */

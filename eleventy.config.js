@@ -309,6 +309,10 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("biggest", (list, n) => list.filter((b) => b.codes.length > 1).slice(0, n));
   eleventyConfig.addFilter("codeBook", (pages, games, extra, rank) => codeBook(pages, games, extra, rank));
   eleventyConfig.addFilter("onePerGame", (arr) => { const g = new Set(); return (arr || []).filter((x) => { const t = (x.data.titles || [])[0]; if (!t || g.has(t)) return false; g.add(t); return true; }); });
+  // "New guides" on the homepage: by first publication, at most two per game and never side by side
+  eleventyConfig.addFilter("newGuides", (arr, n) => { const c = {}; return [...(arr || [])].sort((x, y) => new Date(y.data.published_at) - new Date(x.data.published_at)).filter((x) => { const t = (x.data.titles || [])[0] || x.url; c[t] = (c[t] || 0) + 1; return c[t] < 3; }).reduce((o, x, i, l) => { if (i) return o; const q = [...l], k = (y) => (y.data.titles || [])[0] || y.url; while (q.length) { const last = o.slice(-2).map(k), j = q.findIndex((y) => !last.includes(k(y))); o.push(q.splice(j < 0 ? 0 : j, 1)[0]); } return o; }, []).slice(0, n); });
+  // "Dec 29"
+  eleventyConfig.addFilter("monthDay", (d) => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }));
   eleventyConfig.addFilter("byUpdated", (arr) => [...(arr || [])].sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
   // Lead slider: the newest five items that have a real image
   eleventyConfig.addFilter("featured", (arr) => (arr || []).filter((x) => x.data.image).slice(0, 5));
