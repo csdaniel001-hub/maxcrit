@@ -48,6 +48,8 @@ export default function (eleventyConfig) {
   // Dates
   eleventyConfig.addFilter("longDate", (d) => { const p = parts(d); return `${MONTHS[p.m]} ${p.d}, ${p.y}`; });
   eleventyConfig.addFilter("shortDate", (d) => { const p = parts(d); return `${MON[p.m]} ${p.d}`; });
+  // Google News wants only the last two days of articles in the news sitemap (2026-12-29)
+  eleventyConfig.addFilter("lastTwoDays", (arr) => (arr || []).filter((n) => Date.now() - new Date(n.data.published_at) < 48 * 3600e3));
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString());
   // true when the date is within `days` of build time (the site rebuilds on every push)
   eleventyConfig.addFilter("checkedWithin", (d, days) => d && (Date.now() - new Date(d).getTime()) <= days * 864e5);
