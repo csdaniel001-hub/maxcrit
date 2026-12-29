@@ -36,7 +36,7 @@ all('[data-more]').forEach(function(b){var g=grid(b.dataset.more);if(!g)return;g
 
 /* homepage: games to try */
 (function(){var w=one('.gw');if(!w)return;var s=all('.gw-s',w),b=all('.gw-f button',w),i=0,over=false,seen=true;
-function load(k){var a=one('.gw-a',s[k%s.length]);if(a&&a.dataset.src){a.srcset=a.dataset.srcset;a.src=a.dataset.src;delete a.dataset.src;}}
+function load(k){var a=one('.gw-a',s[k%s.length]);if(a&&a.dataset.src){if(a.dataset.srcset)a.srcset=a.dataset.srcset;a.src=a.dataset.src;delete a.dataset.src;}}
 function fit(){if(innerWidth>760)return;var m=0;s.forEach(function(x){m=Math.max(m,one('.gw-t',x).offsetHeight);});one('.gw-v',w).style.setProperty('--vh',344+m+'px');}
 function go(k){load(k);i=k;s.forEach(function(x,j){x.classList.toggle('on',j===k);});b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k);});setTimeout(function(){load(k+1);},2500);}
 function run(){w.classList.toggle('off',over||!seen||document.hidden||!!one(':focus-visible',w));}
