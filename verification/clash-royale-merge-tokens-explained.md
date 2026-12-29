@@ -9,3 +9,10 @@ Source: Supercell's Merge Tactics Season 12 release notes (November 30, 2026), r
 - Image: the already-approved Season 12 artwork used by the Barbarian King guide.
 - check.js WARN on "hasn't said" kept: not knowing when the next Ruler arrives is what the buy-now-or-wait decision turns on.
 - Link to this guide added to the Season 12 news story, which is the page currently shown for these searches.
+
+## Improvement pass, 2026-12-29 (Claude)
+Why: many Search Console queries at positions 4 to 9 ("how to get", "how to use"); the page lacked amounts.
+- Supercell's Season 12 notes re-read: prices, cap, overflow, one-time rewards to 1,299, repeatable above 1,300, reset, Gingerbread King until January 10. All unchanged.
+- Milestone amounts: mergetactics.gg/rewards (read through search extract; the page refused a direct fetch and was not retried). Sum: 2x30 + 6x15 = 150 once, 13x5 = 65 per season, 215 in total. mergetacticsbuild.com gives the same 215 and 65, and says it could not confirm them officially. The text attributes them to player-run sites and tells readers to check in game.
+- CALCULATED: 90 at 650, 105 at 800; 3 x 65 = 195, so four seasons for 200 and two for 100; 215 is above the 200 cap.
+- Ruler list: trophycoach.com's 11 Rulers minus Barbarian King (200) and Royale King (sources disagree on whether he costs anything, so left out).

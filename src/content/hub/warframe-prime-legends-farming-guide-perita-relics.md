@@ -65,6 +65,35 @@ In Ooid, Coral and Basalt, every reward rotation can drop one of that mission's 
 
 To reach Perita you need every main quest up to and including the Prologue to Tau chapters (Lua, Vessel and Eris Mortem), then you start Tau from your Codex. After the quest, Olivine is the only open node on Perita. Clearing it unlocks the World-Seeder Oasis hub, and visiting the Oasis opens Ooid. The rest follow in order: Coral, Silica, Basalt and finally Garnet, an Assassination against the Ancient Thumper. Garnet doesn't drop Prime Legends relics.
 
+## What each Perita relic holds
+
+If you already have a relic and want to know what's in it, look it up here. Chances are for an Intact relic.
+
+| Relic | Drops on | 2% | 11% each | 25.33% each |
+|---|---|---|---|---|
+| Lith G16 | Olivine | Glaive Prime main blueprint | Boltor Prime Receiver | Rhino Prime Systems, Sicarus Prime main blueprint |
+| Lith M11 | Coral | Mag Prime main blueprint | Volt Prime Systems, Akjagara Prime Link | Bo Prime main blueprint, Wyrm Prime Cerebrum |
+| Lith M12 | Ooid | Mesa Prime Neuroptics | Nyx Prime Chassis, Vectis Prime main blueprint | Mag Prime Systems, Bo Prime Ornament |
+| Lith N27 | Silica | Nova Prime Chassis | Ash Prime main blueprint, Dakra Prime main blueprint | Reaper Prime main blueprint, Hikou Prime Stars |
+| Lith O8 | Basalt | Odonata Prime Wings | Mesa Prime Systems | Loki Prime Neuroptics, Latron Prime Receiver, Redeemer Prime Blade |
+| Lith V20 | Silica | Vectis Prime Receiver | Wyrm Prime Systems | Mag Prime Neuroptics, Volt Prime main blueprint, Latron Prime Stock |
+| Meso B14 | Silica | Boltor Prime main blueprint | Rhino Prime Chassis, Glaive Prime Disc | Ankyros Prime main blueprint |
+| Meso C16 | Olivine | Carrier Prime Cerebrum | Ash Prime Neuroptics | Ember Prime Chassis, Boar Prime main blueprint, Odonata Prime Systems |
+| Meso E9 | Ooid | Ember Prime main blueprint | Nyx Prime Systems, Bo Prime Handle | Carrier Prime Carapace, Akjagara Prime main blueprint |
+| Meso S23 | Silica | Soma Prime Stock | Boar Prime Barrel | Nova Prime Systems, Carrier Prime Systems, Hikou Prime Pouch |
+| Meso S24 | Silica | Sicarus Prime Receiver | Rhino Prime Neuroptics, Ankyros Prime Blade | Boltor Prime Barrel |
+| Meso V19 | Basalt | Volt Prime Neuroptics | Vectis Prime Stock | Wyrm Prime main blueprint, Dakra Prime Handle, Soma Prime main blueprint |
+| Neo A26 | Olivine | Ash Prime Systems | Soma Prime Receiver | Frost Prime Chassis, Loki Prime main blueprint, Boar Prime Receiver |
+| Neo D11 | Coral | Dakra Prime Blade | Loki Prime Chassis, Akjagara Prime Receiver | Nova Prime Neuroptics, Vasto Prime Barrel |
+| Neo L9 | Olivine | Loki Prime Systems | Mesa Prime main blueprint, Odonata Prime main blueprint | Wyrm Prime Carapace, Soma Prime Barrel |
+| Neo R7 | Ooid | Redeemer Prime Handle | Ember Prime Systems, Latron Prime main blueprint | Nyx Prime main blueprint, Odonata Prime Harness |
+| Neo R8 | Olivine | Rhino Prime main blueprint | Glaive Prime Blade | Sicarus Prime Barrel, Boltor Prime Stock, Ankyros Prime Gauntlet |
+| Axi A27 | Ooid | Akjagara Prime Barrel | Mag Prime Chassis, Scindo Prime Handle | Ember Prime Neuroptics, Hikou Prime main blueprint |
+| Axi B13 | Coral | Boar Prime Stock | Frost Prime Systems | Mesa Prime Chassis, Vectis Prime Barrel, Carrier Prime main blueprint |
+| Axi F6 | Basalt | Frost Prime main blueprint | Reaper Prime Blade, Redeemer Prime main blueprint | Latron Prime Barrel |
+| Axi N26 | Coral | Nyx Prime Neuroptics | Volt Prime Chassis, Scindo Prime main blueprint | Reaper Prime Handle, Vasto Prime Receiver |
+| Axi S22 | Basalt | Scindo Prime Blade | Nova Prime main blueprint, Vasto Prime main blueprint | Frost Prime Neuroptics, Ash Prime Chassis |
+
 ## Shortest routes per Warframe
 
 Because each relic drops on only one mission, some Warframes need fewer missions than others:

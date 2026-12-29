@@ -6,8 +6,8 @@ keyword: "Stumble Guys ability tokens"
 hub_type: guides
 tier: 2
 published_at: '2026-12-01T22:20:00Z'
-updated_at: '2026-12-13T08:40:00Z'
-review_by: '2026-12-31'
+updated_at: '2026-12-29T21:45:00Z'
+review_by: '2027-02-03'
 genres:
 - arcade
 platforms:
@@ -28,12 +28,8 @@ sources:
   url: https://stumbleguys.helpshift.com/hc/en/4-stumble-guys/faq/287-abilities-simplified-what-is-changing/
 - title: "Stumble Guys Help Center: What are Abilities?"
   url: https://stumbleguys.helpshift.com/hc/faq/163-what-are-abilities
-- title: "Stumble Guys: 0.104.0 patch notes"
-  url: https://communityhub.stumbleguys.com/news/update104
-- title: "Stumble Guys: Update 0.105.0 Ho Ho Havoc patch notes"
-  url: https://www.stumbleguys.com/news/update105
-- title: "Stumble Guys: Stumbletree Challenge, Let's Decorate Together!"
-  url: https://www.stumbleguys.com/news/stumbletree-challenge26
+- title: "Stumble Guys: 0.106.0 patch notes, Museum Madness"
+  url: https://www.stumbleguys.com/news/update106
 image: "/assets/img/stumble-guys-abilities-keys-tokens-guide.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/be/be/7abebeaa-7bbf-fa04-f27a-b72a8960e5b0/1STG-37194_CPP_Competitor_Vibe_01_C2_2732x2048_knh58xtrk5.png/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/stumble-guys/id1541153375"
@@ -52,11 +48,13 @@ You spend Ability Tokens on an ability to raise its level, and each ability has 
 
 What you don't do is choose which stat improves. Every ability has three upgradeable stats, Cooldown plus two that are specific to it, and the upgrades follow a fixed path: you pay for the level that follows, and the game decides which stat it raises. One upgrade doesn't always improve all three.
 
-Cat Splat, added in version 0.104, shows how that plays out. Its stats are Cooldown, Stumble Strength and Area of Effect, and you invest Tokens in Cat Splat as a whole instead of in any one of them.
+Sweet View, the honey pot added in version 0.106, shows how that plays out. Its three stats are Cooldown, Honey Debuff Duration and Honey Surface Size, and you put Tokens into Sweet View as a whole instead of into any one of them.
 
 ## What Ability Keys do
 
 Ability Keys unlock abilities you don't have yet. They can't be used to upgrade, in the same way that Tokens can't be used to unlock, so a pile of one won't make up for a shortage of the other.
+
+Some new abilities are sold only in the Shop at first, as early access, so Keys may not unlock the newest one straight away.
 
 ## How to get Ability Tokens and Ability Keys
 
@@ -74,9 +72,9 @@ Stars are the part that confuses people, because they sit alongside the other tw
 
 The free track of the Stumble Pass includes both Keys and Tokens, so a free-to-play account can unlock and upgrade abilities by working through missions. Daily missions expire when they refresh, while Seasonal Missions stay available from their release until the season ends, which makes the daily ones the task to finish first whenever both are on offer.
 
-December is the richest month of the year for free currency, because two holiday events pay out on top of the pass. The Ho Ho Havoc Advent Calendar runs until December 25 and hands out one gift a day, and a player who logs in for all 25 collects 2,000 Ability Tokens and 30 Ability Keys along with 100 Gems; a day you miss stays missed, as the gifts can't be claimed later.
+Ranked is the other steady source, and its next season is about to begin: Season 30 runs from December 31 to February 3.
 
-The Stumbletree Challenge, running until December 17 at 10:00 UTC, works the other way round: every match anyone plays adds to one shared Games Played counter, and progress carries over from day to day. The whole community unlocks 10 Ability Keys at 40 million games and 750 Ability Tokens at 80 million. Once a reward unlocks, it sits in the Free section of the Shop for 48 hours, so check the Shop within two days of each milestone or the reward is gone.
+The December events that gave away Keys and Tokens, the Advent Calendar and the Stumbletree Challenge, are both over, which leaves the pass, Stumble Journey and Ranked. One January event helps indirectly: the five players who play the most Event games during Gallery Museum Restoration, January 14 to 18, each get a Stumble Pass.
 
 The paid Regular and Deluxe passes add more rewards and access to the seasonal ability. Under the redesigned pass they are in-app purchases, and Gems no longer activate them.
 

@@ -57,4 +57,4 @@ Tier 3 can offer an extra team slot, Legendary Equipment or a random 3-star troo
 
 For example, Firecracker has Forest and Blaster, and her shots damage enemies behind the target in a cone. The Blaster Trait adds range and rewards distance, so an extra slot that lets you field more protection in front of her can be more useful than adding another unrelated damage dealer. Reassess the choice each time instead of committing to a reward that might never appear.
 
-For the currency cap, unlock prices and Starsteel Road reset, see our [Season 12 update](/news/clash-royale-merge-tactics-season-12.html).
+To see how long he takes to unlock, check [how many Merge Tokens each milestone gives](/hub/guides/clash-royale-merge-tokens-explained.html). The Starsteel Road reset is in our [Season 12 update](/news/clash-royale-merge-tactics-season-12.html).

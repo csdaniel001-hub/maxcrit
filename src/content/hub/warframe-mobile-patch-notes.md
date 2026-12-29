@@ -113,4 +113,4 @@ Hotfix #5 is a small certified client update for mobile only, so depending on yo
 
 On Android, Hotfix #4 fixed a progression stop in The Lotus Eaters quest caused by repeated touch inputs before the Operator and Drifter dialogue options appear. It also removed the Dismantle Demolishers modifier from Cavia Bounties, where it was making Rogue Necramechs permanently invulnerable, and dropped the Nami Skyla Prime Blade from 100 to 65 Ducats because of its varied rarity in Void Relics.
 
-For deals and deadlines, see the [Warframe mobile events calendar](/hub/events/warframe-events.html).
+For deals and deadlines, see the [Warframe mobile events calendar](/hub/events/warframe-events.html). If you're farming Perita, our [Rare Specimens guide](/hub/guides/warframe-cleaving-glaive-standing-rare-specimens-guide.html) covers Apexis Gouger and Vespidae Lashalus, and the [Prime Legends farming guide](/hub/guides/warframe-prime-legends-farming-guide-perita-relics.html) lists what every relic holds.
