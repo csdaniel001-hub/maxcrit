@@ -76,3 +76,6 @@ html body:not(#a):not(#b) .gz-mchk:checked~.hb .hb-m i:first-of-type{transform:t
 @media(min-width:1181px) and (max-width:1300px){html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-nav>a,html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-more>button{padding:0 13px!important}}
 html[data-gz][data-gz][data-gz][data-gz] body .gz-col>main:not(#a):not(#b):not(#c){padding-top:22px!important}
 @media(max-width:1180px){html[data-gz][data-gz][data-gz][data-gz] body .hotbar:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f){margin-top:20px!important;margin-bottom:0!important}html[data-gz][data-gz][data-gz][data-gz] body .gz-col>main:not(#a):not(#b):not(#c){padding-top:14px!important}}
+/* tablet article header: the cover fills the full width and keeps its proportions (2026-12-29) */
+@media(max-width:900px){html[data-gz][data-gz][data-gz] body .axh-r:not(#a):not(#b):not(#c){width:100%!important;align-self:stretch!important;justify-self:stretch!important}}
+@media(min-width:600px) and (max-width:900px){html[data-gz][data-gz][data-gz] body .axh-r:not(#a):not(#b):not(#c){height:44vw!important}}
