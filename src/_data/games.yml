@@ -39,7 +39,7 @@ petit-planet:
   official: "https://planet.hoyoverse.com/"
   appstore: "https://apps.apple.com/us/app/petit-planet/id6776621908"
   googleplay: "https://play.google.com/store/apps/details?id=com.HoYoverse.Planet"
-  status: "Launches December 4, 2026"
+  status: "Live"
 honor-of-kings:
   name: "Honor of Kings"
   publisher: "Level Infinite / TiMi Studio Group"
@@ -822,7 +822,7 @@ dragon-quest-rpg-the-cursed-tree-and-the-chosen-isle:
   # temporary icon cropped from the official key art; replace with the store icon once the game is listed
   publisher: "Square Enix"
   official: "https://dqrpg.dragonquest.com/en/"
-  status: "Closed beta December 8-15, 2026"
+  status: "Closed beta ended December 15, 2026"
 ember-outpost:
   name: "Ember Outpost: Colony Sim"
   publisher: "Rocketsauce Studios"
@@ -848,7 +848,7 @@ banners-of-asgard:
   publisher: "Filada Games"
   official: "https://bannersofasgard.com/"
   googleplay: "https://play.google.com/store/apps/details?id=com.bannersofasgard.game"
-  status: "Open beta until December 7, 2026; launches December 8, 2026"
+  status: "Open beta, full launch still to come"
 dispatch:
   name: "Dispatch"
   publisher: "AdHoc Studio"
@@ -861,7 +861,7 @@ solitaire-ish:
   publisher: "Playstack"
   official: "https://www.playstack.com/"
   appstore: "https://apps.apple.com/us/app/solitaire-ish/id6746262752"
-  status: "Launches December 3, 2026 (Apple Arcade)"
+  status: "Live (Apple Arcade)"
 dungeon-clawler:
   name: "Dungeon Clawler"
   publisher: "Stray Fawn Studio"
@@ -940,7 +940,7 @@ sea-of-remnants:
   developer: "Joker Studio"
   official: "https://www.seaofremnants.com/"
   googleplay: "https://play.google.com/store/apps/details?id=com.netease.sor"
-  status: "Dawnbreaker closed beta, December 2026"
+  status: "Final closed beta ended December 18, 2026"
 door-kickers-2:
   name: "Door Kickers 2: Task Force North"
   publisher: "KillHouse Games"
