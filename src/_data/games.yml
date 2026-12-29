@@ -1453,7 +1453,6 @@ sakamoto-days-pocket:
   official: "https://sakapoke.com/"
   googleplay: "https://play.google.com/store/apps/details?id=com.piedpixels.skp"
   status: "Pre-registration open; coming in 2027"
-  noicon: true
 kochikame-billion-yen-beat:
   name: "KochiKame: Ryo-san's Billion-yen Beat"
   publisher: "SHUEISHA GAMES"
@@ -1468,7 +1467,6 @@ line-rangers:
   appstore: "https://itunes.apple.com/jp/app/id767265270"
   googleplay: "https://play.google.com/store/apps/details?id=com.linecorp.LGRGS"
   status: "Live"
-  noicon: true
 tougen-anki-crimson-inferno:
   name: "TOUGEN ANKI Crimson Inferno"
   publisher: "Com2uS"
@@ -1496,24 +1494,20 @@ marfusha:
   appstore: "https://apps.apple.com/app/marfusha/id6802967717"
   googleplay: "https://play.google.com/store/apps/details?id=com.PLAYISM.Marfusha"
   status: "Live"
-  noicon: true
 grisaia-s100:
   name: "グリザイア 集結の百果"
   publisher: "Frontwing / CLYRE / GOOD SMILE COMPANY"
   official: "https://grisaia-s100.com/"
   status: "Live on iOS and Android in Japan"
-  noicon: true
 dc-dark-legion:
   name: "DC: Dark Legion"
   publisher: "FunPlus"
   official: "https://funplus.com/dc-dark-legion-infinite-holidays-event-and-new-storytelling-experience/"
   status: "Live"
-  noicon: true
 dissidia-duellum-final-fantasy:
   name: "Dissidia Duellum Final Fantasy"
   publisher: "Square Enix"
   status: "Live"
-  noicon: true
 wizardry-variants-daphne:
   name: "Wizardry Variants Daphne"
   publisher: "Drecom"
@@ -1687,7 +1681,6 @@ burn-nor-blaze:
   publisher: "KURO GAMES"
   official: "https://burnnorblaze.kurogames.com/en/"
   status: "Pre-registration open"
-  noicon: true
 wobbly-life:
   name: "Wobbly Life"
   publisher: "Curve Digital"
@@ -1888,19 +1881,16 @@ kabaneri-oathbound:
   publisher: "CTW"
   official: "https://g123.jp/game/kabaneri"
   status: "Pre-registration open, browser game"
-  noicon: true
 girls-frontline-the-lunasia-covenant:
   name: "Girls' Frontline: The Lunasia Covenant"
   publisher: "Sunborn"
   official: "https://gfllc.sunborngame.com/en"
   status: "Pre-registration open; planned for 2027"
-  noicon: true
 the-agent-baseball-agency-tycoon:
   name: "The Agent: Baseball Agency Tycoon"
   publisher: "The Rookie Lab"
   official: "https://theagentbaseball.com/"
   status: "Coming early March 2027"
-  noicon: true
 tiny-turf:
   name: "Tiny Turf: Claim the Land"
   publisher: "Lucas Hesseldieck"
@@ -1912,4 +1902,3 @@ adventurequest-worlds-infinity:
   publisher: "Artix Entertainment"
   official: "https://aq2d.com/"
   status: "Alpha for Kickstarter backers; closed beta planned for early 2027"
-  noicon: true
