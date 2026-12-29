@@ -1,11 +1,11 @@
 ---
-title: 'Arknights: Endfield codes (December 2026): every reported code and reward'
+title: 'Arknights: Endfield codes: ENDFIELDV2 and every other reported code (December 2026)'
 seo_title: 'Arknights: Endfield codes: December 2026 rewards'
-summary: 'Four Arknights: Endfield codes checked in late December, including the new ZWS4UNNDPZ2C4XNM, with rewards, redemption steps and help when one fails.'
+summary: 'ENDFIELDV2 from the 2.0 livestream gives 107,000 T-Creds until the January 7 update. Plus four older Arknights: Endfield codes and how to redeem them.'
 keyword: 'Arknights: Endfield codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-28T20:47:59Z'
+updated_at: '2026-12-29T19:49:35Z'
 genres:
 - rpg
 platforms:
@@ -19,12 +19,15 @@ sources:
   url: https://www.prydwen.gg/arknights-endfield/codes
 - title: 'GamesRadar: Arknights: Endfield codes (December 23)'
   url: https://www.gamesradar.com/games/rpg/arknights-endfield-codes/
+- title: 'AllThings.How: version 2.0 livestream code'
+  url: https://allthings.how/arknights-endfield-2-0-release-date/
 - title: gachafeed.moe
   url: https://gachafeed.moe/endfield/codes/
 - title: game.guide
   url: https://www.game.guide/arknights-endfield-codes
 tldr:
-- <b>ZWS4UNNDPZ2C4XNM</b> is the newest code, added in December.
+- <b>ENDFIELDV2</b> is the newest code, from the December 29 livestream. It gives 107,000 T-Creds and a sticker.
+- It stops working when the version 2.0 maintenance begins on January 7.
 - ENDFIELDSTEAM ended on November 25.
 - Some codes may already be deactivated, used up or region-locked.
 image: "/assets/img/arknights-endfield-codes.jpg"
@@ -35,14 +38,15 @@ image_alt: "Official App Store screenshot of Arknights: Endfield"
 image_status: "candidate"
 ---
 
-Claim some extra T-Creds and Operator development materials before heading back into Talos-II. The Steam celebration code has ended, but a new code has been added and three older ones are still listed.
+Claim some extra T-Creds and Operator development materials before heading back into Talos-II. The newest one, `ENDFIELDV2`, comes from the version 2.0 livestream on December 29, and four older ones are still listed.
 
-The list was checked again on December 28. Code lists disagree about this game: GamesRadar lists all four as working, while game.guide showed none on December 26, so some may not work for you. Type them into Exchange Code with the same capitals shown here.
+The list was checked again on December 29. Code lists disagree about the four older codes: GamesRadar lists them all as working, while game.guide shows none, so some may not work for you. Type them into Exchange Code with the same capitals shown here.
 
 ## Latest Arknights: Endfield codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `ENDFIELDV2` | 107,000 T-Creds; 1st anniversary sticker | When the 2.0 maintenance begins, January 7 |
 | `ZWS4UNNDPZ2C4XNM` | 5,000 T-Creds; 10 Intermediate Combat Records | No end date given |
 | `ZAU2SYXHWX5L4ZH` | 5,000 T-Credits; 10 Arms INSP Kits | No end date given |
 | `ENDFIELD4PC` | 13,000 T-Credits; 2 Advanced Combat Records; 2 Arms INSP Kits (PC) | No end date given |
@@ -50,7 +54,9 @@ The list was checked again on December 28. Code lists disagree about this game: 
 
 ## How to use this list
 
-None of the four has a published end date, and ENDFIELD4PC can only be redeemed on PC. A code normally pays out once for each account; a character elsewhere can't stack a second claim. Rewards travel by in-game mail, which stays locked until the main story has progressed far enough.
+Redeem `ENDFIELDV2` first, because it's the only one that is about to end. None of the other four has a published end date, and ENDFIELD4PC can only be redeemed on PC. A code normally pays out once for each account; a character elsewhere can't stack a second claim. Rewards travel by in-game mail, which stays locked until the main story has progressed far enough.
+
+Codes aren't the only freebies right now: the [anniversary rewards guide](/hub/guides/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star.html) shows where to claim 2,000 Oroberyl before January 6 at 20:00 UTC.
 
 ## Expired or retired codes
 

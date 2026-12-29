@@ -73,7 +73,7 @@ Tragodia is back with the Act or Die rerun. When you pull a 6-star, it's him hal
 
 Kay's banner ended on December 23, which leaves Rossi's rerun, Precious Scarlet. She's guaranteed within 120 attempts, once, and you get ten free attempts each at 30, 60 and 90. Both the guarantee and any unused bonus attempts carry over to her future RE-Factor banners.
 
-Version 2.0 is shown on stream on December 29 at 11:30 UTC. Wait for it before you spend, unless Rossi is already on your list. The [stream times are here](/news/arknights-endfield-2-0-anniversary-livestream-december-29-time.html).
+Version 2.0 launches on January 7 with Warfarin. Zhuang Fangyi returns on January 22 and Namtch follows on January 28, so spend on Rossi only if she was already on your list. The [2.0 story](/news/arknights-endfield-2-0-the-pallids-end-january-7-warfarin-namtch-rhodes-island.html) has the dates and the [rewards guide](/hub/guides/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star.html) shows how to get 7,000 free Oroberyl.
 
 ## Chaos Zero Nightmare
 
