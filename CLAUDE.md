@@ -27,6 +27,7 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - Sidebar: Home, Latest news, Games A–Z, Player Hub (hub types), Genres. A hub type or genre only appears once it has content.
 - Top menu: `base.njk`, styles in `header.css`, the orange line in `src/_includes/header.js` (inlined). It rests on the section a page belongs to. The games button (desktop) lists the 24 most-covered games that have an icon; phones use the side menu.
 - `games.yml` holds official store links for the "Get the game" box; store URLs must be the real listings. New games get a 128x128 webp icon in `src/assets/img/icons/`.
+- `src/_data/releases.yml`: the release calendar (`/releases.html` and the homepage strip). Every story that gives a new game a release date or window adds a line; a moved date is changed here and in `games.yml`. Days taken from an App Store pre-order page get `store: true`; dates the publisher calls a placeholder stay out. Recheck store dates weekly. Once a game is out, set its `games.yml` status to "Live" after checking.
 - `src/_data/timers.yml`: every batch adds each new exact, verified UTC deadline (event end, banner end, claim deadline) for the homepage "Events Ending Soon" panel. Local-time or unconverted server-time deadlines stay out.
 
 ## Cockpit design data (2026-12-28)
