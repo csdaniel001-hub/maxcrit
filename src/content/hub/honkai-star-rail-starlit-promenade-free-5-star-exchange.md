@@ -30,7 +30,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/847c4f
 image_source: "https://www.hoyolab.com/article/47788144"
 image_credit: "HoYoverse"
 image_alt: "Official Honkai: Star Rail Developer Radio artwork with Pom-Pom"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Starlit Promenade is a new store coming to Honkai: Star Rail in Version 5.0, and it gives away 5-star characters. You collect Character Exchange Tokens by playing, then trade them for the character you want. There's no Warp involved and no luck.

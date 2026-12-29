@@ -17,3 +17,4 @@ Topic: replaces the ended 4.7 selector as the live "free 5-star, who to pick" qu
 
 ## Corrections made in the same batch (expired statements only, updated_at unchanged)
 Banner or gift lines written before December 15, 22 and 28 still read as current on: HSR Jing Yuan, Imbibitor Lunae, Acheron, Aeon Aha, Sunday, Yao Guang, banners, 4.7 free picks guide; Genshin Linnea, Varesa, Xilonen, Zibai; RAID Valeria. No build advice changed. Affinitive Eidolons not in the 4.8 notes (47911800) or the 4.8 store post (47758005).
+- Cover approved by Daniel in chat, 2026-12-29.
