@@ -14,4 +14,4 @@ eleventyComputed:
 {% from "macros.njk" import listing, pager with context %}
 {% set tabs = "" %}
 {% set li = collections.everything | byGenre(g.slug) %}{% set pg = pager('/genre/' + g.slug, 1, li | pageCount, pre) %}{{ listing(li | firstPage, pre, 'Genre', g.name, g.desc, 'Pages', tabs, g.slug, g.art or '', pg) }}
-{% set gi = genreIntro[g.slug] %}{% if gi %}<section class="gz-box mc-gintro" aria-label="About {{ g.name }} on MaxCrit"><div class="gz-box-h"><h2>About {{ g.name }} on MaxCrit</h2></div>{% for p in (gi | trim).split("\n\n") %}<p>{{ p }}</p>{% endfor %}</section>{% endif %}
+{% set gi = genreIntro[g.slug] %}{% if gi %}<section class="pn gx" aria-label="About {{ g.name }} on MaxCrit"><h2>About {{ g.name }} on MaxCrit</h2>{% for p in (gi | trim).split("\n\n") %}<p>{{ p }}</p>{% endfor %}</section>{% endif %}

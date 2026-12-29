@@ -1,0 +1,164 @@
+/* MaxCrit page script (2026-12-29): countdowns, copy buttons, filters, homepage slider, sidebar boxes, ads, menu and cookie consent */
+(function(){
+'use strict';
+var DAY=864e5,M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function all(s,r){return[].slice.call((r||document).querySelectorAll(s));}
+function one(s,r){return(r||document).querySelector(s);}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+function left(ms){var m=Math.floor(ms/6e4),h=Math.floor(m/60);return h>=24?Math.floor(h/24)+'d '+h%24+'h':h>0?h+'h '+m%60+'m':m+'m';}
+function days(ms){var d=Math.floor(ms/DAY);return d>1?d+' days':d===1?'1 day':left(ms);}
+function date(d){d=new Date(d);return M[d.getUTCMonth()]+' '+d.getUTCDate();}
+
+/* anything with a clock */
+function tick(){var now=Date.now();
+all('.ev').forEach(function(s){var n=0,mx=+s.dataset.max;all('li',s).forEach(function(li){var ms=Date.parse(li.dataset.end)-now,ok=ms>0&&n<mx;li.hidden=!ok;if(!ok)return;n++;one('[data-cd]',li).textContent=left(ms);li.classList.toggle('hot',ms<DAY);});s.hidden=!n;});
+all('.cdx').forEach(function(s){var n=0,mx=innerWidth<=600?5:8;all('li',s).forEach(function(li){var ms=Date.parse(li.dataset.end)-now,ok=ms>0&&n<mx;li.hidden=!ok;if(!ok)return;n++;var t=one('time',li);t.textContent=left(ms);t.classList.toggle('hot',ms<DAY);});s.hidden=!n;});
+all('.bn-g,.bn-e').forEach(function(t){var got=false;all('a[data-at]',t).forEach(function(a){var ms=Date.parse(a.dataset.at)-now,ok=!got&&ms>0&&(!a.dataset.from||Date.parse(a.dataset.from)<=now);a.hidden=!ok;if(ok){got=true;one('b',a).textContent=left(ms);}});});}
+tick();setInterval(tick,30000);
+all('time[data-rel]').forEach(function(t){var d=(Date.now()-new Date(t.getAttribute('datetime')))/6e4;if(isNaN(d)||d<0)return;if(d<60)t.textContent=Math.max(1,Math.round(d))+' min ago';else if(d<1440)t.textContent=Math.round(d/60)+' h ago';else if(d<2880)t.textContent='Yesterday';});
+/* gacha banner timeline: same maths as the bannerLine filter in eleventy.config.js */
+(function(){var s=one('.tml');if(!s)return;var N=37.5,now=new Date(),s0=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()-((now.getUTCDay()+6)%7)),n=0;
+all('.twk span',s).forEach(function(e,k){var a=s0+7*k*DAY,b=a+6*DAY;e.textContent=k===0?'This week':k===1?'Next week':k===5?date(a).slice(0,3):date(a)+' to '+(new Date(a).getUTCMonth()===new Date(b).getUTCMonth()?new Date(b).getUTCDate():date(b));});
+all('li[data-end]',s).forEach(function(li){var end=Date.parse(li.dataset.end),op=li.dataset.open?Date.parse(li.dataset.open):0,wait=op>+now,i=one('time i',li);li.hidden=end<=+now;if(li.hidden)return;n++;var a=wait?Math.max(0,(op-s0)/DAY/N*100):0;li.style.setProperty('--a',a.toFixed(2)+'%');li.style.setProperty('--w',Math.max(4,Math.min(35.2,(end-s0)/DAY)/N*100-a).toFixed(2)+'%');one('.br',li).classList.toggle('ft',wait);i.textContent=wait?'opens '+date(op):days(end-now)+' left';});s.hidden=!n;})();
+
+/* copy buttons: codes and page link */
+function copy(b,text,put,done){function ok(m){put(m);b.classList.add('ok');clearTimeout(b._t);b._t=setTimeout(function(){put(done);b.classList.remove('ok');},1500);}
+function old(){var t=el('textarea');t.value=text;t.setAttribute('readonly','');t.style.cssText='position:fixed;opacity:0';document.body.appendChild(t);t.select();var y=false;try{y=document.execCommand('copy');}catch(e){}t.remove();ok(y?'Copied':'Press and hold');}
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(text).then(function(){ok('Copied');},old);else old();}
+document.addEventListener('click',function(e){var b=e.target.closest('.cb,.cpb,.js-copy');if(!b)return;var s=one('span',b)||b;copy(b,b.dataset.c||location.href.split('#')[0],function(x){s.textContent=x;},b.dataset.c||'Copy link');});
+
+/* story grids: genre tabs, game icons, load more. The first visible story leads the grid */
+var grids={};
+function grid(id){if(grids[id])return grids[id];var o=document.getElementById(id);if(!o)return null;var li=all(':scope>li',o),g={f:'all',k:'s',show:+o.dataset.show||1e4,step:0};g.first=g.show;g.more=one('[data-more="'+id+'"]');
+g.paint=function(){var n=0,t=0;li.forEach(function(x){var ok=g.f==='all'||x.dataset[g.k]===g.f;if(ok)t++;var v=ok&&n<g.show;x.hidden=!v;if(!o.classList.contains('flat'))x.classList.toggle('lead',v&&n===0);if(v)n++;});if(g.more)g.more.hidden=n>=t;};return grids[id]=g;}
+all('.tabs[data-for],.fi[data-for]').forEach(function(t){var g=grid(t.dataset.for);if(!g)return;t.hidden=false;var ic=t.classList.contains('fi');all('button',t).forEach(function(b){b.addEventListener('click',function(){all('button',t).forEach(function(x){if(ic)x.setAttribute('aria-pressed',x===b);else x.classList.toggle('on',x===b);});g.k=ic?'g':'s';g.f=(ic?b.dataset.g:b.dataset.f)||'all';g.show=g.first;g.paint();});});});
+all('[data-more]').forEach(function(b){var g=grid(b.dataset.more);if(!g)return;g.paint();b.addEventListener('click',function(){g.show+=+b.dataset.step;g.paint();});});
+
+/* homepage: games to try */
+(function(){var w=one('.gw');if(!w)return;var s=all('.gw-s',w),b=all('.gw-f button',w),i=0,over=false,seen=true;
+function load(k){var a=one('.gw-a',s[k%s.length]);if(a&&a.dataset.src){a.srcset=a.dataset.srcset;a.src=a.dataset.src;delete a.dataset.src;}}
+function fit(){if(innerWidth>760)return;var m=0;s.forEach(function(x){m=Math.max(m,one('.gw-t',x).offsetHeight);});one('.gw-v',w).style.setProperty('--vh',344+m+'px');}
+function go(k){load(k);i=k;s.forEach(function(x,j){x.classList.toggle('on',j===k);});b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k);});setTimeout(function(){load(k+1);},2500);}
+function run(){w.classList.toggle('off',over||!seen||document.hidden||!!one(':focus-visible',w));}
+b.forEach(function(x,k){x.addEventListener('click',function(){go(k);});x.addEventListener('pointerenter',function(){load(k);});one('.g',x).addEventListener('animationend',function(){go((i+1)%s.length);});});
+all('.gw-b a',w).forEach(function(x){x.addEventListener('pointerenter',function(e){over=e.pointerType==='mouse';run();});x.addEventListener('pointerleave',function(){over=false;run();});});
+var tx=0;w.addEventListener('touchstart',function(e){tx=e.changedTouches[0].clientX;},{passive:true});w.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)go((i+(d<0?1:s.length-1))%s.length);},{passive:true});
+w.addEventListener('focusin',run);w.addEventListener('focusout',function(){setTimeout(run,0);});document.addEventListener('visibilitychange',run);
+if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].isIntersecting;run();},{threshold:.25}).observe(w);
+fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);addEventListener('load',function(){setTimeout(function(){load(1);},1500);});})();
+/* homepage: player hub tabs */
+(function(){var T=all('.hub [role=tab]');T.forEach(function(b,k){b.tabIndex=k?-1:0;b.addEventListener('click',function(){T.forEach(function(o){var y=o===b;o.setAttribute('aria-selected',y);o.tabIndex=y?0:-1;document.getElementById(o.getAttribute('aria-controls')).hidden=!y;});});b.addEventListener('keydown',function(e){var d=/ArrowRight|ArrowDown/.test(e.key)?1:/ArrowLeft|ArrowUp/.test(e.key)?-1:0;if(d){e.preventDefault();var n=T[(k+d+T.length)%T.length];n.focus();n.click();}});});})();
+/* homepage: find your game */
+(function(){var q=one('[data-games]');if(!q)return;var g=one('.gg'),z=one('.gg-0'),old=g.innerHTML,L=null;
+function norm(x){return x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function get(){if(!L){L=[];fetch(q.dataset.games).then(function(r){return r.json();}).then(function(j){L=j;run();}).catch(function(){});}}
+function run(){var v=norm(q.value.trim());if(!v){g.innerHTML=old;z.hidden=true;return;}if(!L||!L.length)return;var h=L.filter(function(x){return norm(x[1]).indexOf(v)>-1;}).slice(0,16);g.textContent='';h.forEach(function(x){var a=el('a'),m=new Image(84,84);a.href='games/'+x[0];m.alt='';m.src='assets/img/icons/'+x[0]+'.webp';a.appendChild(m);a.appendChild(el('span','',x[1]));g.appendChild(a);});z.hidden=h.length>0;}
+q.addEventListener('focus',get);q.addEventListener('input',function(){get();run();});})();
+/* homepage: don't miss */
+(function(){var b=document.getElementById('dmMore');if(!b)return;var box=one('.nl'),L=null;
+function put(){var have={};all('#gzAll>li:not([hidden]) a,.bn-a,.fs a,.nl a').forEach(function(a){have[a.getAttribute('href').replace(/\.html$/,'').replace(/^\//,'')]=1;});var n=0,f=null;while(L.length&&n<10){var x=L.shift();if(have[x.u])continue;n++;var a=el('a','nr'),p=new Image(308,174),t=el('span','nr-t'),s=el('small');a.href=x.u;p.className='nr-p';p.alt='';p.loading='lazy';p.src=x.i;t.appendChild(el('b','',x.t));t.appendChild(el('span','',x.s));if(x.k){var k=new Image(26,26);k.alt='';k.src='assets/img/icons/'+x.k+'.webp';s.appendChild(k);}if(x.g)s.appendChild(el('em','',x.g));s.appendChild(el('time','',x.d));t.appendChild(s);a.appendChild(p);a.appendChild(t);box.appendChild(a);f=f||a;}if(f)f.focus({preventScroll:true});if(!L.length){b.hidden=true;document.getElementById('dmAll').hidden=false;}}
+b.addEventListener('click',function(){if(L)return put();fetch(b.dataset.src).then(function(r){return r.json();}).then(function(j){L=j;put();}).catch(function(){location.href='news';});});})();
+
+/* sidebar boxes from side.json and latest.json */
+(function(){var w=one('.sx[data-side]');if(!w||!window.fetch)return;var pre=w.dataset.pre||'',g=w.dataset.game,now=Date.now(),self=(w.dataset.self||'').replace(/\.html$/,'').replace(/^\//,'');
+function box(k){return one('[data-b="'+k+'"]',w);}
+function pic(src,W,H){var m=new Image(W,H);m.alt='';m.loading='lazy';m.src=pre+src;return m;}
+function row(c,u,img,b,s,e,hot){var a=el('a',c),t=el('span');a.href=pre+u;a.appendChild(img);t.appendChild(el('b','',b));t.appendChild(el('small','',s));a.appendChild(t);if(e)a.appendChild(el('em',hot?'hot':'',e));return a;}
+function code(c,r,ic){var d=el('div','cr'),s=el('span'),b=el('button','cb');if(ic)s.appendChild(pic('assets/img/icons/'+ic+'.webp',28,28));s.appendChild(document.createTextNode(r));b.type='button';b.dataset.c=c;b.appendChild(el('span','',c));d.appendChild(s);d.appendChild(b);return d;}
+function show(k,items){var b=box(k);if(!b||!items.length)return;items.forEach(function(x){b.appendChild(x);});b.hidden=false;}
+function utc(d){return date(d)+', '+new Date(d).toISOString().slice(11,16)+' UTC';}
+fetch(w.dataset.side,{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(!j)return;
+if(g)show('eg',j.t.filter(function(x){return x.g===g&&Date.parse(x.e)>now&&x.i;}).slice(0,3).map(function(x){var ms=Date.parse(x.e)-now;return row('sr',x.u,pic(x.i,78,54),x.l,'until '+utc(x.e),days(ms),ms<2*DAY);}));
+var c=j.c[g],own=c&&!w.hasAttribute('data-nocodes')?c.l.filter(function(x){return!x.e||Date.parse(x.e)>now;}).slice(0,w.hasAttribute('data-all')?6:3):[];
+if(own.length){one('header a',box('codes')).href=pre+c.u;one('header a',box('codes')).textContent=c.n>own.length?'All '+c.n:'How to redeem';show('codes',own.map(function(x){return code(x.c,x.r);}));}
+var L=j.b.filter(function(x){return Date.parse(x.e)>now&&(!x.o||Date.parse(x.o)<=now)&&x.u!==self;}).slice(0,4);
+show('banners',L.map(function(x,k){var d=days(Date.parse(x.e)-now);if(k)return row('gi',x.u,pic('assets/img/icons/'+x.g+'.webp',46,46),x.l,x.n,d);var a=el('a','lbi'),i=el('span','ck'),t=el('span','cl');a.href=pre+x.u;a.appendChild(pic(x.i,480,270));i.appendChild(pic('assets/img/icons/'+x.g+'.webp',52,52));a.appendChild(i);t.appendChild(el('b','',x.l));t.appendChild(el('small','',x.n+', '+d+' left'));a.appendChild(t);return a;}));
+var seen={};show('free',j.f.filter(function(x){if(x.g===g||seen[x.g]||Date.parse(x.e)<=now)return false;return seen[x.g]=1;}).slice(0,3).map(function(x){return code(x.c,x.n+': '+x.r,x.k==='1'?x.g:'');}));}).catch(function(){});
+if(w.dataset.latest)fetch(w.dataset.latest,{cache:'no-cache'}).then(function(r){return r.ok?r.json():{};}).then(function(j){show('latest',(j.latest||[]).filter(function(n){return n.u.replace(/\.html$/,'')!==self;}).slice(0,4).map(function(n){return row('sr',n.u.replace(/\.html$/,''),pic(n.i,78,54),n.t,n.s);}));}).catch(function(){});})();
+/* tab rows: the open tab is on screen */
+all('.lt').forEach(function(n){var a=one('[aria-current],.on',n);if(a&&a.offsetLeft+a.offsetWidth>n.clientWidth-40)n.scrollLeft=a.offsetLeft-28;});
+/* contents: the section on screen */
+(function(){var a=all('.toc a[href^="#"]'),h=a.map(function(x){return document.getElementById(x.getAttribute('href').slice(1));}),q=0;if(!a.length)return;function m(){q=0;var k=0;h.forEach(function(x,i){if(x&&x.getBoundingClientRect().top<180)k=i;});a.forEach(function(x,i){if(i===k)x.setAttribute('aria-current','true');else x.removeAttribute('aria-current');});}addEventListener('scroll',function(){if(!q)q=requestAnimationFrame(m);},{passive:true});m();})();
+
+/* ads: one unit per spot, asked for when the spot is close to the screen, so phones don't load ads nobody scrolls to */
+(function(){var U={ba:['6650845159',{adFormat:'auto',fullWidthResponsive:'true'}],bx:['4264580308',{adFormat:'auto',fullWidthResponsive:'true'}],ia:['2293023087',{adLayout:'in-article',adFormat:'fluid'}]},S=all('.ad[data-ad]');if(!S.length)return;
+if(!/(^|\.)maxcrit\.com$/.test(location.hostname))return;
+function fill(d){if(d.dataset.on||!d.offsetWidth)return;d.dataset.on='1';var u=U[d.dataset.ad],i=el('ins','adsbygoogle');i.style.cssText='display:block'+(d.dataset.ad==='ia'?';text-align:center':'');i.dataset.adClient='ca-pub-3935132633491454';i.dataset.adSlot=u[0];for(var k in u[1])i.dataset[k]=u[1][k];d.appendChild(i);try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}}
+if(window.IntersectionObserver){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){o.unobserve(x.target);fill(x.target);}});},{rootMargin:'700px 0px'});S.forEach(function(d){o.observe(d);});}else S.forEach(fill);
+addEventListener('load',function(){setTimeout(function(){if(!window.adsbygoogle||!window.adsbygoogle.loaded)S.forEach(function(d){d.classList.add('none');});},6000);});})();
+
+/* menu: the games button changes game every 3 s and opens the list; phone menu closes with Escape */
+(function(){var c=document.getElementById('gzMenu');document.addEventListener('keydown',function(e){if(e.key==='Escape'&&c&&c.checked){c.checked=false;c.focus();}});
+var g=one('.hb-g');if(!g)return;var b=one('.hb-b',g),s=one('.hb-s',g),as=all('.hb-gl a:not(.hb-all)',g),i=0,over=false,cur=s.firstElementChild,next=null;
+function open(v){g.classList.toggle('open',v);b.setAttribute('aria-expanded',v);}
+b.addEventListener('click',function(){open(!g.classList.contains('open'));});document.addEventListener('pointerdown',function(e){if(!g.contains(e.target))open(false);});g.addEventListener('focusout',function(e){if(e.relatedTarget&&!g.contains(e.relatedTarget))open(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&g.classList.contains('open')){open(false);b.focus();}});
+b.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')over=true;});b.addEventListener('pointerleave',function(){over=false;});
+function make(k){var a=as[k],o=el('span','hb-o dn'),m=new Image(34,34);m.src=one('img',a).getAttribute('src');m.alt='';o.appendChild(m);o.appendChild(el('b','',a.textContent.trim()));s.appendChild(o);return o;}
+if(!as.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+setInterval(function(){if(over||document.hidden||!b.offsetWidth||g.classList.contains('open')||b===document.activeElement)return;if(!next){next=make(i=(i+1)%as.length);return;}var o=cur;o.classList.add('up');next.classList.remove('dn');cur=next;setTimeout(function(){o.remove();},700);next=make(i=(i+1)%as.length);},3000);})();
+/* back to top */
+(function(){var b=one('.kx-top'),on=false;if(!b)return;b.addEventListener('click',function(){scrollTo({top:0,behavior:'smooth'});});addEventListener('scroll',function(){var s=scrollY>900;if(s!==on){on=s;b.classList.toggle('on',s);}},{passive:true});})();
+/* hot bar on phones: moves on by itself and waits while someone swipes */
+(function(){var h=one('.hotbar');if(!h||h.scrollWidth<=h.clientWidth+4||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var a=all('a',h),quiet=0,seen=false,k=0;['pointerdown','touchstart','wheel','focusin'].forEach(function(e){h.addEventListener(e,function(){quiet=Date.now()+7000;},{passive:true});});
+if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].isIntersecting;}).observe(h);setInterval(function(){if(document.hidden||!seen||Date.now()<quiet)return;k=(k+1)%a.length;h.scrollTo({left:a[k].offsetLeft-a[0].offsetLeft,behavior:'smooth'});},3500);})();
+})();
+
+/* Cookie consent: asks only when site.consent lists an optional service. Gated scripts are written as
+   <script type="text/plain" data-consent="analytics|ads" ...> and start only after consent.
+   Google's own message (AdSense > Privacy & messaging) comes first: it asks about ads and Analytics in the EEA, UK and
+   Switzerland, and googlefc tells us the answer. Our banner is the fallback when Google's message is not set up or blocked. */
+(function(){
+  var KEY='mc-consent',DAYS=365;
+  function read(){try{var v=JSON.parse(localStorage.getItem(KEY)||'null');if(v&&Date.now()-v.t<DAYS*864e5)return v;}catch(e){}return null;}
+  function run(c){
+    // the choice goes out before the tags start, so the first page view already carries it
+    if(window.gtag)gtag('consent','update',c.google?{analytics_storage:c.analytics?'granted':'denied'}:{analytics_storage:c.analytics?'granted':'denied',ad_storage:c.ads?'granted':'denied',ad_user_data:c.ads?'granted':'denied',ad_personalization:c.ads?'granted':'denied'});
+    document.querySelectorAll('script[type="text/plain"][data-consent]').forEach(function(s){
+      if(!c[s.dataset.consent]||s.dataset.done)return;s.dataset.done='1';var n=document.createElement('script');
+      [].slice.call(s.attributes).forEach(function(a){if(a.name!=='type'&&a.name!=='data-consent')n.setAttribute(a.name,a.value);});n.text=s.text;s.parentNode.insertBefore(n,s.nextSibling);});
+    if(!c.analytics){document.cookie.split(';').forEach(function(k){var n=k.split('=')[0].trim();if(/^_ga/.test(n)){var h=location.hostname.split('.');for(var i=0;i<h.length;i++){var d=h.slice(i).join('.');document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/;domain=.'+d;}document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';}});}
+  }
+  function go(){
+    var p=document.getElementById('kxConsent');if(!p)return;
+    var boxes=p.querySelectorAll('input[data-cat]'),saved=read();
+    function open(){var c=read()||{};boxes.forEach(function(b){b.checked=!!c[b.dataset.cat];});p.hidden=false;var f=p.querySelector('button');if(f)f.focus({preventScroll:true});}
+    function close(){p.hidden=true;}
+    function save(c){c.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(c));}catch(e){}run(c);close();}
+    p.addEventListener('click',function(e){var a=e.target.closest('[data-cc]');if(!a)return;var k=a.dataset.cc,c={};
+      if(k==='close'){close();return;}
+      boxes.forEach(function(b){c[b.dataset.cat]=k==='accept'?true:k==='reject'?false:b.checked;});save(c);});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden&&!p.dataset.auto)close();});
+    document.querySelectorAll('.kx-cookie-open').forEach(function(b){b.addEventListener('click',open);});
+    if(!p.dataset.auto){if(saved)run(saved);return;}
+    var fc=window.googlefc=window.googlefc||{},gpc=navigator.globalPrivacyControl===true,eu=false,told=false,done=false,last=0,timer;
+    fc.callbackQueue=fc.callbackQueue||[];
+    // Our own question: outside the EEA, UK and Switzerland, or when Google's message is missing or doesn't cover Analytics
+    function own(){
+      if(done)return;done=true;clearTimeout(timer);
+      if(saved)run(saved);
+      else if(gpc){var g={};boxes.forEach(function(b){g[b.dataset.cat]=false;});g.gpc=true;save(g);}
+      else if(!/\/privacy(\.html)?$/.test(location.pathname))open(); // the privacy page stays readable before a choice
+    }
+    // Google's answer for Analytics: 1 granted, 2 denied, 3 not applicable here, 4 not covered by the message, 0 not known yet
+    function answer(){try{return fc.getGoogleConsentModeValues().analyticsStoragePurposeConsentStatus;}catch(e){return 0;}}
+    function google(){
+      var s=answer();
+      if(s===1||s===2){if(s===last)return;last=s;done=true;clearTimeout(timer);if(!p.hidden)close();run({analytics:s===1&&!gpc,google:true});}
+      else if(s===3)own();
+      else if(s===4)setTimeout(function(){if(!eu||told)own();},1500); // never two questions on screen at once
+    }
+    timer=setTimeout(function(){if(!eu)own();},6000);
+    fc.callbackQueue.push({CONSENT_API_READY:function(){
+      if(typeof window.__tcfapi==='function')try{window.__tcfapi('addEventListener',2,function(d,ok){
+        if(ok&&d&&d.gdprApplies){eu=true;if(d.eventStatus==='useractioncomplete'||d.eventStatus==='tcloaded'){told=true;setTimeout(google,300);}}});}catch(e){}
+    }});
+    fc.callbackQueue.push({CONSENT_MODE_DATA_READY:google});
+    // Footer link: opens Google's message again where it applies, then follows the new answer
+    document.querySelectorAll('.kx-cookie-open').forEach(function(b){b.addEventListener('click',function(e){
+      if(!eu||typeof fc.showRevocationMessage!=='function')return;
+      e.stopImmediatePropagation();close();last=0;fc.showRevocationMessage();
+      var asked=false,n=0,w=setInterval(function(){var s=answer();if(s!==1&&s!==2)asked=true;else if(asked){clearInterval(w);google();}if(++n>600)clearInterval(w);},1000);},true);});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();

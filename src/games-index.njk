@@ -1,0 +1,5 @@
+---
+permalink: /games.json
+eleventyExcludeFromCollections: true
+---
+{% set o = [] %}{% for r in games | gameRank(collections.stories) | hasIcon(games) %}{% set o = (o.push([r.slug, r.slug | gname(games)]), o) %}{% endfor %}{{ o | jsonify | safe }}

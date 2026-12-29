@@ -25,6 +25,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/favicon.ico": "favicon.ico" });
   eleventyConfig.addPassthroughCopy({ "src/ads.txt": "ads.txt" });
   eleventyConfig.addPassthroughCopy({ "src/htaccess.txt": ".htaccess" });
+  // the stylesheet of the design before 2026-12-29: pages still in a visitor's cache or not yet uploaded keep their look. Safe to delete in February 2027.
+  eleventyConfig.addPassthroughCopy({ "src/legacy": "assets/css" });
   // One stylesheet per page: joined, unused rules removed, minified (lib/build/css.js)
   eleventyConfig.on("eleventy.after", async ({ dir }) => {
     const made = await buildImages(dir.output);
@@ -130,6 +132,24 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("byPlatform", (arr, p) => (arr || []).filter((n) => (n.data.platforms || []).includes(p)));
   eleventyConfig.addFilter("byTopic", (arr, t) => (arr || []).filter((n) => (n.data.topics || []).includes(t)));
   eleventyConfig.addFilter("byGame", (arr, g) => (arr || []).filter((n) => (n.data.titles || []).includes(g)));
+  // The one game a story is about: its only title, or the title its headline names. Roundups have none.
+  const gname = (s, games) => { const g = games && games[s]; return g ? g.name.replace("Goddess of Victory: ", "").replace(/ \([^)]*\)/g, "") : ""; };
+  eleventyConfig.addFilter("gname", gname);
+  const storyGame = (d, games) => { const t = (d && d.titles) || []; if (t.length === 1) return games[t[0]] ? t[0] : ""; const h = String((d && d.title) || "").toLowerCase(); return t.find((s) => games[s] && h.includes(gname(s, games).toLowerCase())) || ""; };
+  eleventyConfig.addFilter("storyGame", storyGame);
+  // Games of a list, most frequent first (icon filter on list pages)
+  eleventyConfig.addFilter("gamesOf", (arr, games) => { const c = {}; (arr || []).forEach((n) => { const g = (n.data.titles || [])[0]; if (g && games[g] && !games[g].noicon) c[g] = (c[g] || 0) + 1; }); return Object.keys(c).sort((a, b) => c[b] - c[a]); });
+  eleventyConfig.addFilter("hasIcon", (arr, games) => (arr || []).filter((r) => games[r.slug] && !games[r.slug].noicon));
+  eleventyConfig.addFilter("iconFirst", (arr, games) => [...(arr || [])].sort((a, b) => (games[a].noicon ? 1 : 0) - (games[b].noicon ? 1 : 0)));
+  let urls = null;
+  eleventyConfig.on("eleventy.before", () => { urls = null; });
+  eleventyConfig.addFilter("byUrl", (arr, u) => { if (!urls) urls = new Map((arr || []).map((n) => [n.url.replace(/\.html$/, ""), n])); return urls.get(String(u).replace(/\.html$/, "")); });
+  // Deadline labels without the game's own name in front: the name stands above them
+  eleventyConfig.addFilter("eventLabel", (l, s, games) => { let x = String(l); for (const p of [games[s] && games[s].name, gname(s, games), "NIKKE", "P5X", "BD2", "HSR"]) if (p && x.startsWith(p) && /^[:\s]/.test(x.slice(p.length))) x = x.slice(p.length).replace(/^[:\s]+/, ""); x = x.replace(/^\([^)]*\): */, "").replace(/ ends$/, ""); return x.charAt(0).toUpperCase() + x.slice(1); });
+  // Homepage pictures: a story with lead: true opens Latest news while it is among the newest nine; image_zoom marks art with a wide empty side, shown last in Features
+  eleventyConfig.addFilter("leadFirst", (arr) => { const i = (arr || []).slice(0, 9).findIndex((n) => n.data.lead); return i > 0 ? [arr[i], ...arr.slice(0, i), ...arr.slice(i + 1)] : arr; });
+  eleventyConfig.addFilter("wideLast", (arr) => [...(arr || [])].sort((a, b) => (a.data.image_zoom ? 1 : 0) - (b.data.image_zoom ? 1 : 0)));
+  eleventyConfig.addFilter("firstSentence", (t) => (String(t || "").match(/^.*?[.!?](?=\s|$)/s) || [t])[0]);
   // Best picture for a game tile: newest piece about that game alone, not a multi-game roundup
   eleventyConfig.addFilter("gamePic", (arr, g) => { const l = (arr || []).filter((n) => (n.data.titles || []).includes(g) && n.data.image); const solo = l.find((n) => !n.data.roundup && (n.data.titles || []).length <= 2); return (solo || l[0] || {}).data?.image; });
   // Stories about one game: single-game pieces first, multi-game roundups only as a fallback
@@ -200,6 +220,22 @@ export default function (eleventyConfig) {
   eleventyConfig.addTransform("tableViews", function (html) {
     const out = (this.page && this.page.outputPath) || "";
     return out.endsWith(".html") && html.includes('<div class="gz-prose">') ? tableViews(html, artFor(this.page.inputPath)) : html;
+  });
+  // Ads inside longer articles: before the first heading that follows an intro, and again three headings later. Never next to a code table.
+  eleventyConfig.addTransform("articleAds", function (html) {
+    const inp = (this.page && this.page.inputPath) || "", out = (this.page && this.page.outputPath) || "";
+    if (!out.endsWith(".html") || !/\/content\/(news|hub)\//.test(inp)) return html;
+    const s = html.indexOf('<div class="gz-prose">'), e = html.search(/<section class="(faq|src)"/); if (s < 0 || e < 0) return html;
+    const body = html.slice(s, e), parts = body.split(/(?=<h2[ >])/), words = (x) => x.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+    if (words(body) < 350 || parts.length < 3 || body.includes("class=\"gv\"")) return html;
+    const codes = (x) => /class="cpb"/.test(x), spot = '<div class="ad ad-ia" data-ad="ia"><small>Advertisement</small></div>';
+    let last = -9, n = 0, since = 0;
+    for (let i = 1; i < parts.length && n < 3; i++) {
+      since += words(parts[i - 1].replace(spot, ""));
+      if (i - last < 2 || since < (n ? 350 : 60) || codes(parts[i]) || codes(parts[i - 1])) continue;
+      parts[i] = spot + parts[i]; last = i; n++; since = 0;
+    }
+    return html.slice(0, s) + parts.join("") + html.slice(e);
   });
   // Entries of a dated list (codes.yml, timers.yml) that have not ended yet, soonest first
   const live = (arr) => (arr || []).filter((x) => new Date(x.ends) > new Date()).sort((x, y) => new Date(x.ends) - new Date(y.ends));
@@ -279,7 +315,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isFuture", (d) => !!d && new Date(d) > new Date());
   const BUILD_HUB_MIN = 5;
   // Listing pagination (2026-12-13): long listings show PER_PAGE items; pages 2+ come from this collection
-  const PER_PAGE = 30;
+  const PER_PAGE = 29; // the lead story fills four places of the grid, so 29 stories make full rows
   eleventyConfig.addFilter("pageCount", (arr) => Math.max(1, Math.ceil((arr || []).length / PER_PAGE)));
   eleventyConfig.addFilter("firstPage", (arr) => (arr || []).slice(0, PER_PAGE));
   eleventyConfig.addCollection("listMore", (api) => {

@@ -9,14 +9,14 @@
 {%- set gaId = site.analytics.ga4 if (site.analytics.ga4 and site.analytics.ga4.startsWith('G-')) else '' -%}
 {%- set cfTok = site.analytics.cloudflare if (site.analytics.cloudflare and not site.analytics.cloudflare.startsWith('[')) else '' -%}
 <!DOCTYPE html>
-<html lang="{{ site.lang }}" data-gz="light">
+<html lang="{{ site.lang }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if docTitle %}{{ docTitle }}{% if page.url in brandUrls and site.name not in docTitle %} | {{ site.name }}{% endif %}{% else %}{{ site.name }}: {{ site.tagline }}{% endif %}</title>
 <meta name="description" content="{{ desc }}">
 <meta name="robots" content="{% if noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{% endif %}">
-<meta name="theme-color" content="#0e0924">
+<meta name="theme-color" content="#14253a">
 <link rel="canonical" href="{{ site.url }}{{ page.url | replace('/index.html', '/') }}">
 <meta property="og:site_name" content="{{ site.name }}">
 <meta property="og:locale" content="{{ site.locale }}">
@@ -42,11 +42,11 @@
 <link rel="icon" href="{{ '/favicon.ico' | rel }}?v=g1" sizes="any">
 <link rel="icon" href="{{ '/assets/img/favicon-32.png' | rel }}?v=g1" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="{{ '/assets/img/apple-touch-icon.png' | rel }}?v=g1">
-<link rel="preload" href="{{ '/assets/fonts/barlow-condensed-latin-700-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ '/assets/fonts/barlow-condensed-latin-600-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="{{ '/assets/fonts/barlow-latin-400-normal.woff2' | rel }}" as="font" type="font/woff2" crossorigin>
 {% if lcp %}<link rel="preload" as="image" href="{{ lcp | rel }}" fetchpriority="high">
-{% endif %}<link rel="stylesheet" href="{{ ('/assets/css/site-' + site.build + '.css') | rel }}">
-{% if banner_tracker %}<link rel="stylesheet" href="{{ '/assets/css/genshin-banner-hub.css' | rel }}?v={{ site.build }}">{% endif %}
+{% endif %}<link rel="stylesheet" href="{{ ('/assets/css/rd-' + ('css/rd.css' | fileHash) + '.css') | rel }}">
+{% if banner_tracker %}<link rel="stylesheet" href="{{ '/assets/css/genshin-banner-hub.css' | rel }}?v=2">{% endif %}
 {% if gaId %}<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});</script>
 {% endif %}<link rel="alternate" type="application/rss+xml" title="{{ site.name }}" href="{{ '/feed.xml' | rel }}">
 <link rel="alternate" type="text/plain" title="llms.txt" href="{{ '/llms.txt' | rel }}">
@@ -55,12 +55,11 @@
      crossorigin="anonymous"></script>
 </head>
 <body class="{{ bodyClass or 'gz-home' }}">
-<div class="mc-snow" aria-hidden="true"><i></i><i></i><i></i></div>
 <a class="gz-skip" href="#content">Skip to content</a>
 
 <input type="checkbox" id="gzMenu" class="gz-mchk" aria-label="Open or close the menu">
 <header class="hb">
-<svg class="hb-l" width="100%" height="130" aria-hidden="true"><defs><linearGradient id="hbw" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="62"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#f7f9fb"/><stop offset="1" stop-color="#dde4ec"/></linearGradient><linearGradient id="hbq" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1640" y2="0"><stop offset="0" stop-color="#ef542d"/><stop offset=".4" stop-color="#ef542d"/><stop class="hb-q" offset=".455" stop-color="#ef542d"/><stop class="hb-q" offset=".545" stop-color="#ef542d"/><stop offset=".6" stop-color="#ef542d"/><stop offset="1" stop-color="#ef542d"/></linearGradient><filter id="hb1" filterUnits="userSpaceOnUse" x="-40" y="-40" width="8000" height="200"><feGaussianBlur stdDeviation="3.5"/></filter><filter id="hb2" filterUnits="userSpaceOnUse" x="-60" y="-60" width="8000" height="240"><feGaussianBlur stdDeviation="12"/></filter><filter id="hb3" filterUnits="userSpaceOnUse" x="-20" y="-20" width="8000" height="150"><feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity=".5"/></filter><clipPath id="hbc"><path data-p="f"/></clipPath></defs><path data-p="l" stroke="url(#hbq)" stroke-width="16" stroke-opacity=".3" transform="translate(0 5)" filter="url(#hb2)"/><path data-p="f" fill="#e8edf2" filter="url(#hb3)"/><path data-p="l" stroke="url(#hbq)" stroke-width="5" stroke-opacity=".5" transform="translate(0 1)" filter="url(#hb1)"/><path data-p="f" fill="url(#hbw)"/><g clip-path="url(#hbc)"><path data-p="l" stroke="#fff" stroke-width="5"/></g><path data-p="l" stroke="#ef542d" stroke-width="2"/></svg>
+<span class="hp9" aria-hidden="true"><svg viewBox="0 0 5000 100" width="5000" height="100"><defs><linearGradient id="hpg" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#20364f"/><stop offset=".5" stop-color="#16283e"/><stop offset="1" stop-color="#0f1c2d"/></linearGradient><linearGradient id="hpl" gradientUnits="userSpaceOnUse" x1="1500" x2="2700" y1="0" y2="0"><stop stop-color="#e2461f"/><stop offset=".3" stop-color="#f4582f"/><stop offset=".4" stop-color="#ff8558"/><stop offset=".52" stop-color="#f4582f"/><stop offset="1" stop-color="#e2461f"/></linearGradient><filter id="hs" x="-5%" y="-60%" width="110%" height="240%"><feGaussianBlur stdDeviation="9"/></filter><filter id="hsn" x="-5%" y="-60%" width="110%" height="240%"><feGaussianBlur stdDeviation="2.500"/></filter><filter id="hg" x="-5%" y="-100%" width="110%" height="340%"><feGaussianBlur stdDeviation="7"/></filter><filter id="hgn" x="-5%" y="-100%" width="110%" height="340%"><feGaussianBlur stdDeviation="2.200"/></filter><clipPath id="hc"><rect x="-20" width="5100" height="62"/></clipPath></defs><g clip-path="url(#hc)"><path transform="translate(13 0)" d="M0-12H5020V5H1992Q1981 5 1975.500 14.500L1946.500 60Q1941 69 1930 69H0Z" fill="#0a1a30" opacity=".5" filter="url(#hs)"/><path transform="translate(3 0)" d="M0 0H5020V5H1992Q1981 5 1975.500 14.500L1946.500 60Q1941 69 1930 69H0Z" fill="#0a1a30" opacity=".42" filter="url(#hsn)"/></g><path d="M5020 5.500H1993Q1981.500 5.500 1976 14.800L1947 60Q1941.500 69 1930 69H-20" fill="none" stroke="#ff5a2a" stroke-width="9" opacity=".55" filter="url(#hg)"/><path d="M0 0H5020V5H1992Q1981 5 1975.500 14.500L1946.500 60Q1941 69 1930 69H0Z" fill="url(#hpg)"/><path d="M5020 5.500H1993Q1981.500 5.500 1976 14.800L1947 60Q1941.500 69 1930 69H-20" fill="none" stroke="#ff6a3a" stroke-width="4" opacity=".8" filter="url(#hgn)"/><path d="M5020 5.500H1993Q1981.500 5.500 1976 14.800L1947 60Q1941.500 69 1930 69H-20" fill="none" stroke="url(#hpl)" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
 <div class="hb-in">
 <a class="hb-logo" href="{{ '/index.html' | rel }}" aria-label="{{ site.name }} home">{{ logo(33) }}</a>
 {% set onPage = page.url | replace('.html', '') %}{% macro tm(u, t, cls='') %}<a{% if cls %} class="{{ cls }}"{% endif %} href="{{ (u + '.html') | rel }}"{% if onPage == u %} aria-current="page"{% endif %}>{{ t }}</a>{% endmacro %}{# the section a page belongs to; the orange line rests on it #}{% set sec = 'none' %}{% for p in ['/news', '/hub/guides', '/hub/codes', '/hub/events', '/hub/builds', '/gacha'] %}{% if onPage == p or onPage.startsWith(p + '/') %}{% set sec = p %}{% endif %}{% endfor %}{% if sec == 'none' %}{% if onPage.startsWith('/genre/') and not (genreNav | find('slug', onPage | replace('/genre/', ''))).section %}{% set sec = 'genres' %}{% elif onPage.startsWith('/hub') or onPage.startsWith('/genre/') or onPage.startsWith('/features') %}{% set sec = 'more' %}{% endif %}{% endif %}<nav class="hb-nav" aria-label="Main menu">{{ tm('/news', 'News', 'on' if sec == '/news' else '') }}{{ tm('/hub/guides', 'Guides', 'on' if sec == '/hub/guides' else '') }}{{ tm('/hub/codes', 'Codes', 'on' if sec == '/hub/codes' else '') }}{{ tm('/hub/events', 'Events', 'on' if sec == '/hub/events' else '') }}{{ tm('/hub/builds', 'Builds', 'on' if sec == '/hub/builds' else '') }}{{ tm('/gacha', 'Gacha', 'on' if sec == '/gacha' else '') }}<div class="hb-more"><button type="button" aria-haspopup="true"{% if sec == 'genres' %} class="on"{% endif %}>Genres</button><div class="hb-dd hb-two">{% for g in genreNav %}{% if not g.section and (collections.everything | byGenre(g.slug)).length %}{{ tm('/genre/' + g.slug, g.name) }}{% endif %}{% endfor %}</div></div><div class="hb-more"><button type="button" aria-haspopup="true"{% if sec == 'more' %} class="on"{% endif %}>More</button><div class="hb-dd">{{ tm('/hub', 'All hub pages') }}{% for h in hubTypes %}{% if h.slug not in ['guides', 'codes', 'events', 'builds'] and (collections.hub | byHubType(h.slug)).length %}{{ tm('/hub/' + h.slug, h.name) }}{% endif %}{% endfor %}{{ tm('/features', 'Features') }}{% for g in genreNav %}{% if g.section and (collections.everything | byGenre(g.slug)).length %}{{ tm('/genre/' + g.slug, g.name) }}{% endif %}{% endfor %}</div></div></nav>
@@ -71,9 +70,9 @@
 <a class="hb-i hb-rss" href="{{ '/feed.xml' | rel }}" aria-label="RSS"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 19h.01 M5 12a7 7 0 0 1 7 7 M5 5a14 14 0 0 1 14 14"/></svg></a>
 <label class="hb-m" for="gzMenu"><span class="gz-sr">Menu</span><i></i><i></i></label>
 </div>
-<script>{% include "header.js" %}</script></header>
+</header>
 
-<div class="gz-frame tm-body">
+<div class="fr">
 <aside class="gz-side" aria-label="Side menu">
 <form class="gz-side-search" action="{{ '/search.html' | rel }}" role="search"><label><span class="gz-sr">Search</span><input type="search" name="q" placeholder="Search news, games and guides"></label></form>
 <nav>
@@ -96,26 +95,23 @@
 </details>
 </nav>
 </aside>
-<div class="gz-col">
 <main id="content" class="gz-main">
 {{ content | safe }}
 </main>
-<nav class="hotbar" aria-label="Most read"><b style="clip-path:polygon(0 0,100% 0,calc(100% - 16px) 100%,0 100%)!important"><i>Hot</i></b>{% for x in hotbar %}<a href="{{ x.url | rel }}" style="clip-path:polygon(16px 0,100% 0,{% if loop.last %}100% 100%{% else %}calc(100% - 16px) 100%{% endif %},0 100%)!important"><img src="{{ x.img | rel }}" alt="" width="800" height="216" fetchpriority="low"{% if loop.index > 2 %} loading="lazy"{% endif %}><span>{{ x.title }}</span></a>{% endfor %}</nav>
-</div>
+<nav class="hotbar" aria-label="Most read"><b>Hot</b>{% for x in hotbar %}<a href="{{ x.url | rel }}"><img src="{{ x.img | rel }}" alt="" width="800" height="216" loading="lazy" decoding="async"><span>{{ x.title }}</span></a>{% endfor %}</nav>
 </div>
 
 <footer class="gz-foot">
 <div class="gz-foot-in">
 <div class="gz-foot-brand">{{ logo(44) }}<p>{{ site.tagline }}.</p><div class="gz-foot-social"><a href="{{ site.social.facebook }}" target="_blank" rel="noopener me" aria-label="MaxCrit on Facebook" title="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.1h-3V8.5c0-.9.3-1.5 1.6-1.5h1.6V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H7.9v3.1h2.6V21h3z"/></svg><span>Facebook</span></a><a href="{{ '/feed.xml' | rel }}" aria-label="RSS feed" title="RSS"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 19h.01 M5 12a7 7 0 0 1 7 7 M5 5a14 14 0 0 1 14 14"/></svg><span>RSS</span></a></div></div>
-<nav aria-label="Sections"><h2 class="mono">Sections</h2><a href="{{ '/news.html' | rel }}">Latest news</a><a href="{{ '/features.html' | rel }}">Features</a>{% for t in topicNav %}<a href="{{ ('/' + t.slug + '.html') | rel }}">{{ t.name }}</a>{% endfor %}<a href="{{ '/games.html' | rel }}">Games A–Z</a></nav>
-<nav aria-label="Player Hub"><h2 class="mono">Player Hub</h2><a href="{{ '/hub.html' | rel }}">All hub pages</a>{% for h in hubTypes %}{% if (collections.hub | byHubType(h.slug)).length %}<a href="{{ ('/hub/' + h.slug + '.html') | rel }}">{{ h.name }}</a>{% endif %}{% endfor %}</nav>
-<nav aria-label="About"><h2 class="mono">About</h2><a href="{{ '/about.html' | rel }}">About</a><a href="{{ '/contact.html' | rel }}">Contact</a><a href="{{ site.social.facebook }}" target="_blank" rel="noopener me">Facebook</a><a href="{{ '/feed.xml' | rel }}">RSS</a></nav>
-<nav aria-label="Legal"><h2 class="mono">Legal</h2><a href="{{ '/privacy.html' | rel }}">Privacy policy</a><a href="{{ '/cookies.html' | rel }}">Cookie policy</a><a href="{{ '/terms.html' | rel }}">Terms of use</a><button type="button" class="kx-cookie-open gz-foot-btn">Cookie settings</button></nav>
+<nav aria-label="Sections"><h2 >Sections</h2><a href="{{ '/news.html' | rel }}">Latest news</a><a href="{{ '/features.html' | rel }}">Features</a>{% for t in topicNav %}<a href="{{ ('/' + t.slug + '.html') | rel }}">{{ t.name }}</a>{% endfor %}<a href="{{ '/games.html' | rel }}">Games A–Z</a></nav>
+<nav aria-label="Player Hub"><h2 >Player Hub</h2><a href="{{ '/hub.html' | rel }}">All hub pages</a>{% for h in hubTypes %}{% if (collections.hub | byHubType(h.slug)).length %}<a href="{{ ('/hub/' + h.slug + '.html') | rel }}">{{ h.name }}</a>{% endif %}{% endfor %}</nav>
+<nav aria-label="About"><h2 >About</h2><a href="{{ '/about.html' | rel }}">About</a><a href="{{ '/contact.html' | rel }}">Contact</a><a href="{{ site.social.facebook }}" target="_blank" rel="noopener me">Facebook</a><a href="{{ '/feed.xml' | rel }}">RSS</a></nav>
+<nav aria-label="Legal"><h2 >Legal</h2><a href="{{ '/privacy.html' | rel }}">Privacy policy</a><a href="{{ '/cookies.html' | rel }}">Cookie policy</a><a href="{{ '/terms.html' | rel }}">Terms of use</a><button type="button" class="kx-cookie-open gz-foot-btn">Cookie settings</button></nav>
 </div>
-<div class="gz-foot-bot mono"><span>© 2026 {{ site.name | upper }}</span><span>Images are official press and store material from their rights holders.</span></div>
+<div class="gz-foot-bot"><span>© 2026 {{ site.name | upper }}</span><span>Images are official press and store material from their rights holders.</span></div>
 </footer>
-{% set cs = site.consent %}<div class="kx-consent" id="kxConsent" role="dialog" aria-modal="false" aria-labelledby="kxcT" hidden data-auto="{{ 'y' if (cs.analytics or cs.ads) else '' }}"><div class="nf"><div class="nf-in">
-<p class="kx-cc-t" id="kxcT">Cookie settings</p>
+{% set cs = site.consent %}<div class="kx-consent" id="kxConsent" role="dialog" aria-modal="false" aria-labelledby="kxcT" hidden data-auto="{{ 'y' if (cs.analytics or cs.ads) else '' }}"><div class="kx-cc"><p class="kx-cc-t" id="kxcT">Cookie settings</p>
 {% if cs.analytics or cs.ads %}<p>We would like to use the optional services below. They only run if you agree, and the site works the same either way. Ads have their own privacy choices, explained in the <a href="{{ '/cookies.html' | rel }}">Cookie policy</a>.</p>
 <label class="kx-cc-row"><input type="checkbox" checked disabled><span><b>Strictly necessary</b><small>Remembers this choice. Always on.</small></span></label>
 {% if cs.analytics %}<label class="kx-cc-row"><input type="checkbox" data-cat="analytics"><span><b>Analytics: {{ cs.analytics.name }}</b><small>Helps us {{ cs.analytics.purpose }}.</small></span></label>{% endif %}
@@ -123,10 +119,9 @@
 <div class="kx-cc-btns"><button type="button" class="kx-mbtn" data-cc="reject">Reject all</button><button type="button" class="kx-mbtn" data-cc="save">Save choices</button><button type="button" class="kx-mbtn" data-cc="accept">Accept all</button></div>
 {% else %}<p>MaxCrit uses no analytics, advertising or tracking cookies, so there is nothing to switch on or off. Nothing is stored in your browser. If that ever changes, we will ask here first. More in the <a href="{{ '/cookies.html' | rel }}">Cookie policy</a>.</p>
 <div class="kx-cc-btns"><button type="button" class="kx-mbtn pri" data-cc="close">Got it</button></div>{% endif %}
-</div></div></div>
+</div></div>
 <button class="kx-top" type="button" aria-label="Back to top"><img src="{{ '/assets/img/ui/cat-pink.webp' | rel }}" alt="" width="40" height="40"><span>TOP</span></button>
-<script src="{{ '/assets/js/site.js' | rel }}?v={{ site.build }}" defer></script>
-<script src="{{ '/assets/js/cockpit.js' | rel }}?v={{ site.build }}" defer></script>
+<script src="{{ '/assets/js/rd.js' | rel }}?v={{ 'js/rd.js' | fileHash }}" defer></script>
 {% if banner_tracker %}<script type="module" src="{{ '/assets/js/genshin-banner-hub.js' | rel }}?v={{ site.build }}"></script>{% endif %}
 {% if gaId %}<script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id={{ gaId }}"></script>
 <script type="text/plain" data-consent="analytics">gtag('js',new Date());gtag('config','{{ gaId }}');</script>

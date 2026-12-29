@@ -3,7 +3,7 @@ layout: base.njk
 pagination: { data: games, size: 1, alias: slug }
 permalink: "/games/{{ slug }}.html"
 activeNav: games
-bodyClass: gz-home gp-page
+bodyClass: gp
 eleventyComputed:
   title: "{{ games[slug].name }}: news, patch notes and guides"
   noindex: "{{ '' if (collections.everything | byGame(slug)).length else 'yes' }}"
@@ -11,65 +11,27 @@ eleventyComputed:
   shareImage: "{{ collections.everything | gamePic(slug) }}"
   summary: "{{ (gameFacts[slug].about | sentences160 | gameDesc(games[slug].name)) if gameFacts[slug] else (games[slug].name + ' news, patch notes and guides in one place: the latest updates from ' + games[slug].publisher + ', with links to the official store listings.') }}"
 ---
-{% from "macros.njk" import arr, kick with context %}
-{% set g = games[slug] %}
+{% from "macros.njk" import nc, cards, svg, hero, gameMeta, stores, ad, sh, sr with context %}
+{% set g = games[slug] %}{% set nm = slug | gname(games) %}
 {% set all = collections.everything %}
-{% set mine = all | ownByGame(slug) %}
-{% set ment = all | mentionsGame(slug) %}
-{% set hubp = mine | byHub %}
-{% set news = mine | notHub %}
-{% set gen = all | gameGenre(slug) %}
-{% set gn = genreNav | find('slug', gen) %}
+{% set mine = all | ownByGame(slug) %}{% set ment = all | mentionsGame(slug) %}
+{% set hubp = mine | byHub %}{% set news = mine | notHub %}
+{% set gen = all | gameGenre(slug) %}{% set gn = genreNav | find('slug', gen) %}
 {% set plats = all | gamePlatforms(slug) %}
 {% set art = (news[1] or news[0] or mine[0] or (all | byGame(slug))[0]).data.image if (all | byGame(slug)).length else '' %}
-{% set last = (all | byGame(slug))[0] %}
-{% macro pic(img, w, cls='', lazy=true) %}<img{% if cls %} class="{{ cls }}"{% endif %} src="{{ img | wsrc(w) | rel }}" alt="" width="{{ w }}" height="{{ (w * 9 / 16) | round }}"{% if lazy %} loading="lazy"{% endif %} decoding="async">{% endmacro %}
-
-<section class="gp-hero nf" aria-labelledby="h-game"><div class="nf-in">
-{% if art %}<img class="gp-bg" src="{{ art | wsrc(1600) | rel }}" srcset="{{ art | srcset }}" sizes="(max-width: 700px) 100vw, 1200px" alt="" width="1600" height="900" fetchpriority="high" decoding="async">{% endif %}
-<div class="gp-in">
-<p class="gz-crumbs mono"><a href="{{ '/index.html' | rel }}">Home</a> / <a href="{{ '/games.html' | rel }}">Games A–Z</a> / {{ g.name }}</p>
-<div class="gp-id">{% if not g.noicon %}<img class="gp-ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="{{ g.name }} app icon" width="112" height="112">{% endif %}
-<div><h1 id="h-game">{{ g.name }}</h1><p class="gp-pub">{{ g.publisher }}{% if g.status %} · {{ g.status }}{% endif %}</p></div></div>
-<dl class="gp-facts">{% if gn.name %}<div><dt>Genre</dt><dd><a href="{{ ('/genre/' + gen + '.html') | rel }}">{{ gn.name }}</a></dd></div>{% endif %}{% if plats.length %}<div><dt>Platforms</dt><dd>{% for p in plats %}{{ (platformNav | find('slug', p)).name }}{% if not loop.last %}, {% endif %}{% endfor %}</dd></div>{% endif %}{% if last %}<div><dt>Latest update</dt><dd><time datetime="{{ (last.data.updated_at or last.data.published_at) | isoDate }}">{{ (last.data.updated_at or last.data.published_at) | longDate }}</time></dd></div>{% endif %}</dl>
-<div class="gp-stores mc-stores">{% if g.appstore %}<a href="{{ g.appstore }}" target="_blank" rel="noopener">App Store ↗</a>{% endif %}{% if g.googleplay %}<a href="{{ g.googleplay }}" target="_blank" rel="noopener">Google Play ↗</a>{% endif %}{% if g.official %}<a href="{{ g.official }}" target="_blank" rel="noopener">Official site ↗</a>{% endif %}</div>
-</div></div></section>
-
-{% set nowPanelRaw %}{% set gt = [] %}{% for t in timers | sort(false, false, 'ends') %}{% if t.game == slug %}{% set gt = (gt.push(t), gt) %}{% endif %}{% endfor %}{% set track = [] %}{% for n in hubp %}{% if n.data.hub_type in ['codes', 'events', 'banners', 'patch-trackers'] and (n.data | pd) | checkedWithin(7) %}{% set track = (track.push(n), track) %}{% endif %}{% endfor %}
-{% if gt.length or track.length %}<div class="cc-f nf gp-now gp-now-__POS__"><div class="nf-in"><header class="cc-h"><h2 class="s">Right now in {{ g.name }}</h2></header>
-{% if gt.length %}<ol class="gp-now-t">{% for t in gt %}<li data-end="{{ t.ends }}"><a href="{{ t.url | rel }}"><b>{{ t.label }}</b><small>Ends <time datetime="{{ t.ends }}">{{ t.ends | shortDate }}</time> UTC · <span data-cd></span></small></a></li>{% endfor %}</ol>{% endif %}
-{% for n in track %}{% set ht = hubTypes | find('slug', n.data.hub_type) %}<a class="gp-now-h" href="{{ n.url | rel }}"><b>{{ ht.one }}</b><small>Last checked <time datetime="{{ (n.data | pd) | isoDate }}">{{ (n.data | pd) | longDate }}</time></small></a>{% endfor %}
-</div></div>
-{% endif %}{% endset %}
-{% set nowPanel = nowPanelRaw | replace("__POS__", "d") %}
-<div class="gp-grid">
-<div class="gp-main">
-{# Games with no news yet lead with their Player Hub pages, so the main column is never empty (2026-12-07) #}
-{% set feat = news if news.length else hubp %}{% set flabel = 'news' if news.length else 'guides and trackers' %}
-{% if feat.length %}{% set f = feat[0] %}
-<a class="cc-f cc-fg nf gp-lead" href="{{ f.url | rel }}"><span class="nf-in">{{ pic(f.data.image, 960, 'cc-fbg') }}<span class="cc-tab">Latest {{ g.name }} {{ 'news' if news.length else 'hub page' }}</span><b>{{ f.data.title }}</b><i class="cc-go">{{ arr() }}</i></span></a>
-
-{% endif %}
-{{ nowPanelRaw | replace("__POS__", "m") | safe }}
-{% set fx = gameFacts[slug] %}{% if fx %}
-<section class="cc-f nf gp-about" aria-labelledby="h-about"><div class="nf-in"><header class="cc-h"><h2 id="h-about">About {{ g.name }}</h2></header>
-<p class="gp-about-p">{{ fx.about }}</p>
-<dl class="gp-sheet">{% for r in fx.rows %}<div><dt>{{ r.k }}</dt><dd>{{ r.v }}</dd></div>{% endfor %}</dl>
-<p class="gp-src">Checked <time datetime="{{ fx.checked }}">{{ fx.checked | longDate }}</time> against {% for s in fx.sources %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}.</p>
-</div></section>{% endif %}
-{% if feat.length > 1 %}<section class="cc-news nf gp-list" aria-labelledby="h-gnews"><div class="nf-in"><header class="cc-h"><h2 id="h-gnews">More {{ g.name }} {{ flabel }}</h2></header>
-{% for n in feat %}{% if not loop.first %}<a class="cc-nr" href="{{ n.url | rel }}"><span class="cc-nt">{{ pic(n.data.image, 480) }}</span><span class="cc-nx"><i class="cc-tab">{{ kick(n) }}</i><b>{{ n.data.title }}</b><span class="gp-sum">{{ n.data.summary }}</span><time datetime="{{ (n.data | pd) | isoDate }}">{{ (n.data | pd) | longDate }}</time></span>{{ arr() }}</a>{% endif %}{% endfor %}
-</div></section>{% endif %}
-{% if not news.length and not hubp.length %}<p class="gz-phead-d">{{ g.name }} coverage starts with the roundups listed here.</p>{% endif %}
-</div>
-
-<aside class="gp-side">
-{{ nowPanel | safe }}
-{% if hubp.length %}<div class="cc-f nf"><div class="nf-in"><header class="cc-h"><h2 class="s">Player Hub</h2></header>{% for n in hubp %}<a class="cc-li" href="{{ n.url | rel }}">{{ n.data.title }}</a>{% endfor %}<a class="cc-btn wbtn cy" href="{{ '/hub.html' | rel }}">All hub pages</a></div></div>{% endif %}
-{% if ment.length %}<div class="cc-f nf"><div class="nf-in"><header class="cc-h"><h2 class="s">Also in</h2></header>{% for n in ment | limit(5) %}<a class="cc-li" href="{{ n.url | rel }}">{{ n.data.title }}</a>{% endfor %}</div></div>{% endif %}
-{% set sim = games | gamesInGenre(all, gen, slug) %}{% if sim.length %}<div class="cc-f nf"><div class="nf-in"><header class="cc-h"><h2 class="s">More {{ gn.name }} games</h2></header>{% for s in sim | limit(6) %}<a class="hz-rel mx-rel gp-sim" href="{{ ('/games/' + s + '.html') | rel }}">{% if not games[s].noicon %}<img class="mx-av" src="{{ ('/assets/img/icons/' + s + '.webp') | rel }}" alt="" width="44" height="44" loading="lazy">{% else %}<span class="mx-av mx-ph" aria-hidden="true">{{ games[s].name | truncate(1, true, '') }}</span>{% endif %}<span class="hz-rt"><b class="w">{{ games[s].name }}</b><small>{{ games[s].publisher }}</small></span></a>{% endfor %}<a class="cc-btn" href="{{ ('/genre/' + gen + '.html') | rel }}">All {{ gn.name }} {{ arr() }}</a></div></div>{% endif %}
-</aside>
-</div>
-
+{% set fx = gameFacts[slug] %}
+{% if art %}<header class="hx big">{{ hero(art, '50% 32%', '', slug, pre) }}<div class="hx-t"><p>by {{ g.publisher }}</p><h1>{{ g.name }}</h1>{% if fx %}<p class="ds">{{ fx.about | firstSentence }}</p>{% endif %}{{ gameMeta(slug) }}{{ stores(g) }}</div></header>{% endif %}
+<div class="g2"><div class="lc">
+{% if news.length %}<section class="pn" aria-labelledby="h-gnews">{{ sh('h-gnews', nm, 'news') }}{{ cards(news, pre, 10, 'c3', 'gNews') }}{% if news.length > 10 %}<button type="button" class="btn mo" data-more="gNews" data-step="9">Load more</button>{% endif %}</section>{% endif %}
+{% if news.length + hubp.length > 3 %}{{ ad('ba') }}{% endif %}
+{% if hubp.length %}<section class="pn" aria-labelledby="h-gg">{{ sh('h-gg', nm, 'guides') }}<div class="ro">{% for n in hubp %}<a href="{{ n.url | rel }}"><img src="{{ n.data.image | wsrc(480) | rel }}" alt="" width="132" height="88" loading="lazy" decoding="async"><span><b>{{ n.data.title }}</b><small>Checked {{ (n.data | pd) | longDate }}</small></span></a>{% endfor %}</div></section>{% endif %}
+{% if ment.length %}<section class="pn" aria-labelledby="h-gm">{{ sh('h-gm', 'Also covered', 'in') }}<div class="ro">{% for n in ment | limit(6) %}<a href="{{ n.url | rel }}"><img src="{{ n.data.image | wsrc(480) | rel }}" alt="" width="132" height="88" loading="lazy" decoding="async"><span><b>{{ n.data.title }}</b><small>{{ (n.data | pd) | longDate }}</small></span></a>{% endfor %}</div></section>{% endif %}
+{% if fx %}<section class="pn about" aria-labelledby="h-about">{{ sh('h-about', 'About', 'the game') }}<p>{{ fx.about }}</p><dl>{% for r in fx.rows %}<div><dt>{{ r.k }}</dt><dd>{{ r.v }}</dd></div>{% endfor %}</dl>
+<p class="fsrc">Checked <time datetime="{{ fx.checked }}">{{ fx.checked | longDate }}</time> against {% for s in fx.sources %}<a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a>{% if loop.revindex == 2 %} and {% elif not loop.last %}, {% endif %}{% endfor %}.</p></section>{% endif %}
+</div><aside class="sb"><div class="sx" data-side="{{ '/side.json' | rel }}" data-pre="{{ pre }}" data-self="{{ page.url }}" data-game="{{ slug }}" data-name="{{ nm }}" data-all><section class="bx" data-b="eg" hidden><header><h2>Ending soon</h2></header></section>
+<section class="bx" data-b="codes" hidden><header><h2>Codes</h2><a href="{{ '/hub/codes.html' | rel }}">All codes</a></header></section>
+{% set sim = games | gamesInGenre(all, gen, slug) | iconFirst(games) %}{% if sim.length %}<section class="bx"><header><h2>More {{ (gn.adj or gn.name) | replace(' & management', '') }} games</h2><a href="{{ ('/genre/' + gen + '.html') | rel }}">All</a></header>{% for s in sim | limit(6) %}<a class="gi" href="{{ ('/games/' + s + '.html') | rel }}">{% if not games[s].noicon %}<img src="{{ ('/assets/img/icons/' + s + '.webp') | rel }}" alt="" width="46" height="46" loading="lazy">{% else %}<i></i>{% endif %}<span><b>{{ s | gname(games) }}</b><small>{{ games[s].publisher }}</small></span></a>{% endfor %}</section>{% endif %}
+{{ ad('bx') }}
+<section class="bx lb" data-b="banners" hidden><header><h2>Live banners</h2><a href="{{ '/hub/banners.html' | rel }}">All banners</a></header></section>
+<section class="bx" data-b="free" hidden><header><h2>Codes ending soon</h2><a href="{{ '/hub/codes.html' | rel }}">All codes</a></header></section></div></aside></div>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"VideoGame","@id":"{{ site.url }}{{ page.url }}#game","name":{{ g.name | jsonify | safe }},"url":"{{ site.url }}{{ page.url }}"{% if gameFacts[slug] %},"description":{{ gameFacts[slug].about | jsonify | safe }}{% endif %}{% if g.publisher %},"publisher":{"@type":"Organization","name":{{ g.publisher | jsonify | safe }}}{% endif %}{% if gn.name %},"genre":{{ gn.name | jsonify | safe }}{% endif %}{% if plats.length %},"gamePlatform":[{% for p in plats %}{{ (platformNav | find('slug', p)).name | jsonify | safe }}{% if not loop.last %},{% endif %}{% endfor %}]{% endif %}{% if art %},"image":"{{ site.url }}{{ art }}"{% endif %}{% set same = [g.official, g.appstore, g.googleplay] | select %},"sameAs":{{ same | list | jsonify | safe }}},{"@type":"CollectionPage","url":"{{ site.url }}{{ page.url }}","name":{{ title | unent | jsonify | safe }},"about":{"@id":"{{ site.url }}{{ page.url }}#game"},"mainEntity":{"@type":"ItemList","itemListElement":[{% for n in all | byGame(slug) %}{"@type":"ListItem","position":{{ loop.index }},"url":"{{ site.url }}{{ n.url }}","name":{{ n.data.title | jsonify | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"Games A–Z","item":"{{ site.url }}/games.html"},{"@type":"ListItem","position":3,"name":{{ g.name | jsonify | safe }}}]}]}</script>
-<script>(function(){function f(ms){var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);return d>0?d+'d '+h+'h left':h>0?h+'h '+m+'m left':m+'m left'}function t(){var n=Date.now(),any=false;document.querySelectorAll('.gp-now-t li').forEach(function(li){var ms=Date.parse(li.dataset.end)-n;if(ms<=0){li.hidden=true;return}any=true;li.querySelector('[data-cd]').textContent=f(ms)});document.querySelectorAll('.gp-now-t').forEach(function(l){l.hidden=!any})}t();setInterval(t,60000)})()</script>

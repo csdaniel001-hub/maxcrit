@@ -1,0 +1,6 @@
+---
+permalink: /more.json
+eleventyExcludeFromCollections: true
+---
+{# Older stories for "Load more" on the homepage: u url, t title, s summary, i picture, g game, k icon, d date #}
+[{% for n in collections.news | limit(130) %}{% if loop.index > 12 %}{% set g = n.data | storyGame(games) %}{"u":{{ (n.url | replace("/", "", 1) | replace(".html", "")) | jsonify | safe }},"t":{{ n.data.title | unent | jsonify | safe }},"s":{{ n.data.summary | unent | jsonify | safe }},"i":{{ (n.data.image | wsrc(480) | replace("/", "", 1)) | jsonify | safe }},"g":{{ (g | gname(games)) | jsonify | safe }},"k":{{ (g if (g and not games[g].noicon) else '') | jsonify | safe }},"d":"{{ n.data.published_at | longDate }}"}{% if not loop.last %},{% endif %}{% endif %}{% endfor %}]

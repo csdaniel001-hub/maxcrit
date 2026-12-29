@@ -15,6 +15,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/59/c2/14
 image_source: "https://apps.apple.com/us/app/free-fire-x-naruto-shippuden/id1300146617"
 image_credit: "Garena"
 image_alt: "Kelly in Free Fire's winter key art"
+lead: true
 image_status: "approved"
 published_at: "2026-12-29T10:04:06Z"
 ---

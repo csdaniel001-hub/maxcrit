@@ -1,0 +1,10 @@
+# "Games to try" slider on the homepage: only games people can play today (Daniel, 2026-12-29). Art in src/assets/img/slider/<game>-1900|-800|-120|-face.webp.
+# x: how far the art sits to the right on wide screens (%), pos: object-position. Platforms: only what the official source confirms.
+# Art sources: Silver Palace (our approved cover, Elementa); the others are Steam library art from the publishers' own store pages:
+# Warframe 230410 (Digital Extremes), REPLACED 1663850 (Sad Cat Studios / Atari), Persona5: The Phantom X 3061570 (SEGA / ATLUS), MY HERO ULTRA RUMBLE 1607250 (Bandai Namco), Where Winds Meet 3564740 (NetEase).
+- { game: silver-palace, name: "Silver Palace", why: "Play a once-famous detective in the fairy-tale city of Silvernia.", genre: "Detective RPG", phone: "iOS, Android", when: "Out since December 14", x: 15, pos: "50% 12%" }
+- { game: replaced, name: "REPLACED", why: "A cyberpunk action platformer in moody pixel art. Best with headphones on.", genre: "Action platformer", phone: "Android", pc: true, when: "Out now", x: 8, pos: "72% 30%" }
+- { game: persona-5-the-phantom-x, name: "Persona5: The Phantom X", why: "Student by day, Phantom Thief after school, with a new hero in the lead.", genre: "Turn-based RPG", phone: "iOS, Android", pc: true, when: "Out now", x: 22, pos: "30% 30%" }
+- { game: warframe, name: "Warframe", why: "Wear a bio-metal suit with its own powers and fight across the solar system, alone or with friends.", genre: "Action shooter", phone: "iOS, Android", pc: true, when: "Out now", x: 14, pos: "50% 30%" }
+- { game: my-hero-ultra-rumble-mobile, name: "My Hero Ultra Rumble Mobile", why: "A 24-player battle royale with the My Hero Academia cast, now on your phone.", genre: "Battle royale", phone: "iOS, Android", when: "Out since December 4", x: 0, pos: "76% 30%" }
+- { game: where-winds-meet, name: "Where Winds Meet", why: "Go from village wanderer to sword master in an open world set in ancient China.", genre: "Open-world RPG", phone: "Mobile", pc: true, console: "PS5", when: "Out now", x: 10, pos: "56% 40%" }

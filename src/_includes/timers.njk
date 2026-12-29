@@ -1,13 +1,3 @@
-{%- set tlist = timers | sort(false, false, 'ends') -%}
-<section class="mc-timers" data-max="{{ timersMax or 6 }}" aria-labelledby="h-timers">
-<header class="hz-sh mt-h"><p class="kl">Ticking down</p><h2 id="h-timers">Events ending <em>soon</em></h2></header>
-<ol class="mt-list">{% for t in tlist %}{% set g = games[t.game] %}
-<li class="mt-it mt-{{ t.kind }}" data-end="{{ t.ends }}"><a href="{{ t.url | rel }}">
-{% if g and not g.noicon %}<img class="mt-ic" src="{{ ('/assets/img/icons/' + t.game + '.webp') | rel }}" alt="" width="40" height="40" loading="lazy">{% else %}<span class="mt-ic mt-ph" aria-hidden="true">{{ (g.name if g else t.label) | truncate(1, true, '') }}</span>{% endif %}
-<span class="mt-tx"><b>{{ t.label }}</b><small>{{ g.name if g else '' }}{% if t.note %} · {{ t.note }}{% endif %}</small></span>
-<span class="mt-left"><span class="mt-cd" data-cd>{{ t.ends | shortDate }}</span><span class="mt-bar"><i></i></span></span>
-</a></li>{% endfor %}</ol>
-</section>
-<script>(function(){var W=14*864e5,MAX=+document.querySelector(".mc-timers").dataset.max;function fmt(ms){var d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),m=Math.floor(ms%36e5/6e4);return d>0?d+'d '+h+'h left':h>0?h+'h '+m+'m left':m+'m left'}
-function tick(){var now=Date.now(),shown=0;document.querySelectorAll('.mc-timers .mt-it').forEach(function(li){var ms=Date.parse(li.dataset.end)-now;if(ms<=0||shown>=MAX){li.hidden=true;return}shown++;li.hidden=false;li.querySelector('[data-cd]').textContent=fmt(ms);li.querySelector('.mt-bar i').style.width=Math.max(4,Math.min(100,ms/W*100))+'%';li.classList.toggle('mt-urgent',ms<864e5)});var s=document.querySelector('.mc-timers');if(s)s.hidden=shown===0}
-tick();setInterval(tick,30000)})()</script>
+{%- set tlist = timers | live -%}{%- set tmax = timersMax or 6 -%}
+<section class="ev" data-max="{{ tmax }}" aria-labelledby="h-timers">{% from "macros.njk" import sh, ico with context %}{{ sh('h-timers', 'Events ending', 'soon', '' if ownPage else '/hub/events.html', 'All events', 'Ticking down') }}
+<ol>{% for t in tlist | limit(tmax + 8) %}{% set n = collections.everything | byUrl(t.url) %}<li data-end="{{ t.ends }}"{% if loop.index > tmax %} hidden{% endif %}><a href="{{ t.url | rel }}">{% set im = n.data.image if n else (collections.everything | gamePic(t.game)) %}{% if im %}<img class="ev-p" src="{{ im | wsrc(480) | rel }}" srcset="{{ im | thumbset([480, 960]) }}" sizes="(max-width: 1000px) 138px, 400px" alt="" width="480" height="270" loading="lazy" decoding="async">{% endif %}{{ ico(t.game, pre) }}<span class="cl"><small>{{ t.game | gname(games) }}</small><strong data-cd>{{ t.ends | shortDate }}</strong><b>{{ t.label | eventLabel(t.game, games) }}</b></span></a></li>{% endfor %}</ol></section>

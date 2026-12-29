@@ -1,55 +1,43 @@
 ---
 layout: base.njk
-bodyClass: gz-art
+bodyClass: art
 ---
-{% from "macros.njk" import tc, getgame, arr with context %}
+{% from "macros.njk" import nc, cards, svg, hero, gameMeta, stores, ad, sh with context %}
 {% set body = content | anchors %}
 {% set tocItems = content | toc %}
 {% set isHub = hub_type %}
 {% set ht = hubTypes | find('slug', hub_type) %}
-<article class="gz-article article ar{% if isHub %} is-hub{% endif %}">
 {% set gn = (genreNav | find('slug', genres[0])) if (genres and genres.length) else null %}
-{% set tn = (topicNav | find('slug', topics[0])) if (topics and topics.length) else null %}
-{% set lead = (titles[0] if titles and titles.length else '') %}
-{% set tabw = 300 if isHub else 260 %}
-<p class="gz-crumbs mono ar-crumbs"><a href="{{ '/index.html' | rel }}">Home</a> / {% if isHub %}<a href="{{ '/hub.html' | rel }}">Player Hub</a> / <a href="{{ ('/hub/' + hub_type + '.html') | rel }}">{{ ht.name }}</a>{% else %}<a href="{{ '/news.html' | rel }}">News</a>{% endif %}{% for gs in genres or [] %} / <a href="{{ ('/genre/' + gs + '.html') | rel }}">{{ (genreNav | find('slug', gs)).name }}</a>{% endfor %}{% for t in topics or [] %} / <a href="{{ ('/' + t + '.html') | rel }}">{{ (topicNav | find('slug', t)).name }}</a>{% endfor %}</p>
-<header class="axh no-go" style="--tw:{{ tabw }}px">
-<nav class="axh-tab" aria-label="Breadcrumb"><span class="axh-tin"><span class="axh-home mono">{% if isHub %}Last checked{% else %}Published{% endif %}</span><time class="axh-date mono" datetime="{{ (updated_at or published_at) | isoDate }}">{{ (updated_at or published_at) | longDate }}</time></span></nav>
-<div class="axh-panel"><div class="axh-in">
-<div class="axh-l">
-<h1 class="axh-t">{{ title }}</h1>
-<p class="axh-s">{{ summary }}</p>
-<div class="axh-row">
-<button type="button" class="axh-ib axh-share"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><span>Share</span></button>
-<a class="axh-ib axh-fb" href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url + (page.url | replace('.html', ''))) | urlencode }}" target="_blank" rel="noopener" aria-label="Share on Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3.1h-3V8.5c0-.9.3-1.5 1.6-1.5h1.6V4.2c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.3H7.9v3.1h2.6V21h3z"/></svg><span>Facebook</span></a>
-<button type="button" class="axh-ib axh-copy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg><span>Copy link</span></button>
-<a class="axh-ib" href="#h-src"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v14M6 12l6 6 6-6"/></svg><span>Sources</span></a>
-<span class="axh-meta mono">{% if platforms and platforms.length %}<span>{% for p in platforms %}{{ (platformNav | find('slug', p)).name }}{% if not loop.last %} · {% endif %}{% endfor %}</span>{% endif %}<small>Image: {{ image_credit }} · <a href="{{ image_source }}" target="_blank" rel="noopener">source ↗</a></small></span>
-</div>
-</div>
-<figure class="axh-r"><img src="{{ image | wsrc(960) | rel }}" srcset="{{ image | srcset }}" sizes="(max-width: 760px) 100vw, 720px" width="1600" height="900" alt="{{ image_alt or title }}" style="object-position:{{ image_pos or '50% 50%' }}" fetchpriority="high" decoding="async"></figure>
-</div></div>
-</header>
-<div class="gz-agrid">
-<div class="gz-abody">
-{% if tldr %}<div class="gz-tldr"><h2>Key points</h2><ul>{% for t in tldr %}<li>{{ t | safe }}</li>{% endfor %}</ul></div>{% endif %}
+{% set mainGame = { titles: titles, title: title } | storyGame(games) %}
+{% set shownAt = (updated_at or published_at) if isHub else published_at %}
+<article class="ar">
+<header class="hx">{{ hero(image, image_pos, image_alt or title, mainGame, pre) }}<div class="hx-t">
+<p>{% if mainGame %}<a href="{{ ('/games/' + mainGame + '.html') | rel }}">{{ mainGame | gname(games) }}</a>{% elif gn.name %}<a href="{{ ('/genre/' + gn.slug + '.html') | rel }}">{{ gn.name }}</a>{% else %}<a href="{{ '/news.html' | rel }}">News</a>{% endif %}{% if isHub %} {{ ht.one | lower }}, checked{% elif type == 'feature' %} feature,{% else %} news,{% endif %} <time datetime="{{ shownAt | isoDate }}">{{ shownAt | longDate }}</time></p>
+<h1>{{ title }}</h1><p class="ds">{{ summary }}</p>
+<div class="sb-b"><button type="button" class="js-copy">{{ svg('<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>', 18) }}<span>Copy link</span></button><a href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url + (page.url | replace('.html', ''))) | urlencode }}" target="_blank" rel="noopener">{{ svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.600 13.500l6.800 4M15.400 6.500l-6.800 4"/>', 18) }}<span>Share on Facebook</span></a></div>
+</div></header>
+<div class="g2"><div class="pn body">
+{% if tldr %}<div class="kp"><h2>Key points</h2><ul>{% for t in tldr %}<li>{{ t | safe }}</li>{% endfor %}</ul></div>{% endif %}
+{% if tocItems.length > 3 %}<details class="tm"><summary>On this page</summary>{% for t in tocItems %}<a href="#{{ t.id }}">{{ t.text }}</a>{% endfor %}</details>{% endif %}
 <div class="gz-prose">{{ body | safe }}</div>
-{% if faq %}<section class="gz-faq" id="faq"><h2>FAQ</h2>{% for q in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | safe }}</div></details>{% endfor %}</section>{% endif %}
-<section class="gz-src" aria-labelledby="h-src"><h2 id="h-src" class="mono">Sources</h2><ol>{% for s in sources %}{% if sources.length > 12 and loop.index == 7 %}</ol><details class="gz-srcm"><summary>{{ sources.length - 6 }} more sources</summary><ol start="7">{% endif %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }} ↗</a><span class="mono">{% if s.primary %}primary{% else %}supporting{% endif %}</span></li>{% endfor %}</ol>{% if sources.length > 12 %}</details>{% endif %}</section>
-{% set head = page.url | pick(['moon-fox','shrine-girl','cat-boy','aqua-girl','baby-dragon','sakura','blossom','crystal','flame']) %}<div class="kx-end"><img class="kx-cat kx-endh" src="{{ ('/assets/img/chars/head-' + head + '.webp') | rel }}" alt="" width="{{ chars['head-' + head][0] }}" height="{{ chars['head-' + head][1] }}" loading="lazy"><p><b>That's the whole story.</b> Want more? <a href="{{ ('/hub.html' if isHub else '/news.html') | rel }}">{% if isHub %}See the Player Hub{% else %}See the latest news{% endif %}</a></p></div>
+{% if faq %}<section class="faq" id="faq"><h2>FAQ</h2>{% for q in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q.q }}</summary><div>{{ q.a | safe }}</div></details>{% endfor %}</section>{% endif %}
+<section class="src" aria-labelledby="h-src"><h2 id="h-src">{{ 'Source' if sources.length == 1 else 'Sources' }}</h2><ul>{% for s in sources %}{% if sources.length > 12 and loop.index == 7 %}</ul><details><summary>{{ sources.length - 6 }} more sources</summary><ul>{% endif %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a></li>{% endfor %}</ul>{% if sources.length > 12 %}</details>{% endif %}
+<p>Image: {{ image_credit }} (<a href="{{ image_source }}" target="_blank" rel="noopener">source</a>)</p></section>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="{{ '/index.html' | rel }}">Home</a>{% if isHub %}<a href="{{ '/hub.html' | rel }}">Player Hub</a><a href="{{ ('/hub/' + hub_type + '.html') | rel }}">{{ ht.name }}</a>{% else %}<a href="{{ '/news.html' | rel }}">News</a>{% endif %}{% for gs in genres or [] %}<a href="{{ ('/genre/' + gs + '.html') | rel }}">{{ (genreNav | find('slug', gs)).name }}</a>{% endfor %}{% for t in topics or [] %}<a href="{{ ('/' + t + '.html') | rel }}">{{ (topicNav | find('slug', t)).name }}</a>{% endfor %}</nav>
 </div>
-<aside class="gz-arail">
-{% if (titles or []).length > 2 %}<div class="gz-box"><div class="gz-box-h"><h2>Games in this article</h2></div>
-<ul class="mc-gamelist">{% for slug in titles %}{% set g = games[slug] %}{% if g %}<li><a href="{{ ('/games/' + slug + '.html') | relp(pre) }}">{{ g.name }}{{ arr() }}</a><span>{{ g.publisher }}</span></li>{% endif %}{% endfor %}</ul></div>
-{% else %}{% for slug in titles or [] %}{{ getgame(slug, pre) }}{% endfor %}{% endif %}
-{% if (titles or []).length and titles.length <= 2 and games[titles[0]] %}<section class="eg" hidden data-eg="{{ titles[0] }}" data-src="{{ '/timers.json' | rel }}" data-pre="{{ pre }}" data-name="{{ games[titles[0]].name }}"><h2>Ending soon in {{ 'NIKKE' if titles[0] == 'nikke' else games[titles[0]].name }}</h2><ol></ol></section>{% endif %}
-{% if tocItems.length > 1 %}<nav class="gz-toc" aria-label="Contents"><h2 class="mono">Contents</h2><ol>{% for t in tocItems %}<li><a href="#{{ t.id }}">{{ t.text }}</a></li>{% endfor %}</ol></nav>{% endif %}
-{# Latest news is loaded from /latest.json (lib: site.js) so publishing news doesn't rewrite every article page (2026-11-26). #}<section class="cc-news nf ar-latest" aria-labelledby="h-arl" data-latest="{{ '/latest.json' | rel }}" data-pre="{{ pre }}" data-self="{{ page.url }}"><div class="nf-in"><header class="cc-h"><h2 id="h-arl">Latest news</h2><a class="hz-link" href="{{ '/news.html' | rel }}">All</a></header><div class="ar-latest-list"><a class="cc-nr ar-latest-fb" href="{{ '/news.html' | rel }}"><span class="cc-nx"><b>See the latest mobile gaming news</b></span></a></div></div></section>
-</aside>
-</div>
-</article>
+<aside class="sb">
+{% if (titles or []).length > 2 %}<section class="bx"><header><h2>Games in this story</h2></header>{% for slug in titles %}{% set g = games[slug] %}{% if g %}<a class="gi" href="{{ ('/games/' + slug + '.html') | rel }}">{% if not g.noicon %}<img src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="46" height="46" loading="lazy">{% else %}<i></i>{% endif %}<span><b>{{ slug | gname(games) }}</b><small>{{ g.publisher }}</small></span></a>{% endif %}{% endfor %}</section>
+{% else %}{% for slug in titles or [] %}{% set g = games[slug] %}{% if g %}<section class="bx gm{% if g.noicon %} no{% endif %}"><img class="cv" src="{{ image | wsrc(480) | rel }}" alt="" width="480" height="270" loading="lazy" decoding="async">{% if not g.noicon %}<img class="ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="76" height="76" loading="lazy">{% endif %}<h2><a class="gz-rtitle kx-gt" href="{{ ('/games/' + slug + '.html') | relp(pre) }}"><span>{{ g.name }}</span></a></h2><p>by {{ g.publisher }}</p>{{ gameMeta(slug) }}{{ stores(g) }}<a class="gl" href="{{ ('/games/' + slug + '.html') | rel }}">All {{ slug | gname(games) }} news and guides</a></section>{% endif %}{% endfor %}{% endif %}
+{% if tocItems.length > 1 %}<nav class="bx toc" aria-label="Contents"><h2>{{ 'In this guide' if hub_type == 'guides' else 'On this page' }}</h2>{% for t in tocItems %}<a href="#{{ t.id }}">{{ t.text }}</a>{% endfor %}</nav>{% endif %}
+{# Boxes with a clock are filled by rd.js from side.json and latest.json, so publishing news doesn't rewrite every article page #}
+<div class="sx" data-side="{{ '/side.json' | rel }}" data-latest="{{ '/latest.json' | rel }}" data-pre="{{ pre }}" data-self="{{ page.url }}" data-game="{{ mainGame }}" data-name="{{ mainGame | gname(games) }}"{% if hub_type == 'codes' %} data-nocodes{% endif %}><section class="bx" data-b="eg" hidden><header><h2>Ending soon in {{ mainGame | gname(games) }}</h2></header></section>
+<section class="bx" data-b="codes" hidden><header><h2>Codes</h2><a href="{{ '/hub/codes.html' | rel }}">All codes</a></header></section>
+<section class="bx" data-b="latest"><header><h2>Latest news</h2><a href="{{ '/news.html' | rel }}">All news</a></header></section>
+{{ ad('bx') }}
+<section class="bx lb" data-b="banners" hidden><header><h2>Live banners</h2><a href="{{ '/hub/banners.html' | rel }}">All banners</a></header></section>
+<section class="bx" data-b="free" hidden><header><h2>Codes ending soon</h2><a href="{{ '/hub/codes.html' | rel }}">All codes</a></header></section></div>
+</aside></div></article>
 {% set more = (collections.hub if isHub else collections.news) | relatedStable(page.url, titles, genres, published_at, 4) %}
-{% if more.length %}<section class="gz-rovat gz-amore" aria-labelledby="h-more"><header class="gz-h"><h2 id="h-more">{% if isHub %}More from the Player Hub{% else %}Related news{% endif %}</h2><a class="gz-more mono" href="{{ ('/hub.html' if isHub else '/news.html') | rel }}">See all {{ arr() }}</a></header>
-<div class="gz-cgrid">{% for n in more %}{{ tc(n, pre) }}{% endfor %}</div></section>{% endif %}
+{% if more.length %}<section class="pn rel" aria-labelledby="h-more">{{ sh('h-more', 'More', 'to read', '/hub.html' if isHub else '/news.html', 'Player hub' if isHub else 'All news') }}<ol class="cg flat">{% for n in more %}<li>{{ nc(n, pre) }}</li>{% endfor %}</ol></section>{% endif %}
 {% set gname = (games[titles[0]].name if (titles and games[titles[0]]) else '') %}<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"{% if isHub %}Article{% else %}NewsArticle{% endif %}","@id":"{{ site.url }}{{ page.url }}#article","mainEntityOfPage":"{{ site.url }}{{ page.url }}","headline":{{ title | jsonify | safe }},"alternativeHeadline":{{ (seo_title or title) | jsonify | safe }},"description":{{ summary | jsonify | safe }},"inLanguage":"en","datePublished":"{{ published_at | isoDate }}","dateModified":"{{ (updated_at or published_at) | isoDate }}","author":{"@type":"Organization","name":"{{ site.name }}","url":"{{ site.url }}/about.html"},"publisher":{"@type":"Organization","@id":"{{ site.url }}/#org","name":"{{ site.name }}","url":"{{ site.url }}/","sameAs":["{{ site.social.facebook }}"],"logo":{"@type":"ImageObject","url":"{{ site.url }}/assets/img/share/logo.png","width":512,"height":512}},"image":{"@type":"ImageObject","url":"{{ site.url }}{{ image }}","width":1600,"height":900,"caption":{{ (image_alt or title) | jsonify | safe }},"creditText":{{ (image_credit or '') | jsonify | safe }}},"wordCount":{{ content | wordcount }}{% if keyword %},"keywords":{{ keyword | jsonify | safe }}{% endif %}{% if genres and genres[0] %},"articleSection":{{ (genreNav | find('slug', genres[0])).name | jsonify | safe }}{% endif %}{% if titles and titles.length %},"about":[{% for t in titles %}{% if games[t] %}{"@type":"VideoGame","name":{{ games[t].name | jsonify | safe }},"url":"{{ site.url }}/games/{{ t }}.html"{% if games[t].publisher %},"publisher":{"@type":"Organization","name":{{ games[t].publisher | jsonify | safe }}}{% endif %}}{% if not loop.last %},{% endif %}{% endif %}{% endfor %}]{% endif %},"citation":[{% for s in sources %}{"@type":"CreativeWork","name":{{ s.title | jsonify | safe }},"url":{{ s.url | jsonify | safe }}}{% if not loop.last %},{% endif %}{% endfor %}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"}{% set bc = 1 %}{% if isHub %}{% set bc = bc + 1 %},{"@type":"ListItem","position":{{ bc }},"name":"Player Hub","item":"{{ site.url }}/hub"}{% set bc = bc + 1 %},{"@type":"ListItem","position":{{ bc }},"name":{{ ht.name | jsonify | safe }},"item":"{{ site.url }}/hub/{{ hub_type }}"}{% else %}{% set bc = bc + 1 %},{"@type":"ListItem","position":{{ bc }},"name":"News","item":"{{ site.url }}/news"}{% endif %}{% for gs in genres or [] %}{% set bc = bc + 1 %},{"@type":"ListItem","position":{{ bc }},"name":{{ (genreNav | find('slug', gs)).name | jsonify | safe }},"item":"{{ site.url }}/genre/{{ gs }}"}{% endfor %}{% for t in topics or [] %}{% set bc = bc + 1 %},{"@type":"ListItem","position":{{ bc }},"name":{{ (topicNav | find('slug', t)).name | jsonify | safe }},"item":"{{ site.url }}/{{ t }}"}{% endfor %}{% set bc = bc + 1 %},{"@type":"ListItem","position":{{ bc }},"name":{{ title | jsonify | safe }}}]}]}</script>
 {% if faq %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for q in faq %}{"@type":"Question","name":{{ q.q | jsonify | safe }},"acceptedAnswer":{"@type":"Answer","text":{{ q.a | striptags | jsonify | safe }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>{% endif %}

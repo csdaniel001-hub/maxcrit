@@ -40,6 +40,7 @@ image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c1/a4/6c/
 image_source: https://apps.apple.com/us/app/abyss-expedition-roguelike/id6811085449
 image_credit: SONGI STORE
 image_alt: Official Abyss Expedition App Store screenshot showing a loot board with covered slots and the rarity tiers already drawn
+image_zoom: "92% 42%"
 image_status: candidate
 ---
 
