@@ -91,7 +91,7 @@ The US$1.99 ticket is mainly about distance. It cuts hatch distance to a quarter
 
 ### New Year's 2027 (December 29 to January 4)
 
-The event brings branching Timed Research with three paths, built on Curveballs, spinning PokéStops or catching with Berries, and paying out XP, Stardust, Rare Candy and Rare Candy XL by January 4 at 8:00 p.m. Abra, Aipom and Popplio have a better Shiny chance from research, 2 km Eggs hold 18 baby Pokémon, and two avatar tops are free in the shop.
+The event brings branching Timed Research with three paths (our guide helps you [choose between Abra, Aipom and Popplio](/hub/guides/pokemon-go-new-years-2027-abra-aipom-popplio-which-path.html)), built on Curveballs, spinning PokéStops or catching with Berries, and paying out XP, Stardust, Rare Candy and Rare Candy XL by January 4 at 8:00 p.m. Abra, Aipom and Popplio have a better Shiny chance from research, 2 km Eggs hold 18 baby Pokémon, and two avatar tops are free in the shop.
 
 The bigger change has no announced end date. From December 29 at 10:00 a.m. PST the guaranteed Lucky trade limit goes from 45 to 55, and Pokémon that have sat in your storage since 2021 or earlier become Lucky when traded until you reach it. That is a global time: in Budapest the event itself starts at 10:00 a.m. on December 29, but the trade limit only rises at 7:00 p.m., nine hours later. Our [Lucky trade story](/news/pokemon-go-new-years-2027-lucky-trade-limit-55.html) explains how the limit works.
 
