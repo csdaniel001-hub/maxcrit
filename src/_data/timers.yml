@@ -195,3 +195,4 @@
 - { label: "Sword of Convallaria: Perlevit debut summon ends", game: sword-of-convallaria, ends: "2027-01-01T03:59:00Z", url: "/hub/banners/gacha-banners-zzz-endfield-nikke-arknights-reverse-1999.html", kind: banner }
 - { label: "StarSavior: Roberta banner ends", game: starsavior, ends: "2027-01-06T19:00:00Z", url: "/hub/banners/starsavior-banners.html", kind: banner }
 - { label: "Etheria: Restart: Getsu Rin banner ends", game: etheria-restart, ends: "2027-01-27T07:59:00Z", url: "/hub/banners/gacha-banners-zzz-endfield-nikke-arknights-reverse-1999.html", kind: banner }
+- { label: "Clash Royale: free Pass Royale claim ends", game: clash-royale, ends: "2027-01-03T22:00:00Z", url: "/news/clash-royale-free-pass-royale-december-claim-january-3.html", kind: claim }
