@@ -231,6 +231,8 @@ a.mo{width:max-content;padding:0 30px}
 .gg a{display:block;text-align:center;font:500 16px/1.18 var(--s);color:var(--n)}.gg img{width:84px;height:84px;margin:0 auto 9px;border-radius:20px;object-fit:cover;transition:transform .18s}.gg a:hover img{transform:translateY(-4px)}
 .gnl{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;margin-top:30px}.gnl a{font:600 23px/1.2 var(--c);letter-spacing:.02em;text-transform:uppercase;color:var(--mu)}.gnl a:hover,.gnl .on{color:var(--n)}
 
+/* room between "Load more" and the ad under it, so nobody taps the ad by mistake */
+.news+.ad{margin-top:24px}
 /* ---- release calendar ---- */
 .rc{--k:var(--bg)}.rc ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 16px;list-style:none}.rc .w2{grid-column:span 2}.rc .w3{grid-column:1/-1}
 .rc a,.rcs a{position:relative;display:block;color:var(--n)}

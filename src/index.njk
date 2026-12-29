@@ -27,6 +27,7 @@ bodyClass: home
 <div class="tabs" data-for="gzAll"><button type="button" class="on" data-f="all">All</button>{% for g in genreNav %}{% if (feed | byGenre(g.slug)).length %}<button type="button" data-f="{{ g.slug }}">{{ g.name }}</button>{% endif %}{% endfor %}</div>
 {{ cards(feed, pre, 9, '', 'gzAll') }}
 <button type="button" class="btn mo" data-more="gzAll" data-step="8">Load more</button></section>
+{{ ad('ba') }}
 {# Next releases: src/_data/releases.yml, rd.js hides the days that have passed #}
 {% set nxt = releases | relDated | limit(8) %}{% if nxt.length > 2 %}<section class="pn rcs" aria-labelledby="h-rel">{{ sh('h-rel', 'Release', 'calendar', '/releases.html', 'Every date', 'New games on the way') }}
 <ol>{% for r in nxt %}<li data-day="{{ r.day }}"{% if loop.index > 5 %} class="x"{% endif %}>{{ rel(r, pre, 'mo') }}</li>{% endfor %}</ol></section>{% endif %}
