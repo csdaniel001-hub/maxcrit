@@ -149,6 +149,23 @@ export default function (eleventyConfig) {
   // Homepage pictures: a story with lead: true opens Latest news while it is among the newest nine; image_zoom marks art with a wide empty side, shown last in Features
   eleventyConfig.addFilter("leadFirst", (arr) => { const i = (arr || []).slice(0, 9).findIndex((n) => n.data.lead); return i > 0 ? [arr[i], ...arr.slice(0, i), ...arr.slice(i + 1)] : arr; });
   eleventyConfig.addFilter("wideLast", (arr) => [...(arr || [])].sort((a, b) => (a.data.image_zoom ? 1 : 0) - (b.data.image_zoom ? 1 : 0)));
+  // Release calendar (src/_data/releases.yml). A day counts as passed once it is over everywhere (UTC-12)
+  const relDay = (r) => new Date(r.date || r.sort).toISOString().slice(0, 10);
+  const relOpen = (l) => { const t = new Date(Date.now() - 12 * 36e5).toISOString().slice(0, 10); return (l || []).filter((r) => relDay(r) >= t).sort((a, b) => relDay(a).localeCompare(relDay(b))); };
+  eleventyConfig.addFilter("relDated", (l) => relOpen(l).filter((r) => r.date).map((r) => ({ ...r, day: relDay(r) })));
+  eleventyConfig.addFilter("relLater", (l) => relOpen(l).filter((r) => !r.date));
+  // Months with their games. w: columns of three a tile takes, so that every row is full
+  eleventyConfig.addFilter("relMonths", (l) => {
+    const m = new Map();
+    for (const r of relOpen(l).filter((r) => r.date)) { const k = relDay(r).slice(0, 7); if (!m.has(k)) m.set(k, []); m.get(k).push({ ...r, day: relDay(r), w: 1 }); }
+    return [...m].map(([k, items]) => {
+      let two = (3 - (items.length % 3)) % 3;
+      if (items.length === 1) items[0].w = 3;
+      else for (let i = 0; i < items.length;) { const left = items.length - i, pair = two && (left <= two * 2 || items[i].big || items[i + 1]?.big); if (pair) { (items[i + 1]?.big ? items[i + 1] : items[i]).w = 2; two--; i += 2; } else i += 3; }
+      const d = new Date(k + "-15"); return { key: k, name: d.toLocaleDateString("en-US", { month: "long", timeZone: "UTC" }), year: k.slice(0, 4), items };
+    });
+  });
+  eleventyConfig.addFilter("dayPart", (s, p) => new Date(s).toLocaleDateString("en-US", { timeZone: "UTC", ...(p === "d" ? { day: "numeric" } : p === "m" ? { month: "short" } : { weekday: "long" }) }));
   eleventyConfig.addFilter("firstSentence", (t) => (String(t || "").match(/^.*?[.!?](?=\s|$)/s) || [t])[0]);
   // Best picture for a game tile: newest piece about that game alone, not a multi-game roundup
   eleventyConfig.addFilter("gamePic", (arr, g) => { const l = (arr || []).filter((n) => (n.data.titles || []).includes(g) && n.data.image); const solo = l.find((n) => !n.data.roundup && (n.data.titles || []).length <= 2); return (solo || l[0] || {}).data?.image; });

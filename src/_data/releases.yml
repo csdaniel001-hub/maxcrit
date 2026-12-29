@@ -1,0 +1,29 @@
+# Release calendar (/releases.html and the homepage strip).
+# Only dates a publisher or a store page gives. date: the day; no date yet: when (words) and sort (YYYY-MM-DD, for the order only).
+# store: true = the day comes from the App Store pre-order page, not from the publisher. Leave out store dates the publisher calls a placeholder.
+# big: true asks for a wide picture. A dated entry drops off by itself once its day has passed; move it to games.yml status "Live" after checking it came out.
+# checked: the day we last looked at the source.
+- { game: angry-birds-classic-returns, name: "Angry Birds, new game", date: 2026-12-30, pos: "50% 68%", why: "A new 3D take on the classic, with a level editor for players.", note: "iOS and Android", where: "Mainland China", url: /news/angry-birds-classic-returns-china-december-30-level-editor.html, checked: 2026-12-27 }
+- { game: miside, date: 2027-01-06, store: true, why: "The PC horror hit about a cute virtual girl moves to phones.", note: "iOS and Android, $9.99", url: /news/miside-ios-android-january-6-price-horror-game.html, checked: 2026-12-29 }
+- { game: lineage-bloodline-china, name: "Lineage, Chinese version", date: 2027-01-06, why: "Tencent brings Lineage M home with castle sieges and auto-hunting.", note: "Phones and PC", where: "Mainland China", url: /news/lineage-china-tencent-january-6-launch-mobile-pc.html, checked: 2026-12-26 }
+- { game: ark-liberation, date: 2027-01-07, store: true, why: "A pixel-art sci-fi RPG from KEMCO.", note: "iOS and Android, $9.99", url: /news/ark-liberation-ios-android-january-7-price-kemco-rpg.html, checked: 2026-12-29 }
+- { game: genesis-war-idle-rpg, date: 2027-01-13, why: "An idle RPG where you craft your heroes instead of summoning them.", note: "iOS and Android", url: /news/genesis-war-idle-rpg-pre-registration-omega-reward.html, checked: 2026-12-19 }
+- { game: ananta, date: 2027-01-15, big: true, why: "NetEase's open-world city RPG, with no character gacha.", note: "Phones, PC and PS5", url: /news/ananta-january-15-2027-mobile-pc-ps5-zhaozhao-no-character-gacha.html, checked: 2026-12-29 }
+- { game: tree-of-savior-m, date: 2027-01-21, store: true, why: "A hack-and-slash MMORPG with subclasses you switch between.", note: "iOS, Android and PC, free", url: /news/tree-of-savior-m-global-pre-registration-rewards.html, checked: 2026-12-29 }
+- { game: medabots-s, date: 2027-01-21, store: true, why: "3v3 Robattles with heroes from the whole series.", note: "iOS and Android", url: /news/medabots-s-global-ios-android-january-21-robattles.html, checked: 2026-12-29 }
+- { game: wobbly-life, date: 2027-01-28, store: true, why: "The clumsy sandbox life game, listed as free in China.", note: "iPhone, free", where: "Mainland China", url: /news/wobbly-life-mobile-china-january-28-free-hykb.html, checked: 2026-12-26 }
+- { game: off-the-grid, when: "January", sort: 2027-01-31, note: "iOS and Android", url: /news/off-the-grid-mobile-january-2027-early-access-ios-android.html, checked: 2026-12-27 }
+- { game: konosuba-machisuba, date: 2027-02-18, big: true, why: "Rebuild a town with Kazuma's party.", note: "iOS, Android and PC", where: "Japan", url: /news/konosuba-machisuba-release-date-february-18-2027-pre-registration.html, checked: 2026-12-29 }
+- { game: sol-cesto, date: 2027-02-24, store: true, why: "A dungeon roguelite where you pick a row and hope. Early access is open on Android.", note: "iOS", url: /news/sol-cesto-android-early-access-ios-preorder.html, checked: 2026-12-29 }
+- { game: arthdal-chronicles, date: 2027-02-25, store: true, why: "Netmarble's MMORPG reaches the Americas, Europe and Asia.", note: "iOS, Android and PC, free", url: /news/arthdal-chronicles-global-pre-registration-rewards-roadmap.html, checked: 2026-12-26 }
+- { game: the-agent-baseball-agency-tycoon, when: "Early March", sort: 2027-03-01, note: "iOS and Android", url: /news/the-agent-baseball-agency-tycoon-march-2027-negotiation-demo.html, checked: 2026-12-29 }
+- { game: whisperborne, when: "By the end of March", sort: 2027-03-31, note: "iOS, Android and PC", url: /news/whisperborne-q1-2027-pixel-jrpg-60-heroes-weapon-board.html, checked: 2026-12-27 }
+- { game: honkai-nexus-anima, when: "Spring", sort: 2027-04-01, note: "iOS, Android and PC", url: /news/honkai-nexus-anima-final-closed-beta-november-25.html, checked: 2026-11-23 }
+- { game: demon-slayer-mobile-kengeki, when: "Spring", sort: 2027-04-01, note: "iOS and Android", url: /news/demon-slayer-mobile-kengeki-announced-spring-2027-pre-registration.html, checked: 2026-12-15 }
+- { game: maomaji, when: "Spring", sort: 2027-04-01, note: "iOS, Android and PC", where: "Japan", url: /news/apothecary-diaries-maomaji-merge-puzzle-japan-pre-order-spring-2027.html, checked: 2026-12-10 }
+- { game: girls-frontline-the-lunasia-covenant, when: "2027", sort: 2027-12-31, note: "iOS, Android and PC", url: /news/girls-frontline-the-lunasia-covenant-pre-registration-co-op-shooter.html, checked: 2026-12-29 }
+- { game: lost-order, when: "2027", sort: 2027-12-31, note: "iOS, Android and PC", url: /news/lost-order-cygames-2027-ios-android-steam-game-awards-trailer.html, checked: 2026-12-11 }
+- { game: naruto-ninja-duel, when: "2027", sort: 2027-12-31, note: "iOS and Android", url: /news/naruto-ninja-duel-worldwide-2027-jump-festa-announcement.html, checked: 2026-12-19 }
+- { game: sakamoto-days-pocket, when: "2027", sort: 2027-12-31, note: "iOS and Android", url: /news/sakamoto-days-pocket-pre-registration-free-ssr-taro-sakamoto-2027.html, checked: 2026-12-20 }
+- { game: ragnarok-the-new-world, when: "2027", sort: 2027-12-31, note: "iOS and Android", where: "Global version", url: /news/ragnarok-the-new-world-global-2027-korea-closed-beta.html, checked: 2026-12-28 }
+- { game: myriasands, when: "2027", sort: 2027-12-31, note: "iOS, Android and PC", url: /news/myriasands-deckbuilding-rpg-ios-android-pc-manuscript-test-recruitment.html, checked: 2026-12-20 }

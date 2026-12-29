@@ -11,6 +11,7 @@ function date(d){d=new Date(d);return M[d.getUTCMonth()]+' '+d.getUTCDate();}
 
 /* anything with a clock */
 function tick(){var now=Date.now();
+all('.rcs').forEach(function(s){var d=new Date(+now-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10),n=0;all('li',s).forEach(function(li){if(li.dataset.day<d)li.remove();else li.classList.toggle('x',++n>5);});});
 all('.ev').forEach(function(s){var n=0,mx=+s.dataset.max;all('li',s).forEach(function(li){var ms=Date.parse(li.dataset.end)-now,ok=ms>0&&n<mx;li.hidden=!ok;if(!ok)return;n++;one('[data-cd]',li).textContent=left(ms);li.classList.toggle('hot',ms<DAY);});s.hidden=!n;});
 all('.cdx').forEach(function(s){var n=0,mx=innerWidth<=600?5:8;all('li',s).forEach(function(li){var ms=Date.parse(li.dataset.end)-now,ok=ms>0&&n<mx;li.hidden=!ok;if(!ok)return;n++;var t=one('time',li);t.textContent=left(ms);t.classList.toggle('hot',ms<DAY);});s.hidden=!n;});
 all('.bn-g,.bn-e').forEach(function(t){var got=false;all('a[data-at]',t).forEach(function(a){var ms=Date.parse(a.dataset.at)-now,ok=!got&&ms>0&&(!a.dataset.from||Date.parse(a.dataset.from)<=now);a.hidden=!ok;if(ok){got=true;one('b',a).textContent=left(ms);}});});}
