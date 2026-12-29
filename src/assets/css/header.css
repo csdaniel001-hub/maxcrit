@@ -69,3 +69,10 @@ html body:not(#a):not(#b) .gz-mchk:checked~.hb .hb-m i:first-of-type{transform:t
 /* HOT bar on phones: one whole story at a time; cockpit.js slides it on (2026-12-28) */
 @media(max-width:760px){html body:not(#a):not(#b) .hotbar a{flex:0 0 calc(100% - 85px)!important}html body:not(#a):not(#b) .hotbar span{max-width:170px!important;font-size:19px!important}}
 @media(max-width:1180px){html body:not(#a):not(#b) .hotbar{overscroll-behavior-x:contain}}
+
+/* Header (2026-12-29): the HOT bar moved to the end of the page, Facebook and RSS stay in the footer, and the menu got the room */
+@media(min-width:1181px){html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb :is(.hb-fb,.hb-rss){display:none!important}html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-search{margin-left:20px!important;margin-right:-8px!important}html[data-gz][data-gz][data-gz][data-gz] body .hotbar:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f){margin:26px 0 0!important}}
+@media(min-width:1301px){html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-nav{margin-left:104px!important}html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-nav>a,html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-more>button{padding:0 15.5px!important}}
+@media(min-width:1181px) and (max-width:1300px){html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-nav>a,html body:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f) .hb .hb-more>button{padding:0 13px!important}}
+html[data-gz][data-gz][data-gz][data-gz] body .gz-col>main:not(#a):not(#b):not(#c){padding-top:22px!important}
+@media(max-width:1180px){html[data-gz][data-gz][data-gz][data-gz] body .hotbar:not(#a):not(#b):not(#c):not(#d):not(#e):not(#f){margin-top:20px!important;margin-bottom:0!important}html[data-gz][data-gz][data-gz][data-gz] body .gz-col>main:not(#a):not(#b):not(#c){padding-top:14px!important}}
