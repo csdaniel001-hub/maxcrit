@@ -1,7 +1,7 @@
 ---
 title: 'Honkai: Star Rail Imbibitor Lunae build, Light Cones and teams'
 seo_title: 'Honkai: Star Rail Imbibitor Lunae Build and Teams'
-summary: 'Build Dan Heng • Imbibitor Lunae around Fulgurant Leap: relics, stats, Light Cones, teams, Eidolons, materials and how to get him free in Version 4.7.'
+summary: 'Build Dan Heng • Imbibitor Lunae around Fulgurant Leap: relics, stats, Light Cones, teams, Eidolons, materials and his Affinitive Eidolon.'
 keyword: Honkai Star Rail Imbibitor Lunae build
 hub_type: builds
 tier: 3
@@ -19,7 +19,7 @@ titles:
 topics:
 - gacha
 tldr:
-- 'He is a free pick in Version 4.7: Grab Your Opening Gifts offers him as a free character and as a free Affinitive Eidolon.'
+- 'His Affinitive Eidolon works at any regular Eidolon level, so a claimed one is worth using straight away.'
 - 'Everything revolves around Fulgurant Leap, his 7-hit Enhanced Basic ATK that costs 3 Skill Points.'
 - 'Build CRIT Rate and CRIT DMG first, then ATK%. Aim for at least 70% CRIT Rate for Rutilant Arena.'
 - 'E2 is the Eidolon that changes how he plays; Brighter Than the Sun is his best Light Cone.'
@@ -57,7 +57,7 @@ image_status: "candidate"
 
 Dan Heng • Imbibitor Lunae builds his whole game around one attack. Instead of using a Skill, he upgrades his Basic ATK up to three times by spending Skill Points, and the strongest version, the seven-hit Fulgurant Leap, costs 3 of them. Almost everything below, from his relics to his teammates, is about affording that attack as often as possible.
 
-He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone. He's also free this version, so check that before you spend any passes.
+His last rerun ended on December 22 with Version 4.7. The [banner schedule](/hub/banners/honkai-star-rail-banners.html) shows who is available now.
 
 ## Quick build
 
@@ -68,14 +68,11 @@ He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server 
 - **Team**: Imbibitor Lunae, Sparkle, Tribbie, Hyacine
 - **Target**: 70% CRIT Rate or more
 
-## Get him free in Version 4.7
+## If you claimed him or his Affinitive Eidolon in 4.7
 
-The Grab Your Opening Gifts event has two separate free selections, and Imbibitor Lunae is one of the three choices in both:
+Version 4.7 gave away one limited 5-star and one Affinitive Eidolon, and Imbibitor Lunae was a choice for both. Those gifts ended with the version on December 22. If you took the Affinitive Eidolon, it's active as soon as you own him, at any regular Eidolon level. His Affinitive Eidolon gives him an extra attack that the next section explains.
 
-- **Magic Invitation**: a limited 5-star character, with materials to take him to level 60.
-- **Affinitive Starveil**: an Affinitive Eidolon, which works at any regular Eidolon level as long as you own the character.
-
-You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. Version 4.7 ends on December 22 at 22:00 UTC. If you don't own him, the Magic Invitation is a free limited 5-star. If you do, take the Affinitive Eidolon: it gives him an extra attack that the next section explains, and it costs nothing.
+HoYoverse plans to put Affinitive Eidolons in the Store for Undying Starlight in a future version. The next free 5-star of your choice comes in 5.0, through [Starlit Promenade](/hub/guides/honkai-star-rail-starlit-promenade-free-5-star-exchange.html).
 
 ## Kit overview
 
@@ -133,7 +130,7 @@ Aim for 70% CRIT Rate or more, the threshold where Rutilant Arena's extra Basic 
 
 | Light Cone | Source | Worth it when (values at S1) |
 |---|---|---|
-| Brighter Than the Sun | Event Warp, on rerun in Phase II | Best in slot: +18% CRIT Rate, and each Basic ATK stacks +18% ATK and +6% Energy Regeneration Rate, up to 2 stacks |
+| Brighter Than the Sun | Event Warp | Best in slot: +18% CRIT Rate, and each Basic ATK stacks +18% ATK and +6% Energy Regeneration Rate, up to 2 stacks |
 | Thus Burns the Dawn | Event Warp (limited) | Icy Veins' alternative if you already own it: base SPD, DEF ignore and a large DMG boost after the Ultimate |
 | On the Fall of an Aeon | Herta's Store (free) | The free option. Aim for S5: stacking ATK on attacks and extra DMG after Weakness Break |
 | Under the Blue Sky | 4-star | +16% ATK, and +12% CRIT Rate for 3 turns after defeating an enemy. Better in multi-enemy fights |
@@ -149,7 +146,7 @@ Every Imbibitor Lunae team is built around his Skill Point cost. Fulgurant Leap 
 | In-game recommendation | Imbibitor Lunae, Sparkle, Tribbie, Hyacine | The team the game itself suggests |
 | Hypercarry | Imbibitor Lunae, Sparkle, Sunday, Dan Heng • Permansor Terrae | Top of Prydwen's list; Sparkle appears in all its recommended teams |
 | Alternative | Imbibitor Lunae, Sparkle, Tribbie or Yao Guang, Dan Heng • Permansor Terrae | Swap the second support for whoever you've built |
-| Budget | Imbibitor Lunae, Yukong, a second support, any sustain | Yukong is in Game8's free-to-play team for him and is boosted on the Phase II banners |
+| Budget | Imbibitor Lunae, Yukong, a second support, any sustain | Yukong is in Game8's free-to-play team for him |
 
 If you have Sparkle, start there. Without her, give Imbibitor Lunae SPD boots and a sustain that uses few Skill Points, and accept Divine Spear on some turns.
 
@@ -179,7 +176,7 @@ Basic ATK first, since every Enhanced Basic ATK scales from it. Then Ultimate, t
 
 ### Affinitive Eidolon: Moonset Stills the Deep
 
-His Version 4.7 Affinitive Eidolon raises the Squama Sacrosancta cap by 1. For every 5 Skill Points the team spends, he launches a Follow-Up ATK, increases his own DMG by 240% for 3 turns, and hits all enemies with 6 hits for 500% ATK. That attack counts as Basic ATK DMG, so bonuses to Basic ATK DMG, such as The Edacious Heretic's and Rutilant Arena's, should apply to it, and it gives him another Squama Sacrosancta. The more Skill Points the team spends, the more often it fires, and that makes it the most valuable free pick for anyone who already owns him.
+His Version 4.7 Affinitive Eidolon raises the Squama Sacrosancta cap by 1. For every 5 Skill Points the team spends, he launches a Follow-Up ATK, increases his own DMG by 240% for 3 turns, and hits all enemies with 6 hits for 500% ATK. That attack counts as Basic ATK DMG, so bonuses to Basic ATK DMG, such as The Edacious Heretic's and Rutilant Arena's, should apply to it, and it gives him another Squama Sacrosancta. The more Skill Points the team spends, the more often it fires, so it suits teams that spend them quickly.
 
 ## Materials
 

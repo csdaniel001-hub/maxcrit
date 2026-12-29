@@ -52,7 +52,7 @@ image_alt: "Official Genshin Impact App Store artwork of Natlan"
 image_status: "candidate"
 ---
 
-Compared with chasing a damage dealer's artifact rolls, a functional Xilonen build is considerably cheaper. The 5-star Geo sword support is unusually forgiving: her resistance reduction depends on her Skill talent and team composition, and DEF improves her healing, so the hard part of building her is the party around her. She returns on the [Version 7.2 Chronicled Wish](/hub/banners/genshin-impact-banners.html) until December 15 at 14:59 server time. For investment decisions, see the [Phase II pull guide](/hub/guides/genshin-impact-names-forged-beneath-blazing-skies-pull-guide.html).
+Compared with chasing a damage dealer's artifact rolls, a functional Xilonen build is considerably cheaper. The 5-star Geo sword support is unusually forgiving: her resistance reduction depends on her Skill talent and team composition, and DEF improves her healing, so the hard part of building her is the party around her. Her last return, on the Version 7.2 Chronicled Wish, ended on December 15, and the [banner page](/hub/banners/genshin-impact-banners.html) shows who is up now.
 
 ## How to activate her support effects
 

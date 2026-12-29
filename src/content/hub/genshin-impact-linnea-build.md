@@ -63,7 +63,7 @@ image_alt: "Official Genshin Impact art for Linnea"
 image_status: "candidate"
 ---
 
-If you own Zibai, Linnea has an obvious place on your account. She is a Geo bow support who strengthens Lunar-Crystallize teams while chipping in damage and healing, and her Character Event Wish runs until 14:59 server time on December 15.
+If you own Zibai, Linnea has an obvious place on your account. She is a Geo bow support who strengthens Lunar-Crystallize teams while chipping in damage and healing, and her last Character Event Wish ended on December 15.
 
 Zibai is only the first answer, though. Navia and Itto can also benefit from teams built around Linnea and Lunar-Crystallize, so Geo players without Zibai have a use for her too.
 
@@ -111,11 +111,11 @@ Linnea's Burst heals the party and refreshes Lumi's duration; it does not deal d
 
 ## Should you pull Linnea's bow or Zibai's sword?
 
-Both signature weapons are on Version 7.2 Phase II's Epitome Invocation, from November 24 at 18:00 to December 15 at 14:59 (server time). Lightbearing Moonshard is Zibai's sword, so Linnea can't equip it. At level 90 it has 542 Base ATK and 88.2% CRIT DMG, and at R1 it grants 20% DEF and a 64% Lunar-Crystallize Reaction DMG bonus for five seconds after an Elemental Skill. Unlike Linnea's bow, it has no party-wide bonus.
+Both signature weapons were on Version 7.2 Phase II's Epitome Invocation, which ended on December 15. Lightbearing Moonshard is Zibai's sword, so Linnea can't equip it. At level 90 it has 542 Base ATK and 88.2% CRIT DMG, and at R1 it grants 20% DEF and a 64% Lunar-Crystallize Reaction DMG bonus for five seconds after an Elemental Skill. Unlike Linnea's bow, it has no party-wide bonus.
 
 If Zibai is your main carry on a budget sword with an unreliable passive, the sword is the first upgrade to look at. Harbinger of Dawn's CRIT Rate bonus needs more than 90% HP, so the craftable Flute of Ezpitzal is the safer free pick if you can't hold that. If Zibai already has a strong sword such as Uraku Misugiri, Linnea's bow helps more of the team, because its buff reaches the other Lunar-Crystallize damage dealers. KQM notes that Zibai's Lunar-Crystallize Skill damage doesn't scale with DMG% buffs, so the Geo DMG part of the bow's party buff matters less for her.
 
-If you own Linnea but not Zibai, Golden Frostbound Oath is only worth it if Linnea will stay in Lunar-Crystallize teams. If you're missing either character, save for them before premium weapons: Covenant of Frost and Snow already gives Linnea a working build. On the Epitome Invocation, select your weapon on the Epitomized Path before wishing. The Fate Point resets when the wish ends on December 15, and changing the target resets it too; our [wish pity guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html) explains the system.
+If you own Linnea but not Zibai, Golden Frostbound Oath is only worth it if Linnea will stay in Lunar-Crystallize teams. If you're missing either character, save for them before premium weapons: Covenant of Frost and Snow already gives Linnea a working build. On the Epitome Invocation, select your weapon on the Epitomized Path before wishing. The Fate Point resets when a wish ends, and changing the target resets it too; our [wish pity guide](/hub/guides/genshin-impact-wish-pity-guarantee-guide.html) explains the system.
 
 ## Teams and practical play
 

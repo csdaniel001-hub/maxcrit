@@ -91,7 +91,7 @@ That last Talent rule is why her own Elation matters: she raises the floor for e
 
 Prioritize SPD substats, followed by CRIT Rate and CRIT DMG. Prydwen's stat targets are 160 to 200 SPD, 100% CRIT Rate in combat, 100% CRIT DMG before combat buffs, 3,000 to 4,000 HP and 1,000 to 1,100 DEF. Elation damage does not directly scale with ATK, so a defensive sphere is preferable. Lushaka's first-slot ATK buff helps allies with ATK conversions and adds nothing to Elation damage directly.
 
-During Version 4.7, Grab Your Opening Gifts includes Asat Pramad's Gift, which creates one custom max-level 5-star Relic from sets released up to 4.7. Diviner of Distant Reach SPD boots are the most direct use for her.
+If you still have Asat Pramad's Gift from Version 4.7, which creates one custom max-level 5-star Relic, Diviner of Distant Reach SPD boots are the most direct use for her.
 
 Speed does double duty on her. Amaze-In Grace adds 30% Elation at 120 SPD and another 1% for every point above 120, counting up to 200 extra SPD, so Speed past 120 also raises her Elation. Diviner of Distant Reach and Sprightly Vonwacq also check 120 SPD, and Diviner's larger CRIT Rate bonus checks 160. A practical goal is 160 SPD.
 

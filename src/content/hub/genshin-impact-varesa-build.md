@@ -47,7 +47,7 @@ image_alt: "Official Genshin Impact art for Varesa"
 image_status: "candidate"
 ---
 
-Varesa is a catalyst user who plays like a plunge-focused melee fighter. She is available through the Names Forged Beneath Blazing Skies Chronicled Wish until December 15 at 14:59 server time.
+Varesa is a catalyst user who plays like a plunge-focused melee fighter. She was last available through the Names Forged Beneath Blazing Skies Chronicled Wish, which ended on December 15. The [banner page](/hub/banners/genshin-impact-banners.html) shows who is up now.
 
 Her strongest investment opportunities come down to two things on your account: Iansan, and a functional Overloaded team. Have both, and her artifacts and weapon are the next step. Missing them, the team is the first thing to fix.
 

@@ -61,7 +61,7 @@ image_alt: "Official Honkai: Star Rail Version 4.7 Phase I Event Warp art featur
 image_status: "candidate"
 ---
 
-Aeon ★ Aha is a Quantum Elation support whose biggest selling point is what THEY do for an established Elation roster. A Comedy of Stars runs until December 22 at 15:00 server time, while the current Silver Wolf LV.999, Sparxie and Yao Guang reruns end on December 2 at 11:59. That difference in deadlines matters if you still need a teammate.
+Aeon ★ Aha is a Quantum Elation support whose biggest selling point is what THEY do for an established Elation roster. THEIR first banner, A Comedy of Stars, ended on December 22, and the Silver Wolf LV.999, Sparxie and Yao Guang reruns closed before it.
 
 ## Relics and stat priorities
 
@@ -101,4 +101,4 @@ Pearl and Yao Guang can accelerate the opening Wishpower buildup. Aha can be les
 
 Aventurine • Waveflair needs a different roster. His solo-Elation package permits Aha as the only other Elation character, so adding Pearl or Yao Guang disables that configuration. Consider Waveflair, Aha, Mortenax Blade and Hyacine instead. Treat it as its own team archetype. It gives no reason to drop Pearl from a Silver Wolf LV.999 or Evanescia team.
 
-If you already own a functioning core, Aha at E0 with the shop Light Cone is a practical first investment. Otherwise, consider securing the missing Phase I teammate before December 2 instead of using all available Warps on Aha's signature. The [Star Rail banner schedule](/hub/banners/honkai-star-rail-banners.html) is the starting point for checking availability.
+If you already own a functioning core, Aha at E0 with the shop Light Cone is a practical first investment. Otherwise, put a missing teammate ahead of Aha's signature the next time one of them returns. The [Star Rail banner schedule](/hub/banners/honkai-star-rail-banners.html) is the starting point for checking availability.

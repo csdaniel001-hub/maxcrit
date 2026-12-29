@@ -23,7 +23,7 @@ tldr:
 - Use an ATK% rope; Energy Regeneration Rate does nothing for her Ultimate.
 - Compare Pioneer for direct damage and Eagle for more turns.
 - At E0, two other Nihility allies maximize The Abyss.
-- Acheron is one of three free Affinitive Eidolon event choices in 4.7.
+- Her Affinitive Eidolon adds a follow-up attack and works at any regular Eidolon level.
 sources:
 - title: HoYoverse Version 4.7 update details
   url: https://www.hoyolab.com/article/47394097?reply=1
@@ -58,7 +58,7 @@ image_status: "candidate"
 
 Acheron doesn't build ordinary Energy. Her Ultimate charges from enemy debuffs, and that one rule reshapes both her relics and her teammates: a support who applies debuffs often can matter more than one with a big damage buff on paper. The default build below is for E0 and does not assume her new Affinitive Eidolon is active.
 
-She's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with her signature Light Cone, Along the Passing Shore. She's also one of this version's free picks, covered in the [Affinitive Eidolon section](#version-4-7-affinitive-eidolon) below.
+Her last rerun, together with her signature Light Cone, Along the Passing Shore, ended on December 22 with Version 4.7. The [banner schedule](/hub/banners/honkai-star-rail-banners.html) shows who is available now.
 
 ## Relics and stats
 
@@ -99,7 +99,7 @@ The Abyss multiplies Acheron's Basic, Skill and Ultimate damage to 115% with one
 | Acheron E2 / Jiaoqiu / Sunday / Gallagher | Harmony action advance while preserving the full Trace at E2 |
 | Acheron / Mortenax Blade / Ashveil / Hyacine | Dual-carry alternative; at E0 The Abyss is only 115%, traded for Ashveil's damage and DEF reduction |
 
-StarGuide rates Mortenax Blade highly as an amplifier. Jiaoqiu's frequent debuffs remain particularly useful for stack generation, and in Version 4.7 Jiaoqiu and Those Many Springs are available in the Stellar Convergence Store. Compare actual debuff frequency, Skill Points and survival before changing the sustain or second Nihility slot. The accessible lineup is a starting point for smaller rosters.
+StarGuide rates Mortenax Blade highly as an amplifier. Jiaoqiu's frequent debuffs remain particularly useful for stack generation, and Jiaoqiu and Those Many Springs joined the Stellar Convergence Store in Version 4.7. Compare actual debuff frequency, Skill Points and survival before changing the sustain or second Nihility slot. The accessible lineup is a starting point for smaller rosters.
 
 ## Rotation
 
@@ -113,8 +113,6 @@ Ultimate first, then Skill and Talent. Unlock The Abyss and Thunder Core.
 
 A Glance Through Rime to Bone grants a follow-up when a teammate attacks a Crimson Knot target. The attack counts as Ultimate damage, benefits from The Abyss and grants one Slashed Dream. The trigger is limited to once until Acheron's next turn resets it. This gives extra turns and frequent teammate attacks more value. It does not change The Abyss's Nihility requirement; only E2 lowers it. When a teammate is about to attack, make sure an enemy has Crimson Knot, and direct attacks into a marked target against groups. Once the follow-up has fired, more ally turns won't refresh it, but advancing Acheron's own turn will, which is why action advance now matters alongside CRIT and ATK.
 
-Before spending Special Passes on Acheron, open Grab Your Opening Gifts. It offers two separate free selections, Magic Invitation (a limited 5-star character, with materials to reach level 60) and Affinitive Starveil (an Affinitive Eidolon), and Acheron, Dan Heng • Imbibitor Lunae and Jing Yuan are the choices in both. You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. The Affinitive Eidolon works at any regular Eidolon level, as long as you own Acheron.
-
-Myriad Symphony is a second route to an Affinitive Eidolon, earned by spending Star Rail Special Passes or Fashion Invites, and HoYoverse plans a future Undying Starlight exchange. Grab Your Opening Gifts runs during Version 4.7, which ends December 22 at 22:00 UTC; Myriad Symphony closes earlier, at 19:59 UTC on December 22.
+Version 4.7 gave away one Affinitive Eidolon and offered more through Myriad Symphony, and both events ended on December 22. HoYoverse plans to put Affinitive Eidolons in the Store for Undying Starlight in a future version. If you claimed Acheron's, it works at any regular Eidolon level, as long as you own her. The next free 5-star of your choice comes in 5.0, through [Starlit Promenade](/hub/guides/honkai-star-rail-starlit-promenade-free-5-star-exchange.html).
 
 Hold on to your existing relics until you know which teammate upgrades matter most, and keep an eye on the [current HSR banner schedule](/hub/banners/honkai-star-rail-banners.html) for availability.

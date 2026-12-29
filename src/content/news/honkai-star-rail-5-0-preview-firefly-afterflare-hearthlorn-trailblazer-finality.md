@@ -59,4 +59,4 @@ The third preview is a new five-star Trailblazer form, Trailblazer: Finality, so
 
 On December 11, HoYoverse also posted seven short Innominate Negative teasers. Firefly and Hearthlorn are among them, along with Kafka, Xuan Quan, Obsidian, Berta III and Terminus. Each is a single line; Kafka's mentions "an anonymous old friend".
 
-HoYoverse hasn't given a release date for Version 5.0 or any details of the new characters' Paths, Types or abilities. Version 4.8 comes first, and our [4.8 preview](/news/honkai-star-rail-4-8-preview-ellen-astra-yao-banners-free-rewards.html) covers its banners and free rewards.
+HoYoverse hasn't given a release date for Version 5.0 or any details of the new characters' Paths, Types or abilities. It has announced a store that gives away 5-star characters, and our [Starlit Promenade guide](/hub/guides/honkai-star-rail-starlit-promenade-free-5-star-exchange.html) explains it. Version 4.8 comes first, and our [4.8 preview](/news/honkai-star-rail-4-8-preview-ellen-astra-yao-banners-free-rewards.html) covers its banners and free rewards.

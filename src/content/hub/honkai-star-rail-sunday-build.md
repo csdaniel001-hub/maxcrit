@@ -81,7 +81,7 @@ In a simple turn order, 135 SPD takes 74.07 AV and 134 SPD takes 74.63 AV. The d
 
 Mix two-piece SPD sets if necessary to reach the planned turn order. For Lushaka, put the intended ATK-scaling carry in the first party slot. Penacony only boosts allies of Sunday's Type, so use it with Imaginary carries. Broken Keel gives all allies 10% CRIT DMG once Sunday reaches 30% Effect RES; his minor Traces and the set's own 10% cover most of that, and Effect RES substats close the gap. Lushaka and Sprightly Vonwacq also add 5% Energy Regeneration, which Broken Keel lacks.
 
-The in-game Build Guide also lists Messenger Traversing Hackerspace and Eagle of Twilight Line. Both change turn order, so retune Speed after equipping either. During Version 4.7, Grab Your Opening Gifts includes Asat Pramad's Gift, which creates one custom max-level 5-star Relic from sets released up to 4.7; Sacerdos' Relived Ordeal SPD boots make his Speed tuning easier.
+The in-game Build Guide also lists Messenger Traversing Hackerspace and Eagle of Twilight Line. Both change turn order, so retune Speed after equipping either. If you still have Asat Pramad's Gift from Version 4.7, which creates one custom max-level 5-star Relic, Sacerdos' Relived Ordeal SPD boots make his Speed tuning easier.
 
 | Light Cone | Tradeoff |
 |---|---|

@@ -29,7 +29,7 @@ tldr:
 - "<b>DEF is her stat</b>: DEF% Sands, DEF% Goblet and a CRIT Circlet."
 - 4-piece Night of the Sky's Unveiling is her set, and it gives up to 30% CRIT Rate in Ascendant Gleam.
 - She needs Hydro on the enemy and a second Moonsign character, so plan the team before the weapon.
-- Her rerun banner runs until December 15, 14:59 server time.
+- Her last rerun ended on December 15.
 sources:
 - title: "Genshin Impact official notice: Version 7.2 Event Wishes Notice, Phase II"
   url: https://www.hoyolab.com/article/47494924
@@ -52,7 +52,7 @@ image_alt: "Official Harmonious Abundance banner featuring Zibai"
 image_status: "candidate"
 ---
 
-Is Zibai worth pulling on her rerun? "White Horse's Fleeting Spring" is a 5-star Geo sword user and on-field DPS, and she is on the Harmonious Abundance wish until December 15 at 14:59 server time. Build her like an older Geo carry and you waste resources, because she plays very differently from them.
+Is Zibai worth pulling when she returns? "White Horse's Fleeting Spring" is a 5-star Geo sword user and on-field DPS, and her last rerun ended on December 15. Build her like an older Geo carry and you waste resources, because she plays very differently from them.
 
 ## How Zibai deals damage
 
@@ -85,7 +85,7 @@ A Geo DMG Goblet looks tempting on a Geo DPS, but the DEF% Goblet wins: her key 
 | Lightbearing Moonshard (5-star) | Her signature: CRIT DMG, DEF +20%, and Lunar-Crystallize damage +64% for 5 seconds after her Skill |
 | Harbinger of Dawn (3-star) | High CRIT for a cheap sword, but only while her HP stays above 90% |
 
-Harbinger of Dawn needs a shielder such as Zhongli in the team to be worth it, since its bonus switches off the moment she takes damage. Lightbearing Moonshard is on the Epitome Invocation wish until December 15.
+Harbinger of Dawn needs a shielder such as Zhongli in the team to be worth it, since its bonus switches off the moment she takes damage. Lightbearing Moonshard is an Epitome Invocation weapon, so you need a rerun for it.
 
 ## Teams
 

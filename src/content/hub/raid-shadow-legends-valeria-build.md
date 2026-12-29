@@ -157,7 +157,7 @@ Nine Legendary Skill Tomes fully upgrade the kit. The high-impact upgrades are o
 
 ## Acquisition, duplicates and Awakening
 
-Log in on seven different days between November 23, 2026 and January 7, 2027, and start the Valeria Chase before December 28 to recruit her. Leave room for missed logins. A second phase rewards another 7 days of logins, and Plarium hasn't published an end date for it, so start early if you want both phases: HellHades identifies extra Awakening levels among the benefits, making the second phase valuable even after Valeria joins your roster.
+The Valeria Chase had to be started before December 28. If you started it in time, log in on seven different days by January 7, 2027 to recruit her, and leave room for missed logins. A second phase rewards another 7 days of logins, and Plarium hasn't published an end date for it, so start early if you want both phases: HellHades identifies extra Awakening levels among the benefits, making the second phase valuable even after Valeria joins your roster.
 
 Awakening uses Souls and grants access to Blessings. RAID handles actual duplicate Champions separately through systems including Faction Guardians and Empowerment, and duplicates can also upgrade skills. Faction Guardians use eligible duplicate pairs to grant faction-wide bonuses to Champions of the corresponding rarity; Empowerment consumes an eligible duplicate for permanent stat gains. Valeria's passive retaliation also has a specific duplicate restriction, so fielding a second copy cannot simply double it. The Chase grants Valeria without requiring a second copy or Conan.
 

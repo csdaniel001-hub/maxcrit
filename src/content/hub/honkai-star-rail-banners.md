@@ -32,7 +32,7 @@ image_alt: "Official Version 4.8 Phase I Event Warp artwork"
 image_status: "approved"
 ---
 
-Ellen from Zenless Zone Zero headlines the Honkai: Star Rail 4.8 banners, together with Astra Yao and a rerun for Robin • Summeretto. They open once the Version 4.8 update is done. Maintenance starts on December 22 at 22:00 UTC and takes about five hours, so expect to be Warping from around 03:00 UTC on December 23.
+Ellen from Zenless Zone Zero headlines the Honkai: Star Rail 4.8 banners, together with Astra Yao and a rerun for Robin • Summeretto. All three opened with the Version 4.8 update on December 23. If you were planning to pull for Robin • Summeretto, note that the standard Robin becomes a free choice in Version 5.0, through [Starlit Promenade](/hub/guides/honkai-star-rail-starlit-promenade-free-5-star-exchange.html).
 
 ## Character and Light Cone banners
 

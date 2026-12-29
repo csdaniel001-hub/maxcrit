@@ -1,7 +1,7 @@
 ---
 title: 'Honkai: Star Rail Jing Yuan build, Light Cones and teams'
 seo_title: 'Honkai: Star Rail Jing Yuan Build and Teams'
-summary: 'Build Jing Yuan around the Lightning-Lord: relics, SPD and CRIT targets, Light Cones, teams, Eidolons, materials and how to get him free in Version 4.7.'
+summary: 'Build Jing Yuan around the Lightning-Lord: relics, SPD and CRIT targets, Light Cones, teams, Eidolons, materials and his Affinitive Eidolon.'
 keyword: Honkai Star Rail Jing Yuan build
 hub_type: builds
 tier: 3
@@ -19,7 +19,7 @@ titles:
 topics:
 - gacha
 tldr:
-- 'He is a free pick in Version 4.7: Grab Your Opening Gifts offers him as a free character and as a free Affinitive Eidolon.'
+- 'His Affinitive Eidolon works at any regular Eidolon level, so a claimed one is worth using straight away.'
 - 'His damage comes from the Lightning-Lord, a summon whose hits grow with every Skill and Ultimate he uses.'
 - 'Build CRIT Rate, CRIT DMG and SPD. The Ashblazing Grand Duke and The Wondrous BananAmusement Park are his best sets.'
 - 'Skill every turn you can: only his Skill and Ultimate add Lightning-Lord hits.'
@@ -59,7 +59,7 @@ image_status: "candidate"
 
 Most of Jing Yuan's damage comes from the Lightning-Lord, a summon that joins him at the start of every battle and acts on its own turns. Each Skill and Ultimate he uses adds hits to its next attack, so building him is mostly about making that attack as big and as hard-hitting as possible.
 
-He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server time, together with his signature Light Cone, Before Dawn. Like Acheron and Imbibitor Lunae, he's also free this version.
+His last rerun ended on December 22 with Version 4.7. The [banner schedule](/hub/banners/honkai-star-rail-banners.html) shows who is available now.
 
 ## Quick build
 
@@ -70,14 +70,11 @@ He's back on the Version 4.7 Phase II banners until December 22 at 15:00 server 
 - **Team**: Jing Yuan, Sunday, Tribbie, Hyacine
 - **Targets**: 70% CRIT Rate or more, and 134 SPD or more with Sunday
 
-## Get him free in Version 4.7
+## If you claimed him or his Affinitive Eidolon in 4.7
 
-The Grab Your Opening Gifts event has two separate free selections, and Jing Yuan is one of the three choices in both:
+Version 4.7 gave away one limited 5-star and one Affinitive Eidolon, and Jing Yuan was a choice for both. Those gifts ended with the version on December 22. If you took the Affinitive Eidolon, it's active as soon as you own him, at any regular Eidolon level. His Affinitive Eidolon triples the Lightning-Lord's hit cap, as the Eidolons section explains.
 
-- **Magic Invitation**: a limited 5-star character, with materials to take him to level 60.
-- **Affinitive Starveil**: an Affinitive Eidolon, which works at any regular Eidolon level as long as you own the character.
-
-You need Trailblaze Level 4 or higher, and the two picks don't have to be the same character. Version 4.7 ends on December 22 at 22:00 UTC. If you don't own him, the Magic Invitation is a free limited 5-star. If you do, the Affinitive Eidolon triples the Lightning-Lord's hit cap, as the Eidolons section explains.
+HoYoverse plans to put Affinitive Eidolons in the Store for Undying Starlight in a future version. The next free 5-star of your choice comes in 5.0, through [Starlit Promenade](/hub/guides/honkai-star-rail-starlit-promenade-free-5-star-exchange.html).
 
 ## Kit overview
 
@@ -129,11 +126,11 @@ For CRIT, Icy Veins aims for 70% CRIT Rate and 170% CRIT DMG; Prydwen gives 80 t
 
 | Light Cone | Source | Worth it when |
 |---|---|---|
-| Before Dawn | Event Warp, on rerun in Phase II | Best in slot: +36% CRIT DMG, +18% Skill and Ultimate DMG, and +48% Follow-Up ATK DMG after a Skill or Ultimate |
+| Before Dawn | Event Warp | Best in slot: +36% CRIT DMG, +18% Skill and Ultimate DMG, and +48% Follow-Up ATK DMG after a Skill or Ultimate |
 | A Dream Scented in Wheat | Nameless Glory | Icy Veins' second pick: CRIT Rate plus Ultimate and Follow-Up ATK DMG |
 | Today Is Another Peaceful Day | Nameless Glory | Always-on DMG bonus from his Max Energy (130 Energy gives +26% at S1) |
 | Night on the Milky Way | Stellar Warp (5-star) | Best when there are many enemies: ATK per enemy on the field |
-| Geniuses' Repose | Stellar Warp (4-star) | ATK, and CRIT DMG after defeating an enemy. Boosted on the Phase II Light Cone banners |
+| Geniuses' Repose | Stellar Warp (4-star) | ATK, and CRIT DMG after defeating an enemy. |
 | The Seriousness of Breakfast | Free (Echo of War, Forgotten Hall store, missions) | The free option: DMG, and ATK that stacks as enemies are defeated |
 
 Light Cone values are at S1. Today Is Another Peaceful Day works out at 26% for him: 130 Energy × 0.20% per point. The game's own guide ranks Night on the Milky Way second; the order above is Icy Veins'.
@@ -145,7 +142,7 @@ Light Cone values are at S1. Today Is Another Peaceful Day works out at 26% for 
 | In-game recommendation | Jing Yuan, Sunday, Tribbie, Hyacine | The team the game itself suggests |
 | Top Prydwen team | Jing Yuan, Robin, Sunday, Dan Heng • Permansor Terrae | Its best Memory of Chaos result for him |
 | Alternatives (Prydwen) | Jing Yuan, Sunday, Tribbie, Aventurine or Luocha | Lower-ranked Prydwen teams; swap the sustain for whoever you've built |
-| Budget (Game8) | Jing Yuan, Asta, Trailblazer (Fire), Natasha | Game8's free-to-play team; Asta is boosted on the Phase II banners |
+| Budget (Game8) | Jing Yuan, Asta, Trailblazer (Fire), Natasha | Game8's free-to-play team |
 
 Sunday is in every team on Prydwen's list and in the game's own recommendation, so he's the support to build first. Without him, Prydwen's alternative is a Hyperspeed setup with Sparkle, with Jing Yuan at base SPD.
 
