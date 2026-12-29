@@ -24,6 +24,8 @@ em,i{font-style:normal}
 /* drawn without filters or wide layers: iPhones drop both (2026-12-29) */
 .hp{position:absolute;left:0;top:0;width:100%;height:112px;max-width:none;pointer-events:none}
 .hp>g{transform:translateX(calc(max(16px,(100% - 1240px)/2) - 1678px))}
+/* the line has two cores: .hp-s fades at the edges, so the slope has no stairs on ordinary monitors; .hp-c is the crisp one for phones and sharp screens */
+.hp-c{display:none}@media(min-resolution:1.75dppx){.hp-c{display:inline}.hp-s{display:none}}
 .hb-in{position:relative;display:flex;align-items:center;height:62px;width:min(1240px,100% - 32px);margin:0 auto}
 .hb-logo{flex:none;transform:translateY(2.25px);line-height:0}
 .hb-logo svg{height:33px;width:auto}
