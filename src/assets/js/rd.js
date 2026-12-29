@@ -28,16 +28,19 @@ if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(tex
 document.addEventListener('click',function(e){var b=e.target.closest('.cb,.cpb,.js-copy');if(!b)return;var s=one('span',b)||b;copy(b,b.dataset.c||location.href.split('#')[0],function(x){s.textContent=x;},b.dataset.c||'Copy link');});
 
 /* story grids: genre tabs, game icons, load more. The first visible story leads the grid */
-var grids={};
+var grids={},ready=false;
 function grid(id){if(grids[id])return grids[id];var o=document.getElementById(id);if(!o)return null;var li=all(':scope>li',o),g={f:'all',k:'s',show:+o.dataset.show||1e4,step:0};g.first=g.show;g.more=one('[data-more="'+id+'"]');
-g.paint=function(){var n=0,t=0;li.forEach(function(x){var ok=g.f==='all'||x.dataset[g.k]===g.f;if(ok)t++;var v=ok&&n<g.show;x.hidden=!v;if(!o.classList.contains('flat'))x.classList.toggle('lead',v&&n===0);if(v)n++;});if(g.more)g.more.hidden=n>=t;};return grids[id]=g;}
+g.paint=function(){var n=0,t=0;li.forEach(function(x){var ok=g.f==='all'||x.dataset[g.k]===g.f;if(ok)t++;var v=ok&&n<g.show;x.hidden=!v;if(!o.classList.contains('flat'))x.classList.toggle('lead',v&&n===0);if(v)n++;});if(g.more)g.more.hidden=n>=t;if(ready)hug();};return grids[id]=g;}
 all('.tabs[data-for],.fi[data-for]').forEach(function(t){var g=grid(t.dataset.for);if(!g)return;t.hidden=false;var ic=t.classList.contains('fi');all('button',t).forEach(function(b){b.addEventListener('click',function(){all('button',t).forEach(function(x){if(ic)x.setAttribute('aria-pressed',x===b);else x.classList.toggle('on',x===b);});g.k=ic?'g':'s';g.f=(ic?b.dataset.g:b.dataset.f)||'all';g.show=g.first;g.paint();});});});
 all('[data-more]').forEach(function(b){var g=grid(b.dataset.more);if(!g)return;g.paint();b.addEventListener('click',function(){g.show+=+b.dataset.step;g.paint();});});
 
+/* text cut into a picture: the box is exactly as wide as its longest line, so no empty corner is left */
+function hug(){all('.cl,.lead .nt,.bn-n,.gw h2').forEach(function(e){e.style.width='';var s=getComputedStyle(e);if(!e.offsetWidth||s.position!=='absolute')return;var r=document.createRange(),L=1e9,R=0,w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT),n;while((n=w.nextNode())){if(!n.nodeValue.trim())continue;r.selectNodeContents(n);[].forEach.call(r.getClientRects(),function(q){L=Math.min(L,q.left);R=Math.max(R,q.right);});}if(R>L)e.style.width=Math.ceil(R-L+parseFloat(s.paddingLeft)+parseFloat(s.paddingRight))+1+'px';});}
+hug();var ht;addEventListener('resize',function(){clearTimeout(ht);ht=setTimeout(hug,120);});if(document.fonts)document.fonts.ready.then(hug);
 /* homepage: games to try */
 (function(){var w=one('.gw');if(!w)return;var s=all('.gw-s',w),b=all('.gw-f button',w),i=0,over=false,seen=true;
 function load(k){var a=one('.gw-a',s[k%s.length]);if(a&&a.dataset.src){if(a.dataset.srcset)a.srcset=a.dataset.srcset;a.src=a.dataset.src;delete a.dataset.src;}}
-function fit(){if(innerWidth>760)return;var m=0;s.forEach(function(x){m=Math.max(m,one('.gw-t',x).offsetHeight);});one('.gw-v',w).style.setProperty('--vh',344+m+'px');}
+function fit(){if(innerWidth>760)return;var m=0;s.forEach(function(x){m=Math.max(m,one('.gw-t',x).offsetHeight);});one('.gw-v',w).style.setProperty('--vh',430+m+'px');}
 function go(k){load(k);i=k;s.forEach(function(x,j){x.classList.toggle('on',j===k);});b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k);});setTimeout(function(){load(k+1);},2500);}
 function run(){w.classList.toggle('off',over||!seen||document.hidden||!!one(':focus-visible',w));}
 b.forEach(function(x,k){x.addEventListener('click',function(){go(k);});x.addEventListener('pointerenter',function(){load(k);});one('.g',x).addEventListener('animationend',function(){go((i+1)%s.length);});});
@@ -46,6 +49,7 @@ var tx=0;w.addEventListener('touchstart',function(e){tx=e.changedTouches[0].clie
 w.addEventListener('focusin',run);w.addEventListener('focusout',function(){setTimeout(run,0);});document.addEventListener('visibilitychange',run);
 if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].isIntersecting;run();},{threshold:.25}).observe(w);
 fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);addEventListener('load',function(){setTimeout(function(){load(1);},1500);});})();
+ready=true;
 /* homepage: player hub tabs */
 (function(){var T=all('.hub [role=tab]');T.forEach(function(b,k){b.tabIndex=k?-1:0;b.addEventListener('click',function(){T.forEach(function(o){var y=o===b;o.setAttribute('aria-selected',y);o.tabIndex=y?0:-1;document.getElementById(o.getAttribute('aria-controls')).hidden=!y;});});b.addEventListener('keydown',function(e){var d=/ArrowRight|ArrowDown/.test(e.key)?1:/ArrowLeft|ArrowUp/.test(e.key)?-1:0;if(d){e.preventDefault();var n=T[(k+d+T.length)%T.length];n.focus();n.click();}});});})();
 /* homepage: find your game */
