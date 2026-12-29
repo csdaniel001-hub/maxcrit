@@ -47,15 +47,19 @@ This pass also has Barbarian King on its upgraded track. He's worth the effort i
 
 ## What if you already paid for it?
 
-You choose one reward from each of these lists:
+You make two separate choices, and any combination works. For the first, pick one of these:
 
-| First reward | Second reward |
-|---|---|
-| 6 Wild Shards | 2,500 Common Wild Cards |
-| 200 Hero Coins | 500 Rare Wild Cards |
-| 2,000 Gems | 50 Epic Wild Cards |
-| | 5 Legendary Wild Cards |
-| | 2 Champion Wild Cards |
+- 6 Wild Shards
+- 200 Hero Coins
+- 2,000 Gems
+
+Then pick one set of Wild Cards:
+
+- 2,500 Common
+- 500 Rare
+- 50 Epic
+- 5 Legendary
+- 2 Champion
 
 Six Wild Shards are enough to unlock any Evolution from scratch, which makes them the safe choice. 200 Hero Coins buy a whole Hero, and earning that many from the free pass track takes about three seasons.
 
