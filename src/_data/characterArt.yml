@@ -1,0 +1,16 @@
+# Official portraits shown in article tables (lib/tableviews.js). name = how the character starts a table cell.
+# Every new picture needs Daniel's look before status: approved.
+honkai-star-rail:
+  credit: "HoYoverse"
+  art:
+    - { name: "Ellen", img: "hsr-ellen", source: "https://www.hoyolab.com/article/47809826", status: approved }
+    - { name: "Astra Yao", img: "hsr-astra-yao", source: "https://www.hoyolab.com/article/47838044", status: approved }
+    - { name: "Robin • Summeretto", img: "hsr-robin-summeretto", source: "https://www.youtube.com/watch?v=hpqKHn0yS7I", status: approved }
+wuthering-waves:
+  credit: "Kuro Games"
+  art:
+    - { name: "Anna", img: "ww-anna", source: "https://wutheringwaves.kurogames.com/en/main/news/detail/5964", status: approved }
+    - { name: "Aemeath", img: "ww-aemeath", source: "https://wutheringwaves.kurogames.com/en/main/news/detail/6025", status: approved }
+    - { name: "Mornye", img: "ww-mornye", source: "https://wutheringwaves.kurogames.com/en/main/news/detail/6026", status: approved }
+    - { name: "Lucy", img: "ww-lucy", source: "https://wutheringwaves.kurogames.com/en/main/news/detail/5957", status: approved }
+    - { name: "Rebecca", img: "ww-rebecca", source: "https://wutheringwaves.kurogames.com/en/main/news/detail/5958", status: approved }

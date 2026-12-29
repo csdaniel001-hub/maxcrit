@@ -18,6 +18,11 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - New images arrive as `image_status: candidate`. Only a human sets `approved` after looking at them.
 - In-article images (approved by Daniel 2026-12-19): list up to 3 under `figures:` (src, url, source, credit, alt, caption, status) and place each with `{% figure n %}` next to the paragraph it illustrates. Only official images from the article's own sources that show something the text can't (reward screens, maps, patch charts); never decoration, never the cover again. Same approval rule: `status: candidate` until Daniel says yes. `lib/check.js` enforces the rest. Captions are optional: add one only when it tells the reader something the picture alone doesn't (which item, which reward, what the numbers mean). No scene-setting prose, and never repeat where the image came from: the credit line already does that (Daniel, 2026-12-19).
 
+## Article tables (Daniel, 2026-12-29)
+- Markdown tables are redrawn at build time by `lib/tableviews.js` and `src/assets/css/tables.css`: plain type and space. No boxes, panels, plates, gradients, diamonds or ruled rows.
+- Write a table only when it beats a sentence or a short list. Two independent lists never share a table: phones pair the rows.
+- `src/_data/characterArt.yml` adds official portraits (312x416 webp in `src/assets/img/portraits/`) to a table when every row names a listed character. New portraits stay `status: candidate` until Daniel has seen them.
+
 ## Menus and data
 - Sidebar: Home, Latest news, Games A–Z, Player Hub (hub types), Genres. A hub type or genre only appears once it has content.
 - Top menu: `base.njk`, styles in `header.css`, the orange line in `src/_includes/header.js` (inlined). It rests on the section a page belongs to. The games button (desktop) lists the 24 most-covered games that have an icon; phones use the side menu.

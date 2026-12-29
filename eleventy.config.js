@@ -6,6 +6,7 @@ import { cleanUrls } from "./lib/build/cleanurls.js";
 import { buildImages, buildSmall, WIDTHS } from "./lib/build/images.js";
 import { buildCss } from "./lib/build/css.js";
 import { inlineIcons } from "./lib/build/preview-inline.js";
+import { tableViews } from "./lib/tableviews.js";
 import * as yaml from "js-yaml";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -192,6 +193,13 @@ export default function (eleventyConfig) {
       if (over.test((heads.pop() || "").replace(/<[^>]+>/g, ""))) return m;
       return m.replace(/<tr>[\s\S]*?<\/tr>/g, (tr) => (/\b(expired|ended|retired)\b/i.test(tr) ? tr : tr.replace(/<code>([^<\s]{4,40})<\/code>/g, (x, c) => `<button type="button" class="cpb" data-c="${c}">${c}</button>`)));
     });
+  });
+  // Article tables become timelines, change lists, ladders, tickets or open rows (lib/tableviews.js, 2026-12-29)
+  const artBook = yaml.load(fs.readFileSync("src/_data/characterArt.yml", "utf8"));
+  const artFor = (inp) => { if (!inp || !inp.endsWith(".md")) return null; const m = fs.readFileSync(inp, "utf8").match(/^titles: *\[?(?:\s*- *)?["']?([a-z0-9-]+)/m); return m ? artBook[m[1]] : null; };
+  eleventyConfig.addTransform("tableViews", function (html) {
+    const out = (this.page && this.page.outputPath) || "";
+    return out.endsWith(".html") && html.includes('<div class="gz-prose">') ? tableViews(html, artFor(this.page.inputPath)) : html;
   });
   // Entries of a dated list (codes.yml, timers.yml) that have not ended yet, soonest first
   const live = (arr) => (arr || []).filter((x) => new Date(x.ends) > new Date()).sort((x, y) => new Date(x.ends) - new Date(y.ends));
