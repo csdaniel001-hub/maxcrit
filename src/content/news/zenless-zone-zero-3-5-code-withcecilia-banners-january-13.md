@@ -22,8 +22,8 @@ image_credit: "HoYoverse"
 image_alt: "Zenless Zone Zero 3.5 In Our Times key art with Cecilia and Hugie"
 image_status: "approved"
 figures:
-  - { src: "/assets/img/zenless-zone-zero-3-5-code-withcecilia-banners-january-13-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/2371abf81a173802f024d910e03c654d_3556762806857804795.jpeg", source: "https://www.hoyolab.com/article/47993116", credit: "HoYoverse", alt: "Official WITHCECILIA code panel with the four rewards and the January 1 deadline", status: candidate }
-  - { src: "/assets/img/zenless-zone-zero-3-5-code-withcecilia-banners-january-13-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/59dd5f9c479d6f2d81c0381824ec077c_5524604329720457128.jpeg", source: "https://www.hoyolab.com/article/47993116", credit: "HoYoverse", alt: "The two new S-Rank Agents of Zenless Zone Zero 3.5, Cecilia with teal hair and Hugie with a purple streak", caption: "Cecilia comes in the first half, Hugie in the second.", status: candidate }
+  - { src: "/assets/img/zenless-zone-zero-3-5-code-withcecilia-banners-january-13-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/2371abf81a173802f024d910e03c654d_3556762806857804795.jpeg", source: "https://www.hoyolab.com/article/47993116", credit: "HoYoverse", alt: "Official WITHCECILIA code panel with the four rewards and the January 1 deadline", status: approved }
+  - { src: "/assets/img/zenless-zone-zero-3-5-code-withcecilia-banners-january-13-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/59dd5f9c479d6f2d81c0381824ec077c_5524604329720457128.jpeg", source: "https://www.hoyolab.com/article/47993116", credit: "HoYoverse", alt: "The two new S-Rank Agents of Zenless Zone Zero 3.5, Cecilia with teal hair and Hugie with a purple streak", caption: "Cecilia comes in the first half, Hugie in the second.", status: approved }
 ---
 
 Claim this one first: `WITHCECILIA` is the code from today's Zenless Zone Zero 3.5 livestream, and it's worth 300 Polychromes. It works until January 1 at 15:59 UTC, but HoYoverse says the number of codes is limited, so it can run out earlier.

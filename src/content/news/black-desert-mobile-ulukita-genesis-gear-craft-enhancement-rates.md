@@ -23,7 +23,7 @@ image_alt: "Map of Ulukita in Black Desert Mobile with its monster zones"
 image_status: "approved"
 published_at: "2026-12-29T10:09:06Z"
 figures:
-  - { src: "/assets/img/black-desert-mobile-ulukita-genesis-gear-craft-enhancement-rates-fig1.jpg", url: "https://s1.blackdesertm.com/GL/forum/BDM/Upload/ArchiveManager/842ca4c121120261228175853149.png", source: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4935", credit: "Pearl Abyss", alt: "Buff window in Black Desert Mobile listing the penalties of The Darkness That Never Lifted", status: candidate }
+  - { src: "/assets/img/black-desert-mobile-ulukita-genesis-gear-craft-enhancement-rates-fig1.jpg", url: "https://s1.blackdesertm.com/GL/forum/BDM/Upload/ArchiveManager/842ca4c121120261228175853149.png", source: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4935", credit: "Pearl Abyss", alt: "Buff window in Black Desert Mobile listing the penalties of The Darkness That Never Lifted", status: approved }
 ---
 
 Black Desert Mobile's biggest region of the winter opened with the December 29 maintenance. Ulukita is a desert hunting ground for high-end players, and it's where you farm the materials for Genesis Gear, the first Nebular-grade equipment and one step above Eternal.

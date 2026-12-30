@@ -22,7 +22,7 @@ image_credit: "Garena"
 image_alt: "Free Fire 10th anniversary art with four characters holding the free Evo Bizon"
 image_status: "approved"
 figures:
-  - { src: "/assets/img/free-fire-free-evo-gun-bizon-decennium-glory-january-1-fig1.jpg", url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/8f4d5ec5019b618a38b0686eaa94ec5a.jpeg", source: "https://ff.garena.com/en/article/1786/", credit: "Garena", alt: "The New Era bundle, Final Shot effect and M1014 skin next to three rank packs", status: candidate }
+  - { src: "/assets/img/free-fire-free-evo-gun-bizon-decennium-glory-january-1-fig1.jpg", url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena.all/202612/8f4d5ec5019b618a38b0686eaa94ec5a.jpeg", source: "https://ff.garena.com/en/article/1786/", credit: "Garena", alt: "The New Era bundle, Final Shot effect and M1014 skin next to three rank packs", status: approved }
 ---
 
 Evo Guns are the Free Fire skins that change and grow as you level them up, and they've never been given away before. On January 1 that changes. Garena is handing every player the 10th Anniversary Evo Bizon, called Decennium Glory, to open the game's anniversary year.

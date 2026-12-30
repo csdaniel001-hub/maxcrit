@@ -23,7 +23,7 @@ image_credit: "GungHo Online Entertainment / The Apothecary Diaries Project"
 image_alt: "Maomao and Jinshi in the Puzzle & Dragons crossover artwork"
 image_status: approved
 figures:
-  - { src: "/assets/img/puzzle-and-dragons-apothecary-diaries-north-america-january-6-fig1.jpg", url: "https://static.wixstatic.com/media/31ba33_67fd3a664b4a4b74b8d0dfd58e3ef398~mv2.jpg", source: "https://www.puzzleanddragons.us/single-post/the-apothecary-diaries-collab-arrives-2612", credit: "GungHo Online Entertainment / The Apothecary Diaries Project", alt: "Puzzle & Dragons board with Orbs that look like cat faces in five colors", status: candidate }
+  - { src: "/assets/img/puzzle-and-dragons-apothecary-diaries-north-america-january-6-fig1.jpg", url: "https://static.wixstatic.com/media/31ba33_67fd3a664b4a4b74b8d0dfd58e3ef398~mv2.jpg", source: "https://www.puzzleanddragons.us/single-post/the-apothecary-diaries-collab-arrives-2612", credit: "GungHo Online Entertainment / The Apothecary Diaries Project", alt: "Puzzle & Dragons board with Orbs that look like cat faces in five colors", status: approved }
 ---
 
 Maomao has reached the English version of Puzzle & Dragons. The Apothecary Diaries crossover opened there on December 28 and closes on January 6 at 17:59 Pacific time, which is 01:59 UTC on January 7.

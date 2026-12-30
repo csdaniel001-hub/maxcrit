@@ -19,7 +19,7 @@ image_credit: "COVER / Aiming"
 image_alt: "HoloJan New Year 2027 key art with hololive talents in kimono at a snowy shrine"
 image_status: "approved"
 figures:
-  - { src: "/assets/img/hololive-mahjong-new-year-2027-event-free-daily-pull-fig1.jpg", url: "https://prcdn.freetls.fastly.net/release_image/30268/1303/30268-1303-cbb4ae493390d838e19a5bd41eb5b8ce-1920x1080.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff", source: "https://prtimes.com/main/html/rd/p/000001303.000030268.html", credit: "COVER / Aiming", alt: "Quiz mini-game in HoloJan with four answers about mahjong rules", caption: "One of the mini-games is a mahjong quiz.", status: candidate }
+  - { src: "/assets/img/hololive-mahjong-new-year-2027-event-free-daily-pull-fig1.jpg", url: "https://prcdn.freetls.fastly.net/release_image/30268/1303/30268-1303-cbb4ae493390d838e19a5bd41eb5b8ce-1920x1080.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff", source: "https://prtimes.com/main/html/rd/p/000001303.000030268.html", credit: "COVER / Aiming", alt: "Quiz mini-game in HoloJan with four answers about mahjong rules", caption: "One of the mini-games is a mahjong quiz.", status: approved }
 ---
 
 ホロライブ麻雀 -ホロじゃん- (HoloJan), the mahjong game with hololive's VTubers, starts its New Year event on December 29 in Japan. It's worth logging in even if you don't plan to spend, because there's one free pull a day during the holiday campaign.

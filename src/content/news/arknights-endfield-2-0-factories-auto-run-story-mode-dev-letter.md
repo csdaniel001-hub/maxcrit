@@ -23,8 +23,8 @@ image_credit: "GRYPHLINE"
 image_alt: "The Pallid's End key art with Warfarin, Kal'tsit and Namtch in front of dark cliffs"
 image_status: approved
 figures:
-  - { src: "/assets/img/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter-fig1.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/634224e2f7dbe4724a1b65f61b26eb5f.png", source: "https://endfield.gryphline.com/en-us/news/3821", credit: "GRYPHLINE", alt: "Endfield settings page with the Resource Streamlining Mode switch", caption: "The switch is in Settings, under Others.", status: candidate }
-  - { src: "/assets/img/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter-fig2.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/9ffc86bd83f0580ee59e36ea2255f60d.png", source: "https://endfield.gryphline.com/en-us/news/3821", credit: "GRYPHLINE", alt: "Artwork for the Weekly Travelogue event with a rabbit mascot and postcards", status: candidate }
+  - { src: "/assets/img/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter-fig1.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/634224e2f7dbe4724a1b65f61b26eb5f.png", source: "https://endfield.gryphline.com/en-us/news/3821", credit: "GRYPHLINE", alt: "Endfield settings page with the Resource Streamlining Mode switch", caption: "The switch is in Settings, under Others.", status: approved }
+  - { src: "/assets/img/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter-fig2.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/9ffc86bd83f0580ee59e36ea2255f60d.png", source: "https://endfield.gryphline.com/en-us/news/3821", credit: "GRYPHLINE", alt: "Artwork for the Weekly Travelogue event with a rabbit mascot and postcards", status: approved }
 ---
 
 If you've spent the past year tuning factories in Valley IV and Wuling, version 2.0 will ask you which one you like better. The Arknights: Endfield team published its developer letter for The Pallid's End on December 30, and it confirms that only two regions can run their factories at full once Gypsosia opens on January 7.
