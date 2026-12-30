@@ -1,11 +1,11 @@
 ---
-title: 'Summoners War patch notes tracker: v9.4.1 and v9.4.0'
-seo_title: 'Summoners War Patch Notes: v9.4.1 and v9.4.0'
-summary: Track Summoners War v9.4.1 and v9.4.0, including Dimension Arena Season 2, 30-run dungeon records, Temple of Chaos and Summoner Mastery.
+title: 'Summoners War patch notes: v9.4.4 and World Arena changes'
+seo_title: 'Summoners War Patch Notes: v9.4.4, December 30'
+summary: Summoners War patch notes for v9.4.4 with weaker Violent Runes, World Arena Season 40 and the January Temple of Chaos, plus v9.4.1 and v9.4.0.
 keyword: Summoners War patch notes
 hub_type: patch-trackers
 tier: 2
-review_by: '2026-12-13'
+review_by: '2027-01-27'
 genres:
 - rpg
 platforms:
@@ -14,13 +14,15 @@ platforms:
 titles:
 - summoners-war
 tldr:
+- <b>v9.4.4</b> (December 30) weakens Violent Runes in World Arena and changes the rules for long battles.
 - <b>v9.4.1</b> adds rankings for 30-run dungeon averages.
-- Dimension Arena Beta Season 2 runs December 3–31 UTC.
-- The December Temple of Chaos adds a 10 Mystical Scroll reward at 100,000 cumulative score.
+- The Dimension Arena beta ends on December 31, with the full launch planned for March 2027.
 sources:
+- title: 'Com2uS: v9.4.4 Update Notice (December 30, 2026)'
+  url: https://withhive.com/notice/313/97805
+  primary: true
 - title: Com2uS v9.4.1 mobile update notice (German)
   url: https://sw.com2us.com/de/skyarena/news/list/7172
-  primary: true
 - title: Com2uS official Steam announcements (English v9.4.1)
   url: https://steamcommunity.com/app/2426960/announcements/
 - title: Com2uS v9.4.0 update notice
@@ -34,12 +36,41 @@ image_credit: Com2uS
 image_alt: Official App Store screenshot of Summoners War
 image_status: candidate
 published_at: 2026-11-26T20:47:00Z
-updated_at: '2026-12-06T22:19:44Z'
+updated_at: '2026-12-30T17:08:04Z'
 ---
 
-The November 27 mobile notice for Summoners War v9.4.1 adds another way to measure dungeon farming, this time using an average over 30 Repeat Battles. The patch also changes Dimension Arena's beta rules for December and adds a new Temple of Chaos reward milestone.
+The newest Summoners War patch is v9.4.4, released on December 30. It's mostly about World Arena, with a weaker Violent set and a new season on January 4, but it also saves you some taps when you prepare a battle.
 
-## v9.4.1, November 27, 2026 mobile notice
+## v9.4.4, December 30, 2026
+
+### World Arena
+
+Violent Runes can now fall to a 7% activation rate, and long battles follow new rules from turn 21. Season 40 runs from January 4 to March 27 and hides your opponent's name until the picks and bans are over. Our article on [the Violent Rune change](/news/summoners-war-violent-rune-nerf-world-arena-season-40.html) has the numbers and the start date for each mode.
+
+A new Challenge Battle season runs from January 1 to February 28.
+
+### Dates to remember
+
+| What | When |
+|---|---|
+| Dimension Arena beta ends | December 31, 6:59 a.m. PST |
+| Daily Gift Event | January 1 to March 31 (server time) |
+| Temple of Chaos, Light boss | January 3 to 9 (server time) |
+| December Rune Exchange Tickets expire | January 31, 6:59 a.m. PST |
+
+### Quicker battle preparation
+
+- Monster pictures now show an icon when a monster has no Relic.
+- You can open a monster's Rune and Artifact slots and change them right on the preparation screen.
+- Auto Battle stays on when you move to the next Rival or Guild Rival battle.
+- In the Trial of Ascension on Hell, your chosen goals carry over to the next floor.
+- When you craft High or Ancient Runes, you can see how many of each type you're able to make.
+
+Infinite Mode in Summon Dice stays free of stage conditions through January. The Wind Starship Operator's awakened name is now Narvi.
+
+## v9.4.1, November 27, 2026
+
+This patch added a second way to measure dungeon farming, an average over 30 Repeat Battles, and changed Dimension Arena's beta rules for December.
 
 ### Dimension Arena Beta Season 2
 

@@ -1940,3 +1940,8 @@ snappuru:
   official: "https://snappuru.denpen.com/en/"
   appstore: "https://apps.apple.com/us/app/id722277897"
   status: "Live"
+rumble-mayhem-belt:
+  name: "Rumble Mayhem Belt: Wrestling"
+  publisher: "Karaleski Labs"
+  appstore: "https://apps.apple.com/us/app/rumble-mayhem-belt-wrestling/id6832966094"
+  status: "Live"

@@ -18,6 +18,7 @@ tldr:
   - "50 completed missions give a <b>Transcendence Scroll</b> and a Splendid Blessing of Summon."
   - "Siege Season 23 runs November 30 to February 26 (server time), with the tournament March 1 to 20."
 sources:
+  - { title: "Com2uS: v9.4.4 Update Notice (December 30, 2026)", url: "https://withhive.com/notice/313/97805" }
   - { title: "Com2uS: Challenge Weekly Missions! 12-Year Scrolls & Transcendence Scroll Giveaway Event (Modified)", url: "https://www.summonerswar.com/en/skyarena/news/list/7154?category=event", primary: true }
   - { title: "GameMeca: Com2uS announces the Ancient Legendary Rune event (December 29, 2026)", url: "https://www.gamemeca.com/en/view.php?gid=1786580" }
   - { title: "Com2uS: v9.4.0 update notice (November 20, 2026)", url: "https://sw.com2us.com/en/skyarena/news/list/7163?category=update" }
@@ -38,6 +39,9 @@ Summoners War is letting you build an Ancient Rune for the first time. Until Jan
 | Ancient Legendary Rune crafting | Announced Dec 29 | Jan 24, 2027 | |
 | Weekly missions | Nov 15, 6:00 PM | Jan 24, 2027, 6:59 AM | PST |
 | Weekly mission rewards | During the event | Jan 25, 2027, 6:59 AM | PST |
+| Daily Gift Event | Jan 1, 2027 | Mar 31, 2027, 11:59 PM | Server time |
+| Temple of Chaos, Light boss | Jan 3, 2027 | Jan 9, 2027, 11:59 PM | Server time |
+| World Arena Season 40 | Jan 4, 2027, 12:00 AM | Mar 27, 2027, 12:00 AM | Pacific time |
 | Siege Battle Season 23 | Nov 30, 11:00 AM | Feb 26, 2027, 10:59 PM | Server time |
 | Siege Season 23 tournament | Mar 1, 2027, 11:00 AM | Mar 20, 2027, 11:59 PM | Server time |
 

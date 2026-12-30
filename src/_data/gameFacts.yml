@@ -2268,3 +2268,12 @@ snappuru:
   checked: "2026-12-30"
   sources:
     - { title: "Snappuru press kit", url: "https://snappuru.denpen.com/en/press/" }
+rumble-mayhem-belt:
+  rows:
+    - { k: "Developer", v: "Karaleski Labs" }
+    - { k: "Platforms", v: "iPhone and iPad, iOS 17 or later" }
+    - { k: "Price", v: "Free" }
+    - { k: "Released", v: "December 28, 2026" }
+  checked: "2026-12-30"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/rumble-mayhem-belt-wrestling/id6832966094" }
