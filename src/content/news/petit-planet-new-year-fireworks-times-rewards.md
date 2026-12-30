@@ -20,7 +20,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/30/c549cb
 image_source: "https://www.hoyolab.com/article/47991532"
 image_credit: "HoYoverse"
 image_alt: "Petit Planet New Year Fireworks event art"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If you'd rather spend New Year's Eve on a beach with your Neighbors than at a loud party, Petit Planet has you covered. The New Year Fireworks event starts on December 31 at 06:00 server time, and some parts of it only last a few hours.

@@ -16,10 +16,10 @@ image_url: "https://clan.akamai.steamstatic.com/images/45050610/0f88a8a7c415f9c4
 image_source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042"
 image_credit: "Team Jade"
 image_alt: "Fireworks over the Zero Dam map in Delta Force at sunset"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/delta-force-new-year-fireworks-zero-dam-red-mandelbricks-fig1.jpg", url: "https://clan.akamai.steamstatic.com/images/45050610/6211ae93e30d07f202551b955b1f5b5b41c8e771.png", source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042", credit: "Team Jade", alt: "Two red crystal-shaped MandelBricks next to a red decoding device", caption: "Red MandelBricks return to Operations on January 1.", status: candidate }
-  - { src: "/assets/img/delta-force-new-year-fireworks-zero-dam-red-mandelbricks-fig2.jpg", url: "https://clan.akamai.steamstatic.com/images/45050610/59a8a543984747ffc906aba377fd88c6370107f6.png", source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042", credit: "Team Jade", alt: "Black and gold tank, jet and armored vehicles with 2nd Anniversary lettering", caption: "The 2nd Anniversary vehicles you can earn in Warfare.", status: candidate }
+  - { src: "/assets/img/delta-force-new-year-fireworks-zero-dam-red-mandelbricks-fig1.jpg", url: "https://clan.akamai.steamstatic.com/images/45050610/6211ae93e30d07f202551b955b1f5b5b41c8e771.png", source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042", credit: "Team Jade", alt: "Two red crystal-shaped MandelBricks next to a red decoding device", caption: "Red MandelBricks return to Operations on January 1.", status: approved }
+  - { src: "/assets/img/delta-force-new-year-fireworks-zero-dam-red-mandelbricks-fig2.jpg", url: "https://clan.akamai.steamstatic.com/images/45050610/59a8a543984747ffc906aba377fd88c6370107f6.png", source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042", credit: "Team Jade", alt: "Black and gold tank, jet and armored vehicles with 2nd Anniversary lettering", caption: "The 2nd Anniversary vehicles you can earn in Warfare.", status: approved }
 tldr:
   - "Start a Zero Dam match between <b>11:30 p.m. and midnight EST</b> on December 31 to see the main show."
   - "Red MandelBricks can appear on Operations maps from January 1 to 14."
