@@ -1,5 +1,5 @@
 ---
-title: "MementoMori moved half its spending to a web store, and Apple and Google are losing out"
+title: "MementoMori moved half its spending to a web store"
 seo_title: "MementoMori Web Store Cuts Apple and Google's Share"
 summary: "MementoMori's maker relied on Apple and Google for 85% of its revenue. A web store that opened in June has already pulled that down to 72%. Here's how."
 keyword: "MementoMori web store"

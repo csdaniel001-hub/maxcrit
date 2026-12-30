@@ -1,5 +1,5 @@
 ---
-title: "Dokkan Battle's New Year banners give a free multi, if you stick to one side"
+title: "Dokkan Battle's New Year banners include a free multi"
 seo_title: "Dokkan Battle New Year 2027: Gohan, Boujack, Free Multis"
 summary: "Gohan (Youth) and Full Power Boujack lead Dokkan Battle's New Year Dual Dokkan Festival. How the free fourth multi works, and when each deadline falls."
 keyword: "Dokkan Battle New Year 2027"

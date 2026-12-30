@@ -1,5 +1,5 @@
 ---
-title: "Chinese mobile games wanted Sanrio more than any anime in 2026, and some collabs paid off fast"
+title: "Sanrio was Chinese mobile games' favorite collab of 2026"
 seo_title: "Sanrio Tops Chinese Mobile Game Collabs in 2026"
 summary: "Chinese mobile hits ran 62 new collabs with Japanese brands in 2026, up 63%. Sanrio led with nine, and Arknights jumped to fourth with Monster Hunter."
 keyword: "Chinese mobile game collabs 2026"
@@ -23,7 +23,7 @@ image_url: "https://i.ytimg.com/vi/w-sg_Npy3zw/maxres2.jpg"
 image_source: "https://www.youtube.com/watch?v=w-sg_Npy3zw"
 image_credit: "XD Games / Sanrio"
 image_alt: "Cinnamoroll, Kuromi and My Melody cars on a country road in Heartopia"
-image_status: candidate
+image_status: approved
 ---
 
 If it felt like every gacha game had a guest star this year, you weren't imagining it. The biggest mobile games in China started 62 new collabs with Japanese brands between January and November, up from 38 in the same months of 2025.

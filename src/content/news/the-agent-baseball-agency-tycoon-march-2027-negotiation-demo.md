@@ -1,5 +1,5 @@
 ---
-title: "The Agent lets you run a baseball agency, and you can try a contract negotiation right now"
+title: "The Agent lets you run a baseball agency"
 seo_title: "The Agent: Baseball Agency Tycoon, Coming in March 2027"
 summary: "The Agent: Baseball Agency Tycoon puts you on the other side of the table. It comes to iOS and Android in early March 2027, with a free browser demo out now."
 keyword: "The Agent Baseball Agency Tycoon"

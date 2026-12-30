@@ -1,5 +1,5 @@
 ---
-title: "Rhythm game Re:Beat is out today, and players make the charts for its 100-plus songs"
+title: "Re:Beat is a rhythm game where players make the charts"
 seo_title: "Re:Beat Is Out: Rhythm Game With a Chart Editor"
 summary: "Re:Beat launched December 30 on iPhone and Android. The free rhythm game has over 100 songs and an editor for making and sharing your own charts."
 keyword: "Re:Beat rhythm game"

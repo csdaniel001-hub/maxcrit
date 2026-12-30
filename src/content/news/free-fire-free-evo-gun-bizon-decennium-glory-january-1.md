@@ -1,5 +1,5 @@
 ---
-title: "Free Fire is giving every player an Evo Gun on January 1, and all you do is log in"
+title: "Free Fire gives every player an Evo Gun on January 1"
 seo_title: "Free Fire Free Evo Gun: How to Get the Bizon on January 1"
 summary: "The 10th Anniversary Evo Bizon, Decennium Glory, is free for all Free Fire players from January 1. When to log in, how upgrades work and what else is new."
 keyword: "Free Fire free Evo Gun"

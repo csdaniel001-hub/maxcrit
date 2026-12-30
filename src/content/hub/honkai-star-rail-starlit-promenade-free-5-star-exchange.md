@@ -1,5 +1,5 @@
 ---
-title: "Honkai: Star Rail's Starlit Promenade: how the free 5-star exchange in Version 5.0 works"
+title: "Honkai: Star Rail Starlit Promenade: free 5-star exchange guide"
 seo_title: "HSR Starlit Promenade: Free 5-Star Characters in 5.0"
 summary: "Starlit Promenade lets you pick free 5-stars in Honkai: Star Rail 5.0. How to earn the tokens, who is on the list and what to hold off on until then."
 keyword: "HSR Starlit Promenade"

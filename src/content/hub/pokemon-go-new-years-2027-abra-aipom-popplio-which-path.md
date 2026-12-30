@@ -1,5 +1,5 @@
 ---
-title: "Abra, Aipom or Popplio? Which Pokémon GO New Year's 2027 path to choose"
+title: "Abra, Aipom or Popplio? Pick your Pokémon GO path"
 seo_title: "Pokémon GO New Year's 2027: Abra, Aipom or Popplio?"
 summary: "Pokémon GO's New Year's 2027 Timed Research makes you pick one of three paths. What each one asks and pays, which suits you, and how to finish by January 4."
 keyword: "Pokémon GO Abra Aipom or Popplio"

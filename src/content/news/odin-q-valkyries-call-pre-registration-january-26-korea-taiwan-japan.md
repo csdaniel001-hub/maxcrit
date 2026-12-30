@@ -1,5 +1,5 @@
 ---
-title: "ODIN Q opens sign-ups for its January 26 launch, and its solar eclipse hides who's attacking you"
+title: "ODIN Q opens sign-ups for its January 26 launch"
 seo_title: "ODIN Q: Valkyrie's Call Pre-Registration, January 26"
 summary: "Pre-registration is open for ODIN Q: Valkyrie's Call in Korea, Taiwan and Japan. The MMORPG launches January 26, with name reservations from January 14."
 keyword: "ODIN Q Valkyrie's Call pre-registration"

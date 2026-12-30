@@ -1,5 +1,5 @@
 ---
-title: "Tiny Turf is a two-minute land grab for iPhone that never shows an ad between rounds"
+title: "Tiny Turf is a two-minute land grab for iPhone"
 seo_title: "Tiny Turf: Free 2-Minute Territory Game for iPhone"
 summary: "Tiny Turf packs a territory battle into 120 seconds. It's free on iPhone, works offline, and its winter update has a Fir Tree figure until January 31."
 keyword: "Tiny Turf"

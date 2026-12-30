@@ -1,5 +1,5 @@
 ---
-title: "Idol game StarToU opens sign-ups for its January Android test, but your phone needs to be fast"
+title: "StarToU opens sign-ups for its January Android test"
 seo_title: "StarToU Stargazer Test: Sign-Up, Dates, Requirements"
 summary: "StarToU's Stargazer Test runs January 11 to 16 on Android. How to sign up by January 6, which phones qualify and who the new idol group PH:X are."
 keyword: "StarToU Stargazer Test"
@@ -21,7 +21,7 @@ image_url: "https://s.elementagames.com/uploads/file/20261230/f9df9deb1a1c79ff4b
 image_source: "https://startou.elementagames.com/en-us"
 image_credit: "Elementa Games"
 image_alt: "The five members of StarToU's idol group PH:X in a futuristic hall"
-image_status: candidate
+image_status: approved
 ---
 
 StarToU puts you in charge of male idol groups, and you can try it in two weeks if you own the right phone. Elementa Games has opened sign-ups for the Stargazer Test, a small Android test that runs from January 11 to 16, 2027.

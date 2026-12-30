@@ -30,7 +30,7 @@ em,i{font-style:normal}
 .hb-logo{flex:none;transform:translateY(2.25px);line-height:0}
 .hb-logo svg{height:33px;width:auto}
 .hb-nav{display:flex;margin-left:94px;transform:translateY(3px)}
-.hb-nav>a,.hb-more>button{display:block;padding:0 14px;border:0;background:none;font:500 19.5px/60px var(--c);letter-spacing:.055em;text-transform:uppercase;color:var(--n);white-space:nowrap}
+.hb-nav>a,.hb-more>button{display:block;padding:0 11px;border:0;background:none;font:500 19px/60px var(--c);letter-spacing:.03em;text-transform:uppercase;color:var(--n);white-space:nowrap}
 .hb-nav>a:hover,.hb-more:hover>button,.hb-nav .on{color:var(--or)}
 .hb-more{position:relative}
 .hb-dd{position:absolute;top:58px;left:-8px;min-width:220px;padding:10px;background:#fff;border-radius:16px;box-shadow:0 14px 40px rgba(20,37,58,.2);visibility:hidden;opacity:0;transition:opacity .15s,visibility .15s}
@@ -238,7 +238,7 @@ a.mo{width:max-content;padding:0 30px}
 /* room between "Load more" and the ad under it, so nobody taps the ad by mistake */
 /* new guides beside the news */
 .nwg{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px}
-.nwg>.news{grid-area:1/1}.nwg .cg{grid-template-columns:repeat(3,minmax(0,1fr))}.nwg .tabs{gap:4px 22px}
+.nwg>.news{grid-area:1/1}.nwg .cg{grid-template-columns:repeat(3,minmax(0,1fr))}.nwg .tabs{gap:4px 17px}@media(min-width:821px){.nwg .tabs button{font-size:19.5px;letter-spacing:.015em}}
 .ng{--k:var(--n);grid-area:1/2;display:flex;flex-direction:column;border-radius:var(--r);padding:30px 24px 10px;background:var(--n);color:#fff}
 .ng header{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px}
 .ng h2{font:600 42px/1 var(--c);text-transform:uppercase}.ng h2 em{color:#9db2c8}.ng header a{font:600 17px/1.3 var(--s)}
@@ -427,7 +427,7 @@ a.mo{width:max-content;padding:0 30px}
 .kx-cc-row{display:flex;gap:12px;align-items:flex-start;margin-top:12px}.kx-cc-row input{width:19px;height:19px;margin-top:2px;accent-color:var(--n)}.kx-cc-row b,.kx-cc-row small{display:block}.kx-cc-row small{color:var(--mu)}.kx-cc-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.kx-cc-btns .kx-mbtn{flex:1;min-height:46px;padding:0 14px;background:var(--n);color:#fff;white-space:nowrap}.kx-cc-btns .kx-mbtn:hover{background:var(--n2)}
 
 /* ---- smaller desktops ---- */
-@media(max-width:1320px){.hb-g{display:none}.hb-search{margin-left:auto}}
+@media(max-width:1320px){.hb-more .hb-dd{left:auto;right:-8px}.hb-g{display:none}.hb-search{margin-left:auto}}
 @media(max-width:1200px){.hb-more .hb-dd{left:auto;right:-8px}.hb-nav{margin-left:84px}.hb-nav>a,.hb-more>button{padding:0 11px;letter-spacing:.03em;font-size:19px}.hub{grid-template-columns:270px minmax(0,1fr)}.twk{left:280px}.tml li>a{grid-template-columns:256px minmax(0,1fr)}.bn{grid-template-columns:320px repeat(3,minmax(0,1fr))}.bn-d b{font-size:36px}.bn-k b{font-size:34px}.cdm a:not(.btn):nth-child(n+5){display:none}.g2{grid-template-columns:minmax(0,1fr) 320px}.hx .hi{width:78%}}
 @media(max-width:1200px) and (min-width:1001px){.lead .nt b{font-size:30px}.cl strong{font-size:36px}.gg{grid-template-columns:repeat(8,minmax(0,1fr))}.gg a:nth-child(n+17){display:none}}
 @media(max-width:1080px){.hb-nav,.hb-search,.hb-rss{display:none}.hb-fb{margin-left:auto}.hb-m{display:block}

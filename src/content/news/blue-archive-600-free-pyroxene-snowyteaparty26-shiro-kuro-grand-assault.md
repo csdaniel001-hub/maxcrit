@@ -1,5 +1,5 @@
 ---
-title: "Blue Archive has 600 free Pyroxene waiting, and both gifts disappear on New Year's Eve"
+title: "Blue Archive has 600 free Pyroxene until New Year's Eve"
 seo_title: "Blue Archive: 600 Free Pyroxene Before December 31"
 summary: "Two Christmas gifts in Blue Archive add up to 600 Pyroxene, and both end on December 31. Here's the code, how to use it on iPhone and what starts this week."
 keyword: "Blue Archive SNOWYTEAPARTY26"

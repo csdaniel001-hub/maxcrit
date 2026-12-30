@@ -1,5 +1,5 @@
 ---
-title: "Rune Summoners turns your own pictures into battle cards, and your opponent sees them too"
+title: "Rune Summoners turns your pictures into battle cards"
 seo_title: "Rune Summoners: Make Your Own Cards From January 7"
 summary: "Rune Summoners launches January 7 on iPhone, Android and Steam. The free card game lets you build cards from your own pictures, voice and short videos."
 keyword: "Rune Summoners"

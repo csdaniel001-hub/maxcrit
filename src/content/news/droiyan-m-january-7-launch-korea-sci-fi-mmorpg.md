@@ -1,5 +1,5 @@
 ---
-title: "Droiyan M brings a 2002 sci-fi MMORPG back on January 7, lightsabers and all"
+title: "Droiyan M brings a 2002 sci-fi MMORPG back on January 7"
 seo_title: "Droiyan M Release Date: January 7 Launch in Korea"
 summary: "Droiyan M, a mobile version of the 2002 sci-fi MMORPG Droiyan Online, launches in South Korea on January 7. Four classes, open-field PvP and what sign-ups get."
 keyword: "Droiyan M release date"

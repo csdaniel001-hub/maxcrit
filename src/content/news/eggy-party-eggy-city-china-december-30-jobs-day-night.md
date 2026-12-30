@@ -1,5 +1,5 @@
 ---
-title: "Eggy Party is opening a whole city in China, with jobs, homes and sunsets"
+title: "Eggy Party opens a whole city in China"
 seo_title: "Eggy Party's Eggy City Opens in China on December 30"
 summary: "Eggy Party's city life mode opens in China on December 30. Deliver food, grow flowers or paint in the street. See what's new since the trial in September."
 keyword: "Eggy Party Eggy City"

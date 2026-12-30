@@ -1,5 +1,5 @@
 ---
-title: "The Apothecary Diaries comes to Puzzle & Dragons in Korea, with chances to pull for free"
+title: "The Apothecary Diaries joins Puzzle & Dragons in Korea"
 seo_title: "Puzzle & Dragons x The Apothecary Diaries: Free Pulls"
 summary: "Maomao and Jinshi are in the Korean version of Puzzle & Dragons until January 6. How to pull without Magic Stones, and the chocolate worth crafting."
 keyword: "Puzzle & Dragons Apothecary Diaries"

@@ -1,5 +1,5 @@
 ---
-title: "Girls' Frontline: The Lunasia Covenant opens pre-registration for PC, iOS and Android"
+title: "Girls' Frontline: The Lunasia Covenant opens pre-registration"
 seo_title: "Girls' Frontline: The Lunasia Covenant Pre-Registration"
 summary: "Girls' Frontline: The Lunasia Covenant swaps tactics for co-op shooting. Pre-registration is open for PC, iOS and Android, with release planned for 2027."
 keyword: "Girls' Frontline The Lunasia Covenant"

@@ -1,5 +1,5 @@
 ---
-title: "The $289 Retroid Pocket Flip 3 is up for preorder, but Retroid already sells the same power for less"
+title: "Retroid Pocket Flip 3 costs $289. Is it worth it?"
 seo_title: "Retroid Pocket Flip 3: Price, Specs, Cheaper Option"
 summary: "Retroid's folding Pocket Flip 3 costs $289 and ships from late January. Full specs, the $10 code and how it compares with the Pocket 6 and Flip 2."
 keyword: "Retroid Pocket Flip 3"
@@ -22,7 +22,7 @@ image_url: "https://cdn.shopify.com/s/files/1/0321/7516/1479/files/1_643794f4-b9
 image_source: "https://www.goretroid.com/products/retroid-pocket-flip-3-handheld"
 image_credit: "Retroid"
 image_alt: "Two white Retroid Pocket Flip 3 handhelds open back to back, showing the screen, sticks and colored buttons"
-image_status: candidate
+image_status: approved
 figures:
   - src: /assets/img/retroid-pocket-flip-3-price-specs-which-model-f1.jpg
     url: https://cdn.shopify.com/s/files/1/0321/7516/1479/files/10_b83c46a1-712d-482a-a225-11e6333dc608.jpg
@@ -30,7 +30,7 @@ figures:
     credit: Retroid
     alt: "The Pocket Flip 3 in GC purple, 16Bit white, black, PKM Yellow and Clear Purple"
     caption: "All five colors cost the same."
-    status: candidate
+    status: approved
 ---
 
 Retroid's new folding handheld is on sale, and it's a lovely thing: a 6-inch OLED screen that snaps shut to protect itself, proper sticks and enough power for demanding Android games. Before you spend $289 on it, though, look at what else is on the same shelf.

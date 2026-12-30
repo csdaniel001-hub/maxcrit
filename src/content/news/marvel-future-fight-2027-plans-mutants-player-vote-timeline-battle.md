@@ -1,5 +1,5 @@
 ---
-title: "MARVEL Future Fight players will pick the heroes for a main update in 2027"
+title: "MARVEL Future Fight players will vote on a 2027 update"
 seo_title: "MARVEL Future Fight 2027 Plans: Mutants and Hero Vote"
 summary: "MARVEL Future Fight's 2027 plans include mutants in Doomsday Part 2, a Timeline Battle revamp and an update built around heroes that players vote for."
 keyword: "MARVEL Future Fight 2027"

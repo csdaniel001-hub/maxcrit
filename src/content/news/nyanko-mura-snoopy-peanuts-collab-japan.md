@@ -1,5 +1,5 @@
 ---
-title: "Snoopy visits the Battle Cats puzzle game, and there's an outfit for finishing the album"
+title: "Snoopy visits the Battle Cats puzzle game"
 seo_title: "Snoopy x Battle Cats Puzzle Game Nyanko Mura in Japan"
 summary: "Peanuts cards have arrived in Nyanko Mura, the match-3 game with the Battle Cats characters. How the 90-card album works and what you need to join in."
 keyword: "Nyanko Mura Snoopy"

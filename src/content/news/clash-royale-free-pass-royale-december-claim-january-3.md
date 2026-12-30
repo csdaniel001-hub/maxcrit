@@ -1,5 +1,5 @@
 ---
-title: "Clash Royale is giving everyone December's Pass Royale for free, but you have to claim it by January 3"
+title: "Clash Royale is giving everyone a free Pass Royale"
 seo_title: "Clash Royale Free Pass Royale: Claim It by January 3"
 summary: "Every Clash Royale player can claim December's Pass Royale for free until January 3, 22:00 UTC. Here's how, and what to pick if you already paid for it."
 keyword: "Clash Royale free Pass Royale"

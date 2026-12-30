@@ -1,5 +1,5 @@
 ---
-title: "Whispers from the Star has gone dark, but you can get your money back until February 23"
+title: "Whispers from the Star shuts down with full refunds"
 seo_title: "Whispers from the Star Shut Down: How to Get a Refund"
 summary: "Whispers from the Star closed on December 24 after a sudden change of plan. Anuttacon is giving buyers a full refund by email. Here's what to send and when."
 keyword: "Whispers from the Star refund"

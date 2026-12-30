@@ -1,5 +1,5 @@
 ---
-title: "AdventureQuest Worlds: Infinity aims for closed beta in early 2027, and old Artix mobile games are coming back"
+title: "AdventureQuest Worlds: Infinity plans an early 2027 beta"
 seo_title: "AdventureQuest Worlds: Infinity Beta Dates for 2027"
 summary: "Artix plans a closed beta for AdventureQuest Worlds: Infinity in early 2027 and an open beta by October. Its lost mobile games are being rebuilt too."
 keyword: "AdventureQuest Worlds Infinity beta"

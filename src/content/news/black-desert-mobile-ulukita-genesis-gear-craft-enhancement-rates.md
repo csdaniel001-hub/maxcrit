@@ -1,5 +1,5 @@
 ---
-title: "Black Desert Mobile's Ulukita is open: how to craft Genesis Gear and what each upgrade can cost"
+title: "Black Desert Mobile: how to craft Genesis Gear in Ulukita"
 seo_title: "Black Desert Mobile Ulukita and Genesis Gear Guide"
 summary: "Ulukita is open in Black Desert Mobile for players with 120,000 CP. Here's how to craft Genesis Gear, its enhancement rates and the region's harsh debuff."
 keyword: "Black Desert Mobile Ulukita"

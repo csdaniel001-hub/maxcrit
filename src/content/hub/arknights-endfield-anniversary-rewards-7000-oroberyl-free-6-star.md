@@ -1,5 +1,5 @@
 ---
-title: "Arknights: Endfield anniversary rewards: 7,000 free Oroberyl, and the 6-star you get to choose"
+title: "Arknights: Endfield anniversary: 7,000 Oroberyl and a free 6-star"
 seo_title: "Endfield Anniversary Rewards: Free 6-Star and Oroberyl"
 summary: "What to claim for Endfield's anniversary: 2,000 Oroberyl before January 6, code ENDFIELDV2, login gifts and a free 6-star Operator from January 22."
 keyword: "Arknights Endfield anniversary rewards"

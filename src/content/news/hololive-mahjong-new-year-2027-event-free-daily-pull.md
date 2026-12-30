@@ -1,5 +1,5 @@
 ---
-title: "hololive's mahjong game rings in 2027 with a free daily pull and a training mode"
+title: "hololive's mahjong game gives a free pull every day"
 seo_title: "hololive Mahjong New Year 2027: Banners and Free Pulls"
 summary: "HoloJan's New Year event brings kimono versions of Riona, Su, Kanade and Hajime, a free pull every day and a mode where you train a talent at mahjong."
 keyword: "hololive mahjong New Year event"

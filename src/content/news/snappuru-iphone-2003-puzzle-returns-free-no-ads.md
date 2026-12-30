@@ -1,5 +1,5 @@
 ---
-title: "Snappuru fit into 10KB on a 2003 flip phone, and now it's free on iPhone with no ads"
+title: "A 10KB flip phone puzzle from 2003 is free on iPhone"
 seo_title: "Snappuru: 2003 Puzzle Game Is Back, Free and Ad-Free"
 summary: "Snappuru, a color puzzle from 2003 Japanese phones, is back on iPhone and iPad. It's free with no ads, and today's update adds 36 medals to collect."
 keyword: "Snappuru"
@@ -21,7 +21,7 @@ image_url: "https://snappuru.denpen.com/press/assets/en_iphone_1_game.png"
 image_source: "https://snappuru.denpen.com/en/press/"
 image_credit: "DENPEN SOFT / 72dpi / CASSETTE VISIONS"
 image_alt: "Snappuru's board of glossy colored spheres with a large red group selected"
-image_status: candidate
+image_status: approved
 figures:
   - src: /assets/img/snappuru-iphone-2003-puzzle-returns-free-no-ads-f1.jpg
     url: https://snappuru.denpen.com/history/images/503i-game.png
@@ -29,7 +29,7 @@ figures:
     credit: DENPEN SOFT / 72dpi / CASSETTE VISIONS
     alt: "The 2003 phone version of Snappuru, with square colored blocks on a black background"
     caption: "The 2003 original. The spheres were still squares."
-    status: candidate
+    status: approved
 ---
 
 One of the nicest puzzle games to land on iPhone this month was first written for a Japanese flip phone. Snappuru came out in 2003, went quiet when its old code stopped keeping up with new iPhones, and returned on December 18 after its creator rebuilt it from scratch.

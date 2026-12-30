@@ -1,5 +1,5 @@
 ---
-title: "Fire Emblem Heroes rings in 2027 with Fimbulvetr and Nifl as a Duo Hero"
+title: "Fire Emblem Heroes welcomes 2027 with Fimbulvetr and Nifl"
 seo_title: "Fire Emblem Heroes New Year 2027 Banner: New Warmth"
 summary: "Fire Emblem Heroes' New Warmth banner opens January 1 with a Fimbulvetr and Nifl Duo Hero, a Rearmed Micaela, Jörmungandr and a 4-star focus Amber."
 keyword: "Fire Emblem Heroes New Year 2027"

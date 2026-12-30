@@ -1,5 +1,5 @@
 ---
-title: "An AI topped Shadowverse's ranked ladder. Now online tournaments need a camera behind you"
+title: "An AI topped Shadowverse's ranked ladder"
 seo_title: "Shadowverse AI Cheating: New Camera Rule for 2027"
 summary: "After a homemade AI reached the top of Shadowverse: Worlds Beyond, Cygames is ending one online championship and asking players in another to film themselves."
 keyword: "Shadowverse Worlds Beyond AI cheating"

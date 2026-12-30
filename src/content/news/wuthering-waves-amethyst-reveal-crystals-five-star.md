@@ -1,5 +1,5 @@
 ---
-title: "Wuthering Waves introduces Amethyst, a five-star who works with crystals and works alone"
+title: "Wuthering Waves reveals Amethyst, a five-star crystal user"
 seo_title: "Wuthering Waves Amethyst: What's Official So Far"
 summary: "Kuro Games has revealed Amethyst, a new five-star for Wuthering Waves. What the reveal shows, what is still a leak, and who you can pull before her."
 keyword: "Wuthering Waves Amethyst"

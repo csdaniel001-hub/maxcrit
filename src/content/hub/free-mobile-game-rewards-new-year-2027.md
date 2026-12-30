@@ -1,5 +1,5 @@
 ---
-title: "Free rewards to claim before New Year's Eve: 800 Astrite, a full Pass Royale and 14 more"
+title: "16 free mobile game rewards to claim before New Year"
 seo_title: "Free Mobile Game Rewards to Claim Before New Year 2027"
 summary: "Free mobile game rewards ending around New Year 2027, sorted by deadline: Wuthering Waves, Clash Royale, Blue Archive, NIKKE, Epic Seven and more."
 keyword: "free mobile game rewards New Year 2027"

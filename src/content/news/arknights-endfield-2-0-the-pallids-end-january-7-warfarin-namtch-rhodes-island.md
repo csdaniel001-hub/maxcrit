@@ -1,5 +1,5 @@
 ---
-title: "Arknights: Endfield 2.0 brings back Rhodes Island on January 7, and new players can go straight there"
+title: "Arknights: Endfield 2.0 brings back Rhodes Island"
 seo_title: "Arknights: Endfield 2.0: January 7 Release and Banners"
 summary: "Arknights: Endfield 2.0, The Pallid's End, launches January 7 with Warfarin, Namtch, the Gypsosia region, a roguelike mode and a walkable Rhodes Island."
 keyword: "Arknights Endfield 2.0"

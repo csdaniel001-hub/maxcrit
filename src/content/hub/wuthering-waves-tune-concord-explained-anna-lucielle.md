@@ -1,5 +1,5 @@
 ---
-title: "Wuthering Waves Tune Concord explained: how it works and when it's worth using"
+title: "Wuthering Waves Tune Concord: how it works and when to use it"
 seo_title: "WuWa Tune Concord Explained: Shifting, Interfered, Anna"
 summary: "Tune Concord is the new Resonance Mode in Wuthering Waves 4.0, and its damage ignores enemy DEF. How Shifting and Interfered work, and why you need Anna for it."
 keyword: "Tune Concord"

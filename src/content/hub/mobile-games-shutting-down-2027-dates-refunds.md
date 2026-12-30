@@ -1,5 +1,5 @@
 ---
-title: "Mobile games shutting down in 2027: every closing date, and how to get your money back"
+title: "Mobile games shutting down in 2027: dates and refunds"
 seo_title: "Mobile Games Shutting Down in 2027: Dates and Refunds"
 summary: "Mobile games shutting down in 2027, with closing dates in UTC, refund deadlines and what to save first, from Rainbow Six Mobile to Pokémon UNITE."
 keyword: "mobile games shutting down 2027"

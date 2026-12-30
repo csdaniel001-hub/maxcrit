@@ -1,5 +1,5 @@
 ---
-title: "BanG Dream! Our Notes hands out 70 free pulls for New Year, with doubled SSR rates until January 2"
+title: "BanG Dream! Our Notes gives 70 free pulls for New Year"
 seo_title: "BanG Dream! Our Notes New Year: 70 Free Pulls, 8,027 Stars"
 summary: "BanG Dream! Our Notes has 70 free pulls and 8,027 Stars for New Year. See where each reward comes from and which banner has the members you want."
 keyword: "BanG Dream Our Notes free pulls"

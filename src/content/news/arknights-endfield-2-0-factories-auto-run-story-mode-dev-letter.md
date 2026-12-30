@@ -1,5 +1,5 @@
 ---
-title: "Endfield 2.0 only lets two of your three factories run at full, and the third pays you in vouchers"
+title: "Endfield 2.0 slows down your third factory"
 seo_title: "Endfield 2.0 Factories: How Live-Run and Auto-Run Work"
 summary: "Arknights: Endfield 2.0 puts your third factory on Auto-Run. How it chooses which one, plus Story Mode, smaller downloads and shells for maxed weapons."
 keyword: "Endfield Auto-Run"

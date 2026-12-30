@@ -1,5 +1,5 @@
 ---
-title: "Wailing Lotus turns a Korean ghost story into a gorgeous free action game for Android"
+title: "Wailing Lotus is a gorgeous free action game for Android"
 seo_title: "Wailing Lotus: Free Korean Ghost Story Action Game"
 summary: "Wailing Lotus is a free side-scrolling action game on Android, based on a Korean folktale about two lost sisters. Here's how it plays and what it charges for."
 keyword: "Wailing Lotus"

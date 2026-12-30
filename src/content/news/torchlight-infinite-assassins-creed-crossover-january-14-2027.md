@@ -1,5 +1,5 @@
 ---
-title: "Torchlight: Infinite's Assassin's Creed season launches worldwide on January 14"
+title: "Torchlight: Infinite x Assassin's Creed starts January 14"
 seo_title: "Torchlight: Infinite x Assassin's Creed: Date and Time"
 summary: "Assassin's Creed joins Torchlight: Infinite in a new season on January 14. Check the launch time in your region, when the preview airs and what we know so far."
 keyword: "Torchlight Infinite Assassin's Creed"

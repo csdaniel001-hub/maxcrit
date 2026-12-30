@@ -1,5 +1,5 @@
 ---
-title: "Free Fire was the most downloaded mobile game of 2026, and simple puzzles filled the list behind it"
+title: "Free Fire was 2026's most downloaded mobile game"
 seo_title: "Most Downloaded Mobile Games of 2026: Free Fire Leads"
 summary: "Free Fire passed Block Blast and Roblox to become 2026's most downloaded mobile game, with 283 million installs. See the top five and the surprise climbers."
 keyword: "most downloaded mobile games 2026"

@@ -1,5 +1,5 @@
 ---
-title: "Kabaneri of the Iron Fortress turns 10 with a tower defense game you play in the browser"
+title: "Kabaneri of the Iron Fortress gets a browser tower defense game"
 seo_title: "Kabaneri: Oathbound Pre-Registration, a Browser Game"
 summary: "Kabaneri of the Iron Fortress: Oathbound is a free tower defense game with Ikoma and Mumei. It runs in a phone or PC browser, and pre-registration is open."
 keyword: "Kabaneri of the Iron Fortress Oathbound"

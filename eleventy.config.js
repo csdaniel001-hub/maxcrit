@@ -8,6 +8,7 @@ import { buildCss } from "./lib/build/css.js";
 import { inlineIcons } from "./lib/build/preview-inline.js";
 import { tableViews } from "./lib/tableviews.js";
 import * as yaml from "js-yaml";
+import headline from "./lib/headline.js";
 
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const MON = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];
@@ -40,6 +41,12 @@ export default function (eleventyConfig) {
 
   // Relative links, so the built site works from any folder (preview or host root)
   // version tag from the file's own content: a changed page-specific CSS or JS file gets a new address, so no browser mixes old styles with new HTML
+  // article headlines and search titles in title case, everywhere they appear (lib/headline.js)
+  eleventyConfig.addPreprocessor("headlineCase", "md", (data) => {
+    if (!String(data.page?.inputPath || "").includes("/content/")) return;
+    if (data.title) data.title = headline(data.title);
+    if (data.seo_title) data.seo_title = headline(data.seo_title);
+  });
   eleventyConfig.addFilter("fileHash", (f) => createHash("sha1").update(fs.readFileSync("src/assets/" + f)).digest("hex").slice(0, 8));
   eleventyConfig.addFilter("rel", function (target) {
     const from = (this.page && this.page.url) || "/";

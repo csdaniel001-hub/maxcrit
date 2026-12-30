@@ -1,5 +1,5 @@
 ---
-title: "Ghost Hunt puts Phasmophobia-style detective work on your iPhone, for free"
+title: "Ghost Hunt brings free co-op ghost hunting to iPhone"
 seo_title: "Ghost Hunt: Free 4-Player Co-op Horror on iPhone"
 summary: "Ghost Hunt: Co-op Horror sends up to four of you into haunted houses to name the ghost and get out alive. Here's how a case works and what you need to play."
 keyword: "Ghost Hunt Co-op Horror"

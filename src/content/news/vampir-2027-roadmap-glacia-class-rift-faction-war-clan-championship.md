@@ -1,5 +1,5 @@
 ---
-title: "VAMPIR's 2027 plans: an ice and lightning class, battles for hundreds and a clan championship"
+title: "VAMPIR's 2027 plans include an ice and lightning class"
 seo_title: "VAMPIR 2027 Roadmap: Glacia Class, Rift and Clan Finals"
 summary: "VAMPIR's 2027 roadmap starts with Glacia, a new ice and lightning mage, then adds Rift PvP, a clan championship, Faction War and cross-server battles."
 keyword: "VAMPIR 2027 roadmap"

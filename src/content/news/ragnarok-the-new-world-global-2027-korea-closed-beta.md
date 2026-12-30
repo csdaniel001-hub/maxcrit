@@ -1,5 +1,5 @@
 ---
-title: "Ragnarok: The New World slips to 2027 worldwide as Korea opens beta sign-ups"
+title: "Ragnarok: The New World slips to 2027 worldwide"
 seo_title: "Ragnarok: The New World Global Release Moves to 2027"
 summary: "Ragnarok: The New World was due worldwide in late 2026. Gravity now says 2027, with Japan and Korea in the first half and a Korean beta taking sign-ups."
 keyword: "Ragnarok The New World global release"

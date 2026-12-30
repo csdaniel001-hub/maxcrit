@@ -1,5 +1,5 @@
 ---
-title: "Mobile games lost nearly 10 billion yearly downloads since 2021, but only 5% of the money"
+title: "Mobile game downloads have dropped 18% since 2021"
 seo_title: "Mobile Game Downloads Fell 18% Since 2021, Revenue Held"
 summary: "Sensor Tower counts 44.8 billion mobile game downloads in 2026, 18% fewer than in 2021. Revenue fell only 5%, and seasonal events are a big part of why."
 keyword: "mobile game downloads 2026"

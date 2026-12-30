@@ -1,5 +1,5 @@
 ---
-title: "Epic Seven wipes every Imprint Circuit today and hands your currency back"
+title: "Epic Seven resets every Imprint Circuit today"
 seo_title: "Epic Seven Imprint Circuit Reset: What to Do Today"
 summary: "Epic Seven's December 30 update resets Imprint Circuit boards and refunds what you spent. How the new version works, plus Azure Blood Dancer Ravi's dates."
 keyword: "Epic Seven Imprint Circuit"

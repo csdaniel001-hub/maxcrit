@@ -72,7 +72,7 @@ Accuracy is the foundation, not the whole job. A news piece that is correct but 
 
 **Rhythm and structure.** Prose is the default for news. Sentence and paragraph length vary naturally; replacing choppy copy with uniformly long sentences is the same fault in reverse. Headings only where they help navigation, tables for schedules, thresholds, balance changes and comparisons, and no closing paragraph that repeats the piece.
 
-**Headlines.** Sentence case, accurate, searchable, and interesting without a manufactured curiosity gap. The `seo_title` limit of 60 characters stays.
+**Headlines.** Short and accurate: one thought, about 40 to 65 characters, 70 at most. The second fact belongs in the summary, not behind a comma and an "and" (Daniel, 2026-12-30). Searchable, and interesting without a manufactured curiosity gap. Readers see headlines in title case; the build capitalizes them (`lib/headline.js`), so write names exactly as their owners do. The `seo_title` limit of 60 characters stays.
 
 **Images inside articles.** Substantial pieces use in-article images where official assets show something the text describes, placed beside that text. Short news doesn't need them, and no image is added to fill a quota. Alt text, source and credit are mandatory. A caption appears only when it adds information the image doesn't already give (Daniel, 2026-12-19).
 

@@ -1,5 +1,5 @@
 ---
-title: "Wuthering Waves Strider Mechsuit: how to unlock it, level it up and use it in a fight"
+title: "Wuthering Waves Strider Mechsuit: how to unlock and level it"
 seo_title: "WuWa Strider Mechsuit Guide: Unlock, Level Up, Combat"
 summary: "The Strider Mechsuit is free in Wuthering Waves 4.0. Where to get it, how to level it with Core Calibration Data, and how to use its 20% team damage buff."
 keyword: "Strider Mechsuit"
