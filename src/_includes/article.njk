@@ -2,7 +2,7 @@
 layout: base.njk
 bodyClass: art
 ---
-{% from "macros.njk" import nc, cards, svg, hero, gameMeta, stores, ad, sh with context %}
+{% from "macros.njk" import nc, cards, svg, hero, gameFactsBox, storeButtons, ad, sh with context %}
 {% set body = content | anchors %}
 {% set tocItems = content | toc %}
 {% set isHub = hub_type %}
@@ -26,7 +26,7 @@ bodyClass: art
 </div>
 <aside class="sb">
 {% if (titles or []).length > 2 %}<section class="bx"><header><h2>Games in this story</h2></header>{% for slug in titles %}{% set g = games[slug] %}{% if g %}<a class="gi" href="{{ ('/games/' + slug + '.html') | rel }}">{% if not g.noicon %}<img src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="46" height="46" loading="lazy">{% else %}<i></i>{% endif %}<span><b>{{ slug | gname(games) }}</b><small>{{ g.publisher }}</small></span></a>{% endif %}{% endfor %}</section>
-{% else %}{% for slug in titles or [] %}{% set g = games[slug] %}{% if g %}<section class="bx gm{% if g.noicon %} no{% endif %}"><img class="cv" src="{{ image | wsrc(480) | rel }}" alt="" width="480" height="270" loading="lazy" decoding="async">{% if not g.noicon %}<img class="ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="76" height="76" loading="lazy">{% endif %}<h2><a class="gz-rtitle kx-gt" href="{{ ('/games/' + slug + '.html') | relp(pre) }}"><span>{{ g.name }}</span></a></h2><p>by {{ g.publisher }}</p>{{ gameMeta(slug) }}{{ stores(g) }}<a class="gl" href="{{ ('/games/' + slug + '.html') | rel }}">All {{ slug | gname(games) }} news and guides</a></section>{% endif %}{% endfor %}{% endif %}
+{% else %}{% for slug in titles or [] %}{% set g = games[slug] %}{% if g %}<section class="bx gm{% if g.noicon %} no{% endif %}"><img class="cv" src="{{ image | wsrc(480) | rel }}" alt="" width="480" height="270" loading="lazy" decoding="async">{% if not g.noicon %}<img class="ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="76" height="76" loading="lazy">{% endif %}<div class="gm-t"><h2><a class="gz-rtitle kx-gt" href="{{ ('/games/' + slug + '.html') | relp(pre) }}"><span>{{ g.name }}</span></a></h2><p>by {{ g.publisher }}</p></div>{{ gameFactsBox(slug) }}{{ storeButtons(g) }}<p class="gm-l">{% if g.official and (g.appstore or g.googleplay) and g.official != g.appstore %}<a href="{{ g.official }}" target="_blank" rel="noopener">{{ 'Steam page' if 'steampowered' in g.official else 'Official site' }}</a>{% endif %}<a href="{{ ('/games/' + slug + '.html') | rel }}">All {{ slug | gname(games) }} news and guides</a></p></section>{% endif %}{% endfor %}{% endif %}
 {% if tocItems.length > 1 %}<nav class="bx toc" aria-label="Contents"><h2>{{ 'In this guide' if hub_type == 'guides' else 'On this page' }}</h2>{% for t in tocItems %}<a href="#{{ t.id }}">{{ t.text }}</a>{% endfor %}</nav>{% endif %}
 {# Boxes with a clock are filled by rd.js from side.json and latest.json, so publishing news doesn't rewrite every article page #}
 <div class="sx" data-side="{{ '/side.json' | rel }}" data-latest="{{ '/latest.json' | rel }}" data-pre="{{ pre }}" data-self="{{ page.url }}" data-game="{{ mainGame }}" data-name="{{ mainGame | gname(games) }}"{% if hub_type == 'codes' %} data-nocodes{% endif %}><section class="bx" data-b="eg" hidden><header><h2>Ending soon in {{ mainGame | gname(games) }}</h2></header></section>
