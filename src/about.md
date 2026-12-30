@@ -14,7 +14,7 @@ summary: "Who runs MaxCrit and how it works: mobile game news from publishers' o
 
 We aim to report from developers' and publishers' own announcements, patch notes and store listings, and we list the sources at the end of each article so you can check them yourself. Game names, characters and items are written the way the publisher writes them.
 
-Images are official artwork, screenshots or press material, credited to the rights holder.
+The game images in our articles are artwork, screenshots or press material from the publishers, credited to the rights holder. The menu icons and decorative artwork in the page design are our own.
 
 Player Hub pages such as patch trackers and guides show when they were last checked, because games change quickly.
 

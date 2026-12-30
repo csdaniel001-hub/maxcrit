@@ -17,7 +17,7 @@ The text and page design are © {{ site.name }}. You may read, share links to an
 
 ## Trademarks and images
 
-Game names, logos, characters and artwork belong to their respective owners. MaxCrit is independent and not affiliated with, endorsed by or sponsored by any developer, publisher or app store we write about. Images on the site are official press, store or promotional material, used for news reporting and credited to the rights holder under each image. If you hold the rights to an image or text on the site and want it changed or removed, email [{{ site.email }}](mailto:{{ site.email }}) and we will act promptly.
+Game names, logos, characters and artwork belong to their respective owners. MaxCrit is independent and not affiliated with, endorsed by or sponsored by any developer, publisher or app store we write about. The images of games in our articles are press, store or promotional material from their publishers, used for reporting and credited to the rights holder. The menu icons and decorative artwork in the page design are our own. If you hold the rights to an image or text on the site and want it changed or removed, email [{{ site.email }}](mailto:{{ site.email }}) and we will act promptly.
 
 ## Accuracy
 
@@ -41,4 +41,4 @@ We may update these terms; the date below shows the latest version. These terms 
 
 Contact: [{{ site.email }}](mailto:{{ site.email }})
 
-Last updated: {{ site.legal.updated | longDate }}
+Last updated: {{ site.legal.termsUpdated | longDate }}
