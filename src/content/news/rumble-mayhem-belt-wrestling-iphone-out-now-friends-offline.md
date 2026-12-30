@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/d2/d9
 image_source: "https://apps.apple.com/us/app/rumble-mayhem-belt-wrestling/id6832966094"
 image_credit: "Karaleski Labs"
 image_alt: "Four wrestlers fighting in a bright comic-style ring in Rumble Mayhem Belt: Wrestling"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Some wrestling games want to be a TV show. Rumble Mayhem Belt: Wrestling wants you to throw your best friend over the ropes. The free 3D brawler from Karaleski Labs is out now on iPhone and iPad.

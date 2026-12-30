@@ -21,7 +21,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2f/e8/26
 image_source: "https://apps.apple.com/us/app/summoners-war/id852912420"
 image_credit: "Com2uS"
 image_alt: "Two teams of monsters fighting in the Summoners War arena while one attack explodes in flames"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Everyone who plays World Arena knows the feeling: the enemy takes a turn, then another one, then a third. Com2uS has now made that rarer. Version 9.4.4 of Summoners War weakens Violent Runes in World Arena, along with some other rules that decide long matches.

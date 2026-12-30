@@ -17,10 +17,10 @@ image_url: "https://ayaneo-1305909189.cos.accelerate.myqcloud.com/ayaneo_com/ima
 image_source: "https://www.ayaneo.com/product/AYANEO-Pocket-PLAY"
 image_credit: "AYANEO"
 image_alt: "A white and a black AYANEO Pocket PLAY standing side by side with their gamepads slid open"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/ayaneo-pocket-play-slider-phone-kickstarter-january-specs-fig1.jpg", url: "https://ayaneo-1305909189.cos.accelerate.myqcloud.com/ayaneo_com/image/product/2026/AYANEO_POCKET_PLAY/EN/06.webp", source: "https://www.ayaneo.com/product/AYANEO-Pocket-PLAY", credit: "AYANEO", alt: "Two hands playing a game on the white Pocket PLAY, thumbs on the round touchpads", caption: "The two round pads work as sticks or as touchpads.", status: candidate }
-  - { src: "/assets/img/ayaneo-pocket-play-slider-phone-kickstarter-january-specs-fig2.jpg", url: "https://ayaneo-1305909189.cos.accelerate.myqcloud.com/ayaneo_com/image/product/2026/AYANEO_POCKET_PLAY/EN/02.webp", source: "https://www.ayaneo.com/product/AYANEO-Pocket-PLAY", credit: "AYANEO", alt: "Backs of the Pocket PLAY in white, grey, red and black", caption: "Silver White, Origin Grey, Deep Crimson and Void Black.", status: candidate }
+  - { src: "/assets/img/ayaneo-pocket-play-slider-phone-kickstarter-january-specs-fig1.jpg", url: "https://ayaneo-1305909189.cos.accelerate.myqcloud.com/ayaneo_com/image/product/2026/AYANEO_POCKET_PLAY/EN/06.webp", source: "https://www.ayaneo.com/product/AYANEO-Pocket-PLAY", credit: "AYANEO", alt: "Two hands playing a game on the white Pocket PLAY, thumbs on the round touchpads", caption: "The two round pads work as sticks or as touchpads.", status: approved }
+  - { src: "/assets/img/ayaneo-pocket-play-slider-phone-kickstarter-january-specs-fig2.jpg", url: "https://ayaneo-1305909189.cos.accelerate.myqcloud.com/ayaneo_com/image/product/2026/AYANEO_POCKET_PLAY/EN/02.webp", source: "https://www.ayaneo.com/product/AYANEO-Pocket-PLAY", credit: "AYANEO", alt: "Backs of the Pocket PLAY in white, grey, red and black", caption: "Silver White, Origin Grey, Deep Crimson and Void Black.", status: approved }
 tldr:
   - "AYANEO plans to launch the Pocket PLAY on <b>Kickstarter in January 2027</b>. There's no exact day or price yet."
   - "It's a real phone with a SIM slot, and a gamepad slides out from under the 6.8-inch screen."

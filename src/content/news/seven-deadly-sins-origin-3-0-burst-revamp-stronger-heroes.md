@@ -17,9 +17,9 @@ image_url: "https://clan.akamai.steamstatic.com/images/45639227/ff7aa21c688db10e
 image_source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128767"
 image_credit: "Netmarble"
 image_alt: "Red demon crouching in a burning village in The Seven Deadly Sins: Origin"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/seven-deadly-sins-origin-3-0-burst-revamp-stronger-heroes-fig1.jpg", url: "https://clan.akamai.steamstatic.com/images/45639227/656fc68ffb35e958d0d208f2cb1493bc139379fe.png", source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128767", credit: "Netmarble", alt: "New Level tab in Hero Info with a 0 of 48 track and stats for Attack, Defense and HP", caption: "Stats from Special Mastery now have their own Level tab.", status: candidate }
+  - { src: "/assets/img/seven-deadly-sins-origin-3-0-burst-revamp-stronger-heroes-fig1.jpg", url: "https://clan.akamai.steamstatic.com/images/45639227/656fc68ffb35e958d0d208f2cb1493bc139379fe.png", source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128767", credit: "Netmarble", alt: "New Level tab in Hero Info with a 0 of 48 track and stats for Attack, Defense and HP", caption: "Stats from Special Mastery now have their own Level tab.", status: approved }
 tldr:
   - "Elite enemies and bosses now have <b>Burst Life</b>. Break all of it, then fill the gauge once more to trigger Burst."
   - "Burst damage bonuses go up to 40%, and every element has a new effect."
