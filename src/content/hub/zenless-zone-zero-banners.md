@@ -17,6 +17,7 @@ tldr:
   - "Robin is also free from the Special Visitor login event, open until February 24, 2027 (UTC+8)."
   - "Kafka's channel, Final Act's Nocturne, comes after January 1; Version 3.4 ends on January 13 (UTC+8)."
 sources:
+  - { title: "HoYoverse: Version 3.5 In Our Times Special Program, Intel Report (December 30, 2026)", url: "https://www.hoyolab.com/article/47993116" }
   - { title: "HoYoverse: V3.4 Limited-Time Channels", url: "https://www.hoyolab.com/article/47607045" }
   - { title: "Zenless Zone Zero: Version 3.4 \"The Finality of the Day\" Update Announcement (December 2, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167559", primary: true }
   - { title: "Zenless Zone Zero: The Finality of the Day, Version 3.4 Content Preview (Phase I)", url: "https://zenless.hoyoverse.com/en-us/news/167562" }
@@ -42,6 +43,15 @@ Zenless Zone Zero Version 3.4 went live on December 2 with two new limited S-Ran
 | An Outstanding Partner | Sleepwalkerboo (S-Rank Bangboo) |
 
 Sunbringer, Robin and their two W-Engines are available until January 12, 2027 at 14:59 server time. That's 06:59 UTC on Asia servers, 13:59 UTC in Europe and 19:59 UTC in America. Kafka (Electric, Anomaly) follows on her own channel, Final Act's Nocturne, with her W-Engine Requiem Araneae, after January 1.
+
+## Next: Version 3.5 from January 13
+
+| Dates (server time) | New Agent | Rerun |
+|---|---|---|
+| After the January 13 update to February 3, 11:59 | Cecilia (Wind, Support) with Seadream Pearl | Vivian (Ether, Anomaly) with Flight of Fancy |
+| February 3, 12:00 to February 23, 14:59 | Hugie (Ice, Rupture) with Featherveil Bite | Remielle (Lumiflux, Anomaly) with Ode of Resurrected Wings |
+
+HoYoverse showed all four in the December 30 livestream. Our [3.5 overview](/news/zenless-zone-zero-3-5-code-withcecilia-banners-january-13.html) explains what the new Agents do and which rewards are free.
 
 ## Robin for free
 

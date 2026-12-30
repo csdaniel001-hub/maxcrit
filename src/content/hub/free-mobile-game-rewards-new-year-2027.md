@@ -1,5 +1,5 @@
 ---
-title: "16 free mobile game rewards to claim before New Year"
+title: "17 free mobile game rewards to claim before New Year"
 seo_title: "Free Mobile Game Rewards to Claim Before New Year 2027"
 summary: "Free mobile game rewards ending around New Year 2027, sorted by deadline: Wuthering Waves, Clash Royale, Blue Archive, NIKKE, Epic Seven and more."
 keyword: "free mobile game rewards New Year 2027"
@@ -53,6 +53,7 @@ If you only have five minutes, do that one first and then type in the codes. A c
 |---|---|---|---|
 | Solo Leveling:ARISE | Two free draws a day | [Open both draw banners](/hub/guides/solo-leveling-arise-holiday-free-rewards-guide.html) | January 1, 00:00 |
 | Zenless Zone Zero | 300 Polychromes | [In-game mail](/news/zenless-zone-zero-3-4-december-2-honkai-star-rail-crossover.html), if you had reached Inter-Knot Level 4 before December 2 | January 1, 15:59 |
+| Zenless Zone Zero | 300 more Polychromes | [Livestream code](/news/zenless-zone-zero-3-5-code-withcecilia-banners-january-13.html) `WITHCECILIA`, limited number of uses | January 1, 15:59 |
 | Petit Planet | 10 Curio Sea Whistles | [Code](/hub/codes/petit-planet-codes.html) `PTPL1204` | January 3, 02:00 |
 | MARVEL Future Fight | A small thank-you gift | [Close the year-end letter](/news/marvel-future-fight-2027-plans-mutants-player-vote-timeline-battle.html) after logging in | January 3, 14:59 |
 | NIKKE | At least 35 pulls | [Log in and check your mail](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html) every day | Arrive until January 3 |

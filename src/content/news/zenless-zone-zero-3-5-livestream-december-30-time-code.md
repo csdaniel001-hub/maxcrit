@@ -19,6 +19,8 @@ image_alt: "Zenless Zone Zero 3.5 special program poster: December 30, 19:30 (UT
 image_status: "approved"
 ---
 
+Update, December 30: the show is over. The code is `WITHCECILIA`, and it's worth 300 Polychromes until January 1 at 15:59 UTC. Here are [the banners, dates and free rewards for Version 3.5](/news/zenless-zone-zero-3-5-code-withcecilia-banners-january-13.html).
+
 Zenless Zone Zero will show off Version 3.5, In Our Times, on Wednesday, December 30 at 11:30 UTC. HoYoverse will share an exclusive redemption code during the show, so it's worth keeping an eye on even if you skip the rest.
 
 | Where you are | Start time on December 30 |

@@ -1,7 +1,7 @@
 ---
 title: 'Zenless Zone Zero codes (December 2026): every reported code and reward'
 seo_title: 'Zenless Zone Zero codes: December 2026 rewards'
-summary: Eight Zenless Zone Zero codes checked on December 28, including the new SEASUNBRINGER, with rewards, redemption steps and help for codes that fail.
+summary: Nine Zenless Zone Zero codes checked on December 30, led by livestream code WITHCECILIA for 300 Polychrome, with redemption steps and fixes if a code fails.
 keyword: Zenless Zone Zero codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,8 +13,11 @@ platforms:
 - pc
 titles:
 - zenless-zone-zero
-updated_at: '2026-12-28T20:47:59Z'
+updated_at: '2026-12-30T14:17:57Z'
 sources:
+- title: 'HoYoverse: Version 3.5 In Our Times Special Program, Intel Report (December 30, 2026)'
+  url: https://www.hoyolab.com/article/47993116
+  primary: true
 - title: gachafeed.moe
   url: https://gachafeed.moe/zzz/codes/
 - title: keygold.gg
@@ -24,9 +27,9 @@ sources:
 - title: beebom.com
   url: https://beebom.com/zenless-zone-zero-codes/
 tldr:
-- <b>SEASUNBRINGER</b> has been out since December 27 and gives 1 W-Engine Energy Module and 20,000 Denny.
-- The other codes add up to <b>220 Polychrome</b> if you haven't used them.
-- The Version 3.5 broadcast on December 30 normally brings a new code.
+- <b>WITHCECILIA</b> gives 300 Polychrome until January 1 at 15:59 UTC, or until all codes are used.
+- The older codes add up to 220 Polychrome if you haven't used them.
+- SEASUNBRINGER, out since December 27, gives 1 W-Engine Energy Module and 20,000 Denny.
 image: "/assets/img/zenless-zone-zero-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/c8/33/2cc8335e-f6ee-7582-d999-ba1a3d99c43e/EN-2688-3.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/zenless-zone-zero/id1606356401"
@@ -35,14 +38,15 @@ image_alt: "Official App Store screenshot of Zenless Zone Zero"
 image_status: "candidate"
 ---
 
-There's one new code since our last check. `SEASUNBRINGER` appeared on December 27 and gives a W-Engine Energy Module and 20,000 Denny. If you're after Polychrome, the older codes are still worth 220 in total.
+Use `WITHCECILIA` today. It's the code from the [Version 3.5 livestream](/news/zenless-zone-zero-3-5-code-withcecilia-banners-january-13.html) and gives 300 Polychrome, but HoYoverse only made a limited number, so it can run out before its deadline on January 1. The older codes are worth another 220 Polychrome in total.
 
-The list was compared with code trackers on December 28. None of these codes has a published end date, so some may not work by the time you try them.
+The list was compared with code trackers on December 30. Only WITHCECILIA has a published end date, so some of the others may not work by the time you try them.
 
 ## Latest Zenless Zone Zero codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `WITHCECILIA` | 300 Polychrome; 30,000 Denny; 2 Senior Investigator Logs; 3 W-Engine Energy Modules | January 1, 15:59 UTC, or when all codes are used |
 | `SEASUNBRINGER` | 1 W-Engine Energy Module; 20,000 Denny | No end date given |
 | `ZZZ34SUNBRINGER` | 60 Polychrome; 6,666 Denny | No end date given |
 | `RETURN2ZZZ` | 60 Polychrome; 6,666 Denny (can't be combined with ZZZ34SUNBRINGER) | No end date given |
