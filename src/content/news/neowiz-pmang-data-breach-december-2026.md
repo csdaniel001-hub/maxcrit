@@ -22,7 +22,7 @@ image_url: "https://cdn.neowiz.com/neowiz-site/assets/og.png"
 image_source: "https://www.neowiz.com/en/"
 image_credit: "NEOWIZ"
 image_alt: "Neowiz company logo"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Neowiz, the South Korean publisher of BrownDust2, has confirmed that someone broke into the cloud storage of its game portal Pmang and copied files with user data. It happened around December 10. Neowiz shut the intruder out on December 11 and told the public on December 29.

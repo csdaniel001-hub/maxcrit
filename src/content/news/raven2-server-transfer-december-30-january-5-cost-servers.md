@@ -19,7 +19,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/3a/1b
 image_source: "https://apps.apple.com/us/app/raven2/id6448719154"
 image_credit: "Netmarble"
 image_alt: "RAVEN2 key art with a group of the game's classes standing in a forest"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 If your server in RAVEN2 has gone quiet, or your friends ended up somewhere else, you have six days to fix it. Netmarble opens server transfers on December 30 at 15:00 UTC, for single accounts and for whole guilds.
