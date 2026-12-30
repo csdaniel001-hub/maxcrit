@@ -21,7 +21,7 @@ image_url: "https://i.ytimg.com/vi/NC2nKEKIUHE/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=NC2nKEKIUHE"
 image_credit: "GRYPHLINE"
 image_alt: "The Pallid's End key art with Warfarin, Kal'tsit and Namtch in front of dark cliffs"
-image_status: "candidate"
+image_status: approved
 ---
 
 If you've spent the past year tuning factories in Valley IV and Wuling, version 2.0 will ask you which one you like better. The Arknights: Endfield team published its developer letter for The Pallid's End on December 30, and it confirms that only two regions can run their factories at full once Gypsosia opens on January 7.

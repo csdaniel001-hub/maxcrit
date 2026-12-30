@@ -24,14 +24,14 @@ image_url: "https://rebeat.jp/images/ogp.jpg"
 image_source: "https://rebeat.jp/"
 image_credit: "rhycol"
 image_alt: "Three Re:Beat characters with headphones and a phone on a city rooftop, with the game's logo"
-image_status: "candidate"
+image_status: approved
 figures:
   - src: /assets/img/re-beat-rhythm-game-chart-editor-out-now-ios-android-f1.jpg
     url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1a/7c/89/1a7c8908-db25-fe14-218f-6a03598da117/04_editor_1206x2622.png/1206x2622bb.jpg
     source: https://apps.apple.com/us/app/id6811342888
     credit: rhycol
     alt: "Re:Beat's chart editor with notes on a seven-lane grid and buttons for each note type"
-    status: candidate
+    status: approved
 ---
 
 Most rhythm games give you a song and somebody else's idea of how it should be played. Re:Beat, which opened today on iPhone and Android, gives you the song and an editor.

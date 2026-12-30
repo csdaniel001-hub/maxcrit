@@ -20,7 +20,7 @@ image_url: "https://clan.akamai.steamstatic.com/images/46265574/15770412b87a36d2
 image_source: "https://steamcommunity.com/games/5019180/announcements/detail/1852363463774281"
 image_credit: "Smilegate"
 image_alt: "Azure Blood Dancer Ravi looking over her shoulder with a glowing blue chain, from the Version 8.8 Part 2 artwork"
-image_status: "candidate"
+image_status: approved
 figures:
   - src: /assets/img/epic-seven-imprint-circuit-reset-8-8-december-30-f1.jpg
     url: https://clan.akamai.steamstatic.com/images/46265574/431cc2cedc7d26458c1c1af28addf24998455601.png
@@ -28,7 +28,7 @@ figures:
     credit: Smilegate
     alt: "The new Imprint Circuit board in Epic Seven, with the Epic Node in the middle and 0 of 10 nodes active"
     caption: "The two board types, Onslaught and Mana, with 10 nodes to fill on each."
-    status: candidate
+    status: approved
 ---
 
 If you log into Epic Seven after today's maintenance and find your Imprint Circuit empty, nothing has gone wrong. The December 30 update rebuilds the whole system, clears every old board and puts the currency you spent on them back in your account.

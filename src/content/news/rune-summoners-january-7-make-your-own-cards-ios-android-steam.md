@@ -21,7 +21,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5
 image_source: "https://store.steampowered.com/app/5560850/"
 image_credit: "Impressa Entertainment"
 image_alt: "Chronos, Dragon Emperor of Time, awakening in front of a giant clock in Rune Summoners"
-image_status: "candidate"
+image_status: approved
 ---
 
 Your dog could be a boss card next week. Rune Summoners, a free card game from a small Tokyo studio, lets you take any picture you own, turn it into a fighter and play it against real people.
