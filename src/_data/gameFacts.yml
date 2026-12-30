@@ -2246,3 +2246,25 @@ re-beat:
   sources:
     - { title: "Re:Beat official site", url: "https://rebeat.jp/" }
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/id6811342888" }
+startou:
+  about: >-
+    StarToU is a 3D idol game from Elementa Games and V studio. You manage male idol groups, follow their stories and play rhythm stages with their songs.
+  rows:
+    - { k: "Publisher", v: "Elementa Games" }
+    - { k: "Developer", v: "V studio" }
+    - { k: "Platforms", v: "Phones; the January test is Android only" }
+    - { k: "Android test", v: "January 11 to 16, 2027" }
+  checked: "2026-12-30"
+  sources:
+    - { title: "StarToU official site", url: "https://startou.elementagames.com/en-us" }
+snappuru:
+  about: >-
+    Snappuru is a color puzzle game that began on Japanese mobile phones in 2003. You slide spheres until matching colors stick together, then clear groups of three or more. It's free, with no ads.
+  rows:
+    - { k: "Developer", v: "DENPEN SOFT" }
+    - { k: "Platforms", v: "iPhone and iPad" }
+    - { k: "Price", v: "Free, with one optional purchase" }
+    - { k: "First version", v: "2003, for Japanese mobile phones" }
+  checked: "2026-12-30"
+  sources:
+    - { title: "Snappuru press kit", url: "https://snappuru.denpen.com/en/press/" }

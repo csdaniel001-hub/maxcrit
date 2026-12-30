@@ -1928,3 +1928,15 @@ re-beat:
   appstore: "https://apps.apple.com/us/app/id6811342888"
   googleplay: "https://play.google.com/store/apps/details?id=jp.rhycol.rebeat"
   status: "Live"
+startou:
+  name: "StarToU"
+  publisher: "Elementa Games"
+  official: "https://startou.elementagames.com/en-us"
+  status: "Android test January 11 to 16, 2027; pre-registration open"
+  noicon: true
+snappuru:
+  name: "Snappuru"
+  publisher: "DENPEN SOFT"
+  official: "https://snappuru.denpen.com/en/"
+  appstore: "https://apps.apple.com/us/app/id722277897"
+  status: "Live"
