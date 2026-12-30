@@ -1,12 +1,12 @@
 ---
-title: 'Genshin Impact events: live schedule, rewards and end dates (December 2026)'
-seo_title: 'Genshin Impact events: December 2026 schedule'
-summary: Every live Genshin Impact event in December 2026, with start and end dates, rewards and what to do before each one closes.
+title: 'Genshin Impact events: every Version 7.3 date, reward and deadline'
+seo_title: 'Genshin Impact Events: Version 7.3 Dates and Rewards'
+summary: "Every Genshin Impact event in Version 7.3 with dates and Primogems: The Wind's Refrain from December 31, Stygian Onslaught, New Year's cards and more."
 keyword: Genshin Impact events
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-11T23:21:03Z'
-review_by: '2026-12-16'
+updated_at: '2026-12-30T08:21:00Z'
+review_by: '2027-01-08'
 genres:
 - rpg
 platforms:
@@ -16,28 +16,21 @@ platforms:
 titles:
 - genshin-impact
 sources:
-- title: '"Ley Line Overflow" Event (official HoYoLAB post, December 4)'
-  url: https://www.hoyolab.com/article/47654970
-- title: Genshin Impact · Memories of Teyvat is now live! (official news, December 4)
-  url: https://genshin.hoyoverse.com/en/news/detail/167627
-- title: Genshin Impact's Official Threads Account Is Now Live! (official news, November 27)
-  url: https://genshin.hoyoverse.com/en/news/detail/167454
-- title: 'HoYoverse: The new limited-time web event "Long Night" is now available'
-  url: https://genshin.hoyoverse.com/en/news/detail/167624
-- title: hoyobuild.com
-  url: https://hoyobuild.com/en/genshin/news/stress-block-smashing-project-digging-challenge
-- title: hoyobuild.com
-  url: https://hoyobuild.com/en/genshin/news/version-7-2-phase-2-events-preview
-- title: genshin.hoyoverse.com (official)
-  url: https://genshin.hoyoverse.com/en/news/detail/167187
+- title: 'HoYoverse: "The World She Loves" Version 7.3 Events Preview, Phase I'
+  url: https://genshin.hoyoverse.com/en/news/detail/168316
   primary: true
-- title: hoyolab.com (official)
-  url: https://www.hoyolab.com/article/47546927
-  primary: true
+- title: "HoYoverse: The Wind's Refrain, the Flower's Name event notice"
+  url: https://www.hoyolab.com/article/47979385
+- title: 'HoYoverse: Version 7.3 Event Calendar'
+  url: https://www.hoyolab.com/article/47665080
+- title: 'Timesaver: Version 7.3 dates and Primogem totals'
+  url: https://timesaver.gg/blog/genshin-7-1-events-calendar
+- title: 'HoYoBuild: Phase I events in text'
+  url: https://hoyobuild.com/en/genshin/news/version-7-3-phase-1-events-preview
 tldr:
-- '<b>Ley Line Overflow</b> doubles Blossom rewards until December 14, 03:59 server time.'
-- Most Version 7.2 events close on December 15, the day before Version 7.3.
-- 'Longest running: Where Kristall Roots Run Deep, until 2027-01-26.'
+- "The version's biggest event, <b>The Wind's Refrain, the Flower's Name</b>, opens December 31 with 920 Primogems and a free claymore."
+- '<b>Stygian Onslaught</b> is live until January 26 and pays 450 Primogems.'
+- 'Finish the new Archon Quest by January 26 for <b>620 extra Primogems</b>.'
 image: "/assets/img/genshin-impact-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/56/3e/5e563e37-ace1-d6fa-dd9b-4f507b2b37c9/EN-2796x1290-_U65e0logo.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/genshin-impact/id1517783697"
@@ -45,96 +38,58 @@ image_credit: "HoYoverse"
 image_alt: "Official App Store screenshot of Genshin Impact"
 image_status: "candidate"
 ---
-Ley Line Overflow, the double Blossom rewards, runs until December 14 at 03:59 server time, and most of Version 7.2's events close on December 15, the day before Version 7.3 arrives. Where Kristall Roots Run Deep runs longest, into late January.
 
-Dates are as of December 12, 2026. Most are server time and date-only; the table shows the basis for each.
+Version 7.3 saves its best event for New Year's Eve. The Wind's Refrain, the Flower's Name opens on December 31 at 10:00 server time, and it's the biggest single pile of event Primogems in the version, with a free 4-star claymore on top.
+
+Dates are in server time unless the table says otherwise. The Asia server reaches each deadline first and America last, about 13 hours later.
 
 ## Current event schedule
 
-| Event | Starts | Ends | Time basis | Status |
-|---|---|---|---|---|
-| Ley Line Overflow | 2026-12-07 04:00 | 2026-12-14 03:59 | Server time | Live |
-| Long Night web event | 2026-12-04 | 2026-12-15 23:59 | UTC+8 (ends 15:59 UTC) | Live |
-| Hour of Ruin limited quest rewards | 2026-11-04 version update | 2026-12-15 | Server time, date only | Live |
-| Encounter: Interlude of the Long Journey | 2026-11-04 version window | 2026-12-15 | Server time, date only | Live |
-| Top-Up Center sharing campaign Phase 2 | 2026-11-24 | 2026-12-15 23:59:59 | UTC+8 | Live |
-| The Grand Defense: Defy the Unjust Judgment | 2026-11-04 version window | 2026-12-16 | Server time, date only | Live |
-| Threads follow-and-repost draw | 2026-11-27 | 2026-12-16 23:59 | UTC+8 (ends 15:59 UTC) | Live |
-| Where Kristall Roots Run Deep | 2026-11-04 version window | 2027-01-26 | Server time, date only | Live |
-| Memories of Teyvat web album | 2026-12-04 | No end date given | UTC+8 | Live |
+| Event | Starts | Ends | Main rewards |
+|---|---|---|---|
+| New Year's Blessings From the Land of Snow | December 28, 11:00 (UTC+8) | January 4, 23:59 (UTC+8) | A code for Mora, Hero's Wit and food |
+| Stygian Onslaught | December 23, 10:00 | January 26, 03:59 | 450 Primogems |
+| The Wind's Refrain, the Flower's Name | December 31, 10:00 | January 18, 03:59 | 920 Primogems, Blazing Lionfang, Crown of Insight |
+| Imaginarium Theater, new season | January 1 | Monthly | Monthly Primogems |
+| Strategic Planning: Insightful Inquiry | January 8 | January 18 | 420 Primogems |
+| Spiral Abyss, new season | January 16 | Monthly | Abyss rewards |
+| Overflowing Favor | January 18 | January 25 | Double Artifact Domain rewards |
+| Archon Quest bonus: The World She Loves | Live | January 26, 14:59 | 620 Primogems |
+| Where Kristall Roots Run Deep | Live | January 26, 14:59 | 400 Primogems |
 
-Stress Block Smashing Project, Frames of Fierce Splendor and the Miliastra Wonderland: Moments to Treasure web event have ended.
+The banners change on January 5 at 18:00 server time. Our [Genshin banner schedule](/hub/banners/genshin-impact-banners.html) keeps track of those.
 
-## Event details
+## The Wind's Refrain, the Flower's Name
 
-### Long Night web event
+You need Adventure Rank 20 and the Prologue's third act, Song of the Dragon and Freedom. HoYoverse also suggests finishing Chapter VII, Act VIII and Noelle's Hangout Event first, because the story follows on from both.
 
-- **Event window**: 2026-12-04 to 2026-12-15 23:59 (UTC+8), which is 15:59 UTC.
+There are three ways to play, and new phases open on January 2 and 4:
 
-Sign in with your HoYoverse Account from Adventure Rank 1 and pick the character who should receive the rewards. Web tasks give random Silhouettes of the Long Night; spend them to light up the matching silhouettes for Primogems, and light up all of them for extra Primogems.
+- **Sky Racer:** drive a stunt vehicle and chase a high score.
+- **Ultimate Witch Hunter:** four players get secret roles, one witch and three civilians, and vote on who the witch is. Nobody knows their own role either.
+- **Power Rovers:** build two teams and wear down tough enemies. Friends can lend you characters.
 
-- **Deadline**: claim on the web page by December 15 at 15:59 UTC. The rewards then arrive by in-game mail, which expires after 30 days, but that mail window doesn't extend the web deadline.
+All of them pay Festive Cheer, and collecting enough of it gets you Blazing Lionfang, its refinement materials, the Primogems and a Crown of Insight. The weapon is exclusive to the event, so put this one at the top of your list.
 
-- **Eligibility**: Adventure Rank 1+.
+## Stygian Onslaught
 
-### Ley Line Overflow
+This round's bosses are Chimeric Shellspinner, Guardian Blade of Drifting Snow and Battle-Hardened Glacial Wolf. The challenge itself stays open until January 26, but the bonus where you spend Resin on artifacts, called Disturbance Outbreak, stops on January 2 at 03:59. If you're farming artifacts anyway, do it there before then.
 
-- **Event window**: 2026-12-07 04:00 to 2026-12-14 03:59 (Server time).
+## New Year's Blessings
 
-Clear a Blossom of Wealth or Blossom of Revelation with Original Resin to double the rewards, up to 3 times a day. Spend the doubles on whichever of Mora or character EXP you are shorter on.
+This one happens on social media, through Genshin's official accounts, and everybody who takes part gets a redemption code. You don't have to post anything to get the items, though, because the shared code `HAPPYNEWYEAR` works for everyone until January 9 at 16:00 UTC. It gives 20,000 Mora, three Hero's Wit and five dishes.
 
-- **Eligibility**: revitalize a Blossom of Wealth or Blossom of Revelation.
+Our [Genshin codes page](/hub/codes/genshin-impact-codes.html) lists it with the codes that do pay Primogems.
 
-### Memories of Teyvat web album
+## Two bonuses that end with the version
 
-- **Event window**: from 2026-12-04 (UTC+8), no end date given.
+Finishing the Archon Quest The World She Loves pays 620 extra Primogems, but only until January 26 at 14:59. The quest stays in the game after that and the bonus doesn't.
 
-A web album of the development team's stories, opening with the Traveler and Paimon chapters; more chapters are added over time. Sign in with your HoYoverse Account from Adventure Rank 1.
+The exploration bonus for Where Kristall Roots Run Deep ends at the same moment and adds another 400. It started in Version 7.2, so check whether you've already claimed part of it.
 
-### Threads follow-and-repost draw
+## What to do this week
 
-- **Event window**: 2026-11-27 to 2026-12-16 23:59 (UTC+8), which is 15:59 UTC.
-
-Follow the official Genshin Impact Threads account and repost the event thread with #GenshinImpact. 10 winners get 800 Primogems each; results are announced on December 23.
-
-### The Grand Defense: Defy the Unjust Judgment
-
-- **Event window**: 2026-11-04 version window.
-
-Clear the event challenges and claim the selection reward before the event closes. A free four-star of your choice is the best roster value on this page.
-
-- **Rewards**: Free selectable four-star character.
-
-### Hour of Ruin limited quest rewards
-
-- **Event window**: 2026-11-04 version update to 2026-12-15 (Server time).
-
-Complete the eligible Archon Quest and claim the limited rewards.
-
-- **Rewards**: 560 Primogems reported.
-
-### Where Kristall Roots Run Deep
-
-- **Event window**: 2026-11-04 version window to 2027-01-26 (Server time).
-
-Complete the exploration objectives for the featured area. With the longest window here, this is the one to leave for last.
-
-- **Rewards**: 400 Primogems reported.
-
-### Encounter: Interlude of the Long Journey
-
-- **Event window**: 2026-11-04 version window to 2026-12-15 (Server time).
-
-Complete the featured Repertoire of Myriad Melodies album activities.
-
-### Top-Up Center sharing campaign Phase 2
-
-- **Event window**: 2026-11-24 to 2026-12-15 23:59:59 (UTC+8).
-
-Follow the official sharing instructions and add your Genshin UID to HoYoLAB. It is a competition, and only selected winners collect.
-
-- **Rewards**: 120 Primogems for selected winners in specified prize tiers.
-
-## Before the event ends
-
-Use the Ley Line Overflow doubles before December 14, then claim the Long Night web rewards and finish the three December 15 events before Grand Defense closes on December 16. Version 7.3 arrives on December 16 with a new event calendar.
+1. Spend Resin in Disturbance Outbreak before January 2.
+2. Start The Wind's Refrain on December 31, or on January 4 if you'd rather have every phase open.
+3. Redeem `HAPPYNEWYEAR` and collect the mail.
+4. Work through the Archon Quest at your own pace, as long as you're done by January 26.

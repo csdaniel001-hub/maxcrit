@@ -1,9 +1,8 @@
 ---
-title: 'Arknights: Endfield December events and banner schedule'
-seo_title: Arknights Endfield December 2026 Events & Banners
-summary: Track Kay and Gilberta banners, December challenge dates, free Mimino rewards
-  and the major event deadlines in Endfield’s World o’Shrooms update.
-keyword: Arknights Endfield December events
+title: "Arknights: Endfield events: what to finish before 2.0 and every January date"
+seo_title: "Arknights: Endfield Events: 2.0 and January 2027 Dates"
+summary: "Arknights: Endfield event dates around version 2.0: what ends before January 7, the anniversary sign-in, Warfarin's banner and the free 6-star on January 22."
+keyword: Arknights Endfield events
 genres:
 - rpg
 platforms:
@@ -18,21 +17,20 @@ hub_type: events
 allow_phrases:
 - "let's "
 tldr:
-- Tyranny opens December 2; its second stage arrives December 9.
-- Gilberta ends December 16 and Kay ends December 23.
-- The free Mimino event begins December 16.
+- 'Claim <b>2,000 Oroberyl</b> from the New Version Guide before January 6 at 20:00 UTC.'
+- 'Version 2.0 arrives on <b>January 7</b> and closes the current events.'
+- 'You choose a <b>free 6-star Operator</b> and weapon from January 22.'
 sources:
 - title: Meeting You in the World o'Shrooms version update notes
   url: https://endfield.gryphline.com/en-us/news/0740
   primary: true
-- title: Kay Chartered Headhunting notice
-  url: https://endfield.gryphline.com/en-us/news/5204
-
-- title: Gilberta RE-Factor Headhunting notice
-  url: https://endfield.gryphline.com/en-us/news/8992
-
+- title: 'Developer Communication, version 2.0'
+  url: https://endfield.gryphline.com/en-us/news/3821
+- title: Version 2.0 guide page
+  url: https://endfield.gryphline.com/version_briefing/latest?source_from=official
 published_at: '2026-11-29T22:20:00Z'
-review_by: '2026-12-09'
+updated_at: '2026-12-30T08:22:00Z'
+review_by: '2027-01-07'
 tier: 2
 image: "/assets/img/arknights-endfield-events.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/97/c5/d497c55b-d828-311c-6261-4057250d5db1/en_US.jpg/2600x2600bb.jpg"
@@ -42,38 +40,39 @@ image_alt: "Official App Store screenshot of Arknights: Endfield"
 image_status: "candidate"
 ---
 
-December's Arknights: Endfield schedule has two major turnover points. The first is December 16, when Gilberta's current RE-Factor banner ends and a second wave of activities begins. The second is December 23, when Kay's Chartered banner closes and a separate challenge event ends earlier that day. Players saving for an operator should track the exact hours as well as the dates. For the factory side of the update, see our [AIC Factory beginner guide](/hub/guides/arknights-endfield-aic-factory-beginner-guide.html), and check the [Endfield codes page](/hub/codes/arknights-endfield-codes.html) for free rewards.
+Arknights: Endfield is in the last week of its World o'Shrooms version, and several events close when version 2.0 arrives on January 7. If you only play casually before then, two things are worth logging in for: the free Oroberyl from the guide page and the free Operator Mimino.
 
-All times below use the game's server clock. Asia uses UTC+8, while both Americas and Europe use UTC-5. The same clock time on the two server groups therefore represents different real-world moments.
+The game uses server time. Asia runs on UTC+8, while Americas and Europe share UTC-5, so the same deadline comes 13 hours later there.
 
-## December events and banners
+## Finish these before version 2.0
 
-| Date and server time | Change | Main reward or consequence |
+| Event | Ends | Why it's worth it |
 |---|---|---|
-| Dec 2, 12:00 | Monumental Revelation: Tyranny opens; first Despot Weaponized stage | Challenge rewards include 1,200 Oroberyl total for the event |
-| Dec 9, 04:00 | Second Despot Weaponized stage and Tyranny update; Sanity Supply begins | Daily Sanity items |
-| Dec 16, 04:00 | First Sanity Supply window closes | Finish daily missions beforehand |
-| Dec 16, 11:59 | Gilberta, Floaty Traveler Issue, Season of Scattering close | Finish remaining pulls and challenge clears |
-| Dec 16, 12:00 | Rossi, Scarlet Claws Issue, Season of Wariness, RISE! MEGA ARENA!, Lucky Carrot's Games of Wonder, Workers' Guards: Roll Call begin | New events and free Mimino |
-| Dec 18, 04:00 | RISE! MEGA ARENA! update | Additional event content |
-| Dec 23, 04:00 | Tyranny closes; Lucky Carrot event update | Finish Tyranny first |
-| Dec 23, 11:59 | Kay and Roaming Wilderpaw sign-in close | Use outstanding banner-specific rewards |
-| Dec 23, 12:00 | Caps! Shrooms! FUNGI! closes; Endmin! Let's Sort the Prezzies! opens | Old Dam rewards; web event |
-| Dec 27, 12:00 | Esoteric Mycology spatial set arrives | Three Protocol Spaces, rewards including 600 Oroberyl |
-| Dec 31, 04:00 | Second Sanity Supply window begins | Daily Sanity items |
+| New Version Guide | January 6, 20:00 UTC | 2,000 Oroberyl for pre-registering and browsing the page |
+| Code ENDFIELDV2 | When 2.0 maintenance begins | 107,000 T-Creds |
+| Workers' Guards: Roll Call | With the current version | Mimino, a 5-star Operator, and her weapon at maximum potential |
+| Array Building: Mend the Old Gash | With the current version | 1,000 Oroberyl for factory construction tasks |
+| RISE! MEGA ARENA! and Lucky Carrot's Games of Wonder | With the current version | Event rewards |
+| Second Sanity Supply window | January 7, 04:00 on Asia; January 6, 17:00 on Americas and Europe | Sanity items every day from December 31 |
 
-The second Sanity Supply window closes January 7 at 04:00 on Asia and January 6 at 17:00 on Americas/Europe. Rossi and several activities opening December 16 remain available until the next version maintenance.
+Start with Workers' Guards: Roll Call. Mimino takes some logging in and playing across different modes, so leaving her to the last evening is risky. Array Building comes next, because the building mode stays in the game afterwards but the Oroberyl for it doesn't.
 
-## Which deadlines deserve your attention first?
+The Honey Waffles mission can wait. Its 600 Oroberyl stays available after the event page disappears.
 
-Start with Gilberta and Season of Scattering if you still have unfinished objectives. The latter awards 300 Oroberyl for clearing its three new stages on Normal. Kay remains available for another week, so you have extra time to finish her login event and decide whether to use general pull currency. The free login permits require seven days of sign-ins, which makes leaving the event until its final days a poor plan.
+## What starts on January 7 and after
 
-The Tyranny event has a different deadline from Kay's banner. Finish its challenges before 04:00 on December 23, almost eight hours before Kay's banner closes. The second boss stage becomes available on December 9, giving you time to work on the first stage without waiting for the whole series to unlock.
+| Date (server time) | What happens |
+|---|---|
+| January 7 | Version 2.0, The Pallid's End, with 2,000 Oroberyl for logging in |
+| January 7 to 28, 11:59 | Warfarin banner |
+| After the update | Anniversary sign-in: 3,000 Oroberyl on day 1 and Farsight, a 6-star sword, on day 3 |
+| January 22 | Choose one free 6-star Operator and one 6-star weapon |
+| January 22, 12:00 to February 12, 11:59 | Zhuang Fangyi banner returns |
+| January 28, 12:00 | Namtch banner opens |
 
-From December 16, prioritize Workers' Guards: Roll Call if you are expanding your roster on a limited budget. Its advertised rewards include the new 5-star operator Mimino and Star of Tomorrow, her fellow new 5-star Handcannon, both at maximum potential. They require login and participation across game modes.
+The sign-in event is the easiest reward in the game this winter, since three logins finish the best part of it. For the free 6-star, our [anniversary rewards guide](/hub/guides/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star.html) compares the five Operators you can choose from.
 
-## Version-long tasks
+## Getting ready for the update
 
-Array Building: Mend the Old Gash rewards factory construction tasks with prizes including 1,000 Oroberyl. Unlock Exclusion Zone Rebuilding through Rebuilding a Home II and produce supplies through the AIC Factory. The underlying rebuilding mode remains playable after the event, but its limited construction tasks and associated rewards do not. Complete those first, because permanent mode access does not preserve every reward.
-
-The Honey Waffles narrative mission awards 600 Oroberyl and remains accessible with its rewards after its event page disappears, provided you satisfy the mission requirements. Players pressed for time can therefore prioritize expiring construction tasks over this permanent side mission.
+- If you run all three factories, read [how Live-Run and Auto-Run work](/news/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter.html) before you log in on January 7.
+- Everything the version adds, including the walkable Rhodes Island, is in our [2.0 overview](/news/arknights-endfield-2-0-the-pallids-end-january-7-warfarin-namtch-rhodes-island.html).

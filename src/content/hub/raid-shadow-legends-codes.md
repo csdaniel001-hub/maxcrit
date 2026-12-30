@@ -16,7 +16,7 @@ titles:
 hub_type: codes
 tldr:
 - Plarium lists <b>14 starter codes</b> with published expiry dates.
-- "Existing players can use <b>Chickenwing</b> until December 4."
+- "Kael, Coldheart and Demytha codes end on <b>December 31</b>."
 - Choose a single new-player code within 72 hours of registration.
 - A successful redemption starts a 24-hour cooldown.
 - Use the official web portal for mobile redemption.
@@ -82,7 +82,7 @@ Coldheart is a specialist option for dungeon bosses; Demytha is worth considerin
 
 ## Codes for existing accounts
 
-`Chickenwing` gives "some extra bonuses for your account", according to Plarium's [RAID Digest of November 27](https://forum.plarium.com/raid-shadow-legends/843_news/43868_raid-digest--27-11-26/), and works until Friday, December 4. Plarium doesn't list the rewards or a cut-off time, so don't leave it to the last day. Every other code on this page is for new accounts only.
+The last one we found, `Chickenwing`, stopped working on December 4. Every other code on this page is for new accounts only.
 
 ## How to redeem RAID promo codes on mobile and PC
 

@@ -1,19 +1,19 @@
 ---
-title: "Delta Force events: Cozy Winter, the last of the MGS Δ collab and the December draws"
-seo_title: "Delta Force Events: December 2026 Schedule"
-summary: "Every Delta Force event in December 2026: Cozy Winter until January 3, the MGS Δ collab deadlines, Polaris Patrol's final weeks and two appearance draws."
+title: "Delta Force events: Cozy Winter, the last Naked Snake draw and Polaris Patrol's farewell"
+seo_title: "Delta Force Events: December 2026 and January 2027"
+summary: "Delta Force events running now: Cozy Winter until January 3, the last day of the Naked Snake draw, two appearance draws and Polaris Patrol until January 25."
 keyword: "Delta Force events"
 published_at: 2026-11-26T21:04:00Z
 updated_at: '2026-12-12T21:45:00Z'
 hub_type: events
 tier: 2
-review_by: 2026-12-18
+review_by: 2027-01-04
 genres: [shooter]
 platforms: [ios, android, pc]
 titles: [delta-force]
 tldr:
-  - "Cozy Winter runs December 11 to January 3: Research Tokens from Taj's Happiness Experiment buy charms in the Cozy Winter Exchange, with more stock from December 18."
-  - "The MGS Δ collab is winding down: the Cardboard Box events end December 17, the free Legendary SR-3M milestone December 27 and the Naked Snake draw December 31."
+  - "Cozy Winter runs until January 3: Research Tokens from Taj's Happiness Experiment buy charms in the Cozy Winter Exchange."
+  - "The Naked Snake draw, the last piece of the MGS Δ collab, ends <b>December 31</b> and wipes unspent coins."
   - "Polaris Patrol closes for good on January 25, 2027; its Final Call event runs until then."
   - "Two appearance draws are live: Vlinder - Critical Dose to January 17 and Silent Beginning to January 9, and logging in earns free tickets for Silent Beginning."
 sources:
@@ -28,15 +28,12 @@ image_alt: "Official Delta Force Cozy Winter update announcement artwork"
 image_status: "approved"
 ---
 
-Delta Force's December now runs on three tracks at once. The METAL GEAR SOLID Δ collab has its last deadlines between December 17 and 31, the Cozy Winter events started on December 11, and Polaris Patrol is in its final weeks before the mode closes on January 25, 2027. Dates are as Level Infinite publishes them, without times, so plan to finish each one a day early in case the cutoff falls in your morning.
+Two deadlines come first in Delta Force: the Naked Snake draw on December 31 and the Cozy Winter events on January 3. After that there's more time, because the rest runs into January and Polaris Patrol closes on January 25. Dates are as Level Infinite publishes them, without times, so plan to finish each one a day early in case the cutoff falls in your morning.
 
 ## Event schedule
 
 | Event | Dates | What you get |
 |---|---|---|
-| Weekly events (Weekly Arsenal, Expert Choice, Tekniq Alloy Store, Score Calculation, Dark Tide Supplies, Damage Results) | Dec 8–14 | Gear Tickets, Quantum Keys, Armament Vouchers, TurBricks |
-| Cardboard Box (Operations), Warfare and Detonation collab events | Nov 27–Dec 17 | "Action - Cardboard Box Stealth" and mode missions |
-| Collab Legendary Gift | Nov 27–Dec 27 | Free Legendary "METAL GEAR SOLID Δ - SR-3M" appearance |
 | Nox - Naked Snake draw | Nov 27–Dec 31 | Naked Snake appearance pool; unspent coins are cleared at the end |
 | Taj's Happiness Experiment | Dec 11–Jan 3 | Research Tokens, Lucky Hat |
 | Cozy Winter Exchange | Dec 11–Jan 3 | SR-25, M250 and Mini-14 charms, Cozy Winter spray paint, avatars, supply pack |
@@ -51,11 +48,11 @@ Delta Force's December now runs on three tracks at once. The METAL GEAR SOLID Δ
 
 ## Cozy Winter
 
-Cozy Winter is the free event of the month and it works as a loop. Taj's Happiness Experiment pays Research Tokens for playing Operations or Warfare matches, extracting the listed collectibles and using Call-in Attacks. Those tokens are what you spend in the Cozy Winter Exchange, on the SR-25 - Winter Charm, M250 - Festive Charm, Mini-14 - Festive Charm, the Cozy Winter spray paint and a supply pack. More exchange stock unlocks on December 18, so it's worth keeping some tokens back until then. Once your research reaches the "Flash Experiment" stage, modifying the Steel Helmet in Operations turns it into the limited Lucky Hat.
+Cozy Winter is the free event of the month and it works as a loop. Taj's Happiness Experiment pays Research Tokens for playing Operations or Warfare matches, extracting the listed collectibles and using Call-in Attacks. Those tokens are what you spend in the Cozy Winter Exchange, on the SR-25 - Winter Charm, M250 - Festive Charm, Mini-14 - Festive Charm, the Cozy Winter spray paint and a supply pack. The second batch of exchange stock opened on December 18, so everything is there to buy now. Once your research reaches the "Flash Experiment" stage, modifying the Steel Helmet in Operations turns it into the limited Lucky Hat.
 
 ## Finish the collab first
 
-The collab rewards close before anything else. The Cardboard Box and mode events end on December 17, and the Collab Legendary Gift, where milestones in Operations, Warfare or Detonation unlock the free Legendary SR-3M appearance, ends on December 27. The Nox - Naked Snake draw ends on December 31, and when it does, the prize pool is removed and any Naked Snake Coins you still hold are wiped. Spend them on pool appearances or this season's TurBricks in the Fortune Store before then.
+The Nox - Naked Snake draw is the last part of the METAL GEAR SOLID Δ collab still open. It ends on December 31, and when it does, the prize pool is removed and any Naked Snake Coins you still hold are wiped. Spend them on pool appearances or this season's TurBricks in the Fortune Store before then.
 
 ## Polaris Patrol's last weeks
 

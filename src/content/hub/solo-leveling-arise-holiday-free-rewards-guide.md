@@ -1,7 +1,7 @@
 ---
 title: "Solo Leveling:ARISE holiday rewards: free daily draws, a code and the Christmas frame"
 seo_title: "Solo Leveling:ARISE Holiday Rewards: Free Draws, Code"
-summary: "Every free Solo Leveling:ARISE holiday reward and its deadline: two free draws a day, the 2026_YEAR3ND code, the Christmas check-in and the Year-End Draw."
+summary: "Every free Solo Leveling:ARISE holiday reward and its deadline: two free draws a day, the 2026_YEAR3ND code, the Christmas Profile Frame and the Year-End Draw."
 keyword: "Solo Leveling ARISE holiday rewards"
 hub_type: guides
 tier: 2
@@ -17,7 +17,7 @@ sources:
   - { title: "Netmarble's Christmas events, as reported by Inven Global", url: "https://www.invenglobal.com/articles/30269/netmarble-holds-christmas-events-across-13-games" }
 tldr:
   - "<b>Two free draws every day</b>, one Custom Draw and one Weapon Custom Draw, until January 1, 00:00 UTC."
-  - "The Christmas check-in has a different gift <b>every day until December 28</b>, and a missed day is gone."
+  - "The free <b>Christmas Profile Frame</b> only needs one login before January 13."
   - "Code <b>2026_YEAR3ND</b> works until January 13, 23:59 UTC."
 published_at: '2026-12-23T12:27:18Z'
 image: "/assets/img/solo-leveling-arise-holiday-free-rewards-guide.jpg"
@@ -34,7 +34,6 @@ Solo Leveling:ARISE is giving away two draws a day until the new year, and you t
 
 | Reward | What to do | Until |
 |---|---|---|
-| Christmas check-in | Log in each day at Lv. 10 or higher | December 28, 23:59 UTC |
 | Year-End Draw, up to 20,000 Essence Stones | Collect tickets by logging in and playing | December 30 |
 | 1 Custom Draw a day | Open the Custom Draw banner | January 1, 00:00 UTC |
 | 1 Weapon Custom Draw a day | Open the Weapon Custom Draw banner | January 1, 00:00 UTC |
@@ -43,25 +42,11 @@ Solo Leveling:ARISE is giving away two draws a day until the new year, and you t
 
 ## Use both free draws every day
 
-Each free draw is for one day only and doesn't wait for you, so missing a day means losing two draws. If you start on December 23, there are nine days left and 18 free draws to collect.
+Each free draw is for one day only and doesn't wait for you, so missing a day means losing two draws. On December 30 there are two days left, which is four more free draws.
 
 The deadline is midnight UTC at the start of January 1. In Central Europe that's 01:00 on New Year's Day, and in New York it's 19:00 on December 31. Take your last pair before the party.
 
 These are Custom Draws, which means you choose what's featured. Set your lineup before the first free draw, and choose Hunters and weapons you'd really use, since each free draw has a chance at them.
-
-## Christmas check-in: one gift a day
-
-Each day has its own gift, from 00:00 to 23:59 UTC, and you can't catch up on one you missed. Your Sung Jinwoo has to be at least Lv. 10.
-
-| Day | Gift |
-|---|---|
-| December 24 | 12 Seals of Unity and 250 Polish of Change |
-| December 25 | 12 Card Packs (3-5 Star), 25 Boss Challenge Keys and 250 Dungeon Entry Keys |
-| December 26 | 12 Weapon Custom Draw Tickets and 2 Workshop of Brilliant Light Invitations |
-| December 27 | 12 Weapon Custom Draw Tickets, 5 Clash Tickets and 5 Winter! Treasure Hunt tickets |
-| December 28 | 12 Weapon Custom Draw Tickets and 10 Dice event tickets |
-
-The last three days are the ones you don't want to forget: together they're worth 36 weapon draws.
 
 ## Claim the Christmas Profile Frame
 
