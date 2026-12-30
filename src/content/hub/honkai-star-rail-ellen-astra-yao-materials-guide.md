@@ -27,6 +27,9 @@ image_source: "https://www.hoyolab.com/article/47867192"
 image_credit: "HoYoverse"
 image_alt: "Ellen and Astra Yao in the official Honkai: Star Rail Version 4.8 key art"
 image_status: "approved"
+figures:
+  - { src: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/d59eea399650a6d2cb5c7fe687be7808_4235217154317157646.jpg", source: "https://www.hoyolab.com/article/47867192", credit: "HoYoverse", alt: "Event card for Intersecting Melodies, the login event that gives Astra Yao for free", status: candidate }
+  - { src: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/56963f18a23d762f03416630d347d2cd_2382222115054033625.gif", source: "https://www.hoyolab.com/article/47809826", credit: "HoYoverse", alt: "Ellen in her maid outfit holding a dark weapon, close up", caption: "Ellen during the joint attack, Zoned In on Zero.", status: candidate }
 ---
 
 A free limited 5-star is easy to claim and forget, and Astra Yao deserves better than that. She's a Harmony character who rewards one particular style of play, Basic ATKs, so she can carry one of your teams and do much less for another. Here is how to get her, how she works and which teams she belongs in.
@@ -36,6 +39,8 @@ A free limited 5-star is easy to claim and forget, and Astra Yao deserves better
 The login event is called Intersecting Melodies. It opens with the Version 4.8 update on December 23 and lasts until the end of Version 5.0, so you can miss all of 4.8 and still get her. You receive one Astra Yao and the materials to build her to Lv. 60.
 
 Her Warp, The Greatest Glow, runs at the same time. That Warp only matters if you want extra copies, so claim the free one before you decide.
+
+{% figure 1 %}
 
 ## How she supports a team
 
@@ -89,6 +94,8 @@ Their joint attack, Zoned In on Zero, plays out differently depending on who use
 |---|---|
 | Ellen | Clears Crowd Control debuffs from Astra Yao, uses a free Ice Sea Diving, then Astra Yao attacks and gets an extra turn in which she can use her Ultimate |
 | Astra Yao | Clears Crowd Control debuffs from Ellen, uses Cadenza Cascade, then Ellen makes a Basic ATK, gains a Shark's Gotta Bite and uses a free Ice Sea Diving |
+
+{% figure 2 %}
 
 That free Ice Sea Diving doesn't spend Ellen's points, so she can still use her own on her next turn.
 

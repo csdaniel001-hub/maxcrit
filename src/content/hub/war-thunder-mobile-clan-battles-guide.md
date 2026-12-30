@@ -30,6 +30,8 @@ image_source: "https://wtmobile.com/en/news/1445"
 image_credit: "Gaijin Entertainment"
 image_alt: "War Thunder Mobile clan screen for choosing the Ships, Tanks or Aviation campaign for the next clan war"
 image_status: "candidate"
+figures:
+  - { src: "/assets/img/war-thunder-mobile-clan-battles-guide-fig1.jpg", url: "https://patchnotes.cdn.gaijin.net/wtm_production/Images/2026/12_december_2026/17_clan_battles/clan_leagues_platinum_en.jpg", source: "https://wtmobile.com/en/news/1445", credit: "Gaijin", alt: "Platinum league trophies for place 5, places 2 to 4 and place 1", caption: "Trophies in the Platinum league.", status: candidate }
 ---
 
 Clan Wars are War Thunder Mobile's weekly clan competition, and they started on December 17, 2026. They are not a separate mode: a rated clan battle is an ordinary match with ordinary players, and only its result counts toward your clan's standing. This guide covers how a season runs, who can take part, how points add up and what each league pays.
@@ -70,6 +72,8 @@ Rewards depend on the league (Bronze, Silver, Gold or Platinum) and your clan's 
 | Silver | 1 Silver, 2 Bronze | 1 Silver, 1 Bronze | 1 Silver |
 | Gold | 1 Gold, 2 Bronze | 1 Gold, 1 Bronze | 1 Gold |
 | Platinum | 1 Platinum, 1 Silver | 1 Platinum, 2 Bronze | 1 Platinum |
+
+{% figure 1 %}
 
 What each Trophy can contain:
 

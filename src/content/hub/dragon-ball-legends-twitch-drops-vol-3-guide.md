@@ -25,6 +25,8 @@ image_source: "https://dble.bn-ent.net/news/en/other/8907/"
 image_credit: "Bandai Namco Entertainment"
 image_alt: "Official DRAGON BALL LEGENDS Twitch Drops Vol. 3 banner with the reward list"
 image_status: "approved"
+figures:
+  - { src: "/assets/img/dragon-ball-legends-twitch-drops-vol-3-guide-fig1.jpg", url: "https://dble.bn-ent.net/news/LpOvmfE7GJ/wp-content/uploads/image_2026_11_17-2.png", source: "https://dble.bn-ent.net/news/en/other/8907/", credit: "Bandai Namco Entertainment", alt: "Connected accounts list with a red Unlink button and a green check next to Twitch", caption: "When it worked, Twitch says Linked.", status: candidate }
 ---
 
 Three hours of DRAGON BALL LEGENDS on Twitch gets you 200 Chrono Crystals and a stack of upgrade items, and you can leave it running while you do something else. The part that goes wrong is the account linking. If it isn't finished when you press Claim, the rewards are gone, so do that first.
@@ -52,6 +54,8 @@ To make sure it worked, log in to the Bandai Namco ID portal and check that DRAG
 ## Then link that ID to Twitch
 
 Connect the same Bandai Namco ID to your Twitch account from the campaign on Twitch's Drops page. If you own more than one Bandai Namco ID, check this carefully, because the rewards go to whichever game account the linked ID belongs to.
+
+{% figure 1 %}
 
 ## Watch a stream with Drops enabled
 

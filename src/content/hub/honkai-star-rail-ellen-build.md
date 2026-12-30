@@ -41,6 +41,8 @@ image_source: "https://www.hoyolab.com/article/47809826"
 image_credit: "HoYoverse"
 image_alt: "Ellen in her official Honkai: Star Rail character preview"
 image_status: "approved"
+figures:
+  - { src: "/assets/img/honkai-star-rail-ellen-build-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/e1b1fa8349f4fc574816ac57432080c5_9147637135178855095.gif", source: "https://www.hoyolab.com/article/47809826", credit: "HoYoverse", alt: "Ellen surrounded by ice during her Ultimate, with a row of enemies ahead", caption: "Her Ultimate, Welcome to the Ice Age.", status: candidate }
 ---
 
 Ellen is a damage dealer who gets paid for other people's work. Every time an ally hits an enemy with a Basic ATK, Skill or Ultimate, she gains a point of Shark's Gotta Bite, and once she has enough she spends them all on one enormous Basic ATK. Build her for CRIT and Energy, give her a team that attacks often, and most of what's left is knowing when to bite.
@@ -153,6 +155,8 @@ You can't make her wait, so the way to reach 6 is to have teammates attack befor
 For the two Ultimates, start with a dive, then Astra Yao's, then Ellen's. Ellen has room for the 4 points and hits inside the Zone. Later in the fight, use Ellen's whenever it's full, because the joint attack and the extra turn it gives Astra Yao are worth about 50 Energy to her.
 
 Neither her Skill nor Ice Sea Diving gives you Skill Points, so the rest of the team has to. If you run dry, a round of Basic ATKs from Astra Yao and the healer fixes it and gives Ellen points at the same time. Bite Mark mostly looks after itself: Ice Sea Diving applies it, and if no enemy has it, it goes to the one with the highest HP when an ally acts.
+
+{% figure 1 %}
 
 ## Traces and skill priority
 

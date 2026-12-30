@@ -28,6 +28,8 @@ image_source: "https://www.youtube.com/watch?v=NC2nKEKIUHE"
 image_credit: "GRYPHLINE"
 image_alt: "An Operator in a black hat and yellow outfit in the Arknights: Endfield version 2.0 trailer"
 image_status: "candidate"
+figures:
+  - { src: "/assets/img/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star-fig1.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/0982080654c2729aecc5c838707d96bf.jpg", source: "https://endfield.gryphline.com/en-us/news/8984", credit: "GRYPHLINE", alt: "New Version Guide banner promising 2,000 Oroberyl for pre-registering and browsing the page", status: candidate }
 ---
 
 Two of Arknights: Endfield's anniversary gifts are open now and disappear when version 2.0 arrives on January 7. The rest you collect by logging in afterwards. Start with the guide page, because it's the one people will miss.
@@ -42,6 +44,8 @@ Open the [guide page](https://endfield.gryphline.com/version_briefing/latest?sou
 2. Look through the new version content and press Claim Rewards.
 
 The page closes on January 6 at 20:00 UTC, which is 21:00 in Berlin and 3:00 p.m. in New York. You also get 10,000 T-Creds, 8 Elementary Cognitive Carriers and 4 Arms INSP Sets. Everything arrives by in-game mail, and 500 of the Oroberyl come after the update. You need a character in the game first, so finish creating one before you open the page.
+
+{% figure 1 %}
 
 ### Code ENDFIELDV2
 
