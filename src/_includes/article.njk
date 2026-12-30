@@ -17,7 +17,7 @@ bodyClass: art
 <div class="sb-b"><button type="button" class="js-copy">{{ svg('<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>', 18) }}<span>Copy link</span></button><a href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url + (page.url | replace('.html', ''))) | urlencode }}" target="_blank" rel="noopener">{{ svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.600 13.500l6.800 4M15.400 6.500l-6.800 4"/>', 18) }}<span>Share on Facebook</span></a></div>
 </div></header>
 {{ ad('at') }}
-<div class="g2"><div class="pn body">
+<div class="g2"><div class="g2-l"><div class="pn body">
 {% if tldr %}<div class="kp"><h2>Key points</h2><ul>{% for t in tldr %}<li>{{ t | safe }}</li>{% endfor %}</ul></div>{% endif %}
 {% if tocItems.length > 3 %}<details class="tm"><summary>On this page</summary>{% for t in tocItems %}<a href="#{{ t.id }}">{{ t.text }}</a>{% endfor %}</details>{% endif %}
 <div class="gz-prose">{{ body | safe }}</div>
@@ -25,6 +25,7 @@ bodyClass: art
 <section class="src" aria-labelledby="h-src"><h2 id="h-src">{{ 'Source' if sources.length == 1 else 'Sources' }}</h2><ul>{% for s in sources %}{% if sources.length > 12 and loop.index == 7 %}</ul><details><summary>{{ sources.length - 6 }} more sources</summary><ul>{% endif %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.title }}</a></li>{% endfor %}</ul>{% if sources.length > 12 %}</details>{% endif %}
 <p>Image: {{ image_credit }} (<a href="{{ image_source }}" target="_blank" rel="noopener">source</a>)</p></section>
 </div>
+{{ ad('ae') }}</div>
 <aside class="sb">
 {% if (titles or []).length > 2 %}<section class="bx"><header><h2>Games in this story</h2></header>{% for slug in titles %}{% set g = games[slug] %}{% if g %}<a class="gi" href="{{ ('/games/' + slug + '.html') | rel }}">{% if not g.noicon %}<img src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="46" height="46" loading="lazy">{% else %}<i></i>{% endif %}<span><b>{{ slug | gname(games) }}</b><small>{{ g.publisher }}</small></span></a>{% endif %}{% endfor %}</section>
 {% else %}{% for slug in titles or [] %}{% set g = games[slug] %}{% if g %}<section class="bx gm{% if g.noicon %} no{% endif %}"><img class="cv" src="{{ image | wsrc(480) | rel }}" alt="" width="480" height="270" loading="lazy" decoding="async">{% if not g.noicon %}<img class="ico" src="{{ ('/assets/img/icons/' + slug + '.webp') | rel }}" alt="" width="76" height="76" loading="lazy">{% endif %}<div class="gm-t"><h2><a class="gz-rtitle kx-gt" href="{{ ('/games/' + slug + '.html') | relp(pre) }}"><span>{{ g.name }}</span></a></h2><p>by {{ g.publisher }}</p></div>{{ gameFactsBox(slug) }}{{ storeButtons(g) }}<p class="gm-l">{% if g.official and (g.appstore or g.googleplay) and g.official != g.appstore %}<a href="{{ g.official }}" target="_blank" rel="noopener">{{ 'Steam page' if 'steampowered' in g.official else 'Official site' }}</a>{% endif %}<a href="{{ ('/games/' + slug + '.html') | rel }}">All {{ slug | gname(games) }} news and guides</a></p></section>{% endif %}{% endfor %}{% endif %}
