@@ -45,6 +45,8 @@ Epic Seven's Winter Festa is in its busiest week, with free pulls, a farming buf
 | Psyche's Revelation | January 7, 02:59 | Growth materials for building Psyche |
 | Golden Destiny | January 7, 02:59 | 25 rewards, then 500 Mystic Medals |
 
+The December 30 update also [resets every Imprint Circuit and refunds the currency](/news/epic-seven-imprint-circuit-reset-8-8-december-30.html), so set yours up again after maintenance.
+
 ## Free Covenant Summons
 
 The daily free Covenant Summon goes from 1 to 11 for seven days, counted from your first login. It starts on December 23 at 18:00 UTC in Korea, Asia and Japan, on December 24 at 03:00 in Europe, and on December 24 at 10:00 on Global and Foundry.

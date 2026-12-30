@@ -39,6 +39,10 @@ image_status: "candidate"
 ---
 Only one Wuthering Waves code works right now. If you've never used `WUTHERINGGIFT`, redeem it today. The three codes from the Version 4.0 broadcast ended on December 13, and we found no new public code since the update arrived on December 22.
 
+## Free Astrite without a code
+
+Kuro is also giving every player 800 Astrite for 120 million downloads. There's nothing to type in: open your in-game mail before December 31 at 15:59 UTC. You need Union Level 2. More gifts that end this week are in our [New Year rewards list](/hub/guides/free-mobile-game-rewards-new-year-2027.html).
+
 ## Latest Wuthering Waves codes
 
 | Code | Reward | Expiry |

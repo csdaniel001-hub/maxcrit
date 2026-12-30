@@ -1914,3 +1914,17 @@ droiyan-m:
   official: "https://droiyanm.com/"
   appstore: "https://apps.apple.com/kr/app/id6779125399"
   status: "Pre-registration open; launches January 7, 2027 in South Korea"
+rune-summoners:
+  name: "Rune Summoners"
+  publisher: "Impressa Entertainment"
+  official: "https://impressaentertainment.com/runesummoners/en/"
+  appstore: "https://apps.apple.com/us/app/id6836142573"
+  googleplay: "https://play.google.com/store/apps/details?id=com.impressaentertainment.runesummoners.game"
+  status: "Pre-registration open; launches January 7, 2027"
+re-beat:
+  name: "Re:Beat"
+  publisher: "rhycol"
+  official: "https://rebeat.jp/"
+  appstore: "https://apps.apple.com/us/app/id6811342888"
+  googleplay: "https://play.google.com/store/apps/details?id=jp.rhycol.rebeat"
+  status: "Live"

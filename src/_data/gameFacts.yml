@@ -2221,3 +2221,28 @@ adventurequest-worlds-infinity:
   sources:
     - { title: "Battleon Briefing Vol. 24", url: "https://aq2d.com/quick-posts/battleon-briefing-vol-24/" }
     - { title: "Steam store page", url: "https://store.steampowered.com/app/1979810/AdventureQuest_Worlds_Infinity/" }
+rune-summoners:
+  about: >-
+    Rune Summoners is a free one-on-one fantasy card game from the small Tokyo studio Impressa Entertainment. You battle with Souls and spells, and you can build your own cards from a picture, a voice recording or a short video.
+  rows:
+    - { k: "Developer", v: "Impressa Entertainment" }
+    - { k: "Platforms", v: "iOS, Android, Windows and Mac" }
+    - { k: "Price", v: "Free to play, with in-app purchases" }
+    - { k: "Release", v: "January 7, 2027" }
+    - { k: "Languages", v: "10, including English" }
+  checked: "2026-12-30"
+  sources:
+    - { title: "Rune Summoners official site", url: "https://impressaentertainment.com/runesummoners/en/" }
+    - { title: "Steam store page", url: "https://store.steampowered.com/app/5560850/" }
+re-beat:
+  about: >-
+    Re:Beat is a free rhythm game from the Japanese indie team rhycol. It has more than 100 songs and a built-in editor, so players make the charts and everyone else plays them.
+  rows:
+    - { k: "Developer", v: "rhycol" }
+    - { k: "Platforms", v: "iOS and Android" }
+    - { k: "Price", v: "Free to play, with in-app purchases" }
+    - { k: "Released", v: "December 30, 2026" }
+  checked: "2026-12-30"
+  sources:
+    - { title: "Re:Beat official site", url: "https://rebeat.jp/" }
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/id6811342888" }

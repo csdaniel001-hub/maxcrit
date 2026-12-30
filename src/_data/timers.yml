@@ -197,3 +197,5 @@
 - { label: "Etheria: Restart: Getsu Rin banner ends", game: etheria-restart, ends: "2027-01-27T07:59:00Z", url: "/hub/banners/gacha-banners-zzz-endfield-nikke-arknights-reverse-1999.html", kind: banner }
 - { label: "Clash Royale: free Pass Royale claim ends", game: clash-royale, ends: "2027-01-03T22:00:00Z", url: "/news/clash-royale-free-pass-royale-december-claim-january-3.html", kind: claim }
 - { label: "Arknights: Endfield: claim 2,000 Oroberyl from the New Version Guide", game: arknights-endfield, ends: "2027-01-06T20:00:00Z", url: "/hub/guides/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star.html", kind: claim }
+- { label: "Wuthering Waves: 800 free Astrite in your mail", game: wuthering-waves, ends: "2026-12-31T15:59:00Z", url: "/hub/guides/free-mobile-game-rewards-new-year-2027.html", kind: claim }
+- { label: "Epic Seven: 2 free Leif from the update mail", game: epic-seven, ends: "2027-01-01T10:30:00Z", url: "/news/epic-seven-imprint-circuit-reset-8-8-december-30.html", kind: claim }
