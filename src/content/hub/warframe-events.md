@@ -1,35 +1,30 @@
 ---
-title: 'Warframe mobile events: December 2026 schedule and deadlines'
-seo_title: 'Warframe Mobile Events: December 2026 Schedule'
-summary: 'Warframe in December 2026: Tau and Kullervo Prime on December 9, a free Caliban from The Game Awards, Tennobaum gifting rewards and the holiday art contest.'
+title: 'Warframe mobile events: holiday Alerts and Tennobaum'
+seo_title: 'Warframe Mobile Events: Gift of the Lotus, Tennobaum'
+summary: 'Warframe events on mobile: free Orokin Reactor and Catalyst until January 3, Tennobaum rewards for everyone on January 6 and the permanent Tau update.'
 keyword: "Warframe events"
 published_at: 2026-11-26T20:31:00Z
-updated_at: '2026-12-02T11:55:00Z'
+updated_at: '2026-12-30T09:45:00Z'
 hub_type: events
 tier: 2
-review_by: 2026-12-12
+review_by: 2027-01-07
 genres: [action]
 platforms: [ios, android]
 titles: [warframe]
 tldr:
-- 'Tau and Kullervo Prime Access arrive on all platforms, mobile included, on December 9.'
-- 'Watch The Game Awards on Twitch for 30 minutes from December 11, 00:30 UTC for a free Caliban and slot.'
-- 'Missed the show? Four Alerts between December 11 and 18 give Caliban''s parts.'
-- 'Tennobaum gifting runs to January 6; community rewards arrive in your Inbox on January 6.'
+- 'Two <b>Gift of the Lotus</b> Alerts give a built Forma, an Orokin Reactor and an Orokin Catalyst until January 3 at 16:00 UTC.'
+- 'Tennobaum passed its final goal, so everyone gets <b>all the community rewards</b> on January 6.'
+- 'Tau and Kullervo Prime have been out since December 9.'
 sources:
-- title: 'Digital Extremes: Warframe at The Game Awards 2026'
-  url: https://www.warframe.com/en/news/warframe-at-the-game-awards-2026
+- title: 'Digital Extremes: Holiday Break Gift of the Lotus Alerts'
+  url: https://forums.warframe.com/topic/1539370-holiday-break-gift-of-the-lotus-alerts/
   primary: true
+- title: 'Digital Extremes: Tennobaum 2026'
+  url: https://www.warframe.com/en/tennobaum
 - title: 'Digital Extremes: Warframe Tau'
   url: https://www.warframe.com/en/tau
 - title: 'Digital Extremes: Kullervo Prime Access'
   url: https://www.warframe.com/en/news/kullervo-prime-access
-- title: 'Digital Extremes: Tennobaum 2026'
-  url: https://warframe.com/tennobaum
-- title: 'Digital Extremes: Tennobaum 2026 Companion Calendar Community Contest'
-  url: https://www.warframe.com/en/news/tennobaum-2026-companion-calendar-community-contest
-- title: 'Digital Extremes: Devstream 199 Overview'
-  url: https://www.warframe.com/en/news/devstream-199-overview
 image: "/assets/img/warframe-events.jpg"
 image_url: "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/mainframe/dynamic-config/tennobaum/43/12691f88-1642-4d01-9e4c-f909cb474950.png"
 image_source: "https://warframe.com/tennobaum"
@@ -38,45 +33,32 @@ image_alt: "Official Warframe Tennobaum 2026 artwork"
 image_status: "candidate"
 ---
 
-December is a big month for Warframe on mobile. Tau, the new Star Chart, lands on December 9 together with Kullervo Prime Access, and the next day's Game Awards broadcast hands out a free Caliban. Tennobaum, the holiday gifting event, runs through the whole month.
-
-Digital Extremes gives Tau and Kullervo Prime a date but no hour, and the Tennobaum dates come without times, so those rows show dates only. The Game Awards and the art contest have exact times, converted to UTC here. November's Black Friday sale and the Movember code have ended.
+Digital Extremes is on holiday until January, but it left presents running. The one to grab this week is the second Gift of the Lotus, because an Orokin Reactor and an Orokin Catalyst for one mission is about as good as free gets in Warframe.
 
 ## Current event schedule
 
-| Event | Starts | Ends | Time basis | What you get |
-|---|---|---|---|---|
-| Tau update | 2026-12-09 | No end | Date only | New Star Chart: Fornax and Perita, Brysko, new weapons and damage types |
-| Kullervo Prime Access | 2026-12-09 | Not announced | Date only | Kullervo Prime, Rauta Prime, Vitrica Prime and accessories |
-| The Game Awards Twitch Drop | 2026-12-11 00:30 UTC (Dec 10, 7:30 p.m. ET) | During the broadcast | Exact | Caliban and a Warframe Slot for 30 minutes watched |
-| Caliban Alerts | 2026-12-11 | 2026-12-18 | Date only | Caliban Systems, Neuroptics, Chassis and Blueprint over four Alerts |
-| Tennobaum 2026 | 2026-12-01 | 2027-01-06 | Date only | Community Solstice skins and glyphs at 20,000 to 100,000 gifts |
-| Companion Calendar Community Contest | 2026-12-01 | 2026-12-19 04:59 UTC (Dec 18, 11:59 p.m. ET) | Exact | Kullervo Prime Access, 1,000 or 750 Platinum for the top three |
+| Event | Ends | What you get |
+|---|---|---|
+| Gift of the Lotus, Origin System | January 3, 16:00 UTC | Built Forma, Orokin Reactor, Orokin Catalyst |
+| Gift of the Lotus, Tau System | January 3, 16:00 UTC | Vespidae Lashalus, 150 Distilled Lashali |
+| Tennobaum 2026 | January 6 | Community Solstice skins and glyphs |
+| Kullervo Prime Access | Not announced | Kullervo Prime, Rauta Prime, Vitrica Prime |
+| Tau update | Permanent | A new Star Chart with its own Warframe, Brysko |
 
-## Event details
+## Play the Gift of the Lotus Alert first
 
-### Free Caliban
+Open the Alerts menu and play the Origin System mission. Anyone can do that one. The Tau Alert only appears after you've finished the Tau quest, so don't rush through the story just for it.
 
-Link your Warframe account to Twitch on the official site before the show, then watch an eligible broadcast for 30 minutes to get Caliban and a slot, whether or not Warframe wins its Best Community Support nomination. If the time doesn't suit you, the four Alerts from December 11 to 18 give his three components and Blueprint instead. You build him yourself that way, and no slot is included.
+If the Tau Alert breaks when you start it from Laika in a Fornax Hub, load into it another way. Our [Alert story](/news/warframe-holiday-gift-of-the-lotus-alerts-umbra-forma-vespidae-lashalus.html) has the details on that bug.
 
-### Tennobaum 2026
+A Reactor doubles the mod space on a Warframe and a Catalyst does the same for a weapon, so keep both for something you know you'll use for a long time.
 
-Gift any Market item to a friend, clan member or recent squadmate (you need Mastery Rank 2 and TennoGuard 2-Factor Authentication). Every gift counts towards five community milestones, and everyone gets the rewards unlocked so far in their Inbox on January 6:
+## The Tennobaum rewards are already secured
 
-| Gifts | Community reward | Donation by Digital Extremes |
-|---|---|---:|
-| 20,000 | Thornbak Solstice Skin, Tennobaum Brysko Glyph | $10,000 |
-| 40,000 | Kompressa Solstice Skin, Forma Cookie Glyph | $20,000 |
-| 60,000 | Furax Solstice Skin, Albrecht Glyph | $30,000 |
-| 80,000 | Sigma Solstice Armor Set, Gift Glyph | $40,000 |
-| 100,000 | Mistelsprigg Signa, Larynde Glyph | $60,000 |
+The community needed 100,000 gifts for the last reward and has sent more than 300,000. That means every player gets all five sets by Inbox on January 6, including the Kompressa and Furax Solstice Skins, even if you never sent a gift.
 
-The donations go to the Humane Society of London and Middlesex. Gifts work across platforms, whatever your Cross Platform Save setting.
+You can still gift something from the Market to a friend until then. You need Mastery Rank 2 and two-factor authentication on your account.
 
-### Tau and Kullervo Prime
+## New to Tau?
 
-Finish the Prologue to Tau quest before December 9 if you want to start the new cinematic quest on day one. Our [Tau preview](/news/warframe-tau-december-9-kullervo-prime.html) covers Fornax, Perita, Brysko and the new damage types.
-
-## Before the events end
-
-Link Twitch before the December 10 show, and if you can't watch, note the Alert window of December 11 to 18. Tennobaum rewards only reach your Inbox on January 6, so there's nothing to collect before then. The [free Caliban news](/news/warframe-free-caliban-game-awards-december-2026.html) has the full Twitch details.
+You need to finish the Prologue to Tau quest before the new Star Chart opens. Our [Tau overview](/news/warframe-tau-december-9-kullervo-prime.html) explains Fornax, Perita and Brysko.

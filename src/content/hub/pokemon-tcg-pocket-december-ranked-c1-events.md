@@ -1,9 +1,8 @@
 ---
-title: 'Pokémon TCG Pocket December events: Ranked C1, promos and rewards'
-seo_title: Pokémon TCG Pocket December Events and Ranked C1
-summary: Plan Pokémon TCG Pocket’s December events with UTC deadlines for Ranked C1,
-  the anniversary ticket, themed promos and Community Week trades.
-keyword: Pokémon TCG Pocket December events
+title: 'Pokémon TCG Pocket events: every January 2027 date'
+seo_title: 'Pokémon TCG Pocket Events: January 2027 Schedule'
+summary: "Pokémon TCG Pocket's January 2027 events in UTC: Promo Pack Vol. 2 from January 1, Light-Up Relay, Ranked Season C2, Community Week and rental decks."
+keyword: Pokémon TCG Pocket events January 2027
 genres:
 - cards
 platforms:
@@ -12,23 +11,24 @@ platforms:
 titles:
 - pokemon-tcg-pocket
 sources:
-- title: Official event calendar (Japanese)
-  url: https://www.pokemontcgpocket.com/ja/news/86/
+- title: "Pokémon: Pokémon TCG Pocket: Legend of the Silver Ocean Expansion Coming Soon (December 2, 2026)"
+  url: https://www.pokemon.com/us/news/pokemon-tcg-pocket-legend-of-the-silver-ocean-expansion-coming-soon
   primary: true
-- title: Official event calendar (Traditional Chinese)
-  url: https://www.pokemontcgpocket.com/tc/news/87/
-- title: Official October 28 event calendar (US)
-  url: https://www.pokemon.com/us/news/discover-exciting-events-coming-to-pokemon-tcg-pocket-alongside-dual-fusion
+- title: 'Gaming Route: start and end times in UTC'
+  url: https://gamingroute.com/pokemon-tcg-pocket-events/
+- title: 'PokéWaypoint: event calendar'
+  url: https://tcgpockettrades.com/en/events/
 topics:
 - gacha
 tier: 2
-review_by: '2026-12-15'
+review_by: '2027-01-14'
 hub_type: guides
 tldr:
-- "<b>Ranked C1</b> runs December 1, 06:00 UTC to December 15, 05:59 UTC."
-- Promo Pack C Series Vol. 1 ends December 2, 05:59 UTC, so finish its missions first.
-- Keep the anniversary ticket and the weekly themed promo missions on your checklist.
+- 'A new promo pack with <b>Mega Victreebel ex</b> starts January 1 at 06:00 UTC.'
+- '<b>Ranked Match Season C2</b> runs January 13 to 27.'
+- 'The three free rental decks stay until January 28.'
 published_at: '2026-11-30T12:57:00Z'
+updated_at: '2026-12-30T09:45:00Z'
 image: "/assets/img/pokemon-tcg-pocket-december-ranked-c1-events.jpg"
 image_url: "https://www.pokemontcgpocket.com/api/up/images/index/d1ced5366c36143ea910ba8e4ff918f9b4e70fe0.png"
 image_source: "https://www.pokemontcgpocket.com/ja/news/86/"
@@ -37,31 +37,32 @@ image_alt: "Official Dual Fusion key art for Pokémon TCG Pocket showing Pikachu
 image_status: "candidate"
 ---
 
-December begins with an unusually tight overlap in Pokémon TCG Pocket. Ranked C1 opens just as the first C Series promo-pack event approaches its deadline. The anniversary campaign and the themed promo missions are also active, giving returning players several routes to improve their collections without making Ranked their only priority.
+Pokémon TCG Pocket starts the new year with something every week. A promo pack opens on New Year's Day, themed cards follow a week later, and the next Ranked season begins in the middle of the month.
 
-## December event schedule
+## January schedule
 
-All times are UTC and follow the Japanese and Traditional Chinese event calendars. The US announcement prints these times one hour later, so plan around the deadlines below.
+All times are UTC. In the Americas, most of these start on the evening before.
 
-| Event | Start (UTC) | End (UTC) |
-|---|---|---|
-| Promo Pack C Series Vol. 1 | Nov 18, 06:00 | Dec 2, 05:59 |
-| Themed Promo Card Events | Nov 26, 06:00 | Dec 26, 05:59 |
-| Ranked Match Season C1 | Dec 1, 06:00 | Dec 15, 05:59 |
-| Community Week | Dec 6, 06:00 | Dec 13, 05:59 |
-| Second Anniversary Celebration | Oct 30, 06:00 | Dec 15, 05:59 |
-| Handy Card Collection Missions | Oct 30, 06:00 | Jan 27, 05:59 |
+| Event | Starts | Ends | What you can earn |
+|---|---|---|---|
+| New Year 2027 Missions | Live | January 14, 05:59 | Sleeves, a coin, packs and Hourglasses for 14 logins |
+| Handy Card Collection Missions | Live | January 27, 05:59 | Useful Trainer cards |
+| Free rental decks: Lugia ex, Mega Delphox ex, Grimsley | Live | January 28, 00:59 | Decks to play with right away |
+| Limited Battles and Promo Pack C Series Vol. 2 | January 1, 06:00 | January 15, 05:59 | Promo packs with Mega Victreebel ex |
+| Light-Up Relay | January 8, 06:00 | January 28, 05:59 | Promo Mareep, Flaaffy and Ampharos |
+| Ranked Match Season C2 | January 13, 06:00 | January 27, 05:59 | An emblem and Pack Hourglasses |
+| Community Week | January 18, 06:00 | January 25, 05:59 | Hourglasses for trading and sharing |
 
-## What to do before Ranked opens
+## New Year missions: start by December 31
 
-The anniversary ticket can be exchanged for a pack containing a guaranteed two-star rarity card. Claim it before December 15, the same day Ranked C1 closes. For actual deck construction, the Handy Card Collection Missions offer a separate route to Trainer cards including Sabrina and Red.
+The mission for 14 logins ends on January 14, so you can't miss many days. If you haven't started, open the game once today and once on New Year's Eve, even if you don't have time to play.
 
-The C Series promo-pack event is a more immediate deadline. Its limited battle format restricts the available cards largely to Dual Fusion and the corresponding promo set, with exceptions specified in the game. Keep your limited-battle deck separate from your regular Ranked deck so you do not accidentally dismantle a working list to satisfy the event rules.
+## What to know about the Limited Battles
 
-## Ranked C1 or promo missions first?
+You can't bring just any deck. Most cards have to come from Legend of the Silver Ocean and Dual Fusion or their promo packs, so build one deck from those two sets before January 1. If your collection is thin there, Random Battles are part of the same event and count too.
 
-Ranked wins earn points, and the final rank determines the season emblem. If you have a deck you already understand, use it for the opening matches. Replacing several cards at once makes it harder to determine whether your changes improved consistency or simply benefited from favorable draws.
+## Before Ranked opens
 
-The Themed Promo Card Events run for three weeks with one-star promo cards, and new missions are added each week. Check the current tasks as each week becomes available. Community Week adds rewards for trading and sharing cards, including trade and pack hourglasses. Leave time for those tasks in your December logins as well.
+Ranked needs player level 3. The rental decks work in every battle format until late January, which makes them the cheapest way to test Lugia ex or Mega Delphox ex before you spend Pack Points on them.
 
-In practice, finish the first promo-pack event, secure the anniversary ticket, then alternate Ranked play with the weekly collection tasks. The Ranked ladder closes well before the themed promo events, so prioritize any remaining ladder goal as the season approaches its end.
+The set itself, with launch details and its other cards, is in our [Legend of the Silver Ocean story](/news/pokemon-tcg-pocket-legend-of-the-silver-ocean-launch-time-events.html).

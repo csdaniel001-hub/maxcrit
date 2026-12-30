@@ -21,6 +21,8 @@ sources:
   primary: true
 - title: "HoYoverse: The Wind's Refrain, the Flower's Name event notice"
   url: https://www.hoyolab.com/article/47979385
+- title: 'HoYoverse: Version 7.3 Discord Quest'
+  url: https://www.hoyolab.com/article/47832778
 - title: 'HoYoverse: Version 7.3 Event Calendar'
   url: https://www.hoyolab.com/article/47665080
 - title: 'Timesaver: Version 7.3 dates and Primogem totals'
@@ -41,12 +43,15 @@ image_status: "candidate"
 
 Version 7.3 saves its best event for New Year's Eve. The Wind's Refrain, the Flower's Name opens on December 31 at 10:00 server time, and it's the biggest single pile of event Primogems in the version, with a free 4-star claymore on top.
 
+If you also play on PC, there's one thing to do today. Accept the Genshin quest in Discord's desktop app, play for 15 minutes with Discord open, and you get a code for 20 Primogems, 20,000 Mora, five Mystic Enhancement Ore and three Hero's Wit. It ends on December 30 at 15:59 UTC, and there are 900,000 codes in total. A code you've already received works until January 26.
+
 Dates are in server time unless the table says otherwise. The Asia server reaches each deadline first and America last, about 13 hours later.
 
 ## Current event schedule
 
 | Event | Starts | Ends | Main rewards |
 |---|---|---|---|
+| Discord Quest (PC) | December 16, 12:00 (UTC+8) | December 30, 23:59 (UTC+8) | 20 Primogems, 20,000 Mora |
 | New Year's Blessings From the Land of Snow | December 28, 11:00 (UTC+8) | January 4, 23:59 (UTC+8) | A code for Mora, Hero's Wit and food |
 | Stygian Onslaught | December 23, 10:00 | January 26, 03:59 | 450 Primogems |
 | The Wind's Refrain, the Flower's Name | December 31, 10:00 | January 18, 03:59 | 920 Primogems, Blazing Lionfang, Crown of Insight |

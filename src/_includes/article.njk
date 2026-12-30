@@ -16,6 +16,7 @@ bodyClass: art
 <h1>{{ title }}</h1><p class="ds">{{ summary }}</p>
 <div class="sb-b"><button type="button" class="js-copy">{{ svg('<path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/>', 18) }}<span>Copy link</span></button><a href="https://www.facebook.com/sharer/sharer.php?u={{ (site.url + (page.url | replace('.html', ''))) | urlencode }}" target="_blank" rel="noopener">{{ svg('<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.600 13.500l6.800 4M15.400 6.500l-6.800 4"/>', 18) }}<span>Share on Facebook</span></a></div>
 </div></header>
+{{ ad('at') }}
 <div class="g2"><div class="pn body">
 {% if tldr %}<div class="kp"><h2>Key points</h2><ul>{% for t in tldr %}<li>{{ t | safe }}</li>{% endfor %}</ul></div>{% endif %}
 {% if tocItems.length > 3 %}<details class="tm"><summary>On this page</summary>{% for t in tocItems %}<a href="#{{ t.id }}">{{ t.text }}</a>{% endfor %}</details>{% endif %}
