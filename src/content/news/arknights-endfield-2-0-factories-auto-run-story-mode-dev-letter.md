@@ -22,6 +22,9 @@ image_source: "https://www.youtube.com/watch?v=NC2nKEKIUHE"
 image_credit: "GRYPHLINE"
 image_alt: "The Pallid's End key art with Warfarin, Kal'tsit and Namtch in front of dark cliffs"
 image_status: approved
+figures:
+  - { src: "/assets/img/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter-fig1.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/634224e2f7dbe4724a1b65f61b26eb5f.png", source: "https://endfield.gryphline.com/en-us/news/3821", credit: "GRYPHLINE", alt: "Endfield settings page with the Resource Streamlining Mode switch", caption: "The switch is in Settings, under Others.", status: candidate }
+  - { src: "/assets/img/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter-fig2.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/9ffc86bd83f0580ee59e36ea2255f60d.png", source: "https://endfield.gryphline.com/en-us/news/3821", credit: "GRYPHLINE", alt: "Artwork for the Weekly Travelogue event with a rabbit mascot and postcards", status: candidate }
 ---
 
 If you've spent the past year tuning factories in Valley IV and Wuling, version 2.0 will ask you which one you like better. The Arknights: Endfield team published its developer letter for The Pallid's End on December 30, and it confirms that only two regions can run their factories at full once Gypsosia opens on January 7.
@@ -61,6 +64,10 @@ Some of the harder story enemies will offer Story Mode after they beat you. The 
 - **Refunded gatherables:** the beginner event Operator Progression Booster will pay back Rare Gatherables too, including to players who finished it long ago.
 - **iPhone Duo:** the game gets support for Apple's foldable.
 
+{% figure 1 %}
+
 From January 11 to February 22, the weekly routine also has a postcard lottery called Weekly Travelogue, with extra Sanity regeneration on the side.
+
+{% figure 2 %}
 
 For the banners, the release date and Rhodes Island itself, see our [version 2.0 overview](/news/arknights-endfield-2-0-the-pallids-end-january-7-warfarin-namtch-rhodes-island.html). The 2,000 free Oroberyl from the New Version Guide are in the [anniversary rewards guide](/hub/guides/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star.html), and they have to be claimed before the update.

@@ -20,12 +20,17 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/743b3fb4f2ca4edf
 image_source: "https://www.hoyolab.com/article/47993116"
 image_credit: "HoYoverse"
 image_alt: "Zenless Zone Zero 3.5 In Our Times key art with Cecilia and Hugie"
-image_status: "candidate"
+image_status: "approved"
+figures:
+  - { src: "/assets/img/zenless-zone-zero-3-5-code-withcecilia-banners-january-13-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/2371abf81a173802f024d910e03c654d_3556762806857804795.jpeg", source: "https://www.hoyolab.com/article/47993116", credit: "HoYoverse", alt: "Official WITHCECILIA code panel with the four rewards and the January 1 deadline", status: candidate }
+  - { src: "/assets/img/zenless-zone-zero-3-5-code-withcecilia-banners-january-13-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/59dd5f9c479d6f2d81c0381824ec077c_5524604329720457128.jpeg", source: "https://www.hoyolab.com/article/47993116", credit: "HoYoverse", alt: "The two new S-Rank Agents of Zenless Zone Zero 3.5, Cecilia with teal hair and Hugie with a purple streak", caption: "Cecilia comes in the first half, Hugie in the second.", status: candidate }
 ---
 
 Claim this one first: `WITHCECILIA` is the code from today's Zenless Zone Zero 3.5 livestream, and it's worth 300 Polychromes. It works until January 1 at 15:59 UTC, but HoYoverse says the number of codes is limited, so it can run out earlier.
 
 You also get 30,000 Denny, 2 Senior Investigator Logs and 3 W-Engine Energy Modules. In the game, open the menu and go to More, then Redemption Code. You can also use the [official redemption page](https://zenless.hoyoverse.com/redemption). The rewards arrive by in-game mail.
+
+{% figure 1 %}
 
 ## Version 3.5 banners
 
@@ -39,6 +44,8 @@ You also get 30,000 Denny, 2 Senior Investigator Logs and 3 W-Engine Energy Modu
 | 2 | Same dates | Remielle (Lumiflux, Anomaly), rerun | Ode of Resurrected Wings |
 
 ## What Cecilia and Hugie do
+
+{% figure 2 %}
 
 Cecilia is a buffer. She gives teammates a large damage boost, raises the enemy's Stun DMG Multiplier and can activate Ether Veil. HoYoverse recommends her next to Attack Agents, so she's the one to look at if your main damage dealer has that specialty.
 

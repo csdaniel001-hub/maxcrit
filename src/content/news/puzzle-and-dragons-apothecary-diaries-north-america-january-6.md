@@ -22,6 +22,8 @@ image_source: "https://www.puzzleanddragons.us/single-post/the-apothecary-diarie
 image_credit: "GungHo Online Entertainment / The Apothecary Diaries Project"
 image_alt: "Maomao and Jinshi in the Puzzle & Dragons crossover artwork"
 image_status: approved
+figures:
+  - { src: "/assets/img/puzzle-and-dragons-apothecary-diaries-north-america-january-6-fig1.jpg", url: "https://static.wixstatic.com/media/31ba33_67fd3a664b4a4b74b8d0dfd58e3ef398~mv2.jpg", source: "https://www.puzzleanddragons.us/single-post/the-apothecary-diaries-collab-arrives-2612", credit: "GungHo Online Entertainment / The Apothecary Diaries Project", alt: "Puzzle & Dragons board with Orbs that look like cat faces in five colors", status: candidate }
 ---
 
 Maomao has reached the English version of Puzzle & Dragons. The Apothecary Diaries crossover opened there on December 28 and closes on January 6 at 17:59 Pacific time, which is 01:59 UTC on January 7.
@@ -57,5 +59,7 @@ The Monster Exchange has Chocolate Prepared by Maomao. The ingredients drop in a
 | 30 Magic Stones and the Lahan, Loulan or Rikuson Egg Machine | $29.99 each |
 
 Getting Maomao or Jinshi for the first time also unlocks a set of themed Orbs. The one with cat faces is hard to resist, but it comes with the character however you get her.
+
+{% figure 1 %}
 
 Playing the Korean version? Its dates and rules are a little different, and we [cover those separately](/news/puzzle-and-dragons-apothecary-diaries-korea-maomao-jinshi-ad-eggs.html).

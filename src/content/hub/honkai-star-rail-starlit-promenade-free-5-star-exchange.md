@@ -31,6 +31,8 @@ image_source: "https://www.hoyolab.com/article/47788144"
 image_credit: "HoYoverse"
 image_alt: "Official Honkai: Star Rail Developer Radio artwork with Pom-Pom"
 image_status: "approved"
+figures:
+  - { src: "/assets/img/honkai-star-rail-starlit-promenade-free-5-star-exchange-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/11/91c7b7b05050ef96b86409b78a5a67b5_3052522605323404131.jpg", source: "https://www.hoyolab.com/article/47788144", credit: "HoYoverse", alt: "Rules of the first Isee's Odyssey period and its four trial characters", caption: "The four trial characters of the first period.", status: candidate }
 ---
 
 Starlit Promenade is a new store coming to Honkai: Star Rail in Version 5.0, and it gives away 5-star characters. You collect Character Exchange Tokens by playing, then trade them for the character you want. There's no Warp involved and no luck.
@@ -79,6 +81,8 @@ Only on the hardest setting.
 | 4 | 24 |
 
 You get four trial characters each period and can borrow one more from a friend. Difficulty 4 has 12 stages, and each character can be used twice. Every period also has its own rule about who can join: in the first one, Imaginary and The Hunt characters have to sit out, apart from a few exceptions such as Silver Wolf LV.999 and Ashveil.
+
+{% figure 1 %}
 
 Clearing the basic goals pays up to 1,000 Stellar Jade per period on top of the tokens. HoYoverse notes that the mode is still in development, so details can change before release.
 

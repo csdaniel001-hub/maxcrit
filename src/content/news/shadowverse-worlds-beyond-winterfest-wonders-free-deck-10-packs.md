@@ -23,6 +23,9 @@ image_source: "https://steamcommunity.com/games/2584990/announcements/detail/185
 image_credit: "Cygames"
 image_alt: "Winterfest Wonders key art with a vampire girl in front of a Christmas tree"
 image_status: approved
+figures:
+  - { src: "/assets/img/shadowverse-worlds-beyond-winterfest-wonders-free-deck-10-packs-fig1.jpg", url: "https://clan.akamai.steamstatic.com/images/45537899/264f801d97b5c1e6b5b03c12dfa7463c54410c6e.png", source: "https://steamcommunity.com/games/2584990/announcements/detail/1852363463758764", credit: "Cygames", alt: "Deck giveaway banner showing the two free decks to choose from", status: candidate }
+  - { src: "/assets/img/shadowverse-worlds-beyond-winterfest-wonders-free-deck-10-packs-fig2.jpg", url: "https://clan.akamai.steamstatic.com/images/45537899/17e516ff8b6a13ac66c39b1341cdc3ca33a45f04.png", source: "https://steamcommunity.com/games/2584990/announcements/detail/1852363463758764", credit: "Cygames", alt: "Three rewards for card pack points: Fennie (Holiday), Piercye and Vania", caption: "Rewards you can trade your points for.", status: candidate }
 ---
 
 If you've been curious about Shadowverse: Worlds Beyond, this is a cheap moment to start. The new card set, Winterfest Wonders, came out on December 24, and Cygames is handing every player a complete deck and up to 10 packs to go with it.
@@ -33,6 +36,8 @@ You get one of two, and it's in the game as soon as you log in:
 
 - **Enhance Swordcraft:** an army deck. Your cards get stronger if you wait and pay more for them, so it teaches you to plan your turns.
 - **Puppetry Portalcraft:** built around small puppets that trade with your opponent's followers. It asks for more decisions every turn.
+
+{% figure 1 %}
 
 If this is your first card game, Swordcraft is the easier one to learn. The giveaway stays open until the next card set arrives, so there's no harm in playing the tutorial first.
 
@@ -55,3 +60,5 @@ You have until the maintenance in late January. If you're starting from zero, sa
 Winterfest Wonders has 78 cards, and each card you open has an 8% chance of being an animated version. A holiday outfit ticket for Fennie is in the packs too, but only until the late January maintenance.
 
 Buying packs also earns points toward a reward of your choice, starting at 350. Packs from login bonuses are left out, so only count the ones you buy.
+
+{% figure 2 %}

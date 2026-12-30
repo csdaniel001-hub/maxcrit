@@ -18,6 +18,8 @@ image_source: "https://prtimes.com/main/html/rd/p/000001303.000030268.html"
 image_credit: "COVER / Aiming"
 image_alt: "HoloJan New Year 2027 key art with hololive talents in kimono at a snowy shrine"
 image_status: "approved"
+figures:
+  - { src: "/assets/img/hololive-mahjong-new-year-2027-event-free-daily-pull-fig1.jpg", url: "https://prcdn.freetls.fastly.net/release_image/30268/1303/30268-1303-cbb4ae493390d838e19a5bd41eb5b8ce-1920x1080.png?width=1950&height=1350&quality=85%2C65&format=jpeg&auto=webp&fit=bounds&bg-color=fff", source: "https://prtimes.com/main/html/rd/p/000001303.000030268.html", credit: "COVER / Aiming", alt: "Quiz mini-game in HoloJan with four answers about mahjong rules", caption: "One of the mini-games is a mahjong quiz.", status: candidate }
 ---
 
 ホロライブ麻雀 -ホロじゃん- (HoloJan), the mahjong game with hololive's VTubers, starts its New Year event on December 29 in Japan. It's worth logging in even if you don't plan to spend, because there's one free pull a day during the holiday campaign.
@@ -39,6 +41,8 @@ La+ Darknesss has a separate, shorter banner where every pull earns points towar
 ## Coach a talent to a million subscribers
 
 The most interesting part is a training mode. You choose one of the four event talents, play mini-games with her and try to reach two goals: 1,000,000 subscribers for her channel and mahjong rank L1.
+
+{% figure 1 %}
 
 It pays in event gacha tickets, a riichi stick, match music and titles. Daily logins and event missions add tiles, sticks and tables with a New Year look.
 

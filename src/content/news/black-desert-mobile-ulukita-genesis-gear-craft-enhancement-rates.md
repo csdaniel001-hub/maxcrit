@@ -22,6 +22,8 @@ image_credit: "Pearl Abyss"
 image_alt: "Map of Ulukita in Black Desert Mobile with its monster zones"
 image_status: "approved"
 published_at: "2026-12-29T10:09:06Z"
+figures:
+  - { src: "/assets/img/black-desert-mobile-ulukita-genesis-gear-craft-enhancement-rates-fig1.jpg", url: "https://s1.blackdesertm.com/GL/forum/BDM/Upload/ArchiveManager/842ca4c121120261228175853149.png", source: "https://www.world.blackdesertm.com/Ocean/News/Detail?boardNo=4935", credit: "Pearl Abyss", alt: "Buff window in Black Desert Mobile listing the penalties of The Darkness That Never Lifted", status: candidate }
 ---
 
 Black Desert Mobile's biggest region of the winter opened with the December 29 maintenance. Ulukita is a desert hunting ground for high-end players, and it's where you farm the materials for Genesis Gear, the first Nebular-grade equipment and one step above Eternal.
@@ -31,6 +33,8 @@ You need 120,000 CP to get in through the Wandering Rogues' Den in South Mediah.
 ## Why Ulukita feels harder than your CP suggests
 
 A debuff called The Darkness That Never Lifted follows you everywhere in the region. It takes 20% off your critical hit rate, 60% off critical damage, 13% off attack and movement speed, and 37% off All Branch Damage.
+
+{% figure 1 %}
 
 Every monster also costs 3 Adventuring Fervor. In return you don't need Purified Water, Citron Tea or Clockwork here, so an evening of farming is limited by Fervor alone. Black Spirit Mode uses 600 Fervor every three minutes, the same pace as elsewhere.
 
