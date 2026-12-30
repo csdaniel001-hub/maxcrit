@@ -327,7 +327,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("jsonify", (v) => JSON.stringify(v));
   eleventyConfig.addFilter("wordcount", (html) => String(html || "").replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length);
   eleventyConfig.addFilter("anchors", (html) => String(html || "").replace(/<h([23])>(.*?)<\/h\1>/g, (m, l, t) => `<h${l} id="${slugify(t)}">${t}</h${l}>`));
-  eleventyConfig.addFilter("toc", (html) => [...String(html || "").matchAll(/<h2>(.*?)<\/h2>/g)].map((m) => ({ id: slugify(m[1]), text: m[1].replace(/<[^>]+>/g, "") })));
+  eleventyConfig.addFilter("toc", (html) => [...String(html || "").matchAll(/<h2>(.*?)<\/h2>/g)].map((m) => ({ id: slugify(m[1]), text: m[1].replace(/<[^>]+>/g, "").replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&") })));
 
   // An article only goes live with a real image: anything without one stays a draft.
   eleventyConfig.addPreprocessor("no-image-no-publish", "md", (data) => {

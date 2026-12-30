@@ -42,7 +42,7 @@ image_credit: "HoYoverse"
 image_alt: "Ellen in her official Honkai: Star Rail character preview"
 image_status: "approved"
 figures:
-  - { src: "/assets/img/honkai-star-rail-ellen-build-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/e1b1fa8349f4fc574816ac57432080c5_9147637135178855095.gif", source: "https://www.hoyolab.com/article/47809826", credit: "HoYoverse", alt: "Ellen surrounded by ice during her Ultimate, with a row of enemies ahead", caption: "Her Ultimate, Welcome to the Ice Age.", status: candidate }
+  - { src: "/assets/img/honkai-star-rail-ellen-build-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/e1b1fa8349f4fc574816ac57432080c5_9147637135178855095.gif", source: "https://www.hoyolab.com/article/47809826", credit: "HoYoverse", alt: "Ellen surrounded by ice during her Ultimate, with a row of enemies ahead", caption: "Her Ultimate, Welcome to the Ice Age.", status: approved }
 ---
 
 Ellen is a damage dealer who gets paid for other people's work. Every time an ally hits an enemy with a Basic ATK, Skill or Ultimate, she gains a point of Shark's Gotta Bite, and once she has enough she spends them all on one enormous Basic ATK. Build her for CRIT and Energy, give her a team that attacks often, and most of what's left is knowing when to bite.

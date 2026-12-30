@@ -41,8 +41,8 @@ image_pos: "0% 30%"
 image_alt: "Astra Yao in her official Honkai: Star Rail character preview"
 image_status: "approved"
 figures:
-  - { src: "/assets/img/honkai-star-rail-astra-yao-build-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/1ad203f3dcca63324c3e6fcea2d9a0ba_5681755413886826613.gif", source: "https://www.hoyolab.com/article/47838044", credit: "HoYoverse", alt: "Astra Yao using her Skill next to Ellen in battle", caption: "Her Skill, Shine for You in Every Hue.", status: candidate }
-  - { src: "/assets/img/honkai-star-rail-astra-yao-build-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/119b6816c77092a93d0fd70d0863f15c_3277432385411802646.gif", source: "https://www.hoyolab.com/article/47838044", credit: "HoYoverse", alt: "Astra Yao singing in midair as her Ultimate opens a glowing Zone", caption: "Her Ultimate, Astral Encore.", status: candidate }
+  - { src: "/assets/img/honkai-star-rail-astra-yao-build-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/1ad203f3dcca63324c3e6fcea2d9a0ba_5681755413886826613.gif", source: "https://www.hoyolab.com/article/47838044", credit: "HoYoverse", alt: "Astra Yao using her Skill next to Ellen in battle", caption: "Her Skill, Shine for You in Every Hue.", status: approved }
+  - { src: "/assets/img/honkai-star-rail-astra-yao-build-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/119b6816c77092a93d0fd70d0863f15c_3277432385411802646.gif", source: "https://www.hoyolab.com/article/47838044", credit: "HoYoverse", alt: "Astra Yao singing in midair as her Ultimate opens a glowing Zone", caption: "Her Ultimate, Astral Encore.", status: approved }
 ---
 
 Building Astra Yao comes down to two numbers. Her ATK decides how much she gives the team, and her Energy decides how often she gives her best. Everything below is about raising the first without losing the second. If you haven't claimed her yet, start with our [free Astra Yao guide](/hub/guides/honkai-star-rail-ellen-astra-yao-materials-guide.html).

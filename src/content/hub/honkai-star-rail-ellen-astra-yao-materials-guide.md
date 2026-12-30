@@ -28,8 +28,8 @@ image_credit: "HoYoverse"
 image_alt: "Ellen and Astra Yao in the official Honkai: Star Rail Version 4.8 key art"
 image_status: "approved"
 figures:
-  - { src: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/d59eea399650a6d2cb5c7fe687be7808_4235217154317157646.jpg", source: "https://www.hoyolab.com/article/47867192", credit: "HoYoverse", alt: "Event card for Intersecting Melodies, the login event that gives Astra Yao for free", status: candidate }
-  - { src: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/56963f18a23d762f03416630d347d2cd_2382222115054033625.gif", source: "https://www.hoyolab.com/article/47809826", credit: "HoYoverse", alt: "Ellen in her maid outfit holding a dark weapon, close up", caption: "Ellen during the joint attack, Zoned In on Zero.", status: candidate }
+  - { src: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/17/d59eea399650a6d2cb5c7fe687be7808_4235217154317157646.jpg", source: "https://www.hoyolab.com/article/47867192", credit: "HoYoverse", alt: "Event card for Intersecting Melodies, the login event that gives Astra Yao for free", status: approved }
+  - { src: "/assets/img/honkai-star-rail-ellen-astra-yao-materials-guide-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/15/56963f18a23d762f03416630d347d2cd_2382222115054033625.gif", source: "https://www.hoyolab.com/article/47809826", credit: "HoYoverse", alt: "Ellen in her maid outfit holding a dark weapon, close up", caption: "Ellen during the joint attack, Zoned In on Zero.", status: approved }
 ---
 
 A free limited 5-star is easy to claim and forget, and Astra Yao deserves better than that. She's a Harmony character who rewards one particular style of play, Basic ATKs, so she can carry one of your teams and do much less for another. Here is how to get her, how she works and which teams she belongs in.

@@ -29,7 +29,7 @@ image_credit: "GRYPHLINE"
 image_alt: "An Operator in a black hat and yellow outfit in the Arknights: Endfield version 2.0 trailer"
 image_status: "candidate"
 figures:
-  - { src: "/assets/img/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star-fig1.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/0982080654c2729aecc5c838707d96bf.jpg", source: "https://endfield.gryphline.com/en-us/news/8984", credit: "GRYPHLINE", alt: "New Version Guide banner promising 2,000 Oroberyl for pre-registering and browsing the page", status: candidate }
+  - { src: "/assets/img/arknights-endfield-anniversary-rewards-7000-oroberyl-free-6-star-fig1.jpg", url: "https://web-static.hg-cdn.com/upload/image/20261229/0982080654c2729aecc5c838707d96bf.jpg", source: "https://endfield.gryphline.com/en-us/news/8984", credit: "GRYPHLINE", alt: "New Version Guide banner promising 2,000 Oroberyl for pre-registering and browsing the page", status: approved }
 ---
 
 Two of Arknights: Endfield's anniversary gifts are open now and disappear when version 2.0 arrives on January 7. The rest you collect by logging in afterwards. Start with the guide page, because it's the one people will miss.
