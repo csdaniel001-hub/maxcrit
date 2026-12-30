@@ -22,7 +22,7 @@ image_url: "https://clan.akamai.steamstatic.com/images/45537899/e6339cfe791043e2
 image_source: "https://steamcommunity.com/games/2584990/announcements/detail/1852363463758764"
 image_credit: "Cygames"
 image_alt: "Winterfest Wonders key art with a vampire girl in front of a Christmas tree"
-image_status: candidate
+image_status: approved
 ---
 
 If you've been curious about Shadowverse: Worlds Beyond, this is a cheap moment to start. The new card set, Winterfest Wonders, came out on December 24, and Cygames is handing every player a complete deck and up to 10 packs to go with it.

@@ -21,7 +21,7 @@ image_url: "https://static.wixstatic.com/media/31ba33_9f7c23f36a01449693a437fd9d
 image_source: "https://www.puzzleanddragons.us/single-post/the-apothecary-diaries-collab-arrives-2612"
 image_credit: "GungHo Online Entertainment / The Apothecary Diaries Project"
 image_alt: "Maomao and Jinshi in the Puzzle & Dragons crossover artwork"
-image_status: candidate
+image_status: approved
 ---
 
 Maomao has reached the English version of Puzzle & Dragons. The Apothecary Diaries crossover opened there on December 28 and closes on January 6 at 17:59 Pacific time, which is 01:59 UTC on January 7.
