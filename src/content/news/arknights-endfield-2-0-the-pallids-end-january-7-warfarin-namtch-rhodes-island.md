@@ -35,7 +35,7 @@ The ship is under attack when you get there. You assign Operators to its turrets
 
 This is the best news for anyone who dropped the game in spring. The new region, Gypsosia, opens through Main Mission Early Unlock once you've played the prologue and a short part of the main story. The chapters you skip stay open and keep their beginner rewards, so you can go back for them later.
 
-Gypsosia itself is four new maps of red canyons and ruins. You help the Golden Branch Tribe build homes, and the people who move in run your production. The factories there work without power lines or conveyor belts, which will be a relief if the belts were the reason you stopped.
+Gypsosia itself is four new maps of red canyons and ruins. You help the Golden Branch Tribe build homes, and the people who move in run your production. The factories there work without power lines or conveyor belts, which will be a relief if the belts were the reason you stopped. The rules for your older factories change too, and we explain [how Live-Run and Auto-Run work](/news/arknights-endfield-2-0-factories-auto-run-story-mode-dev-letter.html).
 
 ## Who's on the banners
 

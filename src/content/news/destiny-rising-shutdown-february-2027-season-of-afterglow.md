@@ -70,3 +70,5 @@ Helhest, Tariq, Efrideet, Ikora, Kabr, Maru and Jolder also have higher base dam
 Two older modes are back as well. Bulwark Ops has you defending Warmind bunkers alone or in threes, and Speedway Skirmish is racing with snowballs. There's also a new Operation Cordon, Brute Walker, which ends in a fight against Oryx's lieutenant Virlashin.
 
 Destiny 2 is a separate game and isn't affected by any of this.
+
+More games close this winter. Our [list of mobile games shutting down in 2027](/hub/guides/mobile-games-shutting-down-2027-dates-refunds.html) has every date and refund deadline.

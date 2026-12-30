@@ -65,3 +65,5 @@ If the game is still on your phone, leave it there. It keeps updating automatica
 Operation Crooked Beat arrived on December 15 with one more Operator. Pulse is an Intel Defender whose Cardiac Sensor picks up heartbeats through walls and obstacles, which makes him good at catching flankers and guessing where Attackers will rappel in. Watch out for his Enhanced Scan: it pings enemies for the whole team, but the noise gives away roughly where he is.
 
 The Close Quarters rotation changed too. Finka, Doc, Jackal and Pulse are in, while Ying, Glaz, Capitão, Frost, Dokkaebi and Deimos are out. Coastline is now available in Map Training.
+
+More games close this winter. Our [list of mobile games shutting down in 2027](/hub/guides/mobile-games-shutting-down-2027-dates-refunds.html) has every date and refund deadline.

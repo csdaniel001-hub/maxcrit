@@ -59,3 +59,5 @@ The official notice also recommends finishing any Boost Emblem merging and held 
 ## Competitive play continues until the end
 
 Aeos Crown 2027 Tokyo, the Pokémon UNITE tournament, goes ahead as announced, with qualifiers starting on Saturday, December 5, 2026. The game is still getting balance patches too: the November 12 update buffed Goodra, Dragonite, Moltres and Vaporeon and toned down Mewtwo X, Darkrai and Urshifu (Rapid Strike Style).
+
+More games close this winter. Our [list of mobile games shutting down in 2027](/hub/guides/mobile-games-shutting-down-2027-dates-refunds.html) has every date and refund deadline.
