@@ -23,9 +23,9 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/c9/af
 image_source: "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277"
 image_credit: "Netmarble"
 image_alt: "Sung Jinwoo with a dragon boss fight in Solo Leveling:ARISE"
-image_status: "candidate"
+image_status: approved
 figures:
-  - { src: "/assets/img/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/20/d2/cf20d2df-50c5-90e6-153b-5f219ed3f893/e0855491-bb5b-4ede-a31c-151963ee79ce_IOS_2208x1242_7_EN.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277", credit: "Netmarble", alt: "A timed boss fight against Igris in Solo Leveling:ARISE", status: candidate }
+  - { src: "/assets/img/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/cf/20/d2/cf20d2df-50c5-90e6-153b-5f219ed3f893/e0855491-bb5b-4ede-a31c-151963ee79ce_IOS_2208x1242_7_EN.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/solo-leveling-arise/id1662742277", credit: "Netmarble", alt: "A timed boss fight against Igris in Solo Leveling:ARISE", status: approved }
 ---
 
 Solo Leveling:ARISE has a New Year gift for you every day until January 4, and the first one is gone tonight. You get 30 Custom Draw Tickets if you show up on the right days, but you can't collect a day you've missed.
