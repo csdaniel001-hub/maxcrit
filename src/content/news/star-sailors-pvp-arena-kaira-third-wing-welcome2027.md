@@ -20,9 +20,9 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/75/ed/5d
 image_source: "https://apps.apple.com/us/app/star-sailors-turn-based-rpg/id6749404408"
 image_credit: "Com2uS Holdings"
 image_alt: "Star Sailors key art with the adventurers standing in front of a giant pocket watch"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/star-sailors-pvp-arena-kaira-third-wing-welcome2027-fig1.jpg", url: "https://pbs.twimg.com/ext_tw_video_thumb/2138175716890128384/pu/img/vrDm2CttiPSb4mW7?format=jpg&name=orig", source: "https://x.com/StarSailors_EN/status/2138176118381576194", credit: "Com2uS Holdings", alt: "Kaira the Third Wing in a white dress, playing a silver harp", status: candidate }
+  - { src: "/assets/img/star-sailors-pvp-arena-kaira-third-wing-welcome2027-fig1.jpg", url: "https://pbs.twimg.com/ext_tw_video_thumb/2138175716890128384/pu/img/vrDm2CttiPSb4mW7?format=jpg&name=orig", source: "https://x.com/StarSailors_EN/status/2138176118381576194", credit: "Com2uS Holdings", alt: "Kaira the Third Wing in a white dress, playing a silver harp", status: approved }
 tldr:
   - "The <b>Arena</b> is open from Link Level 80, five fights a day."
   - "<b>Kaira the Third Wing</b> is a 3-star Water support who raises critical rate and heals."

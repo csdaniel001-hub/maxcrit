@@ -5,3 +5,4 @@
 - New chapter in early February, Past Chaldea and three Grand Recognition Battles: New Year's Eve broadcast recap (2026tvsp). "Grand Recognition Battle" is the wiki's English rendering of the Japanese term.
 - Witch on the Holy Night rerun January 6, 18:00 JST: @fgoproject on X.
 - Headline says "lucky bag" because the 5-star is paid; free and paid items are kept apart in the text.
+- Pictures approved by Daniel in chat, 2026-12-31 22:56 ("ok" to a direct question).

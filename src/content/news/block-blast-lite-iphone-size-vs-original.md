@@ -18,9 +18,9 @@ image_url: "https://play-lh.googleusercontent.com/X-Wq5Ium2WcYhPYKYQ6Q82ze4lybbS
 image_source: "https://play.google.com/store/apps/details?id=com.blockblast.lite"
 image_credit: "Hungry Studio"
 image_alt: "Block Blast Lite board with colourful blocks and a yellow square about to drop into the gap"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/block-blast-lite-iphone-size-vs-original-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/c5/c6/86c5c608-876a-53ce-d37e-1fb458988efa/3.png/2688x2688bb.jpg", source: "https://apps.apple.com/us/app/block-blast-lite/id6839875988", credit: "Hungry Studio", alt: "Block Blast Lite with a cat photo as the board, revealed block by block", status: candidate }
+  - { src: "/assets/img/block-blast-lite-iphone-size-vs-original-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/86/c5/c6/86c5c608-876a-53ce-d37e-1fb458988efa/3.png/2688x2688bb.jpg", source: "https://apps.apple.com/us/app/block-blast-lite/id6839875988", credit: "Hungry Studio", alt: "Block Blast Lite with a cat photo as the board, revealed block by block", status: approved }
 tldr:
   - "<b>68.3 MB</b> on iPhone, against 239.1 MB for the original."
   - "You keep the endless 8x8 puzzle and lose Adventure Mode and the daily puzzles."

@@ -20,11 +20,11 @@ image_url: "https://www.fate-go.jp/special/2027-newyear-cp/ogp.png"
 image_source: "https://news.fate-go.jp/2027/01/newyear2027_cp/"
 image_credit: "TYPE-MOON / FGO PROJECT"
 image_alt: "Smiling white-haired Servant in a kimono on Fate/Grand Order's New Year 2027 artwork"
-image_status: candidate
+image_status: approved
 image_pos: "100% 50%"
 figures:
-  - { src: "/assets/img/fate-grand-order-japan-new-year-2027-unsummoned-5-star-lucky-bag-fig1.jpg", url: "https://news.fate-go.jp/wp-content/uploads/2027/01/2026tvsp_gewcx/image_02.png", source: "https://news.fate-go.jp/2027/01/2026tvsp/", credit: "TYPE-MOON / FGO PROJECT", alt: "Touko Aozaki in glasses and a green coat, announced for January 1, 2027", status: candidate }
-  - { src: "/assets/img/fate-grand-order-japan-new-year-2027-unsummoned-5-star-lucky-bag-fig2.jpg", url: "https://news.fate-go.jp/wp-content/uploads/2027/01/2026tvsp_gewcx/image_05.png", source: "https://news.fate-go.jp/2027/01/2026tvsp/", credit: "TYPE-MOON / FGO PROJECT", alt: "Rules of the unsummoned 5-star lucky bag in Japanese: 15 paid Saint Quartz, once per player", status: candidate }
+  - { src: "/assets/img/fate-grand-order-japan-new-year-2027-unsummoned-5-star-lucky-bag-fig1.jpg", url: "https://news.fate-go.jp/wp-content/uploads/2027/01/2026tvsp_gewcx/image_02.png", source: "https://news.fate-go.jp/2027/01/2026tvsp/", credit: "TYPE-MOON / FGO PROJECT", alt: "Touko Aozaki in glasses and a green coat, announced for January 1, 2027", status: approved }
+  - { src: "/assets/img/fate-grand-order-japan-new-year-2027-unsummoned-5-star-lucky-bag-fig2.jpg", url: "https://news.fate-go.jp/wp-content/uploads/2027/01/2026tvsp_gewcx/image_05.png", source: "https://news.fate-go.jp/2027/01/2026tvsp/", credit: "TYPE-MOON / FGO PROJECT", alt: "Rules of the unsummoned 5-star lucky bag in Japanese: 15 paid Saint Quartz, once per player", status: approved }
 tldr:
   - "<b>Free:</b> 30 Saint Quartz for logging in before January 3, 18:59 UTC, and one pull a day through January."
   - "<b>Paid:</b> 15 paid Saint Quartz for a 5-star Servant you've never summoned, once per player."

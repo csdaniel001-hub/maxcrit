@@ -4,3 +4,4 @@
 - Memory Piece: Inven Global writes "Momentary Melody", the game's own notes "Fleeting Melody"; the game's name is used.
 - WELCOME2027: official X post. No code was redeemed by us.
 - No source calls the Arena the first PvP mode, so the article doesn't either.
+- Pictures approved by Daniel in chat, 2026-12-31 22:56 ("ok" to a direct question).
