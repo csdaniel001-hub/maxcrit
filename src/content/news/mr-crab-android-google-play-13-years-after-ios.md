@@ -18,9 +18,9 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a0/96/9d
 image_source: "https://apps.apple.com/us/app/mr-crab/id599515468"
 image_credit: "Illusion Labs"
 image_alt: "Mr. Crab jumping over a pufferfish boss in a party hat on a sandcastle tower"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/mr-crab-android-google-play-13-years-after-ios-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/f7/7d/4bf77d5e-9282-c9d2-403a-2d0b4ecfc4cc/5_canyon_boss.png/2700x2700bb.jpg", source: "https://apps.apple.com/us/app/mr-crab/id599515468", credit: "Illusion Labs", alt: "An armadillo boss in a red hat on a canyon tower in Mr. Crab", status: candidate }
+  - { src: "/assets/img/mr-crab-android-google-play-13-years-after-ios-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4b/f7/7d/4bf77d5e-9282-c9d2-403a-2d0b4ecfc4cc/5_canyon_boss.png/2700x2700bb.jpg", source: "https://apps.apple.com/us/app/mr-crab/id599515468", credit: "Illusion Labs", alt: "An armadillo boss in a red hat on a canyon tower in Mr. Crab", status: approved }
 tldr:
   - "Mr. Crab is free to download on Google Play."
   - "<b>14 levels</b> are free, and the rest come in packs or one full unlock."

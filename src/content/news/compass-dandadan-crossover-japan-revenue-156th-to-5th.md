@@ -17,7 +17,7 @@ image_url: "https://cdn.kyodonewsprwire.jp/prwfile/release/M101360/202612182636/
 image_source: "https://kyodonewsprwire.jp/release/202612182636"
 image_credit: "Yukinobu Tatsu/SHUEISHA, DANDADAN Production Committee"
 image_alt: "Dandadan key art: Momo and Okarun in front of a giant striped monster at night"
-image_status: candidate
+image_status: approved
 no_figures: "the remaining official pictures are under 1000 px wide"
 tldr:
   - "Sensor Tower estimates put #COMPASS's revenue in Japan up <b>1,994%</b> in one week."

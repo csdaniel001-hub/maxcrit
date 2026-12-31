@@ -16,9 +16,9 @@ image_url: "https://segafcchampions.sega.com/banner/img_banner_gacha_X_10006900.
 image_source: "https://segafcchampions.sega.com/en/news/L52G6HW2cs2DbMN/"
 image_credit: "SEGA"
 image_alt: "Happy New Year banner for the Fortune Scouting, with five players shown as silhouettes"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/sega-football-club-champions-new-year-130-free-scouts-fig1.jpg", url: "https://segafcchampions.sega.com/banner/NYdicetop_E.png", source: "https://segafcchampions.sega.com/en/news/L52G6HW2cs2DbMN/", credit: "SEGA", alt: "The New Year Dice Event board with the two Kick the Target spaces marked", caption: "The two marked spaces start the Kick the Target minigame.", status: candidate }
+  - { src: "/assets/img/sega-football-club-champions-new-year-130-free-scouts-fig1.jpg", url: "https://segafcchampions.sega.com/banner/NYdicetop_E.png", source: "https://segafcchampions.sega.com/en/news/L52G6HW2cs2DbMN/", credit: "SEGA", alt: "The New Year Dice Event board with the two Kick the Target spaces marked", caption: "The two marked spaces start the Kick the Target minigame.", status: approved }
 tldr:
   - "The free daily 10-Pull runs from <b>December 31, 15:00 UTC</b> to January 13, 03:59 UTC."
   - "You need all 13 days to get all 130 scouts."

@@ -16,7 +16,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/f4/bf
 image_source: "https://apps.apple.com/us/app/id1585915174"
 image_credit: "SHIFT UP / Level Infinite"
 image_alt: "Rapi: Red Hood in front of a NIKKE boss battle against Kraken"
-image_status: candidate
+image_status: approved
 tldr:
   - "Copying a squad right after viewing your own can stop the <b>result from being recorded</b>."
   - "Return to the Lobby and enter Raid Rush again before you fight."
