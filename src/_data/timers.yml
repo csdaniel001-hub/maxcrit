@@ -203,3 +203,5 @@
 - { label: "Zenless Zone Zero: code WITHCECILIA (300 Polychromes)", game: zenless-zone-zero, ends: "2027-01-01T15:59:00Z", url: "/news/zenless-zone-zero-3-5-code-withcecilia-banners-january-13.html", kind: code }
 - { label: "JJK Phantom Parade: code YujiANDMegumi (10 tickets)", game: jujutsu-kaisen-phantom-parade, ends: "2027-02-08T05:59:00Z", url: "/news/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo.html", kind: code }
 - { label: "Silver Palace: 300 Reactor Crystals stop being sent", game: silver-palace, ends: "2027-01-24T21:59:00Z", url: "/news/silver-palace-400-reactor-crystals-december-31-known-issue.html", kind: claim }
+- { label: "SEGA Football Club Champions: free daily 10-Pull ends", game: sega-football-club-champions, ends: "2027-01-13T03:59:00Z", url: "/news/sega-football-club-champions-new-year-130-free-scouts.html", kind: event }
+- { label: "SEGA Football Club Champions: guaranteed 3★ ticket", game: sega-football-club-champions, ends: "2027-01-20T01:59:00Z", url: "/news/sega-football-club-champions-new-year-130-free-scouts.html", kind: claim }

@@ -2334,3 +2334,47 @@ jujutsu-kaisen-phantom-parade:
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/jujutsu-kaisen-phantom-parade/id6475925341" }
     - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.bilibilihk.jujutsuphanparagp" }
+
+sega-football-club-champions:
+  about: >-
+    SEGA Football Club Champions is a free football management game. You start with a small local club, scout and train
+    players, set the tactics and try to take the team to the top. It has more than 5,000 real players and is powered by
+    Football Manager data.
+  rows:
+    - { k: "Publisher", v: "SEGA" }
+    - { k: "Released", v: "January 2026" }
+    - { k: "Price", v: "Free to play" }
+    - { k: "Age rating", v: "4+ on the App Store" }
+    - { k: "Current version", v: "3.0" }
+    - { k: "Text languages", v: "English, Arabic, Chinese, French, Indonesian, Italian, Japanese, Korean, Spanish, Thai, Turkish" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/id6741469353" }
+    - { title: "Steam store page", url: "https://store.steampowered.com/app/3271000/SEGA_FOOTBALL_CLUB_CHAMPIONS/" }
+
+compass-battle-providence:
+  about: >-
+    #COMPASS is a real-time team battle game for Japan. Two teams of three fight over bases in matches that last three
+    minutes, and each player builds a deck of skill cards for their hero.
+  rows:
+    - { k: "Companies", v: "NHN PlayArt and Dwango" }
+    - { k: "Released", v: "December 17, 2016" }
+    - { k: "Region", v: "Japan" }
+    - { k: "Price", v: "Free to play, with in-app purchases" }
+    - { k: "Language", v: "Japanese" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "Press release (December 21, 2026)", url: "https://kyodonewsprwire.jp/release/202612182636" }
+
+mr-crab:
+  about: >-
+    Mr. Crab is a one-touch platformer. The crab runs around a turning tower by himself and you tap to jump, collecting
+    baby crabs on the way to the top. It has more than 100 levels in six worlds, each with a boss.
+  rows:
+    - { k: "Developer", v: "Illusion Labs" }
+    - { k: "Released", v: "April 11, 2013 on iOS; December 2026 on Android" }
+    - { k: "Price", v: "Free download, 14 free levels, level packs or full unlock" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=se.illusionlabs.mrcrab" }
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/mr-crab/id599515468" }

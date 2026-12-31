@@ -1972,3 +1972,22 @@ badland-party:
   appstore: "https://apps.apple.com/us/app/badland-party-multiplayer/id6851832765"
   googleplay: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty"
   status: "Live on iOS and Android since December 29, 2026"
+sega-football-club-champions:
+  name: "SEGA Football Club Champions"
+  publisher: "SEGA"
+  official: "https://segafcchampions.sega.com/en/"
+  appstore: "https://apps.apple.com/us/app/id6741469353"
+  steam: "https://store.steampowered.com/app/3271000/SEGA_FOOTBALL_CLUB_CHAMPIONS/"
+  status: "Live"
+compass-battle-providence:
+  name: "#COMPASS"
+  publisher: "NHN PlayArt and Dwango"
+  official: "https://app.nhn-playart.com/compass"
+  status: "Live in Japan"
+mr-crab:
+  name: "Mr. Crab"
+  publisher: "Illusion Labs"
+  official: "https://play.google.com/store/apps/details?id=se.illusionlabs.mrcrab"
+  appstore: "https://apps.apple.com/us/app/mr-crab/id599515468"
+  googleplay: "https://play.google.com/store/apps/details?id=se.illusionlabs.mrcrab"
+  status: "Live"
