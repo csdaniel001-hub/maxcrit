@@ -23,14 +23,14 @@ tldr:
   - "Build Brysko first. It takes 10 Chimeric Distillate, and Rank 5 of the Fornax Alliance takes 100."
 published_at: '2026-12-31T20:06:10Z'
 figures:
-  - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig1.jpg", url: "https://www-static.warframe.com/uploads/aeca43e6803a2e7d2b6a206fff373168.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "The five Fornax resources: Chimeric Distillate, Sentient Vitalizer, Universal Amniotika, Lastbloom Signet and Hydraulystic Fluid", status: candidate }
-  - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig2.jpg", url: "https://www-static.warframe.com/uploads/24557b00e49a4c7c472470fd19163da6.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "Fornax map with the Manifold 90-BF Nightwalk selected, listing Lastbloom Signet and Universal Amniotika as its resources", status: candidate }
+  - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig1.jpg", url: "https://www-static.warframe.com/uploads/aeca43e6803a2e7d2b6a206fff373168.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "The five Fornax resources: Chimeric Distillate, Sentient Vitalizer, Universal Amniotika, Lastbloom Signet and Hydraulystic Fluid", status: approved }
+  - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig2.jpg", url: "https://www-static.warframe.com/uploads/24557b00e49a4c7c472470fd19163da6.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "Fornax map with the Manifold 90-BF Nightwalk selected, listing Lastbloom Signet and Universal Amniotika as its resources", status: approved }
 image: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide.jpg"
 image_url: "https://www-static.warframe.com/uploads/6d23bdebe5fa5bc96bb526e1179bdde1.png"
 image_source: "https://www.warframe.com/en/patch-notes/ios/45-0-0"
 image_credit: "Digital Extremes"
 image_alt: "Larynde beckoning from the Lastbloom Lounge stage with her microphone Takkatamma"
-image_status: "candidate"
+image_status: approved
 ---
 
 Chimeric Distillate only comes from Fornax, and your main supply is the enemies you kill and the containers you break there. Bounties can pay it too, but only on the two lowest tiers, so running the hardest bounty for it gets you nothing.

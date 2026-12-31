@@ -13,4 +13,4 @@ Why: "warframe chimeric distillate farming" and "warframe universal amniotica" a
 - Alliance ranks: WARFRAME Wiki, ProGameTalk, gamesteed.org, warframetau-guide.wiki agree.
 - "Survival and Void Cascade are good choices" is our judgment from the hotfix note. No playtime is claimed.
 - Originality: compared with Shacknews, timesaver.gg and ProGameTalk pages. They cover one resource each; this page is built around hub, tier choice, Nightwalk pairs and one combined shopping table.
-- Images: three official images from the Update 45 patch notes, candidates until Daniel approves.
+- Images: three official images from the Update 45 patch notes. Approved by Daniel in chat, 2026-12-31 21:16 ("ok" to a direct question).
