@@ -19,9 +19,9 @@ image_url: "https://clan.akamai.steamstatic.com/images/45050610/0f88a8a7c415f9c4
 image_source: "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042"
 image_credit: "Team Jade"
 image_alt: "New Year fireworks above the dam in Delta Force"
-image_status: "candidate"
+image_status: approved
 figures:
-  - { src: "/assets/img/new-years-eve-mobile-game-fireworks-times-pubg-mobile-delta-force-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/30/c549cb5bfc8f7a5d8282f477ed1a2373_3470290185419411176.jpg", source: "https://www.hoyolab.com/article/47991532", credit: "HoYoverse", alt: "Petit Planet characters at the New Year Fireworks event", status: candidate }
+  - { src: "/assets/img/new-years-eve-mobile-game-fireworks-times-pubg-mobile-delta-force-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/community/2026/12/30/c549cb5bfc8f7a5d8282f477ed1a2373_3470290185419411176.jpg", source: "https://www.hoyolab.com/article/47991532", credit: "HoYoverse", alt: "Petit Planet characters at the New Year Fireworks event", status: approved }
 tldr:
   - "The first big show is PUBG MOBILE's KR/JP server at <b>15:00 UTC</b>, and the last one is North America at 05:00 UTC."
   - "Every game follows its server's clock and not your phone's."

@@ -20,9 +20,9 @@ image_url: "https://pbs.twimg.com/media/Ha2bBtZb0AE7CNj?format=jpg&name=orig"
 image_source: "https://x.com/JJKPP_GL/status/2138583446629040419"
 image_credit: "Gege Akutami/Shueisha, JUJUTSU KAISEN Project, Sumzap, Inc./TOHO CO., LTD., BILIBILI HK LIMITED"
 image_alt: "Yuji, Nobara and Megumi in the Phantom Parade New Year picture, next to the day 1 code rewards"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo-fig1.jpg", url: "https://pbs.twimg.com/media/HaTJ89kbEAAPSy8?format=jpg&name=orig", source: "https://x.com/JJKPP_GL/status/2136054257401106792", credit: "Gege Akutami/Shueisha, JUJUTSU KAISEN Project, Sumzap, Inc./TOHO CO., LTD., BILIBILI HK LIMITED", alt: "Ticket gift for the second anniversary: 10 from logging in and 10 from the code, 20 in total", status: candidate }
+  - { src: "/assets/img/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo-fig1.jpg", url: "https://pbs.twimg.com/media/HaTJ89kbEAAPSy8?format=jpg&name=orig", source: "https://x.com/JJKPP_GL/status/2136054257401106792", credit: "Gege Akutami/Shueisha, JUJUTSU KAISEN Project, Sumzap, Inc./TOHO CO., LTD., BILIBILI HK LIMITED", alt: "Ticket gift for the second anniversary: 10 from logging in and 10 from the code, 20 in total", status: approved }
 tldr:
   - "<b>JJKPPNYE26</b> gives 1,000 Cubes and an AP Supplementary Pack."
   - "Two more New Year codes are due by January 2."

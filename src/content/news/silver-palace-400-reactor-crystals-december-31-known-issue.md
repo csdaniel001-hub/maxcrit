@@ -18,9 +18,9 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/71/e5
 image_source: "https://apps.apple.com/us/app/silver-palace/id6758292278"
 image_credit: "Elementa"
 image_alt: "Silver Palace characters fighting a giant crystal statue"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/silver-palace-400-reactor-crystals-december-31-known-issue-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/5f/aa/f25faa64-d854-46eb-ebce-ef26ddedf805/EN_iPad2752_U00d72064_261124_01.JPG/2800x2800bb.jpg", source: "https://apps.apple.com/us/app/silver-palace/id6758292278", credit: "Elementa", alt: "A Silver Palace character looking out over the city of Silvernia", status: candidate }
+  - { src: "/assets/img/silver-palace-400-reactor-crystals-december-31-known-issue-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f2/5f/aa/f25faa64-d854-46eb-ebce-ef26ddedf805/EN_iPad2752_U00d72064_261124_01.JPG/2800x2800bb.jpg", source: "https://apps.apple.com/us/app/silver-palace/id6758292278", credit: "Elementa", alt: "A Silver Palace character looking out over the city of Silvernia", status: approved }
 tldr:
   - "Two mails add up to <b>400 Reactor Crystals and 15 Stabilisers</b>."
   - "The bigger mail expires 30 days after you receive it."
