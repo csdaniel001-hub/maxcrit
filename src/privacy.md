@@ -35,6 +35,8 @@ We do not sell personal data for money, and we do not build profiles or make aut
 
 Our processors, who handle data only on our instructions under data processing agreements: our hosting provider (server logs), Cloudflare, Inc. (visit statistics) and, if you consent, Google Ireland Limited (Google Analytics). Cloudflare and Google may process data in the United States. Both are certified under the EU-US Data Privacy Framework, and data transfers also rely on the European Commission's standard contractual clauses. Google and its advertising partners also receive data when ads are shown, as independent controllers. We disclose data to authorities only when the law requires it.
 
+**Videos.** Some articles include a YouTube video. The page shows only our own still picture, and nothing is sent to YouTube until you tap Play. Then the player loads from youtube-nocookie.com, and Google receives technical data such as your IP address and may store information on your device. Legal basis: your consent (Art. 6(1)(a)), which you give by tapping Play. Google is an independent controller for this data; see [Google's privacy policy](https://policies.google.com/privacy).
+
 ## Links to other sites
 
 Articles link to app stores, publishers' sites and official social accounts. Those sites have their own privacy policies; once you follow a link, their rules apply.

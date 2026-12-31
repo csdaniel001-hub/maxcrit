@@ -101,6 +101,16 @@ export default function (eleventyConfig) {
     const cap = f.caption ? `${escH(f.caption)} ` : "";
     return `<figure class="mc-fig"><img src="${rel(eleventyConfig.getFilter("wsrc")(f.src, 960))}" srcset="${set}" sizes="(max-width: 760px) 100vw, 720px" alt="${escH(f.alt)}" loading="lazy" decoding="async"><figcaption>${cap}<span class="mc-fig-cr">Image: ${escH(f.credit)} · <a href="${escH(f.source)}" target="_blank" rel="noopener">source ↗</a></span></figcaption></figure>`;
   });
+  // Official video, tap to play (approved by Daniel 2026-12-31): {% video %} renders the front matter `video:`.
+  // Only our own still picture is on the page; rd.js swaps in the YouTube player after a tap, so nothing loads from
+  // YouTube before that. Without JavaScript it is a normal link. One per article; lib/check.js enforces the rules.
+  eleventyConfig.addShortcode("video", function () {
+    const v = this.ctx && this.ctx.video;
+    if (!v || !v.id) throw new Error(`video: no video in front matter of ${this.page && this.page.inputPath}`);
+    const rel = eleventyConfig.getFilter("rel").bind(this), set = eleventyConfig.getFilter("srcset").call(this, v.src), label = v.label || "Play trailer";
+    const cap = v.caption ? `${escH(v.caption)} ` : "";
+    return `<figure class="mc-fig mc-vid"><a class="mv" href="https://www.youtube.com/watch?v=${escH(v.id)}" data-yt="${escH(v.id)}" data-title="${escH(v.title)}" target="_blank" rel="noopener" aria-label="${escH(label)}: ${escH(v.title)}"><span class="mv-p"><img src="${rel(eleventyConfig.getFilter("wsrc")(v.src, 960))}" srcset="${set}" sizes="(max-width: 760px) 100vw, 720px" alt="${escH(v.alt)}" loading="lazy" decoding="async"></span><span class="mv-b"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.6v14.8a1 1 0 0 0 1.52.85l12-7.4a1 1 0 0 0 0-1.7l-12-7.4A1 1 0 0 0 7 4.6z"/></svg>${escH(label)}<small>${escH(v.length)}</small></span></a><figcaption>${cap}<span class="mc-fig-cr">Video: ${escH(v.channel)} on YouTube. Playing it loads YouTube.</span></figcaption></figure>`;
+  });
   // Stable pick from a list by page URL (character heads at article ends)
   eleventyConfig.addFilter("pick", (url, list) => { let h = 0; for (const c of String(url)) h = (h * 31 + c.charCodeAt(0)) >>> 0; return list[h % list.length]; });
   // Undo entity escaping done by computed front matter, so titles are escaped exactly once

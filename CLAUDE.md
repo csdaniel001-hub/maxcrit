@@ -23,6 +23,8 @@ Articles without `image` are dropped from the build automatically. Order of pref
 - Write a table only when it beats a sentence or a short list. Two independent lists never share a table: phones pair the rows.
 - `src/_data/characterArt.yml` adds official portraits (312x416 webp in `src/assets/img/portraits/`) to a table when every row names a listed character. New portraits stay `status: candidate` until Daniel has seen them.
 
+- Videos (approved by Daniel 2026-12-31, tried on three pages first): one per article at most, only where moving pictures show something the text can't (new games, how-to steps, big update trailers), never on codes, dates, balance changes or short news. Front matter `video:` (id, title, channel, length, src, alt, optional caption and label, status) plus `{% video %}` after the answer. Official channels first; a creator's video only when it shows something the publisher doesn't. The still is our own file (`<slug>-video.jpg`), nothing loads from YouTube before a tap, the YouTube page goes in `sources`, and the still needs Daniel's yes like any other image.
+
 ## Menus and data
 - Sidebar: Home, Latest news, Games A–Z, Player Hub (hub types), Genres. A hub type or genre only appears once it has content.
 - Top menu: `base.njk`, styles in `header.css`, the orange line in `src/_includes/header.js` (inlined). It rests on the section a page belongs to. The games button (desktop) lists the 24 most-covered games that have an icon; phones use the side menu.

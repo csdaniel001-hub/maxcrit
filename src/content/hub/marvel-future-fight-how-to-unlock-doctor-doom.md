@@ -23,6 +23,7 @@ tldr:
   - "The code <b>EXCELLENTVICTOR</b> gives 300 Crystals until January 26 at 14:59 UTC."
   - "Two free events give Tier-2 Mega Advancement Tickets. Save one for Victorious, because she takes the longest to farm."
 published_at: '2026-12-31T20:23:32Z'
+video: { id: "-LqVzV8ZpqU", title: "MARVEL Future Fight December Update Special Cinematic Video", channel: "Marvel Future Fight", length: "0:31", src: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom-video.jpg", alt: "Doctor Doom in his green hood and metal mask, with the words Cinematics, Marvel Studios' Avengers: Doomsday", status: candidate }
 figures:
   - { src: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom-fig1.jpg", url: "https://hedwig-cf.netmarble.com/forum-common/mherosgb/futurefight_en/thumbnail/7ea6dbb8b71f4161ba20245200c7fef8_1797580978503_d.jpg", source: "https://forum.netmarble.com/futurefight_en/view/2517/1898923", credit: "Netmarble / MARVEL", alt: "Doctor Doom Unlock Support Pack contents: 1,300 Crystals, Tier-2 Victorious, Crystal, The Thing, She-Hulk and Human Torch, two tickets and Gold for $12.99", status: approved }
   - { src: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom-fig2.jpg", url: "https://hedwig-cf.netmarble.com/forum-common/mherosgb/futurefight_en/thumbnail/29d4d2f4581449978c016d7e55de5f30_1798436467246_d.jpg", source: "https://forum.netmarble.com/futurefight_en/view/2517/1898920", credit: "Netmarble / MARVEL", alt: "First Family Deluxe discount from 5,500 to 4,400 Crystals, with the dates in UTC and PST", status: approved }
@@ -101,4 +102,8 @@ You can now repeat a Sweep from the results screen, which makes the daily runs m
 
 Doctor Doom starts at 1 star, so he won't be strong on his first day. He needs twice the usual biometrics, plus Black Anti-Matter, Norn Stones of Chaos and M'Kraan Crystals. Start saving those while you work on the other seven.
 
-His Avengers: Doomsday uniform is 40% off until January 19 too, but it's worth nothing until you own him. Buy it last. Our [Doomsday update story](/news/marvel-future-fight-doomsday-uniforms-timeline-quest-conquer-level.html) covers the other uniforms, and the [War of Kings guide](/hub/guides/marvel-future-fight-war-of-kings-epic-quest-guide.html) explains the newest Epic Quest.
+His Avengers: Doomsday uniform is 40% off until January 19 too, but it's worth nothing until you own him. Buy it last.
+
+{% video %}
+
+Our [Doomsday update story](/news/marvel-future-fight-doomsday-uniforms-timeline-quest-conquer-level.html) covers the other uniforms, and the [War of Kings guide](/hub/guides/marvel-future-fight-war-of-kings-epic-quest-guide.html) explains the newest Epic Quest.

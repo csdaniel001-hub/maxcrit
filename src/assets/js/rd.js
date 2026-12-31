@@ -170,3 +170,16 @@ if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].is
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
 })();
+
+/* Tap-to-play video: the YouTube player loads only after a tap (cookie-free address), in the box the still was in. The bar below turns into a link */
+document.addEventListener('click',function(e){
+  var a=e.target.closest&&e.target.closest('a.mv[data-yt]');
+  if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;
+  e.preventDefault();
+  var d=document.createElement('div'),b=document.createElement('div'),l=document.createElement('a'),f=document.createElement('iframe');
+  d.className='mv';b.className='mv-p';l.className='mv-b';l.href=a.href;l.target='_blank';l.rel='noopener';l.textContent='Watch on YouTube';
+  f.title=a.dataset.title;f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.allowFullscreen=true;
+  f.referrerPolicy='strict-origin-when-cross-origin';
+  f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.yt+'?autoplay=1&playsinline=1&rel=0';
+  b.appendChild(f);d.appendChild(b);d.appendChild(l);a.replaceWith(d);f.focus();
+});

@@ -13,3 +13,4 @@ Why: Search Console shows our War of Kings Epic Quest guide as the site's top pa
 - Originality: ThanosVibs walks through 55 stages; this page is about the January offers and the order of spending.
 - Images: cover from the official trailer (masked character, no actor face), two crops of official pictures. Candidates until Daniel approves.
 - Pictures approved by Daniel in chat, 2026-12-31 21:31 ("pk", read as ok, to a direct question).
+- Video added 2026-12-31 (Daniel said ok to a tap-to-play video on three pages): YouTube -LqVzV8ZpqU, channel Marvel Future Fight, 0:31. Length and embedding checked on YouTube. Still: the video's own official thumbnail, candidate until Daniel approves.

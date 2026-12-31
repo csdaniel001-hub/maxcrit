@@ -13,6 +13,7 @@ sources:
   - { title: "Warframe: Official PC Drop Tables (Digital Extremes)", url: "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/uploads/cms/hnfvc0o3jnfvc873njb03enrf56.html", primary: true }
   - { title: "Warframe: Update 45: Tau (iOS patch notes)", url: "https://www.warframe.com/en/patch-notes/ios/45-0-0" }
   - { title: "Warframe: Tau: Hotfix #5 + 5.1 (iOS patch notes)", url: "https://www.warframe.com/en/patch-notes/ios/45-0-5" }
+  - { title: "Warframe on YouTube: Tau Official Gameplay Trailer", url: "https://www.youtube.com/watch?v=hcfQbzCHVvk" }
   - { title: "WARFRAME Wiki: Universal Amniotika", url: "https://wiki.warframe.com/w/Universal_Amniotika" }
   - { title: "WARFRAME Wiki: Fornax Alliance", url: "https://wiki.warframe.com/w/Fornax_Alliance" }
   - { title: "Noxsframe: Chimeric Distillate, blueprint amounts", url: "https://noxsframe.com/resources/chimeric-distillate" }
@@ -22,6 +23,7 @@ tldr:
   - "A Nightwalk gives you the resources of both hubs it connects, with no fighting."
   - "Build Brysko first. It takes 10 Chimeric Distillate, and Rank 5 of the Fornax Alliance takes 100."
 published_at: '2026-12-31T20:06:10Z'
+video: { id: "hcfQbzCHVvk", title: "Warframe: Tau Official Gameplay Trailer", channel: "Warframe", length: "2:20", src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-video.jpg", alt: "Official Warframe: Tau gameplay trailer art with Brysko under the game's logo", status: candidate }
 figures:
   - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig1.jpg", url: "https://www-static.warframe.com/uploads/aeca43e6803a2e7d2b6a206fff373168.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "The five Fornax resources: Chimeric Distillate, Sentient Vitalizer, Universal Amniotika, Lastbloom Signet and Hydraulystic Fluid", status: approved }
   - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig2.jpg", url: "https://www-static.warframe.com/uploads/24557b00e49a4c7c472470fd19163da6.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "Fornax map with the Manifold 90-BF Nightwalk selected, listing Lastbloom Signet and Universal Amniotika as its resources", status: approved }
@@ -50,6 +52,8 @@ The other Fornax resources are simpler, because three of them each belong to one
 | Sentient Vitalizer | All over Fornax | Not in any bounty |
 
 You reach Fornax by finishing the Tau quest. To see what a mission holds before you start it, hover over its node on the Fornax map and read the resources in the preview.
+
+{% video %}
 
 ## How to farm Chimeric Distillate
 

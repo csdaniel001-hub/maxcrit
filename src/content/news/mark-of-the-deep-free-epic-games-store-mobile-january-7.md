@@ -10,6 +10,7 @@ titles: [mark-of-the-deep]
 sources:
   - { title: "Epic Games Store: Mark of the Deep for Android", url: "https://store.epicgames.com/p/mark-of-the-deep-android-ddf622", primary: true }
   - { title: "Epic Games Store: Mark of the Deep for iOS", url: "https://store.epicgames.com/p/mark-of-the-deep-ios-71e9d1" }
+  - { title: "Mad Mimic on YouTube: Mark of the Deep Game Trailer", url: "https://www.youtube.com/watch?v=MKITLdHcYCY" }
   - { title: "Epic Games Store: How Mad Mimic squeezed pirate soulslike Mark of the Deep onto a phone (November 23, 2026)", url: "https://store.epicgames.com/news/mark-of-the-deep-phone-port-release-date" }
 published_at: "2026-12-31T17:11:42Z"
 image: "/assets/img/mark-of-the-deep-free-epic-games-store-mobile-january-7.jpg"
@@ -18,6 +19,7 @@ image_source: "https://store.epicgames.com/p/mark-of-the-deep-ios-71e9d1"
 image_credit: "Mad Mimic / Light Up Games"
 image_alt: "Mark of the Deep key art with Rookie and the pirate crew above the game's logo"
 image_status: approved
+video: { id: "MKITLdHcYCY", title: "Mark of the Deep: Game Trailer", channel: "Mad Mimic", length: "1:36", src: "/assets/img/mark-of-the-deep-free-epic-games-store-mobile-january-7-video.jpg", alt: "Mark of the Deep key art with Rookie and his crew in front of glowing green sea monsters", caption: "The trailer shows the PC version.", status: candidate }
 figures:
   - { src: "/assets/img/mark-of-the-deep-free-epic-games-store-mobile-january-7-fig1.jpg", url: "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1ll7o.png", source: "https://store.epicgames.com/p/mark-of-the-deep-ios-71e9d1", credit: "Mad Mimic / Light Up Games", alt: "Rookie facing enemies on a dark wooden deck, seen from above", status: approved }
 tldr:
@@ -35,6 +37,8 @@ You play Marcus "Rookie" Ramsey, whose ship has been wrecked on a cursed island.
 ## It's the whole game
 
 This isn't a cut-down version. Epic says every area, boss, ending and voice line from the PC game is in there, even though it takes up 1.5 GB instead of 5 GB. The Cursed Trials, a boss rush that's sold separately on PC for $4.99, is included as well.
+
+{% video %}
 
 ## What's different on a phone
 
