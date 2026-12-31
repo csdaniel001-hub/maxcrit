@@ -2318,3 +2318,19 @@ badland-party:
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/badland-party-multiplayer/id6851832765" }
     - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty" }
+
+jujutsu-kaisen-phantom-parade:
+  about: >-
+    Jujutsu Kaisen Phantom Parade is a turn-based RPG based on the TV anime. It retells the anime's story with new voice
+    acting, adds story chapters made for the game, and lets you build a team of sorcerers to fight Cursed Spirits.
+    Characters and Recollection Bits come from gacha banners.
+  rows:
+    - { k: "Publisher (global)", v: "BILIBILI HK LIMITED" }
+    - { k: "Combat", v: "Turn-based" }
+    - { k: "Price", v: "Free to download, with in-app purchases" }
+    - { k: "Age rating", v: "9+ on the App Store; Teen on Google Play" }
+    - { k: "Text languages", v: "English, Chinese, French, German, Japanese, Korean, Portuguese, Spanish, Thai" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/jujutsu-kaisen-phantom-parade/id6475925341" }
+    - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.bilibilihk.jujutsuphanparagp" }

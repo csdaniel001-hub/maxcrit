@@ -1015,6 +1015,13 @@ archero-2:
   appstore: "https://apps.apple.com/us/app/archero-2/id6502820653"
   googleplay: "https://play.google.com/store/apps/details?id=com.xq.archeroii"
   status: "Live"
+jujutsu-kaisen-phantom-parade:
+  name: "Jujutsu Kaisen Phantom Parade"
+  publisher: "BILIBILI HK LIMITED"
+  official: "https://jujutsuphanpara.biligames.com/"
+  appstore: "https://apps.apple.com/us/app/jujutsu-kaisen-phantom-parade/id6475925341"
+  googleplay: "https://play.google.com/store/apps/details?id=com.bilibilihk.jujutsuphanparagp"
+  status: "Live"
 silver-palace:
   name: "Silver Palace"
   publisher: "Elementa Games"
