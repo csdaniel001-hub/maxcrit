@@ -1945,3 +1945,10 @@ rumble-mayhem-belt:
   publisher: "Karaleski Labs"
   appstore: "https://apps.apple.com/us/app/rumble-mayhem-belt-wrestling/id6832966094"
   status: "Live"
+palworld-online:
+  name: "Palworld Online"
+  publisher: "Garena"
+  official: "https://www.garena.sg/news/7UPUTA"
+  appstore: "https://apps.apple.com/kr/app/id6749035823"
+  googleplay: "https://play.google.com/store/apps/details?id=com.game.pwm"
+  status: "Pre-registration open in South Korea; App Store date February 26, 2027"

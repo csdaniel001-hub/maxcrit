@@ -2277,3 +2277,17 @@ rumble-mayhem-belt:
   checked: "2026-12-30"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/rumble-mayhem-belt-wrestling/id6832966094" }
+
+palworld-online:
+  about: >-
+    Palworld Online is Garena's mobile MMORPG based on Palworld, made under a license from Pocketpair. You catch, hatch and train Pals in a shared open world, build bases together with other players, and take on dungeons, open-world bosses and PvP. It also adds new side stories of its own.
+  rows:
+    - { k: "Developer and publisher", v: "Garena" }
+    - { k: "Status", v: "Not released yet; pre-registration open in South Korea" }
+    - { k: "Price", v: "Free, with in-app purchases" }
+    - { k: "Age rating", v: "12+ on the Korean App Store" }
+    - { k: "Text languages", v: "Korean and English on the Korean App Store" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing (South Korea)", url: "https://apps.apple.com/kr/app/id6749035823" }
+    - { title: "Garena announcement", url: "https://www.garena.sg/news/7UPUTA" }
