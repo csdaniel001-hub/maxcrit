@@ -1,12 +1,12 @@
 ---
-title: 'Goddess of Victory: NIKKE events: December 2026 schedule'
-seo_title: 'NIKKE Events: December 2026 Schedule and Deadlines'
-summary: 'NIKKE''s December 2026 events in UTC: A.C.P.U.! HO HO HOLD IT!, the Bready and Quiry banners, login events, Union Raid, Solo Raid Season 44 and costumes.'
+title: 'Goddess of Victory: NIKKE events: January 2027 schedule'
+seo_title: 'NIKKE Events: January 2027 Schedule and Deadlines'
+summary: "NIKKE's January 2027 events in UTC: FAIRY TALE'S END, Raid Rush, Dorothy: Goddess and Snow White: Heavy Arms banners, login events and what ends first."
 keyword: 'Goddess of Victory: NIKKE events'
 hub_type: events
 published_at: '2026-11-24T17:10:00Z'
-updated_at: '2026-12-02T13:30:00Z'
-review_by: '2026-12-09'
+updated_at: '2026-12-31T15:11:12Z'
+review_by: '2027-01-08'
 genres:
 - shooter
 platforms:
@@ -16,14 +16,16 @@ platforms:
 titles:
 - nikke
 sources:
+- title: 'Level Infinite: Update on December 31 (NIKKE news, Important)'
+  url: https://nikke-en.com/news.html
+  primary: true
 - title: 'Level Infinite: Update on December 3'
   url: https://nikke-en.com/newsdetail.html?content_id=05749a84a00e1a4a93a8007a9e0f8ec09be6
-  primary: true
 tldr:
-- 'The A.C.P.U.! HO HO HOLD IT! story event and its shop run until December 30, 19:59 UTC.'
-- 'Bready: Santa Stollen ends December 23, 19:59 UTC; Quiry: Blind Rudolph runs December 9, 20:00 to December 31, 14:59 UTC.'
-- 'COZY ROZY X-MAS (December 7 to January 4) gives the costume Anchor: Innocent Maid - Squishy Muffler at 21 days.'
-- 'Union Raid runs December 3, 20:00 to December 9, 19:59 UTC.'
+- "<b>FAIRY TALE'S END</b> and its shop close on January 20, 19:59 UTC."
+- '<b>Dorothy: Goddess</b> can be recruited until January 21, 19:59 UTC, and joins Ordinary Recruit afterwards.'
+- 'Raid Rush runs until January 27, 19:59 UTC and gives Gems just for logging in.'
+- 'Finish all daily missions before January 7, 19:59 UTC for extra Recruit Vouchers.'
 image: "/assets/img/nikke-codes.jpg"
 image_url: "https://nikke-en.com/pc/ossweb-img/og_image.jpg"
 image_source: "https://nikke-en.com/"
@@ -32,52 +34,58 @@ image_alt: "Official Goddess of Victory: NIKKE key visual"
 image_status: "candidate"
 ---
 
-NIKKE's Christmas update on December 3 fills the month: a fully voiced story event, two new limited Nikkes, two 21-day login events, holiday costumes and the regular raids. Maintenance runs from 02:00 to 09:00 UTC that day, and most events start as soon as it ends.
+NIKKE starts 2027 with the Goddess Squad's visit to the Ark. The December 31 update is live and brings a fully voiced story event, a new raid mode and two Pilgrims on special banners.
 
-Level Infinite gives every time in UTC+9; the table converts them to UTC. Events that start "after maintenance" open on December 3 once the 02:00 to 09:00 UTC maintenance ends. Sky on the Rock and its events ended on December 2 at 19:59 UTC.
+Level Infinite gives every time in UTC+9, and the tables below convert them to UTC. Events marked "live" opened after the December 31 maintenance.
 
 ## Current event schedule
 
-| Event | Starts | Ends | Time basis | What you get |
-|---|---|---|---|---|
-| A.C.P.U.! HO HO HOLD IT! STORY I and Challenge Stage | Dec 3, after maintenance | Dec 30, 19:59 UTC | UTC | Advanced Recruit Vouchers, development materials, Event Shop with SR Nikke Neve |
-| A.C.P.U.! HO HO HOLD IT! STORY II | Dec 9, 20:00 UTC | Dec 30, 19:59 UTC | UTC | Advanced Recruit Vouchers, development materials |
-| Mini game: MECHA PATROL DRIFT | Dec 3, after maintenance | Dec 30, 19:59 UTC | UTC | Event mini game |
-| Bready: Santa Stollen recruitment | Dec 3, after maintenance | Dec 23, 19:59 UTC | UTC | Limited SSR, 2% rate; 200 Gold Mileage Tickets |
-| Diesel: Winter Sweets and Brid: Silent Track reruns | Dec 3, after maintenance | Dec 23, 19:59 UTC | UTC | Limited SSR reruns |
-| Quiry: Blind Rudolph recruitment | Dec 9, 20:00 UTC | Dec 31, 14:59 UTC | UTC | Limited SSR, 2% rate; 200 Gold Mileage Tickets |
-| 21-day login: CHRISTMAS VILLAGE MAP | Dec 3, after maintenance | Dec 30, 19:59 UTC | UTC | Advanced Recruit Vouchers at 21 days |
-| 21-day login: COZY ROZY X-MAS | Dec 7, 20:00 UTC | Jan 4, 19:59 UTC | UTC | Anchor: Innocent Maid - Squishy Muffler at 21 days |
-| Union Raid | Dec 3, 20:00 UTC | Dec 9, 19:59 UTC | UTC | Union Chips and rewards |
-| Coordinated Operation: Crystal Chamber | Dec 4, 03:00 UTC | Dec 6, 14:59 UTC | UTC | Five-player boss |
-| Solo Raid Season 44 | Dec 10, 03:00 UTC | Dec 16, 19:59 UTC | UTC | Solo Raid rewards |
-| Coordinated Operation: Kraken | Dec 18, 03:00 UTC | Dec 20, 14:59 UTC | UTC | Five-player boss |
-| FULL BURST DAY | Dec 11, 18 and 25, 20:00 UTC | Dec 13, 20 and 27, 19:59 UTC | UTC | Weekend-only event |
-| Simulation Room: Overclock Mode Season 11 | Dec 14, 20:00 UTC | Mar 8, 2027, 19:59 UTC | UTC | Needs Simulation Room Difficulty 5 Sector C cleared |
-| Costumes: Rosanna - Veiled Peony gacha, HIDDEN BADGE PASS | Dec 3, after maintenance | Dec 30, 19:59 UTC | UTC | Rosanna - Veiled Peony; Poli - Hidden Badge |
-| Costume reruns: Noir, Blanc, Bready | Dec 3, after maintenance | Dec 30, 19:59 UTC | UTC | Black Rabbit, White Rabbit, Frosty Bite in the Cash Shop |
+| Event | Starts | Ends (UTC) | What you get |
+|---|---|---|---|
+| FAIRY TALE'S END: STORY I and Challenge Stage | Live | Jan 20, 19:59 | Advanced Recruit Vouchers, development materials, Event Shop |
+| FAIRY TALE'S END: STORY II | Jan 6, 20:00 UTC | Jan 20, 19:59 | Advanced Recruit Vouchers, development materials, new animation |
+| 14-day login: SCHEDULE IN THE ARK | Live | Jan 20, 19:59 | Advanced Recruit Vouchers at 14 days |
+| New Year Bonus Event | Live | Jan 15, 19:59 | Gems for up to 7 daily logins, plus a gacha event |
+| Raid Rush | Live | Jan 27, 19:59 | Gems for logging in, achievement and Union Rank rewards |
+| Champion Arena, Official Season 5 | Live | Not stated | Avatar frames |
+| New Year FULL BURST DAY | Dec 31, 20:00 UTC | Jan 7, 19:59 | Extra Interception and Simulation Room rewards |
+| New Year Daily Bonus Reward | Dec 31, 20:00 UTC | Jan 7, 19:59 | Recruit Vouchers for finishing all daily missions |
+| Coordinated Operation: Chatterbox | Jan 1, 03:00 UTC | Jan 3, 14:59 | Broken Cores and Rusted Bones for the Recycling Shop |
+| 21-day login: COZY ROZY X-MAS | Live | Jan 4, 19:59 | Anchor: Innocent Maid - Squishy Muffler at 21 days |
+| Simulation Room: Overclock Mode Season 11 | Live | Mar 8, 19:59 | Needs Simulation Room Difficulty 5 Sector C cleared |
 
-New Year events take over on December 31:
+## Banners and passes
 
-| Event | Starts | Ends |
+All of these opened on December 31 at 15:00 UTC.
+
+| Banner or pass | Ends (UTC) | Good to know |
 |---|---|---|
-| New Year mail, at least 35 pulls | Dec 28 | Jan 3 |
-| FAIRY TALE'S END story event | Dec 31, after maintenance | Jan 20, 19:59 UTC |
-| Raid Rush | Dec 31 | Jan 27 |
-| Dorothy: Goddess recruitment | Dec 31, 15:00 UTC | Jan 21, 19:59 UTC |
+| Dorothy: Goddess | Jan 21, 19:59 | 1% rate; 200 Gold Mileage Tickets |
+| Snow White: Heavy Arms rerun | Jan 21, 19:59 | 1% rate; 200 Gold Mileage Tickets |
+| New Year Step Up Recruit | Jan 21, 19:59 | 31 recruits for 6,600 Gems, then an SSR of your choice |
+| 2027 New Year Guaranteed Recruit | Jan 21, 19:59 | Needs vouchers from a paid package |
+| Costume Gacha: Dorothy: Goddess - Goddess of Victory | Jan 21, 19:59 | Costume within 10 draws; draws need Special Invitations |
+| WHITE MOMENT PASS | Jan 21, 19:59 | Snow Crane - White Moment at the top level of the paid pass |
+| January Mission Pass | Jan 31, 14:59 | Drake: Great Villain - Demon Lord at the top level of the paid pass |
 
-The [New Year update news](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html) explains the banners and the free pulls.
+Helm, Dolla, Zwei, Ein, Quency: Escape Queen and Emma: Tactical Upgrade also have older costumes back in the Cash Shop until January 21 at 19:59 UTC.
 
-## Event details
+## What to do first
 
-### Two 21-day login events
+### Don't rush Dorothy
 
-Both pay out for any 21 days of login inside their window. CHRISTMAS VILLAGE MAP ends first, on December 30, so start it on day one. COZY ROZY X-MAS starts on December 7 and runs into January, and its 21-day reward is the Squishy Muffler costume for Anchor: Innocent Maid.
+Dorothy: Goddess isn't a limited character. Level Infinite says she joins Ordinary Recruit and the Mold pool in the update after her banner, so missing her now doesn't mean waiting for a rerun. Her banner is still the only place where she has a rate of her own, and the only time you can trade 200 Gold Mileage Tickets for her.
 
-### Banners
+### Check your Bonus Recruit points
 
-Bready: Santa Stollen is a Wind Attacker who boosts her allies' offence; Quiry: Blind Rudolph is a Wind Attacker who buffs herself. Unused Gold Mileage Tickets carry over after each banner, and neither Nikke joins the standard pool once her banner ends. Our [December 3 update news](/news/nikke-december-3-update-ho-ho-hold-it-bready-santa-stollen-quiry.html) has the full lineup.
+Ordinary Recruit now lets you trade 100 Exchange Pts for one of seven Nikkes: Liter, Naga, Alice, Tia, Helm, Moran or Mast: Romantic Maid. The limit has gone up to 14 trades, and points you earned past the old cap of 1,000 count retroactively. You have until December 31, 2027 at 14:59 UTC.
+
+### Be careful in Raid Rush
+
+One bug can cost you a battle. If you look at your own Representative Squad and then copy a Union member's squad, the result won't be recorded. Go back to the Lobby and enter Raid Rush again before you fight. The [bug and its workaround](/news/nikke-raid-rush-bug-battle-results-not-recorded.html) have their own article.
 
 ## Before the events end
 
-The story event, its shop and the CHRISTMAS VILLAGE MAP login reward all close on December 30 at 19:59 UTC, so spend your event currency before then. If you're saving Gold Mileage Tickets for Quiry, her banner is the last to leave, on December 31 at 14:59 UTC.
+COZY ROZY X-MAS goes first, on January 4 at 19:59 UTC, so collect your last login days there. FAIRY TALE'S END and its shop close together on January 20 at 19:59 UTC, one day before the banners. Unused Gold Mileage Tickets carry over.
+
+The [New Year update news](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html) has the five codes and shows where the free pulls come from.
