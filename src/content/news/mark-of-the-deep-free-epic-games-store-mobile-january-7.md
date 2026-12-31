@@ -17,9 +17,9 @@ image_url: "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a
 image_source: "https://store.epicgames.com/p/mark-of-the-deep-ios-71e9d1"
 image_credit: "Mad Mimic / Light Up Games"
 image_alt: "Mark of the Deep key art with Rookie and the pirate crew above the game's logo"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/mark-of-the-deep-free-epic-games-store-mobile-january-7-fig1.jpg", url: "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1ll7o.png", source: "https://store.epicgames.com/p/mark-of-the-deep-ios-71e9d1", credit: "Mad Mimic / Light Up Games", alt: "Rookie facing enemies on a dark wooden deck, seen from above", status: candidate }
+  - { src: "/assets/img/mark-of-the-deep-free-epic-games-store-mobile-january-7-fig1.jpg", url: "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1ll7o.png", source: "https://store.epicgames.com/p/mark-of-the-deep-ios-71e9d1", credit: "Mad Mimic / Light Up Games", alt: "Rookie facing enemies on a dark wooden deck, seen from above", status: approved }
 tldr:
   - "Claim it by <b>January 7, 16:00 UTC</b> and you keep it."
   - "The phone version includes the full game and <b>The Cursed Trials</b> DLC."
