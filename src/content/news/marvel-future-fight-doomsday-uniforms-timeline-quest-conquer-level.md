@@ -41,9 +41,9 @@ Uniforms are 40% off for a limited time.
 
 ## Free things to claim
 
-There is a coupon for 300 Crystals on the event page inside the game. The Doomsday login event adds a Tier-3 hero selector ticket, a Dimensional C.T.P. box, a Premium Comic Card chest and a 4-star artifact selector, and a relay mission event has a Tier-4 advancement ticket among its stage rewards.
+The coupon code EXCELLENTVICTOR gives 300 Crystals until January 26 at 14:59 UTC. You can redeem it on the official coupon page, or in the game's settings on Android. The Doomsday login event adds a Tier-3 hero selector ticket, a Dimensional C.T.P. box, a Premium Comic Card chest and a 4-star artifact selector, and a relay mission event has a Tier-4 advancement ticket among its stage rewards.
 
-A new Timeline Quest based on the film is open too.
+A new Timeline Quest based on the film is open too. If you don't have Doctor Doom yet, our [guide to unlocking him](/hub/guides/marvel-future-fight-how-to-unlock-doctor-doom.html) shows which of these tickets to save.
 
 ## Smaller changes you'll notice
 

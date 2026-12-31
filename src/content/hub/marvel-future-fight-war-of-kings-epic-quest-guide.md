@@ -68,3 +68,5 @@ If your immediate goal is simply Lilandra, finish the free path first. A purchas
 Imperial Guard Training Academy is the associated Epic Quest Collection. Stage clears can drop collection materials according to their assigned probabilities. The November update also allows you to choose the number of stage Sweeps, which previously offered one run or the daily maximum. Use the new setting to reserve runs and resources for other progression projects when a full sweep is unnecessary.
 
 Lilandra, Deathbird and Vulcan all have Tier-3 Ultimate Skills and Tier-4 Striker Skills available. That makes their unlocks only the beginning of their progression; budget for the specific character you plan to use before committing to the other two.
+
+If Doctor Doom is next on your list, he belongs to an older Epic Quest. Our [guide to unlocking Doctor Doom](/hub/guides/marvel-future-fight-how-to-unlock-doctor-doom.html) has the seven heroes you need and the January discount.

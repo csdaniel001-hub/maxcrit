@@ -212,3 +212,5 @@
 - { label: "Solo Leveling:ARISE: New Year check-in ends", game: solo-leveling-arise, ends: "2027-01-04T23:59:00Z", url: "/news/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets.html", kind: claim }
 - { label: "Solo Leveling:ARISE: Dungeon Clear Challenge ends", game: solo-leveling-arise, ends: "2027-01-07T00:00:00Z", url: "/news/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets.html", kind: event }
 - { label: "Mark of the Deep free on Epic Games Store mobile", game: mark-of-the-deep, ends: "2027-01-07T16:00:00Z", url: "/news/mark-of-the-deep-free-epic-games-store-mobile-january-7.html", kind: claim }
+- { label: "MARVEL Future Fight: First Family Deluxe 20% off ends", game: marvel-future-fight, ends: "2027-01-19T14:59:00Z", url: "/hub/guides/marvel-future-fight-how-to-unlock-doctor-doom.html", kind: event }
+- { label: "MARVEL Future Fight code EXCELLENTVICTOR (300 Crystals)", game: marvel-future-fight, ends: "2027-01-26T14:59:00Z", url: "/hub/guides/marvel-future-fight-how-to-unlock-doctor-doom.html", kind: code }

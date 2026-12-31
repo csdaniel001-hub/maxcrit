@@ -77,11 +77,14 @@ For December Community Day, evolving the featured Pokémon between Saturday 9:00
 | January 5 to January 11 | Winter Marathon: Warming Up |
 | January 6 to February 2 | Shadow Palkia in Shadow Raids (Shadow Dialga until January 5) |
 | Saturday, January 9 | Super Mega Raid Day |
+| January 12 to January 18 | Choose Your Path Timed Research ([which path to pick]({{ '/hub/guides/pokemon-go-choose-your-path-explore-catch-battle.html' | rel }})) |
 | Saturday, January 16 | Community Day: Charcadet ([guide]({{ '/news/pokemon-go-charcadet-community-day-january-16-armarouge-ceruledge.html' | rel }})) |
 | January 19 to January 25 | Gone Fishing: Wishiwashi debut and Shiny Tatsugiri |
 | Saturday, January 23 | Max Battle Day |
+| January 26 to February 1 | Choose Your Path Timed Research |
 | Saturday, January 30 | Super Mega Raid Day |
 | Saturday, February 6 | Community Day |
+| February 16 to February 21 | Choose Your Path Timed Research |
 
 Raid bosses, Max Battles and Spotlight Hours for January are in our [January 2027 schedule]({{ '/news/pokemon-go-january-2027-events-raids-one-tap-appraisal.html' | rel }}). The featured Pokémon for the other days are announced closer to each event. [Next season's dates in full]({{ '/news/pokemon-go-community-day-dates-december-2026-february-2027.html' | rel }}).
 
