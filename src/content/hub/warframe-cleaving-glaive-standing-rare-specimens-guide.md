@@ -115,3 +115,5 @@ The other sources:
 Catulast, Chief Neressh's son, trades Standing for Clan Treasures. These include the Prime Legends relics and four Perita Arcanes: Arcane Excision, Arcane Glacier, Arcane Rapport and Primary Darkshot. He also takes Distilled Lashali for Aya bundles, three a week with 5, 10 and 15 Aya. Distilled Lashali is guaranteed at the end of every Perita mission, and Sump Captors, Sump Grenadiers and Sump Cataphracts always drop it.
 
 Chief Neressh's offerings open up as you rank up. Most of them are cosmetics: eight Dazannah weapon skins, Kaithe gear, two Cleaving Glaive Syandanas, Sump armour pieces, the Catulast Operator Sylket, a Skaut Prime Skin Blueprint for your Landing Craft, Signa blueprints, stencils, murals and four Captura scenes, plus the Sclera Tint Eyedrops Blueprint.
+
+For the other half of Tau, our [Fornax resource guide](/hub/guides/warframe-chimeric-distillate-fornax-resources-farming-guide.html) covers Chimeric Distillate, Universal Amniotika and the rest.

@@ -1,8 +1,8 @@
 ---
-title: "Abra, Aipom or Popplio? Pick your Pokémon GO path"
-seo_title: "Pokémon GO New Year's 2027: Abra, Aipom or Popplio?"
-summary: "Pokémon GO's New Year's 2027 Timed Research makes you pick one of three paths. What each one asks and pays, which suits you, and how to finish by January 4."
-keyword: "Pokémon GO Abra Aipom or Popplio"
+title: "Pokémon GO New Year's path: which one to choose"
+seo_title: "Pokémon GO New Year's Path 2027: Which One to Choose"
+summary: "Which path to choose in Pokémon GO's New Year's 2027 Timed Research: Abra, Aipom or Popplio. Every task and reward, and how to finish by January 4."
+keyword: "Pokémon GO New Year's path"
 hub_type: guides
 tier: 2
 review_by: '2027-01-05'
@@ -28,9 +28,11 @@ image_alt: "Official Pokémon GO New Year's 2027 event artwork"
 image_status: "approved"
 ---
 
-Don't pick by which Pokémon you like best, because Abra, Aipom and Popplio all appear in Field Research during the event as well, with better odds of a Shiny. Pick by the prize at the end and by what you'll be doing anyway this week.
+Choose Popplio if you raid, because its New Year's path ends with an already evolved Mamoswine. Choose Aipom if you pass a lot of PokéStops, and Abra if you still need Galarian Mr. Mime.
 
-## What each path gives you
+Don't pick by which Pokémon you like best. Abra, Aipom and Popplio all appear in Field Research during the event as well, with better odds of a Shiny.
+
+## What each New Year's path gives you
 
 | Path | What you do | Big prize | Other encounters |
 | --- | --- | --- | --- |
@@ -40,13 +42,13 @@ Don't pick by which Pokémon you like best, because Abra, Aipom and Popplio all 
 
 Each path also brings ten encounters with its own Pokémon. The items are the same on all three: 5 Rare Candy, 3 Rare Candy XL and a little over 4,000 Stardust in total.
 
-## Which one to choose
+## Which path to choose
 
 - **Popplio, if you play raids:** Mamoswine is one of the strongest Ice attackers in the game, and this one arrives fully evolved, so it saves you the Candy and the Sinnoh Stone you'd normally need. The price is 57 Berries.
 - **Aipom, if you live or work in a town:** spinning stops costs nothing and happens on its own when you walk to the shop. Gardevoir saves you 125 Ralts Candy, and it's useful against Dragon types.
 - **Abra, if you're missing Galarian Mr. Mime:** you can also evolve it into Mr. Rime. This path suits people who play from the sofa, since you can throw Curveballs at anything that comes to your Incense.
 
-## Every task, step by step
+## New Year's Timed Research: every task, step by step
 
 Step 1 is the same for everyone. Claim the Swirlix and Drifloon encounters, and then you choose your path. Think before you tap, because the choice is final.
 
