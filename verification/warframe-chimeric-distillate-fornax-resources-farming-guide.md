@@ -15,3 +15,4 @@ Why: "warframe chimeric distillate farming" and "warframe universal amniotica" a
 - Originality: compared with Shacknews, timesaver.gg and ProGameTalk pages. They cover one resource each; this page is built around hub, tier choice, Nightwalk pairs and one combined shopping table.
 - Images: three official images from the Update 45 patch notes. Approved by Daniel in chat, 2026-12-31 21:16 ("ok" to a direct question).
 - Video added 2026-12-31 (Daniel said ok to a tap-to-play video on three pages): YouTube hcfQbzCHVvk, channel Warframe (PlayWarframe), 2:20. Length and embedding checked on YouTube. Still: the video's own official thumbnail, candidate until Daniel approves.
+- Video still and design approved by Daniel in chat, 2026-12-31 22:06 ("ok" to a direct question).

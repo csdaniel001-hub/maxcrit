@@ -23,7 +23,7 @@ tldr:
   - "A Nightwalk gives you the resources of both hubs it connects, with no fighting."
   - "Build Brysko first. It takes 10 Chimeric Distillate, and Rank 5 of the Fornax Alliance takes 100."
 published_at: '2026-12-31T20:06:10Z'
-video: { id: "hcfQbzCHVvk", title: "Warframe: Tau Official Gameplay Trailer", channel: "Warframe", length: "2:20", src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-video.jpg", alt: "Official Warframe: Tau gameplay trailer art with Brysko under the game's logo", status: candidate }
+video: { id: "hcfQbzCHVvk", title: "Warframe: Tau Official Gameplay Trailer", channel: "Warframe", length: "2:20", src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-video.jpg", alt: "Official Warframe: Tau gameplay trailer art with Brysko under the game's logo", status: approved }
 figures:
   - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig1.jpg", url: "https://www-static.warframe.com/uploads/aeca43e6803a2e7d2b6a206fff373168.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "The five Fornax resources: Chimeric Distillate, Sentient Vitalizer, Universal Amniotika, Lastbloom Signet and Hydraulystic Fluid", status: approved }
   - { src: "/assets/img/warframe-chimeric-distillate-fornax-resources-farming-guide-fig2.jpg", url: "https://www-static.warframe.com/uploads/24557b00e49a4c7c472470fd19163da6.png", source: "https://www.warframe.com/en/patch-notes/ios/45-0-0", credit: "Digital Extremes", alt: "Fornax map with the Manifold 90-BF Nightwalk selected, listing Lastbloom Signet and Universal Amniotika as its resources", status: approved }
