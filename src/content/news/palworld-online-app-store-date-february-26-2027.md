@@ -20,10 +20,10 @@ image_url: "https://official.garena.com/sg/v1/config/news_images/PalworldOnlineK
 image_source: "https://www.garena.sg/news/7UPUTA"
 image_credit: "Garena / Pocketpair"
 image_alt: "Palworld Online key art with a player riding a white flying Pal over green hills"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/palworld-online-app-store-date-february-26-2027-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/cd/c3/60cdc335-8566-fcc5-25c4-e5ef7196ea7e/PWO_2208x1242_KR_01.jpg/2208x1242bb.jpg", source: "https://apps.apple.com/kr/app/id6749035823", credit: "Garena / Pocketpair", alt: "Player holding a sphere in front of a green Pal with an 80% capture chance on screen", caption: "The capture chance is on screen while you aim the sphere, here at 80%.", status: candidate }
-  - { src: "/assets/img/palworld-online-app-store-date-february-26-2027-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/7e/89/7f7e894e-44c4-9af0-f91b-66c2f3efd9ab/PWO_2208x1242_KR_04.jpg/2208x1242bb.jpg", source: "https://apps.apple.com/kr/app/id6749035823", credit: "Garena / Pocketpair", alt: "Several players building a fountain together at a shared base", status: candidate }
+  - { src: "/assets/img/palworld-online-app-store-date-february-26-2027-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/60/cd/c3/60cdc335-8566-fcc5-25c4-e5ef7196ea7e/PWO_2208x1242_KR_01.jpg/2208x1242bb.jpg", source: "https://apps.apple.com/kr/app/id6749035823", credit: "Garena / Pocketpair", alt: "Player holding a sphere in front of a green Pal with an 80% capture chance on screen", caption: "The capture chance is on screen while you aim the sphere, here at 80%.", status: approved }
+  - { src: "/assets/img/palworld-online-app-store-date-february-26-2027-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/7e/89/7f7e894e-44c4-9af0-f91b-66c2f3efd9ab/PWO_2208x1242_KR_04.jpg/2208x1242bb.jpg", source: "https://apps.apple.com/kr/app/id6749035823", credit: "Garena / Pocketpair", alt: "Several players building a fountain together at a shared base", status: approved }
 tldr:
   - "The Korean App Store now lists Palworld Online for <b>February 26, 2027</b>."
   - "In October, the same page still said November 30, 2026."
