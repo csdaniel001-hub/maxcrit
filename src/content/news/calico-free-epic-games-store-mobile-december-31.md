@@ -41,4 +41,4 @@ On Android, this works in most of the world. On iPhone and iPad, it depends on w
 | Download | About 700 MB | About 640 MB |
 | Space needed | 750 MB | 1.6 GB |
 
-Epic swaps its free mobile game every Thursday, so the next one arrives as this one ends.
+Epic swaps its free mobile game every Thursday. Calico's week is over, and the current one is [Mark of the Deep](/news/mark-of-the-deep-free-epic-games-store-mobile-january-7.html), free until January 7 at 16:00 UTC.

@@ -27,7 +27,7 @@ image_alt: "A Clash Royale character drawn in holiday lights, from Supercell's C
 image_status: approved
 ---
 
-A pile of free rewards disappears with the old year, and several of them only need one login. Here is everything we've verified that ends between now and January 4, with the soonest deadline first. All times are UTC.
+A pile of free rewards disappears with the old year, and several of them only need one login. Here is everything we've verified that ends between now and January 7, with the soonest deadline first. All times are UTC.
 
 ## Ends on December 30 and 31
 
@@ -41,7 +41,6 @@ A pile of free rewards disappears with the old year, and several of them only ne
 | OUTERPLANE | 1,500 Ether | [Code](/news/outerplane-chaos-rift-eased-1500-ether-coupon.html) `OUTERLETTER26DEC` | December 31, 14:59 |
 | Brown Dust 2 | 3 Draw Tickets | [Code](/hub/codes/brown-dust-2-codes.html) `2026BD2DEC` | December 31, 14:59 |
 | Wuthering Waves | 800 Astrite | Open your in-game mail | December 31, 15:59 |
-| Epic Games Store on mobile | Calico, the full game | [Claim it in the store app](/news/calico-free-epic-games-store-mobile-december-31.html) | December 31, 16:00 |
 
 The Wuthering Waves gift celebrates 120 million downloads and arrived on December 11, so it's easy to have missed under the 4.0 mail. You need Union Level 2 and the Mail feature. It's a separate gift from the 800 Astrite login event that starts on January 14, so you can have both.
 
@@ -59,6 +58,8 @@ If you only have five minutes, do that one first and then type in the codes. A c
 | NIKKE | At least 35 pulls | [Log in and check your mail](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html) every day | Arrive until January 3 |
 | NIKKE | 2 Recruit Vouchers | [Vote on two different days](/news/nikke-players-choice-voting-two-free-recruit-vouchers.html) | January 3, 14:59 |
 | Clash Royale | December's Pass Royale | [Claim it in the game](/news/clash-royale-free-pass-royale-december-claim-january-3.html) | January 3, 22:00 |
+| Solo Leveling:ARISE | 30 Custom Draw Tickets, 10 at a time | [Log in on December 31, January 2 and January 3](/news/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets.html) | Each day at 23:59 |
+| Epic Games Store on mobile | Mark of the Deep, the full game | [Claim it in the store app](/news/mark-of-the-deep-free-epic-games-store-mobile-january-7.html) | January 7, 16:00 |
 
 Clash Royale's gift works even if you already bought the pass, because you get to choose something else instead. NIKKE's vote needs two separate days, so January 2 is the last day you can start.
 

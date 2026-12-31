@@ -2404,3 +2404,17 @@ last-war-survival:
   checked: "2026-12-31"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/id6448786147" }
+
+mark-of-the-deep:
+  about: >-
+    Mark of the Deep is a pirate action adventure with Soulslike combat. You play Marcus "Rookie" Ramsey, explore a cursed
+    island from above, unlock new weapons and abilities and look for your missing crew.
+  rows:
+    - { k: "Developer", v: "Mad Mimic" }
+    - { k: "Released", v: "November 2026 on Android and iOS; January 24, 2025 on PC" }
+    - { k: "Price", v: "$19.99, one-time purchase" }
+    - { k: "Age rating", v: "PEGI 12" }
+    - { k: "Voices", v: "English, Portuguese (Brazil)" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "Epic Games Store", url: "https://store.epicgames.com/p/mark-of-the-deep-android-ddf622" }

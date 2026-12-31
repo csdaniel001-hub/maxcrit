@@ -2004,3 +2004,9 @@ last-war-survival:
   official: "https://apps.apple.com/us/app/id6448786147"
   appstore: "https://apps.apple.com/us/app/id6448786147"
   status: "Live"
+mark-of-the-deep:
+  name: "Mark of the Deep"
+  publisher: "Light Up Games"
+  official: "https://store.epicgames.com/p/mark-of-the-deep-android-ddf622"
+  status: "Live on the Epic Games Store"
+  noicon: true
