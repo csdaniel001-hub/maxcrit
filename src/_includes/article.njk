@@ -36,6 +36,7 @@ bodyClass: art
 <section class="bx" data-b="latest"><header><h2>Latest <em>news</em></h2><a href="{{ '/news.html' | rel }}">All news</a></header></section>
 {{ ad('bx') }}
 <section class="bx lb" data-b="banners" hidden><header><h2>Live <em>banners</em></h2><a href="{{ '/hub/banners.html' | rel }}">All banners</a></header></section>
+<section class="bx" data-b="rel" hidden><header><h2>Coming <em>soon</em></h2><a href="{{ '/releases.html' | rel }}">All dates</a></header></section>
 <section class="bx" data-b="free" hidden><header><h2>Codes <em>ending soon</em></h2><a href="{{ '/hub/codes.html' | rel }}">All codes</a></header></section></div>
 </aside></div></article>
 {% set more = (collections.hub if isHub else collections.news) | relatedStable(page.url, titles, genres, published_at, 4) %}

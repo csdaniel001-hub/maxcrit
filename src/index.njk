@@ -32,10 +32,10 @@ bodyClass: home
 {{ cards(feed, pre, 9, '', 'gzAll') }}
 <button type="button" class="btn mo" data-more="gzAll" data-step="9">Load more</button></section></div>
 {{ ad('ba') }}
-{# Next releases: src/_data/releases.yml, rd.js hides the days that have passed #}
-{% set nxt = releases | relDated | limit(8) %}{% if nxt.length > 2 %}<section class="pn rcs" aria-labelledby="h-rel">{{ sh('h-rel', 'Release', 'calendar', '/releases.html', 'Every date', 'New games on the way') }}
-<ol>{% for r in nxt %}<li data-day="{{ r.day }}"{% if loop.index > 5 %} class="x"{% endif %}>{{ rel(r, pre, 'mo') }}</li>{% endfor %}</ol></section>{% endif %}
-{% include "timers.njk" %}
+{# What starts and what ends: releases (src/_data/releases.yml) stand beside the event timers on wide screens and in a swipe row above them on phones. rd.js drops the days that have passed #}
+{% set nxt = releases | relDated | limit(12) %}<div class="evw{% if nxt.length < 3 %} one{% endif %}">{% if nxt.length > 2 %}<section class="pn rcs" aria-labelledby="h-rel">{{ sh('h-rel', 'Release', 'calendar', '/releases.html', 'All dates', 'New games on the way') }}
+<ol>{% for r in nxt %}<li data-day="{{ r.day }}"{% if loop.index > 8 %} class="x"{% endif %}>{{ rel(r, pre, 'mo') }}</li>{% endfor %}</ol></section>{% endif %}
+{% include "timers.njk" %}</div>
 {% include "codes.njk" %}
 {% include "timeline.njk" %}
 {{ ad('ba') }}
