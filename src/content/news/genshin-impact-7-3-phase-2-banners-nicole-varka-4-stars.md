@@ -19,11 +19,11 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/e6f4f31b769ea3
 image_source: "https://www.hoyolab.com/article/48001275"
 image_credit: "HoYoverse"
 image_alt: "Nicole and Varka in the official Genshin Impact Version 7.3 Phase II art"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/ece2ef24d8ec9009f7ac8773d68aa19d_8133929795143351274.jpeg", source: "https://www.hoyolab.com/article/48001187", credit: "HoYoverse", alt: "Angel's Reverie banner with Nicole, Prune, Thoma and Noelle", status: candidate }
-  - { src: "/assets/img/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/82c6942d3a6bea2b56a613a7c7485edf_870853423976853520.jpeg", source: "https://www.hoyolab.com/article/48001187", credit: "HoYoverse", alt: "The Northerly Wind's Song of Triumph banner with Varka, Prune, Thoma and Noelle", status: candidate }
-  - { src: "/assets/img/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars-fig3.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/ba75586159f90beb68972ef8b3d7d979_6550912156980926729.jpeg", source: "https://www.hoyolab.com/article/48001187", credit: "HoYoverse", alt: "Epitome Invocation banner with Angelos' Heptades, Gest of the Mighty Wolf and the boosted 4-star weapons", status: candidate }
+  - { src: "/assets/img/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars-fig1.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/ece2ef24d8ec9009f7ac8773d68aa19d_8133929795143351274.jpeg", source: "https://www.hoyolab.com/article/48001187", credit: "HoYoverse", alt: "Angel's Reverie banner with Nicole, Prune, Thoma and Noelle", status: approved }
+  - { src: "/assets/img/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars-fig2.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/82c6942d3a6bea2b56a613a7c7485edf_870853423976853520.jpeg", source: "https://www.hoyolab.com/article/48001187", credit: "HoYoverse", alt: "The Northerly Wind's Song of Triumph banner with Varka, Prune, Thoma and Noelle", status: approved }
+  - { src: "/assets/img/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars-fig3.jpg", url: "https://upload-os-bbs.hoyolab.com/upload/2026/12/30/0/ba75586159f90beb68972ef8b3d7d979_6550912156980926729.jpeg", source: "https://www.hoyolab.com/article/48001187", credit: "HoYoverse", alt: "Epitome Invocation banner with Angelos' Heptades, Gest of the Mighty Wolf and the boosted 4-star weapons", status: approved }
 tldr:
   - "Nicole and Varka are back from <b>January 5 at 18:00</b> to January 26 at 14:59, server time."
   - "Prune, Thoma and Noelle are the boosted 4-stars on both banners."
