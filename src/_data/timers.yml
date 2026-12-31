@@ -208,3 +208,6 @@
 - { label: "NIKKE: FAIRY TALE'S END event and shop close", game: nikke, ends: "2027-01-20T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
 - { label: "NIKKE: Raid Rush ends", game: nikke, ends: "2027-01-27T19:59:59Z", url: "/hub/events/nikke-events.html", kind: event }
 - { label: "NIKKE: COZY ROZY X-MAS login event ends", game: nikke, ends: "2027-01-04T19:59:59Z", url: "/hub/events/nikke-events.html", kind: claim }
+- { label: "Solo Leveling:ARISE: today's 10 Custom Draw Tickets", game: solo-leveling-arise, ends: "2026-12-31T23:59:00Z", url: "/news/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets.html", kind: claim }
+- { label: "Solo Leveling:ARISE: New Year check-in ends", game: solo-leveling-arise, ends: "2027-01-04T23:59:00Z", url: "/news/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets.html", kind: claim }
+- { label: "Solo Leveling:ARISE: Dungeon Clear Challenge ends", game: solo-leveling-arise, ends: "2027-01-07T00:00:00Z", url: "/news/solo-leveling-arise-new-year-check-in-30-custom-draw-tickets.html", kind: event }

@@ -13,7 +13,7 @@
 - Code SatoruGojo and the Gojo banner end date: only reposts found.
 - Trickcal CUCUMBER5000: reproduced announcement only; check the official channel.
 - RAID GETDEMYTHA26: Mira marks it as secondary-source only.
-- Solo Leveling: ARISE seven events, 7DS Grand Cross December 30 patch: notices to be read in the browser.
+- 7DS Grand Cross December 30 patch: notice to be read in the browser. (Solo Leveling: ARISE published December 31.)
 
 ## Next, not started
 - Sensor Tower 2026 winners and losers: published December 31.
