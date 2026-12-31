@@ -19,10 +19,10 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d0/23/ae
 image_source: "https://apps.apple.com/cn/app/id6746104931"
 image_credit: "JUMP / Shueisha, Five Cross"
 image_alt: "Luffy, Goku, Naruto and dozens of other Shonen Jump heroes in the game's launch art"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/shonen-jump-3v3-brawler-china-launch-goku-luffy-naruto-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/08/81/f40881ac-ab37-0f20-fd33-7cd837157f1f/2.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6746104931", credit: "JUMP / Shueisha, Five Cross", alt: "Top-down battle with a health bar and energy attack next to Goku", status: candidate }
-  - { src: "/assets/img/shonen-jump-3v3-brawler-china-launch-goku-luffy-naruto-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/0e/07/110e076d-2302-1fa9-21d5-6e17d7a7f414/6.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6746104931", credit: "JUMP / Shueisha, Five Cross", alt: "Top-down snow arena next to Mash Burnedead and Andy", status: candidate }
+  - { src: "/assets/img/shonen-jump-3v3-brawler-china-launch-goku-luffy-naruto-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f4/08/81/f40881ac-ab37-0f20-fd33-7cd837157f1f/2.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6746104931", credit: "JUMP / Shueisha, Five Cross", alt: "Top-down battle with a health bar and energy attack next to Goku", status: approved }
+  - { src: "/assets/img/shonen-jump-3v3-brawler-china-launch-goku-luffy-naruto-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/11/0e/07/110e076d-2302-1fa9-21d5-6e17d7a7f414/6.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6746104931", credit: "JUMP / Shueisha, Five Cross", alt: "Top-down snow arena next to Mash Burnedead and Andy", status: approved }
 tldr:
   - "漫画群星：大集结 launched in mainland China on <b>December 31</b> for iOS and Android."
   - "Heroes from nine Weekly Shonen Jump series fight in 3v3 matches of about three minutes."

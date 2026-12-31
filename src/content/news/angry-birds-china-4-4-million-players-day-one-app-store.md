@@ -19,10 +19,10 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4e/ae/44
 image_source: "https://apps.apple.com/cn/app/id6780719132"
 image_credit: "Rovio Entertainment / Kingsoft Shiyou"
 image_alt: "Red, Chuck, Bomb, Matilda, Silver, Terence and the Blues in the new Angry Birds game for China"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/angry-birds-china-4-4-million-players-day-one-app-store-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/cb/11/33cb1120-655e-533f-3301-cad33afd6111/5.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6780719132", credit: "Rovio Entertainment / Kingsoft Shiyou", alt: "Red flying from the slingshot toward two pig towers on floating islands", status: candidate }
-  - { src: "/assets/img/angry-birds-china-4-4-million-players-day-one-app-store-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/30/66/363066bd-f70b-a588-41c8-051938ec58c2/3.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6780719132", credit: "Rovio Entertainment / Kingsoft Shiyou", alt: "Two players' scores compared at the top of the screen while pig towers collapse", status: candidate }
+  - { src: "/assets/img/angry-birds-china-4-4-million-players-day-one-app-store-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/33/cb/11/33cb1120-655e-533f-3301-cad33afd6111/5.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6780719132", credit: "Rovio Entertainment / Kingsoft Shiyou", alt: "Red flying from the slingshot toward two pig towers on floating islands", status: approved }
+  - { src: "/assets/img/angry-birds-china-4-4-million-players-day-one-app-store-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/30/66/363066bd-f70b-a588-41c8-051938ec58c2/3.jpg/2796x2796bb.jpg", source: "https://apps.apple.com/cn/app/id6780719132", credit: "Rovio Entertainment / Kingsoft Shiyou", alt: "Two players' scores compared at the top of the screen while pig towers collapse", status: approved }
 tldr:
   - "The new Angry Birds game in China drew 4.4 million users in its first <b>24 hours</b>."
   - "It's number one among free iPhone games there, one place above Honor of Kings."

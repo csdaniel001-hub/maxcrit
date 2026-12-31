@@ -17,10 +17,10 @@ image_url: "https://play-lh.googleusercontent.com/pcsb/AEecphYG7oCwk74rwgNAvuetO
 image_source: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty"
 image_credit: "HypeHype"
 image_alt: "Four Badland Party characters flying past a glowing blue orb"
-image_status: "candidate"
+image_status: "approved"
 figures:
-  - { src: "/assets/img/badland-party-multiplayer-ios-android-free-crossplay-fig1.jpg", url: "https://play-lh.googleusercontent.com/pcsb/AEecphauoJOZuj6nyWLe_EuWhJ4JPQxBXvbccQz8T96ZAUd6vNHTUQsfeua7ixUWccGd3tdHRlFhveJn0H-ItzEUcc_QTmMQEyya=w2560", source: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty", credit: "HypeHype", alt: "A swarm of pink clones flying past a flame trap in a red cave", status: candidate }
-  - { src: "/assets/img/badland-party-multiplayer-ios-android-free-crossplay-fig2.jpg", url: "https://play-lh.googleusercontent.com/pcsb/AEecphYf2VU90Zlsn16sliOqJtzNG5Z0-LNLp5yD9OvNB-q0H28E6AJHzvPIpvk1_DfvWtePC3hU8tjSyTCerMA5a-QG8gZRlE0=w2560", source: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty", credit: "HypeHype", alt: "Two characters flying through a green forest full of spinning saw blades", status: candidate }
+  - { src: "/assets/img/badland-party-multiplayer-ios-android-free-crossplay-fig1.jpg", url: "https://play-lh.googleusercontent.com/pcsb/AEecphauoJOZuj6nyWLe_EuWhJ4JPQxBXvbccQz8T96ZAUd6vNHTUQsfeua7ixUWccGd3tdHRlFhveJn0H-ItzEUcc_QTmMQEyya=w2560", source: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty", credit: "HypeHype", alt: "A swarm of pink clones flying past a flame trap in a red cave", status: approved }
+  - { src: "/assets/img/badland-party-multiplayer-ios-android-free-crossplay-fig2.jpg", url: "https://play-lh.googleusercontent.com/pcsb/AEecphYf2VU90Zlsn16sliOqJtzNG5Z0-LNLp5yD9OvNB-q0H28E6AJHzvPIpvk1_DfvWtePC3hU8tjSyTCerMA5a-QG8gZRlE0=w2560", source: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty", credit: "HypeHype", alt: "Two characters flying through a green forest full of spinning saw blades", status: approved }
 tldr:
   - "BADLAND Party Multiplayer is free on <b>iOS and Android</b>."
   - "You can play alone, on one screen with a friend or online with a six-digit room code."
