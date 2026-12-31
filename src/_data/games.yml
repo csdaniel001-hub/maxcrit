@@ -1991,3 +1991,16 @@ mr-crab:
   appstore: "https://apps.apple.com/us/app/mr-crab/id599515468"
   googleplay: "https://play.google.com/store/apps/details?id=se.illusionlabs.mrcrab"
   status: "Live"
+gossip-harbor:
+  name: "Gossip Harbor"
+  publisher: "Microfun"
+  official: "https://www.microfun.com/indexEN.html"
+  appstore: "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294"
+  googleplay: "https://play.google.com/store/apps/details?id=com.mergegames.gossipharbor"
+  status: "Live"
+last-war-survival:
+  name: "Last War: Survival"
+  publisher: "FUNFLY"
+  official: "https://apps.apple.com/us/app/id6448786147"
+  appstore: "https://apps.apple.com/us/app/id6448786147"
+  status: "Live"

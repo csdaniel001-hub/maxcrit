@@ -2378,3 +2378,29 @@ mr-crab:
   sources:
     - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=se.illusionlabs.mrcrab" }
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/mr-crab/id599515468" }
+
+gossip-harbor:
+  about: >-
+    Gossip Harbor is a merge puzzle game with a running story. You combine items to cook dishes for customers, rebuild
+    Quinn Castillo's restaurant on Brimwave Island and find out who is trying to ruin her life.
+  rows:
+    - { k: "Developer", v: "Microfun" }
+    - { k: "Released", v: "June 2, 2022 on iOS" }
+    - { k: "Price", v: "Free to download, with in-app purchases" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294" }
+
+last-war-survival:
+  about: >-
+    Last War: Survival is a strategy game set in a zombie apocalypse. You dodge and shoot your way through short lane
+    battles, build up a base and fight over a shared world map together with other players.
+  rows:
+    - { k: "Publisher", v: "FUNFLY" }
+    - { k: "Released", v: "August 2, 2023 on iOS" }
+    - { k: "Price", v: "Free to download, with in-app purchases" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/id6448786147" }

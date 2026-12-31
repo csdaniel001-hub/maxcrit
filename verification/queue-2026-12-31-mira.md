@@ -16,7 +16,7 @@
 - Solo Leveling: ARISE seven events, 7DS Grand Cross December 30 patch: notices to be read in the browser.
 
 ## Next, not started
-- Sensor Tower 2026 winners and losers: source read (4Gamer). Different data set from our AppMagic ranking; write as risers and fallers.
+- Sensor Tower 2026 winners and losers: published December 31.
 - January 2027 releases: extend the release calendar rather than a second list.
 - Granblue Fantasy New Year Makara: official English names needed.
 - Black Desert Mobile New Year events; Heaven Burns Red JP, Monster Strike Thirteen, Princess Connect Labyrista: Japan banners, one roundup.
