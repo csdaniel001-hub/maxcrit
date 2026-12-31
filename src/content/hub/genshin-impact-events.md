@@ -16,6 +16,8 @@ platforms:
 titles:
 - genshin-impact
 sources:
+- title: 'HoYoverse: Version 7.3 Events Preview, Phase II'
+  url: https://www.hoyolab.com/article/48001275
 - title: 'HoYoverse: "The World She Loves" Version 7.3 Events Preview, Phase I'
   url: https://genshin.hoyoverse.com/en/news/detail/168316
   primary: true
@@ -43,7 +45,7 @@ image_status: "candidate"
 
 Version 7.3 saves its best event for New Year's Eve. The Wind's Refrain, the Flower's Name opens on December 31 at 10:00 server time, and it's the biggest single pile of event Primogems in the version, with a free 4-star claymore on top.
 
-If you also play on PC, there's one thing to do today. Accept the Genshin quest in Discord's desktop app, play for 15 minutes with Discord open, and you get a code for 20 Primogems, 20,000 Mora, five Mystic Enhancement Ore and three Hero's Wit. It ends on December 30 at 15:59 UTC, and there are 900,000 codes in total. A code you've already received works until January 26.
+The Discord quest for PC players ended on December 30. If you finished it, redeem your code by January 26 for 20 Primogems, 20,000 Mora, five Mystic Enhancement Ore and three Hero's Wit.
 
 Dates are in server time unless the table says otherwise. The Asia server reaches each deadline first and America last, about 13 hours later.
 
@@ -51,14 +53,13 @@ Dates are in server time unless the table says otherwise. The Asia server reache
 
 | Event | Starts | Ends | Main rewards |
 |---|---|---|---|
-| Discord Quest (PC) | December 16, 12:00 (UTC+8) | December 30, 23:59 (UTC+8) | 20 Primogems, 20,000 Mora |
 | New Year's Blessings From the Land of Snow | December 28, 11:00 (UTC+8) | January 4, 23:59 (UTC+8) | A code for Mora, Hero's Wit and food |
 | Stygian Onslaught | December 23, 10:00 | January 26, 03:59 | 450 Primogems |
 | The Wind's Refrain, the Flower's Name | December 31, 10:00 | January 18, 03:59 | 920 Primogems, Blazing Lionfang, Crown of Insight |
 | Imaginarium Theater, new season | January 1 | Monthly | Monthly Primogems |
-| Strategic Planning: Insightful Inquiry | January 8 | January 18 | 420 Primogems |
+| Strategic Planning: Insightful Inquiry | January 8, 10:00 | January 18, 03:59 | 420 Primogems |
 | Spiral Abyss, new season | January 16 | Monthly | Abyss rewards |
-| Overflowing Favor | January 18 | January 25 | Double Artifact Domain rewards |
+| Overflowing Favor | January 18, 04:00 | January 25, 03:59 | Double Artifact Domain rewards, three times a day |
 | Archon Quest bonus: The World She Loves | Live | January 26, 14:59 | 620 Primogems |
 | Where Kristall Roots Run Deep | Live | January 26, 14:59 | 400 Primogems |
 

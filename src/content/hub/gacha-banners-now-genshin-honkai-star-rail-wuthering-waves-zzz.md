@@ -46,7 +46,7 @@ Two crossover characters are free this month, and that changes who is worth pull
 
 ## Genshin Impact 7.3
 
-Anastasya (Cryo, Bow) and Danica (Electro, Claymore) are both new and built to share a team. If neither appeals, Nicole and Varka rerun when these two leave on January 5. The [Genshin Impact banners page](/hub/banners/genshin-impact-banners.html) has a countdown for each server.
+Anastasya (Cryo, Bow) and Danica (Electro, Claymore) are both new and built to share a team. If neither appeals, [Nicole and Varka rerun](/news/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars.html) when these two leave on January 5, with Prune, Thoma and Noelle as the boosted 4-stars. The [Genshin Impact banners page](/hub/banners/genshin-impact-banners.html) has a countdown for each server.
 
 ## Honkai: Star Rail 4.8
 

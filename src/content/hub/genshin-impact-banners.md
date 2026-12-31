@@ -19,6 +19,8 @@ topics:
 tier: 3
 review_by: '2027-01-05'
 sources:
+- title: Version 7.3 Event Wishes Notice - Phase II
+  url: https://www.hoyolab.com/article/48001187
 - title: Version 7.3 Event Wishes Notice - Phase I
   url: https://www.hoyolab.com/article/47788145
   primary: true
@@ -78,7 +80,7 @@ image_status: "approved"
 
 ## Next Genshin Impact banners
 
-Nicole and Varka are next. Their reruns start once Anastasya and Danica leave on January 5 at 17:59 server time. HoYoverse hasn't posted the wish notice for that phase yet, so the boosted 4-stars and weapons are still open.
+Nicole and Varka are next. Their reruns start on January 5 at 18:00 server time, one minute after Anastasya and Danica leave, and run until January 26 at 14:59. Prune, Thoma and Noelle are the boosted 4-stars, and Angelos' Heptades and Gest of the Mighty Wolf lead the weapon banner. Our [Phase II story](/news/genshin-impact-7-3-phase-2-banners-nicole-varka-4-stars.html) has the start times for each server.
 
 Below you can check the countdown for your server, every banner since Luna IV and who has waited longest for a rerun.
 
