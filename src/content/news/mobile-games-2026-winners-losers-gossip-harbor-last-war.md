@@ -21,9 +21,9 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/78/da/e7
 image_source: "https://apps.apple.com/us/app/gossip-harbor-merge-story/id1623318294"
 image_credit: "Microfun"
 image_alt: "Gossip Harbor Christmas art with Quinn next to a decorated tree"
-image_status: candidate
+image_status: approved
 figures:
-  - { src: "/assets/img/mobile-games-2026-winners-losers-gossip-harbor-last-war-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/22/4a/c0224aef-baed-fbc6-e5f5-c072180494bc/88878201-82ea-4feb-b435-db84897a3c29_5.jpg/2700x2700bb.jpg", source: "https://apps.apple.com/us/app/id6448786147", credit: "FUNFLY", alt: "Base building in Last War: Survival, with a tower being upgraded", status: candidate }
+  - { src: "/assets/img/mobile-games-2026-winners-losers-gossip-harbor-last-war-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c0/22/4a/c0224aef-baed-fbc6-e5f5-c072180494bc/88878201-82ea-4feb-b435-db84897a3c29_5.jpg/2700x2700bb.jpg", source: "https://apps.apple.com/us/app/id6448786147", credit: "FUNFLY", alt: "Base building in Last War: Survival, with a tower being upgraded", status: approved }
 tldr:
   - "<b>Gossip Harbor</b> went from 11th to 2nd with 85% more revenue."
   - "<b>Last War: Survival</b> dropped from 1st to 7th and lost 43%."
