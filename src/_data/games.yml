@@ -1808,8 +1808,8 @@ angry-birds-classic-returns:
   name: "愤怒的小鸟：经典归来 (Angry Birds, China)"
   publisher: "Rovio / Kingsoft Shiyou"
   official: "https://www.taptap.cn/app/35"
-  status: "Launches in mainland China on December 30, 2026"
-  noicon: true
+  appstore: "https://apps.apple.com/cn/app/id6780719132"
+  status: "Live in mainland China since December 30, 2026"
 torchlight-infinite:
   name: "Torchlight: Infinite"
   publisher: "XD"
@@ -1952,3 +1952,16 @@ palworld-online:
   appstore: "https://apps.apple.com/kr/app/id6749035823"
   googleplay: "https://play.google.com/store/apps/details?id=com.game.pwm"
   status: "Pre-registration open in South Korea; App Store date February 26, 2027"
+jump-assemble-china:
+  name: "漫画群星：大集结 (Shonen Jump, China)"
+  publisher: "Five Cross China"
+  official: "https://www.taptap.cn/app/358933"
+  appstore: "https://apps.apple.com/cn/app/id6746104931"
+  status: "Live in mainland China since December 31, 2026"
+badland-party:
+  name: "BADLAND Party Multiplayer"
+  publisher: "HypeHype"
+  official: "https://apps.apple.com/us/app/badland-party-multiplayer/id6851832765"
+  appstore: "https://apps.apple.com/us/app/badland-party-multiplayer/id6851832765"
+  googleplay: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty"
+  status: "Live on iOS and Android since December 29, 2026"

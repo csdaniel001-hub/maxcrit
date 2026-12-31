@@ -2291,3 +2291,30 @@ palworld-online:
   sources:
     - { title: "App Store listing (South Korea)", url: "https://apps.apple.com/kr/app/id6749035823" }
     - { title: "Garena announcement", url: "https://www.garena.sg/news/7UPUTA" }
+
+jump-assemble-china:
+  about: >-
+    漫画群星：大集结 is an officially licensed Weekly Shonen Jump brawler for mainland China. Heroes from nine manga series, including Dragon Ball, One Piece and Naruto, fight in 3v3 matches of about three minutes, with free-for-all, 1v1 and objective modes alongside.
+  rows:
+    - { k: "Publisher", v: "Five Cross China" }
+    - { k: "Released", v: "December 31, 2026, in mainland China" }
+    - { k: "Price", v: "Free to download" }
+    - { k: "Text languages", v: "Chinese" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing (China)", url: "https://apps.apple.com/cn/app/id6746104931" }
+    - { title: "TapTap page", url: "https://www.taptap.cn/app/358933" }
+
+badland-party:
+  about: >-
+    BADLAND Party Multiplayer is HypeHype's side-scrolling flying game, first released on Apple Arcade and now free on iOS and Android. You hold to fly and let go to drop through a forest full of traps, alone, with a friend on one screen or in a private online room.
+  rows:
+    - { k: "Developer and publisher", v: "HypeHype (formerly Frogmind)" }
+    - { k: "Released", v: "December 29, 2026, on the App Store" }
+    - { k: "Price", v: "Free with ads; one-time Premium purchase" }
+    - { k: "Online play", v: "iOS and Android together, with a Frogmind ID" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/badland-party-multiplayer/id6851832765" }
+    - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.frogmind.badlandparty" }
