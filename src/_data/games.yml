@@ -2010,3 +2010,17 @@ mark-of-the-deep:
   official: "https://store.epicgames.com/p/mark-of-the-deep-android-ddf622"
   status: "Live on the Epic Games Store"
   noicon: true
+fate-grand-order:
+  name: "Fate/Grand Order"
+  publisher: "Aniplex"
+  official: "https://fate-go.us/"
+  appstore: "https://apps.apple.com/us/app/fate-grand-order-english/id1183802626"
+  googleplay: "https://play.google.com/store/apps/details?id=com.aniplex.fategrandorder.en"
+  status: "Live"
+block-blast-lite:
+  name: "Block Blast Lite"
+  publisher: "Hungry Studio"
+  official: "https://apps.apple.com/us/app/block-blast-lite/id6839875988"
+  appstore: "https://apps.apple.com/us/app/block-blast-lite/id6839875988"
+  googleplay: "https://play.google.com/store/apps/details?id=com.blockblast.lite"
+  status: "Live"

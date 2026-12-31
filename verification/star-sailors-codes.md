@@ -8,3 +8,4 @@ Mira package 2026-12-07, rewritten by Claude.
 Image: official gallery art from starsailors.com2us.com, 1920x1080, Com2uS Holdings.
 
 - Image approved by Daniel in chat, 2026-12-06T23:33:33Z.
+- 2026-12-31: WELCOME2027 added from the official X post 2138198508910137714 (until January 31, 14:59 UTC). SAILORSUPDATE1209 removed from the active table, it ended December 31.

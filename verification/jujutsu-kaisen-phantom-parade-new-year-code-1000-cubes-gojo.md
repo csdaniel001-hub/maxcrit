@@ -6,3 +6,4 @@
 - Gojo [Dominion Over Space]: Google Play event listing.
 - HELD: code SatoruGojo and the Gojo banner end date. Mira's source is a repost; no official post found. Mira's February 15 end date conflicts with another report (February 8), so the article gives no end date for his banner.
 - Follow-up: codes 2 and 3 on January 1 and 2.
+- Added later on 2026-12-31: SatoruGojo (10 tickets, until February 8, 05:59 UTC) and 10 login tickets from the official X post 2138538145981599757; Gojo banner end February 15, 05:59 UTC from the official YouTube video wZkgLybAZDE.

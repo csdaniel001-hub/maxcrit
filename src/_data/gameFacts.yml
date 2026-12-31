@@ -2418,3 +2418,33 @@ mark-of-the-deep:
   checked: "2026-12-31"
   sources:
     - { title: "Epic Games Store", url: "https://store.epicgames.com/p/mark-of-the-deep-android-ddf622" }
+
+fate-grand-order:
+  about: >-
+    Fate/Grand Order is a turn-based RPG with a very long story, set in TYPE-MOON's Fate universe. You summon heroes from
+    history and legend, called Servants, and fight with Quick, Arts and Buster cards. The Japanese and English versions
+    are separate games with their own calendars.
+  rows:
+    - { k: "Publisher", v: "Aniplex" }
+    - { k: "Combat", v: "Turn-based, with command cards" }
+    - { k: "Price", v: "Free to download, with in-app purchases" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+    - { k: "Text languages", v: "English version: English. Japanese version: Japanese" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing (English version)", url: "https://apps.apple.com/us/app/fate-grand-order-english/id1183802626" }
+
+block-blast-lite:
+  about: >-
+    Block Blast Lite is the small official version of Block Blast. You drag blocks onto an 8x8 board, clear full rows and
+    columns, and play for a high score with no timer.
+  rows:
+    - { k: "Developer", v: "Hungry Studio" }
+    - { k: "Released", v: "September 2026 on Android, December 2026 on iOS" }
+    - { k: "Price", v: "Free, with ads" }
+    - { k: "Size", v: "68.3 MB on iPhone" }
+    - { k: "Age rating", v: "12+ on the App Store" }
+  checked: "2026-12-31"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/block-blast-lite/id6839875988" }
+    - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.blockblast.lite" }

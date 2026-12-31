@@ -13,6 +13,8 @@ sources:
   - { title: "Jujutsu Kaisen Phantom Parade on X: 2nd Anniversary Gacha Phase 1 Ticket Gift (December 24, 2026)", url: "https://x.com/JJKPP_GL/status/2136054257401106792" }
   - { title: "Jujutsu Kaisen Phantom Parade on X: January Wishlist (December 31, 2026)", url: "https://x.com/JJKPP_GL/status/2138568344726917603" }
   - { title: "Jujutsu Kaisen Phantom Parade on X: Limited-Time Character Featured Gacha Phase 4 (December 31, 2026)", url: "https://x.com/JJKPP_GL/status/2138560819415675311" }
+  - { title: "Jujutsu Kaisen Phantom Parade on X: Satoru Gojo ticket gift and code (December 31, 2026)", url: "https://x.com/JJKPP_GL/status/2138538145981599757" }
+  - { title: "Jujutsu Kaisen Phantom Parade on YouTube: Satoru Gojo banner dates", url: "https://www.youtube.com/watch?v=wZkgLybAZDE" }
   - { title: "Google Play: Jujutsu Kaisen Phantom Parade", url: "https://play.google.com/store/apps/details?id=com.bilibilihk.jujutsuphanparagp" }
 published_at: "2026-12-31T14:15:36Z"
 image: "/assets/img/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo.jpg"
@@ -26,7 +28,7 @@ figures:
 tldr:
   - "<b>JJKPPNYE26</b> gives 1,000 Cubes and an AP Supplementary Pack."
   - "Two more New Year codes are due by January 2."
-  - "<b>YujiANDMegumi</b> gives 10 featured tickets until February 8, 05:59 UTC."
+  - "<b>YujiANDMegumi and SatoruGojo</b> give 10 featured tickets each until February 8, 05:59 UTC."
   - "Your January Wishlist counts login days only after you pick a reward."
 ---
 
@@ -38,6 +40,7 @@ Jujutsu Kaisen Phantom Parade is ending 2026 with a generous code: 1,000 Cubes, 
 |---|---|---|
 | JJKPPNYE26 | 1,000 Cubes, 1 AP Supplementary Pack | December 31, 2027, 14:59 UTC |
 | YujiANDMegumi | 10 Featured Gacha Tickets for [Concerted Onslaught] Yuji Itadori & Megumi Fushiguro | February 8, 05:59 UTC |
+| SatoruGojo | 10 Featured Gacha Tickets for [Dominion Over Space] Satoru Gojo | February 8, 05:59 UTC |
 
 To redeem them, open Menu from the home screen, choose Serial Code and type the code in.
 
@@ -47,7 +50,7 @@ The Yuji and Megumi code is only half of that gift. Log in regularly until Febru
 
 ## Gojo is here as well
 
-The second anniversary event has a new SSR version of Satoru Gojo too, [Dominion Over Space], and he's available now. If he's the one you want, keep the 1,000 Cubes for now and use the free tickets on Yuji and Megumi, since those only work on their banner.
+The second anniversary event has a new SSR version of Satoru Gojo too, [Dominion Over Space], and he's on his banner until February 15 at 05:59 UTC. You get 20 tickets for it for free: 10 for logging in and 10 from the code SatoruGojo, both by February 8 at 05:59 UTC. Use those first and keep the 1,000 Cubes until you see what the tickets bring.
 
 Three characters from Jujutsu Kaisen 0 are back. Yuta Okkotsu [Lend Me Your Power], Miguel "Hindering the Foe" and Suguru Geto [This Is Justice] have raised rates until February 8 at 05:59 UTC.
 

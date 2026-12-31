@@ -214,3 +214,8 @@
 - { label: "Mark of the Deep free on Epic Games Store mobile", game: mark-of-the-deep, ends: "2027-01-07T16:00:00Z", url: "/news/mark-of-the-deep-free-epic-games-store-mobile-january-7.html", kind: claim }
 - { label: "MARVEL Future Fight: First Family Deluxe 20% off ends", game: marvel-future-fight, ends: "2027-01-19T14:59:00Z", url: "/hub/guides/marvel-future-fight-how-to-unlock-doctor-doom.html", kind: event }
 - { label: "MARVEL Future Fight code EXCELLENTVICTOR (300 Crystals)", game: marvel-future-fight, ends: "2027-01-26T14:59:00Z", url: "/hub/guides/marvel-future-fight-how-to-unlock-doctor-doom.html", kind: code }
+- { label: "FGO Japan: 30 free Saint Quartz login ends", game: fate-grand-order, ends: "2027-01-03T18:59:00Z", url: "/news/fate-grand-order-japan-new-year-2027-unsummoned-5-star-lucky-bag.html", note: "Japanese version", kind: claim }
+- { label: "FGO Japan: New Year lucky bags end", game: fate-grand-order, ends: "2027-01-15T03:59:00Z", url: "/news/fate-grand-order-japan-new-year-2027-unsummoned-5-star-lucky-bag.html", note: "Japanese version", kind: event }
+- { label: "Star Sailors code WELCOME2027", game: star-sailors, ends: "2027-01-31T14:59:00Z", url: "/hub/codes/star-sailors-codes.html", kind: code }
+- { label: "JJK Phantom Parade: code SatoruGojo (10 tickets)", game: jujutsu-kaisen-phantom-parade, ends: "2027-02-08T05:59:00Z", url: "/news/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo.html", kind: code }
+- { label: "JJK Phantom Parade: Satoru Gojo banner ends", game: jujutsu-kaisen-phantom-parade, ends: "2027-02-15T05:59:00Z", url: "/news/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo.html", kind: banner }
