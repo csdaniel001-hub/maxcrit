@@ -1,10 +1,10 @@
-# "Games to try" slider on the homepage: only games people can play today (Daniel, 2026-12-29). Art in src/assets/img/slider/<game>-1900|-800|-120|-face.webp.
+# "Games to try" slider on the homepage: only games people can play today (Daniel, 2026-12-29). Art in src/assets/img/slider/<game>-1900|-800|-120|-face.webp. New pictures approved by Daniel in chat, 2027-01-01 00:51.
 # x: how far the art sits to the right on wide screens (%), pos: object-position. Platforms: only what the official source confirms.
-# Art sources: Silver Palace (our approved cover, Elementa); the others are Steam library art from the publishers' own store pages:
-# Warframe 230410 (Digital Extremes), REPLACED 1663850 (Sad Cat Studios / Atari), Persona5: The Phantom X 3061570 (SEGA / ATLUS), MY HERO ULTRA RUMBLE 1607250 (Bandai Namco), Where Winds Meet 3564740 (NetEase).
+# Art sources: Silver Palace (our approved cover, Elementa); the others are art from the publishers' own Steam store pages:
+# Wuthering Waves 3513350 (Kuro Games), Zenless Zone Zero 4162040 (HoYoverse), Dispatch 2592160, screenshot (AdHoc Studio), Persona5: The Phantom X 3061570 (SEGA / ATLUS). NIKKE: App Store key art (Shift Up / Level Infinite).
 - { game: silver-palace, name: "Silver Palace", why: "Play a once-famous detective in the fairy-tale city of Silvernia.", genre: "Detective RPG", phone: "iOS, Android", when: "Out since December 14", x: 15, pos: "50% 12%" }
-- { game: replaced, name: "REPLACED", why: "A cyberpunk action platformer in moody pixel art. Best with headphones on.", genre: "Action platformer", phone: "Android", pc: true, when: "Out now", x: 8, pos: "72% 30%" }
+- { game: wuthering-waves, name: "Wuthering Waves", why: "Run up walls, swing across cliffs and win fights with a well-timed dodge.", genre: "Open-world RPG", phone: "Mobile", pc: true, console: "PS5", when: "Out now", x: 0, pos: "67% 40%" }
+- { game: dispatch, name: "Dispatch", why: "Boss a team of ex-villains around from your desk. The first four episodes are free.", genre: "Superhero comedy", phone: "iOS, Android", pc: true, when: "Out now", x: 18, pos: "50% 12%" }
+- { game: zenless-zone-zero, name: "Zenless Zone Zero", why: "Run a video store and sneak off to fight monsters as a side job.", genre: "Action RPG", phone: "Mobile", pc: true, console: "PS5", when: "Out now", x: 0, pos: "66% 40%" }
 - { game: persona-5-the-phantom-x, name: "Persona5: The Phantom X", why: "Student by day, Phantom Thief after school, with a new hero in the lead.", genre: "Turn-based RPG", phone: "iOS, Android", pc: true, when: "Out now", x: 22, pos: "30% 30%" }
-- { game: warframe, name: "Warframe", why: "Wear a bio-metal suit with its own powers and fight across the solar system.", genre: "Action shooter", phone: "iOS, Android", pc: true, when: "Out now", x: 14, pos: "50% 30%" }
-- { game: my-hero-ultra-rumble-mobile, name: "My Hero Ultra Rumble Mobile", why: "A 24-player battle royale with the My Hero Academia cast, now on your phone.", genre: "Battle royale", phone: "iOS, Android", when: "Out since December 4", x: 18, pos: "76% 30%" }
-- { game: where-winds-meet, name: "Where Winds Meet", why: "Go from village wanderer to sword master in an open world set in ancient China.", genre: "Open-world RPG", phone: "Mobile", pc: true, console: "PS5", when: "Out now", x: 10, pos: "56% 40%" }
+- { game: nikke, name: "NIKKE", why: "Aim and take cover with one thumb while your squad of Nikkes fights to win back Earth.", genre: "Shooter RPG", phone: "iOS, Android", pc: true, when: "Out now", x: 7, pos: "78% 11%" }
