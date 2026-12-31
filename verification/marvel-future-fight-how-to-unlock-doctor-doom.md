@@ -12,3 +12,4 @@ Why: Search Console shows our War of Kings Epic Quest guide as the site's top pa
 - Advice (ticket for Victorious, buy the uniform last) is our judgment; ThanosVibs also names Victorious as the hero for tickets.
 - Originality: ThanosVibs walks through 55 stages; this page is about the January offers and the order of spending.
 - Images: cover from the official trailer (masked character, no actor face), two crops of official pictures. Candidates until Daniel approves.
+- Pictures approved by Daniel in chat, 2026-12-31 21:31 ("pk", read as ok, to a direct question).

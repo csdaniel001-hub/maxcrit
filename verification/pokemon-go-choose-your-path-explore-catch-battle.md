@@ -11,3 +11,4 @@ Why: Google Trends rising queries this week include "pokemon go choose a path" a
 - Originality: the two fan pages list tasks; this page leads with the choice, the preparation and the daily-version comparison.
 - RECHECK on January 12 when the new week opens.
 - Image: official artwork, candidate until Daniel approves.
+- Pictures approved by Daniel in chat, 2026-12-31 21:31 ("pk", read as ok, to a direct question).

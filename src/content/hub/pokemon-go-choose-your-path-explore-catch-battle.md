@@ -25,7 +25,7 @@ image_url: "https://lh3.googleusercontent.com/FxWwk2TaiBOgUxK6N306DVGMjaVykMUeRb
 image_source: "https://pokemongo.com/news/choose-your-path-daydream-destinations-2026"
 image_credit: "Niantic / The Pokémon Company"
 image_alt: "Three path cards for Explore, Catch and Battle on the official Choose Your Path artwork"
-image_status: "candidate"
+image_status: approved
 ---
 
 Take Catch if you're not sure. Its tasks are the kind you finish without planning, and all three paths end with the same reward, so there's nothing to lose by picking the easy one.

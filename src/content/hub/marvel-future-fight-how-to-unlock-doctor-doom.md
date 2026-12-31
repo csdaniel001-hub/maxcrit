@@ -24,14 +24,14 @@ tldr:
   - "Two free events give Tier-2 Mega Advancement Tickets. Save one for Victorious, because she takes the longest to farm."
 published_at: '2026-12-31T20:23:32Z'
 figures:
-  - { src: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom-fig1.jpg", url: "https://hedwig-cf.netmarble.com/forum-common/mherosgb/futurefight_en/thumbnail/7ea6dbb8b71f4161ba20245200c7fef8_1797580978503_d.jpg", source: "https://forum.netmarble.com/futurefight_en/view/2517/1898923", credit: "Netmarble / MARVEL", alt: "Doctor Doom Unlock Support Pack contents: 1,300 Crystals, Tier-2 Victorious, Crystal, The Thing, She-Hulk and Human Torch, two tickets and Gold for $12.99", status: candidate }
-  - { src: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom-fig2.jpg", url: "https://hedwig-cf.netmarble.com/forum-common/mherosgb/futurefight_en/thumbnail/29d4d2f4581449978c016d7e55de5f30_1798436467246_d.jpg", source: "https://forum.netmarble.com/futurefight_en/view/2517/1898920", credit: "Netmarble / MARVEL", alt: "First Family Deluxe discount from 5,500 to 4,400 Crystals, with the dates in UTC and PST", status: candidate }
+  - { src: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom-fig1.jpg", url: "https://hedwig-cf.netmarble.com/forum-common/mherosgb/futurefight_en/thumbnail/7ea6dbb8b71f4161ba20245200c7fef8_1797580978503_d.jpg", source: "https://forum.netmarble.com/futurefight_en/view/2517/1898923", credit: "Netmarble / MARVEL", alt: "Doctor Doom Unlock Support Pack contents: 1,300 Crystals, Tier-2 Victorious, Crystal, The Thing, She-Hulk and Human Torch, two tickets and Gold for $12.99", status: approved }
+  - { src: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom-fig2.jpg", url: "https://hedwig-cf.netmarble.com/forum-common/mherosgb/futurefight_en/thumbnail/29d4d2f4581449978c016d7e55de5f30_1798436467246_d.jpg", source: "https://forum.netmarble.com/futurefight_en/view/2517/1898920", credit: "Netmarble / MARVEL", alt: "First Family Deluxe discount from 5,500 to 4,400 Crystals, with the dates in UTC and PST", status: approved }
 image: "/assets/img/marvel-future-fight-how-to-unlock-doctor-doom.jpg"
 image_url: "https://i.ytimg.com/vi/-LqVzV8ZpqU/maxres3.jpg"
 image_source: "https://www.youtube.com/watch?v=-LqVzV8ZpqU"
 image_credit: "Netmarble / MARVEL"
 image_alt: "Doctor Doom's masked face under his green hood in MARVEL Future Fight's December trailer"
-image_status: "candidate"
+image_status: approved
 ---
 
 You can't recruit Doctor Doom like other heroes. He's the final reward of the First Family Epic Quest, and he opens up once seven of its heroes reach Tier-2 and level 60.
