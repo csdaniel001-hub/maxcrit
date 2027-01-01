@@ -170,6 +170,8 @@ export default function (eleventyConfig) {
   const relDay = (r) => new Date(r.date || r.sort).toISOString().slice(0, 10);
   const relOpen = (l) => { const t = new Date(Date.now() - 12 * 36e5).toISOString().slice(0, 10); return (l || []).filter((r) => relDay(r) >= t).sort((a, b) => relDay(a).localeCompare(relDay(b))); };
   eleventyConfig.addFilter("relDated", (l) => relOpen(l).filter((r) => r.date).map((r) => ({ ...r, day: relDay(r) })));
+  // Releases our readers can download themselves: no single-country launches
+  eleventyConfig.addFilter("openHere", (l) => (l || []).filter((r) => !r.where));
   eleventyConfig.addFilter("relLater", (l) => relOpen(l).filter((r) => !r.date));
   // Months with their games. w: columns of three a tile takes, so that every row is full
   eleventyConfig.addFilter("relMonths", (l) => {
@@ -182,7 +184,7 @@ export default function (eleventyConfig) {
       const d = new Date(k + "-15"); return { key: k, name: d.toLocaleDateString("en-US", { month: "long", timeZone: "UTC" }), year: k.slice(0, 4), items };
     });
   });
-  eleventyConfig.addFilter("dayPart", (s, p) => new Date(s).toLocaleDateString("en-US", { timeZone: "UTC", ...(p === "d" ? { day: "numeric" } : p === "m" ? { month: "short" } : { weekday: "long" }) }));
+  eleventyConfig.addFilter("dayPart", (s, p) => new Date(s).toLocaleDateString("en-US", { timeZone: "UTC", ...(p === "d" ? { day: "numeric" } : p === "M" ? { month: "long" } : p === "m" ? { month: "short" } : { weekday: "long" }) }));
   // Breadcrumbs above every page header (base.njk): [name, link]; the page you are on has no link. Articles end with their genre, the headline follows right below
   eleventyConfig.addFilter("trail", (url, d) => {
     const u = String(url || "").replace(/\/page\/\d+(?=\.html$)/, "").replace(/\.html$/, ""), nm = (l, s) => ((l || []).find((x) => x.slug === s) || {}).name, hub = ["Player Hub", "/hub.html"], end = (...x) => [["Home", "/index.html"], ...x];
@@ -291,15 +293,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("live", live);
   // Gacha banner timeline: five full weeks from this Monday (UTC) plus a bit. Keep the maths in step with cockpit.js.
   // Homepage tiles: the next moments worth knowing. A banner counts twice: until it opens, then until it ends.
-  eleventyConfig.addFilter("heroMoments", (arr) => {
-    const now = Date.now(), up = (x) => Date.parse(x.at) > now, by = (a, b) => Date.parse(a.at) - Date.parse(b.at), banners = [];
-    for (const t of arr || []) {
-      if (!t.line || !t.pic) continue;
-      if (t.opens) banners.push({ at: t.opens, txt: `until ${t.line} arrives in`, game: t.game, url: t.url, pic: t.pic });
-      banners.push({ at: t.ends, from: t.opens, txt: `left for ${t.line} in`, game: t.game, url: t.url, pic: t.pic });
-    }
-    const events = (arr || []).filter((t) => t.kind !== "banner" && !/\bcode/i.test(t.label)).map((t) => ({ at: t.ends, txt: t.label, game: t.game, url: t.url }));
-    return { banners: banners.filter(up).sort(by).slice(0, 24), events: events.filter(up).sort(by).slice(0, 40) };
+  // "Free loot" (timers with a loot text, first to end first, one per game) and the live banners that have a picture
+  eleventyConfig.addFilter("lootAndBanners", (arr) => {
+    const now = Date.now(), one = (l) => { const s = new Set(); return l.filter((t) => !s.has(t.game) && s.add(t.game)); };
+    const up = (arr || []).filter((t) => Date.parse(t.ends) > now).sort((a, b) => Date.parse(a.ends) - Date.parse(b.ends));
+    return { loot: one(up.filter((t) => t.loot)).slice(0, 14), banners: one(up.filter((t) => t.line && t.pic && !/banners?$/.test(t.line) && !(t.opens && Date.parse(t.opens) > now)).sort((a, b) => !a.face - !b.face)).slice(0, 10) };
   });
   eleventyConfig.addFilter("bannerLine", (arr) => {
     const DAY = 864e5, N = 37.5, now = new Date(), s0 = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - ((now.getUTCDay() + 6) % 7));
@@ -323,7 +321,7 @@ export default function (eleventyConfig) {
   // Meta description from longer text: whole sentences up to 160 characters, never a cut word or an ellipsis (2026-12-12)
   eleventyConfig.addFilter("sentences160", (t) => { const ss = String(t || "").replace(/\s+/g, " ").trim().match(/[^.!?]+[.!?]+(\s|$)/g) || [String(t)]; let out = ""; for (const x of ss) { if ((out + x).trim().length > 160) break; out += x; } out = out.trim(); if (out) return out; const w = String(t).slice(0, 158); return w.slice(0, w.lastIndexOf(" ")).replace(/[,;:]$/, "") + "."; });
   // the first n games that have at least two codes (the "More codes" row on the homepage)
-  eleventyConfig.addFilter("biggest", (list, n) => list.filter((b) => b.codes.length > 1).slice(0, n));
+  eleventyConfig.addFilter("biggest", (list, n, min = 2) => list.filter((b) => b.codes.length >= min).slice(0, n));
   eleventyConfig.addFilter("codeBook", (pages, games, extra, rank) => codeBook(pages, games, extra, rank));
   eleventyConfig.addFilter("onePerGame", (arr) => { const g = new Set(); return (arr || []).filter((x) => { const t = (x.data.titles || [])[0]; if (!t || g.has(t)) return false; g.add(t); return true; }); });
   // "New guides" on the homepage: by first publication, at most two per game and never side by side
@@ -400,6 +398,18 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("fullNews", (arr) => (arr || []).filter((n) => n.data.type !== "short"));
   // Features (type: feature) get their own homepage block and archive. A feature from the last 3 days takes hero slide 2; slide 1 is always the newest article (Daniel, 2026-12-02; was slide 1 for 7 days).
   eleventyConfig.addFilter("features", (arr) => (arr || []).filter((x) => x.data.type === "feature"));
+  // "Today in mobile games": the top story, then a feature (a second news story if the last feature is over three weeks old).
+  // The top story is picked by hand: "top: <UTC time of the pick>" in the front matter counts for 24 hours, the latest pick wins. Without a pick it is the newest story, labelled "Just in".
+  const isTop = (x) => x.data.top && Date.now() - new Date(x.data.top) < 864e5;
+  eleventyConfig.addFilter("heroSlots", (arr) => {
+    const p = (arr || []).filter((x) => x.data.image && x.data.type !== "short"), hw = (x) => (x.data.genres || []).includes("hardware"), ft = (x) => x.data.type === "feature", game = (x) => (x.data.titles || [])[0] || x.url;
+    const f = p.find((x) => ft(x) && !hw(x) && Date.now() - new Date(x.data.published_at) < 21 * 864e5);
+    const plain = p.filter((x) => !ft(x) && !hw(x)), other = (x) => !f || game(x) !== game(f);
+    const picked = [...plain].filter((x) => isTop(x) && other(x)).sort((a, b) => new Date(b.data.top) - new Date(a.data.top))[0], lead = picked || plain.find(other);
+    return [lead, f || plain.find((x) => x !== lead && game(x) !== game(lead))].filter(Boolean);
+  });
+  eleventyConfig.addFilter("zoomAt", (z) => String(z).split(" ").slice(1).join(" "));
+  eleventyConfig.addFilter("slotName", (x, i) => i === 0 ? (isTop(x) ? "Top news" : "Just in") : x.data.type === "feature" ? "Feature" : "More news");
   eleventyConfig.addFilter("diverseFeatured", (arr, n = 4, pool = 40) => {
     const c = (arr || []).filter((x) => x.data.image).slice(0, pool);
     const out = [], games = new Set(), genres = new Set();

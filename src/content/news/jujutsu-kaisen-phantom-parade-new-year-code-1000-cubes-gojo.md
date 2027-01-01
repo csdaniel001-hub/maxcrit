@@ -17,12 +17,15 @@ sources:
   - { title: "Jujutsu Kaisen Phantom Parade on YouTube: Satoru Gojo banner dates", url: "https://www.youtube.com/watch?v=wZkgLybAZDE" }
   - { title: "Google Play: Jujutsu Kaisen Phantom Parade", url: "https://play.google.com/store/apps/details?id=com.bilibilihk.jujutsuphanparagp" }
 published_at: "2026-12-31T14:15:36Z"
+top: "2027-01-01T00:50:00Z"
 image: "/assets/img/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo.jpg"
 image_url: "https://pbs.twimg.com/media/Ha2bBtZb0AE7CNj?format=jpg&name=orig"
 image_source: "https://x.com/JJKPP_GL/status/2138583446629040419"
 image_credit: "Gege Akutami/Shueisha, JUJUTSU KAISEN Project, Sumzap, Inc./TOHO CO., LTD., BILIBILI HK LIMITED"
 image_alt: "Yuji, Nobara and Megumi in the Phantom Parade New Year picture, next to the day 1 code rewards"
 image_status: approved
+image_pos: "0% 40%"
+image_zoom: "1.26 0% 100%"
 figures:
   - { src: "/assets/img/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo-fig1.jpg", url: "https://pbs.twimg.com/media/HaTJ89kbEAAPSy8?format=jpg&name=orig", source: "https://x.com/JJKPP_GL/status/2136054257401106792", credit: "Gege Akutami/Shueisha, JUJUTSU KAISEN Project, Sumzap, Inc./TOHO CO., LTD., BILIBILI HK LIMITED", alt: "Ticket gift for the second anniversary: 10 from logging in and 10 from the code, 20 in total", status: approved }
 tldr:
