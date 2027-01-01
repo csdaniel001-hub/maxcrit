@@ -1,7 +1,7 @@
 ---
-title: 'Kingshot codes (December 2026): every reported code and reward'
-seo_title: 'Kingshot codes: December 2026 rewards'
-summary: 'Five Kingshot codes checked on December 28, including the new SAUL1228 and SANTAHEARD. VIP777 ends on December 31, so use that one soon.'
+title: 'Kingshot codes (January 2027): KS2027 and EVENT104'
+seo_title: 'Kingshot Codes (January 2027): KS2027 and EVENT104'
+summary: 'Two new Kingshot gift codes came out for New Year. KS2027 is listed to end on January 1 and EVENT104 on January 2, so use both now. Rewards and full list.'
 keyword: Kingshot codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,7 +12,7 @@ platforms:
 - android
 titles:
 - kingshot
-updated_at: '2026-12-28T21:10:33Z'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: Kingshot.net gift codes
   url: https://kingshot.net/gift-codes
@@ -23,9 +23,9 @@ sources:
 - title: gamesradar.com
   url: https://www.gamesradar.com/games/strategy/kingshot-codes-gift/
 tldr:
-- '<b>SAUL1228</b> came out on December 28 and SANTAHEARD on December 25.'
-- 'SANTAHEARD gives 1,000 Gems and a Mythic General Hero Shard.'
-- 'VIP777 ends on December 31.'
+- '<b>KS2027 and EVENT104</b> are new, and both end within a day or two.'
+- 'Each gives 500 Gems, 50 minutes of speedups and 200 VIP XP.'
+- 'KS27TGS gives over 2,000 Gems and has no end date.'
 image: "/assets/img/kingshot-fishing-tournament-formations-alliance-update.jpg"
 image_url: "https://play-lh.googleusercontent.com/DnGRN1DORz-ufSd8yvQv2i9aNFsVrzTEA4XgJZDmteorjBEYXsYb3jFyxWsqX_Rv_ITizboFPRmo_UlJuOdL=w2048"
 image_source: "https://play.google.com/store/apps/details?id=com.run.tower.defense"
@@ -34,19 +34,20 @@ image_alt: "Official Kingshot feature graphic from its Google Play listing"
 image_status: "candidate"
 ---
 
-Kingshot got two new gift codes over Christmas. `SANTAHEARD` is the better known one, with 1,000 Gems and a Mythic General Hero Shard, and `SAUL1228` followed on December 28.
+Kingshot has two New Year gift codes, and you don't have long for either. `KS2027` is listed to end on January 1 and `EVENT104` on January 2, and both give the same 500 Gems, speedups and VIP XP.
 
-Use `VIP777` soon too, because it ends on December 31. We compared several lists for this update. Codes can hit a claim limit, so some may not work if you wait.
+`KS27TGS` is the biggest one on the list, with over 2,000 Gems. We checked on January 1. Codes can also reach their claim limit early, so some may not work anymore.
 
 ## Latest Kingshot reward codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `SAUL1228` | Not listed | No end date given |
-| `SANTAHEARD` | 1,000 Gems; 1 Mythic General Hero Shard; 1 Mythic Conquest Skill Book; 1 Mythic Expedition Skill Manual; 30,000 Hero XP and Charm items | No end date given |
-| `VIP777` | 200 Gems; 2 Gold Keys; 2 Mythic Conquest Skill Books; 2 Mythic Expedition Skill Manuals | Dec 31, 2026 |
+| `KS2027` | 500 Gems; 50 minutes of speedups; 200 VIP XP; 3-day avatar frame | Jan 1, 2027 (reported) |
+| `EVENT104` | 500 Gems; 50 minutes of speedups; 200 VIP XP; 3-day avatar frame | Jan 2, 2027 (reported) |
 | `KS27TGS` | Over 2,000 Gems; 2 Gold Keys; 2 Mythic Conquest Skill Books; 2 Mythic Expedition Skill Manuals | No end date given |
 | `FORTHEKINGDOM` | 666 Gems; 5 Gold Keys; 10 one-hour speedups; 20,000 Hero XP | No end date given |
+
+`VIP777` ended on December 31. `SANTAHEARD` and `SAUL1228` have disappeared from the list at Kingshot.net, so they have probably ended too.
 
 ## How to use this list
 

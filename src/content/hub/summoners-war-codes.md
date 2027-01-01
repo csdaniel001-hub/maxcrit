@@ -1,7 +1,7 @@
 ---
-title: Summoners War codes (December 2026)
-seo_title: Summoners War codes (December 2026)
-summary: Two December Summoners War coupons, DEC26REWARDS and DECSW2026Y5P, with Energy, scrolls and Crystals, plus Android and iOS redemption steps.
+title: 'Summoners War codes (January 2027): waiting for the new coupon'
+seo_title: 'Summoners War Codes (January 2027)'
+summary: 'The December Summoners War coupons have reached their end dates, and the January one is not out yet. What the last codes gave and how to redeem the next one.'
 keyword: summoners war codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -15,9 +15,10 @@ platforms:
 titles:
 - summoners-war
 tldr:
-- '<b>DEC26REWARDS</b> gives 200 Energy and 5 Mystical Scrolls.'
-- 'DECSW2026Y5P is reported to end on December 31.'
-updated_at: '2026-12-28T21:10:33Z'
+- 'No working coupon is listed on January 1.'
+- 'DEC26REWARDS, DECSW2026Y5P and SMILES27SUMN were listed to end on December 31.'
+- 'A new monthly coupon usually arrives at the start of the month.'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: SWGT game code tracker
   url: https://swgt.io/gamecodes/
@@ -34,11 +35,9 @@ image_alt: "Official Summoners War App Store screenshot"
 image_status: "candidate"
 ---
 
-Summoners War has two December coupons, and both were still listed as working on December 27. Redeem `DECSW2026Y5P` first, because UCN Game has it ending on December 31.
+There's no Summoners War coupon to redeem on January 1. All three December coupons were listed to end on December 31, and the January one isn't out yet. Com2uS usually releases a new monthly coupon in the first days of the month. You can still try the old ones, but they may not work anymore.
 
-Coupons can be switched off early, so either may not work by the time you try it.
-
-## Current Summoners War codes
+## Expired codes from December
 
 | Code | Reward | Expiry |
 | --- | --- | --- |

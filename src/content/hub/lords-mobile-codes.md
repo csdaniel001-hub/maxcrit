@@ -1,7 +1,7 @@
 ---
-title: 'Lords Mobile codes (December 2026): every reported code and reward'
-seo_title: 'Lords Mobile codes: December 2026 rewards'
-summary: 'Lords Mobile gift codes for December 2026: LMDUNE2026, LORDSTHANKS26 and lm2026 run to December 31, plus permanent codes and how to redeem.'
+title: 'Lords Mobile codes (January 2027): LORDSXMAS26 and more'
+seo_title: 'Lords Mobile Codes (January 2027): Full List'
+summary: 'LORDSXMAS26 is the newest Lords Mobile code and runs until January 31. Three December codes have ended, and eight older ones have no published end date.'
 keyword: Lords Mobile codes
 genres:
 - strategy
@@ -26,38 +26,37 @@ sources:
 hub_type: codes
 published_at: '2026-11-24T19:35:00Z'
 tldr:
-- '<b>Three codes</b> run until December 31 (UTC-5): LMDUNE2026, LORDSTHANKS26 and lm2026.'
-- Four expired spring codes have been removed from the list.
-- Codes may be deactivated, used up or region-locked.
+- '<b>LORDSXMAS26</b> is the newest code and runs until January 31.'
+- 'LMDUNE2026, LORDSTHANKS26 and lm2026 ended on December 31.'
+- 'LMWCSGO still has the best reward on the list, with 2,000 Gems.'
 image: /assets/img/lords-mobile-codes.jpg
 image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/31/ab/9431ab12-5428-aca9-f620-2e52bd2b5f9e/7.jpg/2600x2600bb.jpg
 image_source: https://apps.apple.com/us/app/lords-mobile-kingdom-wars/id1071976327
 image_credit: IGG
 image_alt: 'Official App Store screenshot of Lords Mobile: Kingdom Wars'
 image_status: candidate
-updated_at: '2026-12-21T07:00:00Z'
+updated_at: '2027-01-01T10:01:00Z'
 ---
 
-Three Lords Mobile gift codes run until December 31 (UTC-5): LMDUNE2026, LORDSTHANKS26 and lm2026. Two more, LM001 and PlayLM4PC, are reported as permanent by some trackers and as expired by Pocket Gamer, so try them but don't count on them. Checked against public trackers on December 21, 2026.
+The newest Lords Mobile code is `LORDSXMAS26`, which you can use until January 31. Three December codes have ended: `LMDUNE2026`, `LORDSTHANKS26` and `lm2026`.
 
-Codes may already be deactivated, used up or region-locked. Several older codes use lowercase letters, so match the case exactly when entering them.
+We checked the list on January 1. Some of the older codes may not work anymore. Copy each one exactly, because several are in lowercase.
 
 ## Latest Lords Mobile gift codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `LMDUNE2026` | Gift rewards (reported) | Dec 31 (UTC-5, reported) |
-| `LORDSTHANKS26` | Gift rewards (reported) | Dec 31 (UTC-5, reported) |
-| `lm2026` | Gift rewards (reported) | Dec 31 (UTC-5, reported) |
+| `LORDSXMAS26` | Not listed | Jan 31, 2027 |
 | `LM001` | Gift rewards (reported) | Disputed: permanent or expired, depending on the tracker |
 | `PlayLM4PC` | Gift rewards (reported) | Disputed: permanent or expired, depending on the tracker |
 
-Claim the three December codes first, since they stop working when December 31 ends in UTC-5, which is the morning of January 1 in Europe; the two disputed codes cost nothing to try.
+`LM001` and `PlayLM4PC` are on some lists as permanent and on others as over. Trying them costs nothing.
 
 These older codes have no published end date and may close without notice:
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `LMXDUNEPART3GIFT` | Not listed | No end date listed |
 | `LMXTRANSFORMERSGO` | 500 Artifact Coins, 20 Speed Up Training (60m) | No end date listed |
 | `LMXTRANSFORMERSGIFT` | 500 Artifact Coins, 20 Speed Up Training (60m) | No end date listed |
 | `LMWCSGO` | 100 Mana Crystal, 100 Champion Chest, 1,000 Artifact Coins, 2,000 Gems | No end date listed |

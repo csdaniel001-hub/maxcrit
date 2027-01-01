@@ -1,11 +1,11 @@
 ---
-title: 'AFK Arena codes (December 2026): Classic and Companions gift codes'
-seo_title: 'AFK Arena codes: December 2026 gift codes'
-summary: 'Two AFK Arena codes work until December 31, one for Classic and one for Companions. See which is yours, how to redeem it and what has expired.'
+title: 'AFK Arena codes (January 2027): Classic and Companions'
+seo_title: 'AFK Arena Codes (January 2027)'
+summary: 'The two AFK Arena codes from December ended on December 31, and we found no new one on January 1. How to redeem the next Classic or Companions gift code.'
 keyword: AFK Arena codes
 hub_type: codes
 published_at: '2026-11-24T19:30:00Z'
-updated_at: '2026-12-28T21:23:11Z'
+updated_at: '2027-01-01T10:01:00Z'
 genres:
 - rpg
 topics:
@@ -25,9 +25,9 @@ sources:
 - title: 'Pocket Gamer: AFK Arena codes (December 20)'
   url: https://www.pocketgamer.com/afk-arena/codes/
 tldr:
-- '<b>A7F3HZIR3Q</b> works in Classic and A7NP3SGEAV in Companions.'
-- 'Both are reported to end on December 31.'
-- 'The autumn event codes have ended.'
+- 'No working code is confirmed on January 1.'
+- 'A7F3HZIR3Q (Classic) and A7NP3SGEAV (Companions) ended on December 31.'
+- 'A Classic code never works in Companions.'
 image: "/assets/img/afk-arena-codes.jpg"
 image_url: "https://afkarena.lilith.com/images/slogimg2_bg_pc.jpg?v=2008"
 image_source: "https://afkarena.lilith.com/"
@@ -36,18 +36,16 @@ image_alt: "Official AFK Arena key art from the game's website"
 image_status: "candidate"
 ---
 
-AFK Arena has one working code for each version of the game. Lilith released them with a Thanksgiving post on December 1, and both are reported to end on December 31.
+AFK Arena has no confirmed working code at the moment. The last two, `A7F3HZIR3Q` for Classic and `A7NP3SGEAV` for Companions, were listed to end on December 31, and we found nothing new on January 1. Some sites still show long lists of older codes, but those may not work anymore.
 
-Use the one for your version, because a Classic code won't work in Companions. We checked the list on December 28 and found no Christmas code. Capitals matter on Lilith's page, so a code may not work if you retype it by hand.
-
-## Latest AFK Arena gift codes
+## Expired codes from December
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
 | `A7F3HZIR3Q` | Not listed (Classic) | Dec 31, 2026 |
 | `A7NP3SGEAV` | Not listed (Companions) | Dec 31, 2026 |
 
-## Expired or retired codes
+## Older expired codes
 
 | Code | Edition | Event | Ended (UTC) |
 | --- | --- | --- | --- |

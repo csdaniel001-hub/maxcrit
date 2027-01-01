@@ -1,7 +1,7 @@
 ---
-title: 'Archero 2 codes (December 2026): which ones still work'
-seo_title: 'Archero 2 codes: December 2026 rewards'
-summary: 'Seven Archero 2 codes checked on December 28, worth up to 1,010 Gems and 320 Energy, plus the codes that ended this month and how to redeem.'
+title: 'Archero 2 codes (January 2027): which ones still work'
+seo_title: 'Archero 2 Codes (January 2027): Which Ones Work'
+summary: 'Six Archero 2 codes are left in January 2027, worth up to 1,010 Gems. A2xRM adds 300 Energy and 10,000 Gold. See which three may already have expired today.'
 keyword: Archero 2 codes
 genres:
 - action
@@ -9,7 +9,7 @@ platforms:
 - ios
 - android
 published_at: "2026-12-06T18:57:24Z"
-updated_at: '2026-12-28T21:10:33Z'
+updated_at: '2027-01-01T10:01:00Z'
 titles:
 - archero-2
 sources:
@@ -22,9 +22,9 @@ sources:
   url: https://www.memuplay.com/blog/archero-2-codes.html
 hub_type: codes
 tldr:
-- 'Seven codes are listed, worth up to <b>1,010 Gems</b>.'
+- 'Six codes are listed, worth up to <b>1,010 Gems</b>.'
 - 'A2xRM adds 300 Energy and 10,000 Gold.'
-- 'MasterRoider and Roider2 ended on December 24.'
+- 'lucky2026 ended on December 31.'
 image: "/assets/img/archero-2-codes.jpg"
 image_url: "https://i.ytimg.com/vi/_f-mu5Zm0nw/maxresdefault.jpg"
 image_source: "https://play.google.com/store/apps/details?id=com.xq.archeroii"
@@ -33,15 +33,14 @@ image_alt: "Archero 2 key art from the official trailer on Google Play"
 image_status: "approved"
 ---
 
-There are seven Archero 2 codes to try, and five of them give 200 Gems each. The two newest codes, `MasterRoider` and `Roider2`, already ended on December 24.
+There are six Archero 2 codes to try in January, and five of them give 200 Gems each. `lucky2026` was the last one with an end date, and it ran out on December 31.
 
-We compared the lists on December 28. They agree on most of these codes, but one tracker marks three of them as possibly expired, so some may not work for you.
+One tracker marks three of the six as possibly expired, so some may not work for you.
 
 ## Current Archero 2 codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `lucky2026` | 20 Energy, 200 Gold | Dec 31, 2026 (reported) |
 | `A2xRM` | 300 Energy, 10 Gems, 10,000 Gold | No end date given |
 | `EXPKid` | 200 Gems | No end date given |
 | `koeeeWR6` | 200 Gems | No end date given |

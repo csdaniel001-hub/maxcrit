@@ -1,7 +1,7 @@
 ---
-title: 'Genshin Impact codes: HAPPYNEWYEAR and every working code (December 2026)'
-seo_title: 'Genshin Impact codes: December 2026 rewards'
-summary: Nine Genshin Impact codes checked on December 28. HAPPYNEWYEAR gives 20,000 Mora and food until January 9, and three codes give 60 Primogems each.
+title: 'Genshin Impact codes: HAPPYNEWYEAR and every working code (January 2027)'
+seo_title: 'Genshin Impact Codes (January 2027): Full List'
+summary: 'Eight Genshin Impact codes for January 2027. HAPPYNEWYEAR gives 20,000 Mora and food until January 9, and two codes give 60 Primogems each. List and dates.'
 keyword: Genshin Impact codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - genshin-impact
-updated_at: '2026-12-28T20:47:59Z'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: "HoYoverse: Event Now Available: Tsaritsa's Call to Arms (December 16, 2026)"
   url: https://genshin.hoyoverse.com/en/news/detail/167688
@@ -31,9 +31,9 @@ sources:
 - title: hoyolab.com
   url: https://www.hoyolab.com/article/47478244?reply=1
 tldr:
-- <b>HAPPYNEWYEAR</b> is new. It works until January 9 at 15:59 UTC.
-- <b>TsaritsasCallToArms</b> gives 40 Primogems until January 15 at 15:59 UTC.
-- <b>PJ2KEBRAYSRM</b> (60 Primogems) is reported to end on December 29, so use it first.
+- '<b>HAPPYNEWYEAR</b> works until January 9 at 15:59 UTC.'
+- '<b>TsaritsasCallToArms</b> gives 40 Primogems until January 15 at 15:59 UTC.'
+- 'Two more codes give 60 Primogems each and have no end date.'
 image: "/assets/img/genshin-impact-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/2c/f0/502cf01f-f215-6585-7f97-c6cd4c2e8364/17e71dd9-9364-44cf-873e-bbbece47429f_EN-5.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/genshin-impact/id1517783697"
@@ -41,16 +41,16 @@ image_credit: "HoYoverse"
 image_alt: "Official App Store screenshot of Genshin Impact"
 image_status: "candidate"
 ---
-Start with `PJ2KEBRAYSRM`, because its 60 Primogems are reported to end on December 29. Then use the newest code, `HAPPYNEWYEAR`, which HoYoverse released on December 28 with the New Year greeting card event. It has no Primogems, but it gives 20,000 Mora, three Hero's Wit and five dishes.
 
-The list was compared with two code trackers on December 28. Some players report that older codes no longer work for them, so some codes on this list may not work for you. Paste them into Redeem Code in the game or on HoYoverse's gift page.
+Start with `HAPPYNEWYEAR`, because it ends first, on January 9. HoYoverse released it with the New Year greeting card event, and it gives 20,000 Mora, three Hero's Wit and five dishes. After that, `TsaritsasCallToArms` has 40 Primogems until January 15.
+
+Some players report that older codes no longer work for them, so some codes on this list may not work for you. Paste them into Redeem Code in the game or on HoYoverse's gift page.
 
 ## Latest Genshin Impact codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
 | `HAPPYNEWYEAR` | 20,000 Mora; 3 Hero's Wit; Grace of Everwinter and four other dishes | January 9, 2027, 15:59 UTC |
-| `PJ2KEBRAYSRM` | 60 Primogems; 5 Adventurer's Experience | December 29, 2026 (reported) |
 | `TsaritsasCallToArms` | 40 Primogems; 3 Hero's Wit; 20,000 Mora | January 15, 2027, 15:59 UTC |
 | `BDDXLL2RKD9S` | 60 Primogems; 5 Adventurer's Experience | No end date given |
 | `QYJWFB784MFL` | 60 Primogems; 5 Adventurer's Experience | No end date given |

@@ -1,7 +1,7 @@
 ---
-title: 'Girls'' Frontline 2: Exilium codes (December 2026): 19 codes ending this week'
-seo_title: 'Girls'' Frontline 2: Exilium codes: December 2026 rewards'
-summary: '19 Girls'' Frontline 2: Exilium codes checked on December 28. All but one end on December 30, so copy them and redeem them before then.'
+title: 'Girls'' Frontline 2: Exilium codes (January 2027)'
+seo_title: 'Girls'' Frontline 2: Exilium Codes (January 2027)'
+summary: 'All 19 Girls'' Frontline 2: Exilium codes from December have ended, and no new one is out on January 1. How to redeem the next code and where it will appear.'
 keyword: 'Girls'' Frontline 2: Exilium codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - girls-frontline-2-exilium
-updated_at: '2026-12-28T21:10:33Z'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/gfl2/codes/
@@ -24,9 +24,9 @@ sources:
 - title: pocketgamer.com
   url: https://www.pocketgamer.com/gfl2-exilium/codes/
 tldr:
-- '<b>19 codes</b> are listed, and 18 of them end on December 30.'
-- 'XQ2AAE9ZFQ runs one day longer, until December 31.'
-- 'The lists don''t show what each code gives.'
+- 'No working code is listed on January 1.'
+- 'All 19 December codes ended on December 30 or 31.'
+- 'New codes usually last two to four weeks.'
 image: "/assets/img/girls-frontline-2-exilium-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/3b/c1/473bc19f-7950-ae91-7760-119c3ddc6b80/4_U798f_U5229_U8863_U88c5_U9650_U65f6_U9886_U53d62732x2048.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/girls-frontline-2-exilium/id6502505286"
@@ -35,11 +35,11 @@ image_alt: "Official App Store screenshot of GIRLS' FRONTLINE 2: EXILIUM"
 image_status: "candidate"
 ---
 
-Girls' Frontline 2: Exilium has 19 codes on the list, and nearly all of them end on December 30. Twelve were added in December, so there's probably something here you haven't used yet.
+There's no working Girls' Frontline 2: Exilium code right now. Eighteen of the December codes ended on December 30 and the last one, `XQ2AAE9ZFQ`, a day later. We checked on January 1 and found no New Year code yet.
 
-We checked them on December 28. Darkwinter and Haoplay run separate versions of the game, so some codes may not work in yours.
+Darkwinter and Haoplay run separate versions of the game, so a code made for one of them may not work in the other.
 
-## Latest Girls' Frontline 2: Exilium codes
+## Expired codes from December
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
@@ -63,7 +63,6 @@ We checked them on December 28. Darkwinter and Haoplay run separate versions of 
 | `T8AKFT8KCY` | Not listed | Dec 30, 2026 |
 | `XQ2AAE9ZFQ` | Not listed | Dec 31, 2026 |
 
-Some players say `88E9B6HL37` didn't work for them, so leave that one for last.
 
 ## How to use this list
 

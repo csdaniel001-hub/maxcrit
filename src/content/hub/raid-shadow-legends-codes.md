@@ -1,8 +1,7 @@
 ---
-title: 'RAID: Shadow Legends codes for December 2026'
-seo_title: 'RAID: Shadow Legends codes (December 2026)'
-summary: 'Find official RAID: Shadow Legends starter codes, choose the right free Champion, and redeem rewards on
-  mobile or PC without wasting your 72-hour window.'
+title: 'RAID: Shadow Legends codes (January 2027): 15 starter codes'
+seo_title: 'RAID: Shadow Legends Codes (January 2027)'
+summary: 'RAID: Shadow Legends has 15 official starter codes, and the Kael, Coldheart and Demytha codes now run until December 31, 2027. See which Champion to pick.'
 keyword: raid shadow legends codes
 published_at: '2026-11-25T16:31:00Z'
 genres:
@@ -15,12 +14,11 @@ titles:
 - raid-shadow-legends
 hub_type: codes
 tldr:
-- Plarium lists <b>14 starter codes</b> with published expiry dates.
-- "Kael, Coldheart and Demytha codes end on <b>December 31</b>."
-- Choose a single new-player code within 72 hours of registration.
-- A successful redemption starts a 24-hour cooldown.
-- Use the official web portal for mobile redemption.
-updated_at: '2026-12-02T09:50:00Z'
+- 'Plarium lists <b>15 starter codes</b>, and you can use one.'
+- 'GETKAEL, GETCOLDHEART and GETDEMYTHA now run until <b>December 31, 2027</b>.'
+- 'Use your code within 72 hours of creating the account.'
+- 'On phones you redeem it on the official web page.'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: 'Plarium forum: RAID Digest, November 27, 2026'
   url: https://forum.plarium.com/raid-shadow-legends/843_news/43868_raid-digest--27-11-26/
@@ -51,15 +49,15 @@ image_alt: "Official App Store screenshot of RAID: Shadow Legends"
 image_status: "candidate"
 ---
 
-RAID: Shadow Legends offers new accounts a choice of free Champions through Plarium's starter promo codes. Plarium's November list has 13 offers and its December Yuletide post adds a 14th, with published deadlines stretching into 2027. You can claim only one new-player code, so choose a Champion that fills a useful role in your early roster before redeeming anything else. An offer may be deactivated, region-locked or used up, so if one is refused, pick another Champion's code.
+The three RAID: Shadow Legends starter codes that were due to end on December 31 are staying. Plarium now lists `GETKAEL`, `GETCOLDHEART` and `GETDEMYTHA` until the end of 2027, so there are 15 official codes for new accounts. You can only use one of them, so choose a Champion that fills a gap in your first team.
 
 ## Official RAID new-player promo codes
 
 | Code | Champion | Campaign expiry |
 | --- | --- | --- |
-| `GETKAEL` | Kael | Dec 31, 2026 |
-| `GETCOLDHEART` | Coldheart | Dec 31, 2026 |
-| `GETDEMYTHA` | Demytha | Dec 31, 2026 |
+| `GETKAEL` | Kael | Dec 31, 2027 |
+| `GETCOLDHEART` | Coldheart | Dec 31, 2027 |
+| `GETDEMYTHA` | Demytha | Dec 31, 2027 |
 | `BORN2BURN` | Ultimate Galek | Jun 1, 2027 |
 | `BURNITUP` | Mordecai | Jun 1, 2027 |
 | `POISONPOWER` | Anax | Jun 1, 2027 |
@@ -71,8 +69,9 @@ RAID: Shadow Legends offers new accounts a choice of free Champions through Plar
 | `GETMADAME` | Madame Serris | Sep 30, 2027 |
 | `GETUUGO` | Uugo | Sep 30, 2027 |
 | `FROSTKING` | Tatura Rimehide | Sep 1, 2027 |
+| `BLIZZMAS` | Blizaar the Howler | Sep 1, 2027 |
 
-Source: [Plarium's official November new-player table](https://raidshadowlegends.com/promo-codes-new-players/), checked December 1, 2026. All 13 are publisher-listed offers. FROSTKING comes from [Plarium's Yuletide announcement](https://plarium.com/en/news/raid-shadow-legends-christmas-promo-code-and-gifts/) of December 1, which also adds XP Brews, Silver and Ascension Potions. The campaign expiry is separate from your personal 72-hour eligibility window. BORN2BURN, BURNITUP, POISONPOWER and STRIKEFAST are unavailable in Belarus and Russia under the published terms.
+The list comes from [Plarium's official table](https://raidshadowlegends.com/promo-codes-new-players/), checked on January 1, 2027. Most codes add 300,000 Silver, 15 XP Brews and a stack of potions or a Rank 4 Chicken. A code may be deactivated before its listed date. The campaign expiry is separate from your personal 72-hour eligibility window. BORN2BURN, BURNITUP, POISONPOWER and STRIKEFAST are unavailable in Belarus and Russia under the published terms.
 
 ## Which starter code should you choose?
 

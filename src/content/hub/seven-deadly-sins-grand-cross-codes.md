@@ -1,7 +1,7 @@
 ---
-title: 'The Seven Deadly Sins: Grand Cross codes (December 2026)'
-seo_title: 7DS Grand Cross codes (December 2026)
-summary: Eight 7DS Grand Cross coupon codes for December 2026, including TAKEYOURSINS for 10 Collab Pick-Up Tickets and 777INFINITE, which ends on December 25.
+title: 'The Seven Deadly Sins: Grand Cross codes (January 2027)'
+seo_title: '7DS Grand Cross Codes (January 2027): Full List'
+summary: 'Seven 7DS Grand Cross coupons are still listed for January 2027. TAKEYOURSINS gives 10 Collab Pick-Up Tickets, and 777FLAME is reported to end January 28.'
 keyword: 'the seven deadly sins: grand cross codes'
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -15,9 +15,10 @@ platforms:
 titles:
 - seven-deadly-sins-grand-cross
 tldr:
-- 8 codes listed; their dates come from third-party trackers, not Netmarble.
-- Some codes may already be deactivated, used up or region-locked.
-updated_at: '2026-12-21T07:00:00Z'
+- '<b>TAKEYOURSINS</b> gives 10 Collab Pick-Up Tickets.'
+- '777FLAME is reported to end on January 28.'
+- '777INFINITE and LIGHTNDARK have passed their reported end dates.'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: Pocket Gamer Grand Cross codes
   url: https://www.pocketgamer.com/the-seven-deadly-sins-grand-cross/codes/
@@ -34,15 +35,16 @@ image_alt: "Official Grand Cross anniversary artwork"
 image_status: "candidate"
 ---
 
-The Seven Deadly Sins: Grand Cross has eight coupons on this month's lists, and two deserve your attention first: TAKEYOURSINS gives 10 Collab Pick-Up Tickets, and 777INFINITE is reported to end on December 25. LIGHTNDARK's reported end date of December 19 has passed, but trackers still list it, so try it anyway. Some codes may already be deactivated, used up or region-locked.
+Start with `TAKEYOURSINS`, because its 10 Collab Pick-Up Tickets are the best reward on the Grand Cross list. Six more coupons are still listed, and `777FLAME` is the first to go, with a reported end date of January 28.
+
+We checked the list on January 1. Netmarble doesn't publish end dates for these coupons, so the ones below come from a tracker, and some codes may not work anymore.
 
 ## Current The Seven Deadly Sins: Grand Cross codes
 
 | Code | Reward | Availability |
 | --- | --- | --- |
 | `TAKEYOURSINS` | 10 Collab Pick-Up Tickets | New in December |
-| `LIGHTNDARK` | 30 Gems | Reported end date of Dec 19 has passed; still listed |
-| `777INFINITE` | 100 Super Awakening Coins | Dec 25, 2026 (reported) |
+| `7DS7THAGAIN` | Not listed | Reported available |
 | `777LEGENDRE` | 1,000 Anvils | Reported available |
 | `777ENDAND` | 77 Legendary Seals, 77 Skip Tickets | Reported available |
 | `777PERFECT` | Free rewards; quantity unconfirmed | Reported available; May 20, 2027 reported |

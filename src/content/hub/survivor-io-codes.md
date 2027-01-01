@@ -1,7 +1,7 @@
 ---
-title: 'Survivor!.io codes (December 2026): every reported code and reward'
-seo_title: 'Survivor!.io codes: December 2026 rewards'
-summary: 'The Survivor!.io Christmas code ChristmasSur26 gives 200 Gems and 5 S-Grade Supply Keys until December 31. Two older codes may still work too.'
+title: 'Survivor!.io codes (January 2027): six to try'
+seo_title: 'Survivor!.io Codes (January 2027): Six to Try'
+summary: 'The Survivor!.io Christmas code has ended, but six codes are still listed for January 2027. Together they are worth up to 2,500 Gems, plus keys and Energy.'
 keyword: Survivor!.io codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -12,7 +12,7 @@ platforms:
 - android
 titles:
 - survivor-io
-updated_at: '2026-12-28T21:10:33Z'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: boostbot.org
   url: https://boostbot.org/blog/survivor-io-codes/
@@ -21,8 +21,9 @@ sources:
 - title: 'Pocket Gamer: Survivor.io codes (December 27)'
   url: https://www.pocketgamer.com/survivor-io/codes/
 tldr:
-- '<b>ChristmasSur26</b> gives 200 Gems and 5 S-Grade Supply Keys until December 31.'
-- 'Redeem only through Habby''s web gift portal, because the game has no code box.'
+- '<b>ChristmasSur26</b> ended on December 31.'
+- 'Six older codes are still listed, worth up to 2,500 Gems.'
+- 'You redeem them on Habby''s gift page, because the game has no code box.'
 image: "/assets/img/survivor-io-codes.jpg"
 image_url: "https://play-lh.googleusercontent.com/-eJZAcv9Wa1lP5j1p67-arynjF_Mc4sJ-PBhbjEWNRnkog69Ka5ILFtwVIynvZfOWnSPlQncX6jib7VC5uh3=w1024"
 image_source: "https://play.google.com/store/apps/details?id=com.dxx.firenow"
@@ -31,16 +32,19 @@ image_alt: "Official Survivor!.io feature graphic from its Google Play listing"
 image_status: "candidate"
 ---
 
-Survivor!.io has a Christmas code, and you have until December 31 to use it. `ChristmasSur26` gives 200 Gems, 5 S-Grade Supply Keys and a stack of Energy Essence.
+The Christmas code `ChristmasSur26` has ended, but Pocket Gamer still lists six Survivor!.io codes that are worth trying. If they all work for you, that's 2,500 Gems. Start with `4thAnniversary`, which has 1,000 of them.
 
-Two older codes are still on some lists we compared on December 28. They may not work anymore, but `4thAnniversary` is worth a try for its 1,000 Gems.
+We checked the list on January 1. None of the six has a published end date, and some are months old, so one or two may not work.
 
 ## Latest Survivor.io reward codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `ChristmasSur26` | 200 Gems; 5 S-Grade Supply Keys; 3,000 Energy Essence; 10 Special Op Tickets | Dec 31, 2026 |
 | `4thAnniversary` | 1,000 Gems; 10 keys each for Supply, Component, Collectible and Parts crates | No end date given |
+| `minorsnow26` | 300 Gems; 30 Energy; 1,000 Pet Cookies; 2,000 Energy Essence | No end date given |
+| `newseason26` | 300 Gems; 30 Energy; 1,000 Pet Cookies; 2,000 Energy Essence | No end date given |
+| `colddew2026` | 300 Gems; 30 Energy; 1,000 Pet Cookies; 2,000 Energy Essence | No end date given |
+| `greatheat2026` | 300 Gems; 30 Energy; 1,000 Pet Cookies; 2,000 Energy Essence | No end date given |
 | `mangzhong2026` | 300 Gems; 30 Energy; 1,000 Pet Cookies; 2,000 Energy Essence | No end date given |
 
 ## How to use this list

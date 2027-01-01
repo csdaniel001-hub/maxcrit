@@ -1,7 +1,7 @@
 ---
-title: 'Honkai Impact 3rd codes (December 2026): every reported code and reward'
-seo_title: 'Honkai Impact 3rd codes: December 2026 rewards'
-summary: 'Five Honkai Impact 3rd codes checked on December 28, worth 160 Crystals and 1,500 Asterite. One ends on December 29, the others run into January.'
+title: 'Honkai Impact 3rd codes (January 2027): every code and reward'
+seo_title: 'Honkai Impact 3rd Codes (January 2027)'
+summary: 'Four Honkai Impact 3rd codes work in January 2027, worth 160 Crystals and 1,000 Asterite. Two of them end on January 6, so use those first. List and rewards.'
 keyword: Honkai Impact 3rd codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - honkai-impact-3rd
-updated_at: '2026-12-28T21:10:33Z'
+updated_at: '2027-01-01T10:01:00Z'
 sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/hi3/codes/
@@ -22,9 +22,9 @@ sources:
 - title: animonlifeofficial.com
   url: https://www.animonlifeofficial.com/animon-hub/honkai-impact-3rd-codes
 tldr:
-- '<b>L3SRL2HW5K</b> ends on December 29, so use it first.'
-- 'Four newer codes run into January and give 160 Crystals and 1,000 Asterite.'
-- 'The FLAVOR codes no longer work, according to the tracker we use.'
+- '<b>SEEYOU2027</b> and N61QCLK6JK end on January 6, so use them first.'
+- 'All four give 160 Crystals and 1,000 Asterite.'
+- 'L3SRL2HW5K ended on December 29.'
 image: "/assets/img/honkai-impact-3rd-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7b/5a/16/7b5a16b0-ed5b-0b75-2e08-114905ed51e0/EN-2732x2048-2.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/honkai-impact-3rd/id1336342304"
@@ -33,21 +33,20 @@ image_alt: "Official App Store screenshot of Honkai Impact 3rd"
 image_status: "candidate"
 ---
 
-Four new Honkai Impact 3rd codes have come out in December, and an older one is about to end. If you play on the Global servers, start with `L3SRL2HW5K`, because December 29 is its last day.
+Four Honkai Impact 3rd codes carry over into January. Start with `SEEYOU2027` and `N61QCLK6JK`, because both end on January 6.
 
-The list was checked on December 28. It covers the Global edition, so some codes may not work in SEA or other versions.
+The list covers the Global edition, so some codes may not work in SEA or other versions.
 
 ## Latest Honkai Impact 3rd codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `L3SRL2HW5K` | 500 Asterite; 1 Stamina Potion; 4 HOHO Vacation Tickets | Dec 29, 23:59 UTC+8 |
 | `SEEYOU2027` | 60 Crystals | Jan 6, 2027 |
 | `N61QCLK6JK` | 500 Asterite; 1 Stamina Potion; 4 HOHO Vacation Tickets | Jan 6, 2027 |
 | `JQSMMXE5TO` | 500 Asterite; 1 Stamina Potion; 4 HOHO Vacation Tickets | Jan 20, 2027 |
 | `ZYI8UOJY6Z` | 100 Crystals | Jan 24, 2027 |
 
-All five together give 160 Crystals, 1,500 Asterite, 3 Stamina Potions and 12 HOHO Vacation Tickets.
+All four together give 160 Crystals, 1,000 Asterite, 2 Stamina Potions and 8 HOHO Vacation Tickets.
 
 ## How to use this list
 

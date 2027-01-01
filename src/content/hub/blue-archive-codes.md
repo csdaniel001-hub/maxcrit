@@ -1,7 +1,7 @@
 ---
-title: "Blue Archive codes (December 2026): 300 free Pyroxene"
-seo_title: "Blue Archive Codes: December 2026 Pyroxene Coupon"
-summary: "The working Blue Archive code is SNOWYTEAPARTY26, good for 300 Pyroxene until December 31. Here's how to redeem it on Android, iPhone and PC."
+title: 'Blue Archive codes (January 2027)'
+seo_title: 'Blue Archive Codes (January 2027): What Works Now'
+summary: 'SNOWYTEAPARTY26 ended on December 31, and no new Blue Archive code is out on January 1. How to redeem the next coupon on Android, iPhone and PC when it lands.'
 keyword: "Blue Archive codes"
 hub_type: codes
 tier: 1
@@ -12,9 +12,9 @@ platforms: [ios, android, pc]
 published_at: '2026-12-28T07:55:25Z'
 titles: [blue-archive]
 tldr:
-  - "<b>SNOWYTEAPARTY26</b> gives 300 Pyroxene."
-  - "It ends on December 31, 2026 at 14:59 UTC."
-  - "Some codes may already be deactivated, used up or region-locked."
+- 'No working code is listed on January 1.'
+- 'SNOWYTEAPARTY26 (300 Pyroxene) ended on December 31.'
+- 'On iPhone and PC you use Nexon''s coupon website.'
 sources:
   - { title: "Blue Archive official forum: Christmas Celebration Special Coupon Notice!", url: "https://forum.nexon.com/bluearchive-en/board_view?board=3028&thread=3609682", primary: true }
   - { title: "Blue Archive on the App Store", url: "https://apps.apple.com/us/app/blue-archive/id1571873795" }
@@ -24,11 +24,12 @@ image_source: "https://apps.apple.com/us/app/blue-archive/id1571873795"
 image_credit: "NEXON"
 image_alt: "Blue Archive store art with a street battle and a student holding a shield"
 image_status: "approved"
+updated_at: '2027-01-01T10:01:00Z'
 ---
 
-One Blue Archive code works right now: SNOWYTEAPARTY26, a Christmas gift worth 300 Pyroxene. You have until December 31 at 14:59 UTC.
+There's no working Blue Archive code right now. The Christmas coupon `SNOWYTEAPARTY26`, worth 300 Pyroxene, ended on December 31 at 14:59 UTC, and we found no new one for the global version on January 1.
 
-## Current Blue Archive codes
+## The last code (expired)
 
 | Code | Reward | Valid until (UTC) |
 |---|---|---|

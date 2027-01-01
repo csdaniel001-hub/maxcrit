@@ -221,3 +221,4 @@
 - { label: "Star Sailors code WELCOME2027", game: star-sailors, ends: "2027-01-31T14:59:00Z", url: "/hub/codes/star-sailors-codes.html", kind: code }
 - { label: "JJK Phantom Parade: code SatoruGojo (10 tickets)", game: jujutsu-kaisen-phantom-parade, ends: "2027-02-08T05:59:00Z", url: "/news/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo.html", kind: code }
 - { label: "JJK Phantom Parade: Satoru Gojo banner ends", game: jujutsu-kaisen-phantom-parade, ends: "2027-02-15T05:59:00Z", url: "/news/jujutsu-kaisen-phantom-parade-new-year-code-1000-cubes-gojo.html", kind: banner }
+- { label: "Brown Dust 2: coupon 2027HNYMASTER (10 Draw Tickets)", loot: "10 Draw Tickets", game: brown-dust-2, ends: "2027-01-04T14:59:00Z", url: "/hub/codes/brown-dust-2-codes.html", kind: code }
