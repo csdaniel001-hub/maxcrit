@@ -43,7 +43,7 @@ hug();var ht;addEventListener('resize',function(){clearTimeout(ht);ht=setTimeout
 /* homepage: games to try */
 (function(){var w=one('.gw');if(!w)return;var s=all('.gw-s',w),b=all('.gw-f button',w),i=0,over=false,seen=true;
 function load(k){var a=one('.gw-a',s[k%s.length]);if(a&&a.dataset.src){if(a.dataset.srcset)a.srcset=a.dataset.srcset;a.src=a.dataset.src;delete a.dataset.src;}}
-function fit(){if(innerWidth>760)return;var m=0;s.forEach(function(x){m=Math.max(m,one('.gw-t',x).offsetHeight);});one('.gw-v',w).style.setProperty('--vh',430+m+'px');}
+function fit(){if(innerWidth>760)return;var m=0;s.forEach(function(x){var t=one('.gw-t',x);m=Math.max(m,t.offsetTop+t.offsetHeight);});one('.gw-v',w).style.setProperty('--vh',m+'px');}
 function go(k){load(k);i=k;s.forEach(function(x,j){x.classList.toggle('on',j===k);});b.forEach(function(x,j){x.setAttribute('aria-pressed',j===k);});setTimeout(function(){load(k+1);},2500);}
 function run(){w.classList.toggle('off',over||!seen||document.hidden||!!one(':focus-visible',w));}
 b.forEach(function(x,k){x.addEventListener('click',function(){go(k);});x.addEventListener('pointerenter',function(){load(k);});one('.g',x).addEventListener('animationend',function(){go((i+1)%s.length);});});
