@@ -11,15 +11,15 @@ sources:
   - { title: "App Store Singapore: Overgeared Hero VNG: Merge RPG", url: "https://apps.apple.com/sg/app/overgeared-hero-vng-merge-rpg/id6819165649", primary: true }
   - { title: "App Store US: Overgeared Hero: Merge RPG", url: "https://apps.apple.com/us/app/overgeared-hero-merge-rpg/id6755585789" }
   - { title: "Google Play: Overgeared Hero VNG: Merge RPG", url: "https://play.google.com/store/apps/details?id=com.vnggames.overgearedherosea" }
-published_at: "2027-01-01T17:08:00Z"
+published_at: "2027-01-01T18:03:00Z"
 figures:
-  - { src: "/assets/img/overgeared-hero-vng-southeast-asia-january-15-backpack-rpg-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/78/0b/d5780bdd-91d0-858e-2667-e475d25028cd/_U573a_U666f_U7248_05__U88c5_U5907link_U200b_U200b.png/2688x2688bb.jpg", source: "https://apps.apple.com/sg/app/overgeared-hero-vng-merge-rpg/id6819165649", credit: "VNGGames / 5minlab", alt: "Two items linked on the backpack grid, with attack and HP bonuses", status: candidate }
+  - { src: "/assets/img/overgeared-hero-vng-southeast-asia-january-15-backpack-rpg-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d5/78/0b/d5780bdd-91d0-858e-2667-e475d25028cd/_U573a_U666f_U7248_05__U88c5_U5907link_U200b_U200b.png/2688x2688bb.jpg", source: "https://apps.apple.com/sg/app/overgeared-hero-vng-merge-rpg/id6819165649", credit: "VNGGames / 5minlab", alt: "Two items linked on the backpack grid, with attack and HP bonuses", status: approved }
 image: "/assets/img/overgeared-hero-vng-southeast-asia-january-15-backpack-rpg.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3b/f0/c3/3bf0c371-36bb-d234-69c9-3be56d2c64b5/_U573a_U666f_U7248_01_KV.png/2688x2688bb.jpg"
 image_source: "https://apps.apple.com/sg/app/overgeared-hero-vng-merge-rpg/id6819165649"
 image_credit: "VNGGames / 5minlab"
 image_alt: "The heroes of Overgeared Hero VNG on a hill in the key art"
-image_status: candidate
+image_status: approved
 ---
 
 If you've ever spent more time sorting your inventory than fighting, this one's for you. Overgeared Hero VNG: Merge RPG turns the backpack into the whole game, and it's coming to Southeast Asia on January 15. That's the day the App Store lists in Singapore, Malaysia, the Philippines, Indonesia and Thailand.

@@ -12,21 +12,21 @@ sources:
   - { title: "Skyway Kamote: Android early access and version notes", url: "https://skywaykamote.com/android" }
   - { title: "App Store Philippines: Skyway Kamote", url: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442" }
   - { title: "Apple: top free iPhone games in the Philippines (January 1, 2027)", url: "https://itunes.apple.com/ph/rss/topfreeapplications/limit=25/genre=6014/json" }
-published_at: "2027-01-01T17:00:00Z"
+published_at: "2027-01-01T18:13:00Z"
 tldr:
   - "<b>The game:</b> a 125cc scooter on an expressway where it isn't allowed, with the police behind you."
   - "<b>iPhone:</b> free on the Philippine App Store, no ads."
   - "<b>Android:</b> join the free test on Google Play. The APK is gone from the official site."
   - "<b>Anywhere else:</b> it runs in your browser."
 figures:
-  - { src: "/assets/img/skyway-kamote-philippines-app-store-number-one-scooter-game-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/4d/44/0a4d4487-c014-ee56-3672-4871832c6033/3-quezon-ave-night.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442", credit: "Kenshin Fetalvero", alt: "A night ride on Quezon Avenue with a police motorcycle right beside the scooter", status: candidate }
-  - { src: "/assets/img/skyway-kamote-philippines-app-store-number-one-scooter-game-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/1a/5a/2e1a5af9-33c9-5e8a-122a-77f642866856/4-siargao-ebike.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442", credit: "Kenshin Fetalvero", alt: "An e-bike on two wheels next to a police motorcycle on a palm-lined road in Siargao", status: candidate }
+  - { src: "/assets/img/skyway-kamote-philippines-app-store-number-one-scooter-game-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0a/4d/44/0a4d4487-c014-ee56-3672-4871832c6033/3-quezon-ave-night.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442", credit: "Kenshin Fetalvero", alt: "A night ride on Quezon Avenue with a police motorcycle right beside the scooter", status: approved }
+  - { src: "/assets/img/skyway-kamote-philippines-app-store-number-one-scooter-game-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2e/1a/5a/2e1a5af9-33c9-5e8a-122a-77f642866856/4-siargao-ebike.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442", credit: "Kenshin Fetalvero", alt: "An e-bike on two wheels next to a police motorcycle on a palm-lined road in Siargao", status: approved }
 image: "/assets/img/skyway-kamote-philippines-app-store-number-one-scooter-game.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/71/4d/35714da4-4807-071f-d538-535f5e142e60/2-tricycle.jpg/2688x2688bb.jpg"
 image_source: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442"
 image_credit: "Kenshin Fetalvero"
 image_alt: "The Barkada 175 tricycle leaning onto two wheels between a car and a van on the Skyway"
-image_status: candidate
+image_status: approved
 ---
 
 The number one free iPhone game in the Philippines on New Year's Day isn't Roblox or Mobile Legends but Skyway Kamote, a small scooter game that came out on December 26. One developer, Kenshin Fetalvero, publishes it under his own name. When we checked Apple's chart, Roblox was third and Mobile Legends fourth.

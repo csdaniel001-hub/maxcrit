@@ -11,15 +11,15 @@ platforms: [ios, android]
 titles: [amenochi-hareonna]
 sources:
   - { title: "GAME FREAK: Amenochi Hareonna x Hello Mac collaboration (Japanese, January 1, 2027)", url: "https://prtimes.jp/main/html/rd/p/000000010.000046977.html", primary: true }
-published_at: "2027-01-01T17:10:00Z"
+published_at: "2027-01-01T18:05:00Z"
 figures:
-  - { src: "/assets/img/amenochi-hareonna-hello-mac-toy-store-collab-game-freak-fig1.jpg", url: "https://prcdn.freetls.fastly.net/release_image/46977/10/46977-10-b354d389aefba0f909b7a213177f3947-1920x1080.jpg", source: "https://prtimes.jp/main/html/rd/p/000000010.000046977.html", credit: "GAME FREAK / CHRONOGATE / Chiyoda", alt: "Himawari and Izu in their two new outfits, from the New Year gacha banner", status: candidate }
+  - { src: "/assets/img/amenochi-hareonna-hello-mac-toy-store-collab-game-freak-fig1.jpg", url: "https://prcdn.freetls.fastly.net/release_image/46977/10/46977-10-b354d389aefba0f909b7a213177f3947-1920x1080.jpg", source: "https://prtimes.jp/main/html/rd/p/000000010.000046977.html", credit: "GAME FREAK / CHRONOGATE / Chiyoda", alt: "Himawari and Izu in their two new outfits, from the New Year gacha banner", status: approved }
 image: "/assets/img/amenochi-hareonna-hello-mac-toy-store-collab-game-freak.jpg"
 image_url: "https://prcdn.freetls.fastly.net/release_image/46977/10/46977-10-e67a89258722b8f9616aa199f7cf979a-1920x1080.jpg"
 image_source: "https://prtimes.jp/main/html/rd/p/000000010.000046977.html"
 image_credit: "GAME FREAK / CHRONOGATE / Chiyoda"
 image_alt: "A Hello Mac toy store with its castle-like roof and mascot Mac Lion, in the collaboration art"
-image_status: candidate
+image_status: approved
 ---
 
 If you grew up in Japan in the nineties, you probably remember a pink and white building that looked like a castle. That was Hello Mac, a toy store chain with 472 shops at its peak. The last one closed in 2008, and now the studio behind Pokémon has put them back on the map.

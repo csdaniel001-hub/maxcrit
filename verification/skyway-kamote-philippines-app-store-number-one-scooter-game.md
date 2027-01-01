@@ -5,3 +5,4 @@
 - Android steps, APK removed, EU and UK excluded, version notes 1.3 with EDSA, short ads after a ride: skywaykamote.com/android (Tagalog).
 - "Kamote" as a word for a reckless rider: common Filipino usage, also in SPIN.ph's interview (not linked). SPIN.ph says the game launched on December 23; we use the App Store date.
 - Not played for this piece and the text doesn't claim it.
+- Pictures approved by Daniel in chat, 2027-01-01 19:17 ("article images are ok").

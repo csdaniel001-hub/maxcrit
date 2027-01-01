@@ -17,20 +17,20 @@ sources:
   - { title: "App Store Singapore: Free Fire MAX", url: "https://apps.apple.com/sg/app/free-fire-max/id1480516829" }
   - { title: "App Store Singapore: Mobile Legends: Bang Bang", url: "https://apps.apple.com/sg/app/mobile-legends-bang-bang/id1160056295" }
   - { title: "App Store Malaysia: Badminton 27", url: "https://apps.apple.com/my/app/badminton-27/id6846850233" }
-published_at: "2027-01-01T17:04:00Z"
+published_at: "2027-01-01T18:09:00Z"
 tldr:
   - "<b>Top earner:</b> Mobile Legends: Bang Bang, with Kingshot second."
   - "<b>Top free game:</b> Roblox, followed by Garena's Free Fire MAX."
   - "<b>Next door:</b> homemade games lead in the Philippines and Indonesia."
 figures:
-  - { src: "/assets/img/singapore-top-iphone-games-new-year-2027-app-store-charts-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/68/95/656895b2-43fa-6af2-3a29-8fdb9e6aae71/en-1-_U6388_U6743.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/sg/app/mobile-legends-bang-bang/id1160056295", credit: "MOONTON Games", alt: "Mobile Legends heroes with Aang and Katara in the current App Store art", status: candidate }
-  - { src: "/assets/img/singapore-top-iphone-games-new-year-2027-app-store-charts-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/d9/c5/7ed9c578-f2a9-cd55-88b7-616452c5b770/01-Singles-2622x1206.png/2688x2688bb.jpg", source: "https://apps.apple.com/my/app/badminton-27/id6846850233", credit: "I Gede Agastya Darma Laksana", alt: "A singles match in Jakarta in Badminton 27", status: candidate }
+  - { src: "/assets/img/singapore-top-iphone-games-new-year-2027-app-store-charts-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/68/95/656895b2-43fa-6af2-3a29-8fdb9e6aae71/en-1-_U6388_U6743.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/sg/app/mobile-legends-bang-bang/id1160056295", credit: "MOONTON Games", alt: "Mobile Legends heroes with Aang and Katara in the current App Store art", status: approved }
+  - { src: "/assets/img/singapore-top-iphone-games-new-year-2027-app-store-charts-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7e/d9/c5/7ed9c578-f2a9-cd55-88b7-616452c5b770/01-Singles-2622x1206.png/2688x2688bb.jpg", source: "https://apps.apple.com/my/app/badminton-27/id6846850233", credit: "I Gede Agastya Darma Laksana", alt: "A singles match in Jakarta in Badminton 27", status: approved }
 image: "/assets/img/singapore-top-iphone-games-new-year-2027-app-store-charts.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a0/2c/be/a02cbe41-af05-192e-2ac8-d536c52b9a42/EN_2208x1242_kv_ffm.jpg/2688x2688bb.jpg"
 image_source: "https://apps.apple.com/sg/app/free-fire-max/id1480516829"
 image_credit: "Garena"
 image_alt: "Kelly in the snow in the winter key art of Free Fire MAX"
-image_status: candidate
+image_status: approved
 ---
 
 Mobile Legends: Bang Bang starts 2027 as the iPhone game that earns the most in Singapore, just as [its world championship](/news/mobile-legends-m8-world-championship-istanbul-first-matches.html) opens in Istanbul on January 2, at 23:00 Singapore time. Among free games, Roblox is on top.

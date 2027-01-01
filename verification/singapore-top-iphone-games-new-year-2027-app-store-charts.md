@@ -4,3 +4,4 @@
 - Tidy Room!: free rank 3, 3, 2, 3, 4, 6.
 - "Top free games" is Apple's ranking, so the text doesn't call it a download count.
 - Garena Lien Quan Mobile is the Vietnamese version of Arena of Valor.
+- Pictures approved by Daniel in chat, 2027-01-01 19:17 ("article images are ok").

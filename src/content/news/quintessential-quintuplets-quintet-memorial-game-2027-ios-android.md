@@ -10,14 +10,14 @@ platforms: [ios, android]
 titles: [quintessential-quintuplets-quintet-memorial]
 sources:
   - { title: "enish: The Quintessential Quintuplets: Quintet Memorial announced (Japanese, January 1, 2027)", url: "https://www.enish.jp/news/2027/30670", primary: true }
-published_at: "2027-01-01T17:06:00Z"
+published_at: "2027-01-01T18:07:00Z"
 no_figures: "enish has published one piece of art so far, and it is the cover"
 image: "/assets/img/quintessential-quintuplets-quintet-memorial-game-2027-ios-android.jpg"
 image_url: "https://www.enish.jp/wp-uploads/2026/12/pic_01.png"
 image_source: "https://www.enish.jp/news/2027/30670"
 image_credit: "Negi Haruba, KODANSHA / The Quintessential Quintuplets Production Committee / enish"
 image_alt: "The five Nakano sisters in the announcement art for Quintet Memorial"
-image_status: candidate
+image_status: approved
 ---
 
 The Nakano sisters are getting a new game. On New Year's Day, Japanese studio enish announced 五等分の花嫁 クインテットメモリアル (Quintet Memorial), a completely new Quintessential Quintuplets game for iOS, Android and PC. It's planned for 2027.

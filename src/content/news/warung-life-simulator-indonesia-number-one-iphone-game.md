@@ -12,20 +12,20 @@ sources:
   - { title: "App Store Indonesia: Warung Life Simulator", url: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163" }
   - { title: "Apple: top free iPhone games in Indonesia (January 1, 2027)", url: "https://itunes.apple.com/id/rss/topfreeapplications/limit=25/genre=6014/json" }
   - { title: "Apple: top-grossing iPhone games in Indonesia (January 1, 2027)", url: "https://itunes.apple.com/id/rss/topgrossingapplications/limit=25/genre=6014/json" }
-published_at: "2027-01-01T17:02:00Z"
+published_at: "2027-01-01T18:11:00Z"
 tldr:
   - "<b>Number one</b> among free iPhone games in Indonesia on January 1."
   - "<b>2.1 million</b> phones had played it by December 14, for 88 minutes a day on average."
   - "Free on iOS and Android, in Indonesian and <b>English</b>, and it works offline."
 figures:
-  - { src: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/e2/52/08e25244-d66e-23d3-a11f-48d90fd68900/1_kelola_warung_iphone_6.9_id.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163", credit: "NeoPaw Studio", alt: "A customer's order list between shelves full of groceries in Warung Life Simulator", status: candidate }
-  - { src: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/6d/49/5d6d49f4-8288-7146-5e65-69ef9f72b400/2_toserba_iphone_6.9_id.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163", credit: "NeoPaw Studio", alt: "The new department store Toserba Cianjur, added in version 2.0", status: candidate }
+  - { src: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/e2/52/08e25244-d66e-23d3-a11f-48d90fd68900/1_kelola_warung_iphone_6.9_id.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163", credit: "NeoPaw Studio", alt: "A customer's order list between shelves full of groceries in Warung Life Simulator", status: approved }
+  - { src: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/6d/49/5d6d49f4-8288-7146-5e65-69ef9f72b400/2_toserba_iphone_6.9_id.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163", credit: "NeoPaw Studio", alt: "The new department store Toserba Cianjur, added in version 2.0", status: approved }
 image: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/7b/49/477b4970-8ea2-8b8d-5db4-cce51965f529/6_angkringan_iphone_6.9_id.jpg/2688x2688bb.jpg"
 image_source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163"
 image_credit: "NeoPaw Studio"
 image_alt: "The village food stall in Warung Life Simulator in the evening"
-image_status: candidate
+image_status: approved
 ---
 
 A warung is the small family shop you find on almost every street in Indonesia, selling noodles, eggs, gas bottles and phone credit. Now the country's favorite iPhone game is about running one. Warung Life Simulator was the number one free game on Indonesia's App Store on January 1, ahead of Roblox and Mobile Legends.

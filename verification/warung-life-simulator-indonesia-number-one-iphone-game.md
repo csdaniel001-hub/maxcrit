@@ -4,3 +4,4 @@
 - Team of more than ten, founder's story, Unilever and DANA partnerships: neopawstudio.com.
 - Features, version 2.0 (December 25), English, offline, optional ads and one purchase: App Store listing. Listed in Singapore, Malaysia and the Philippines (lookup).
 - The 2.6 million downloads figure is only in the press, so it's left out.
+- Pictures approved by Daniel in chat, 2027-01-01 19:17 ("article images are ok").
