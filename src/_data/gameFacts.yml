@@ -2497,3 +2497,20 @@ jelly-merge:
   checked: "2027-01-01"
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/jelly-merge-squishy-friends/id6817067911" }
+
+guild-wars-reforged:
+  about: >-
+    Guild Wars Reforged is ArenaNet's 2005 fantasy MMORPG in an updated version, now with an interface made for phones.
+    You combine two of ten professions, build a set of skills from thousands of options and play through three separate
+    campaigns in the world of Tyria, alone with computer-controlled allies or together with other players.
+  rows:
+    - { k: "Developer and publisher", v: "ArenaNet" }
+    - { k: "Released on phones", v: "June 24, 2026" }
+    - { k: "Price", v: "Free to download with ads; Prophecies without ads, Factions and Nightfall $6.99 each" }
+    - { k: "Platforms", v: "iOS, Android and PC, with cross-play" }
+    - { k: "Next expansion", v: "Guild Wars Afterlife, January 20, 2027" }
+    - { k: "iPhone requirement", v: "iOS 26 or later" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/guild-wars-reforged/id820613069" }
+    - { title: "ArenaNet: mobile launch", url: "https://www.guildwars2.com/en/news/guild-wars-reforged-is-now-available-on-mobile/" }

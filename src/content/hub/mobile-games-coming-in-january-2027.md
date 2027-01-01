@@ -74,6 +74,8 @@ Tree of Savior M is for people who want an MMORPG with a lot of class choices. Y
 
 {% figure 2 %}
 
+One more date isn't a new game but belongs here anyway: [Guild Wars Afterlife](/news/guild-wars-afterlife-delayed-january-20-mobile-expansion.html), the first new expansion for the classic MMORPG in almost 20 years, arrives on phones on January 20, a week later than first announced.
+
 ## How sure the dates are
 
 MiSide, Rune Summoners, Ark Liberation, Ananta, Tree of Savior M and Medabots S all show these dates on the App Store, where a pre-order downloads by itself on launch day. Genesis War is the exception: LINE Games says January 13, while the App Store still says January 20. We go with the publisher.

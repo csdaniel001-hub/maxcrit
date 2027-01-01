@@ -427,6 +427,12 @@ mobile-legends-bang-bang:
   appstore: "https://apps.apple.com/gb/app/mobile-legends-bang-bang/id1160056295"
   googleplay: "https://play.google.com/store/apps/details?id=com.mobile.legends"
   status: "Live"
+guild-wars-reforged:
+  name: "Guild Wars Reforged"
+  publisher: "ArenaNet"
+  official: "https://www.guildwars.com/en/"
+  appstore: "https://apps.apple.com/us/app/guild-wars-reforged/id820613069"
+  status: "Live"
 old-school-runescape:
   name: "Old School RuneScape"
   publisher: "Jagex"

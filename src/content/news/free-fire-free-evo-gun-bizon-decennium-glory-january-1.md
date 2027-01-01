@@ -31,13 +31,15 @@ Evo Guns are the Free Fire skins that change and grow as you level them up, and 
 
 Log in from January 1. That's all Garena asks for.
 
-Try to do it in the first week. The Vietnamese version of the New Year notes gives the login window as January 1 to 7, and Garena's global announcement has the start date without an end date. In Vietnam, players who miss that week can still earn the gun through a mission until December 31, 2027.
+Do it by January 7, because that's when the login gift ends. If you miss that week, you can still get the gun through a skin mission in the 10th Anniversary event tab from January 8 to December 31, 2027.
 
 ## How to upgrade it
 
 You get the Bizon at its first level and improve it with tokens from in-game events during 2027. Each upgrade opens up something new, including animations and ways to customize how the gun looks.
 
-There's no rush here. The Vietnamese notes list up to 210 tokens from missions that stay open all year. The gun's stats stop improving at level 4, and the best visual effects arrive at level 7.
+There's no rush here. Repeatable missions give up to 210 tokens, and they stay open all year. The gun's stats stop improving at level 4, and the best visual effects arrive at level 7.
+
+The same update also [changed five weapons](/news/free-fire-january-2027-balance-m7-skorp-sks-nerf-rank-packs.html), and the Bizon is one of the two that got stronger.
 
 ## Ranked gets monthly prizes
 
