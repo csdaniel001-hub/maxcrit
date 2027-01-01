@@ -9,7 +9,7 @@ platforms: [ios, android]
 titles: [pokemon-go]
 sources:
   - { title: "Pokémon GO: January 2027 Community Day Classic: Treecko", url: "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027", primary: true }
-published_at: "2027-01-01T12:00:00Z"
+published_at: "2027-01-01T11:54:00Z"
 tldr:
   - "January 2, <b>2:00 to 5:00 p.m.</b> your local time."
   - "Evolve Grovyle by <b>9:00 p.m.</b> to get Sceptile with Frenzy Plant."
@@ -20,7 +20,7 @@ image_url: "https://lh3.googleusercontent.com/F-Hiip-9hJUCLFpVKgsSWv39mb-eTsm_Yu
 image_source: "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027"
 image_credit: "Scopely / The Pokémon Company"
 image_alt: "Treecko in a mossy forest on the official Community Day Classic art"
-image_status: candidate
+image_status: approved
 no_figures: "The official page has only the title art"
 ---
 

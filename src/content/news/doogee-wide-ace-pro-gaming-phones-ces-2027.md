@@ -11,7 +11,7 @@ titles: []
 sources:
   - { title: "DOOGEE: CES 2027 Is Almost Here (December 30, 2026)", url: "https://www.doogee.com/blogs/news/ces-2027-is-almost-here-doogee-brings-a-broad-lineup-to-las-vegas-with-new-members-joining-the-wide-family", primary: true }
   - { title: "DOOGEE press release: the 7 DOOGEE Wide-Screen Phones at CES 2027 (December 31, 2026)", url: "https://en.prnasia.com/releases/apac/gaming-streaming-and-one-hand-grip-experience-the-7-doogee-wide-screen-phones-at-ces-2027-562215.shtml" }
-published_at: "2027-01-01T12:04:00Z"
+published_at: "2027-01-01T11:49:00Z"
 tldr:
   - "The <b>Wide Ace Pro</b> has a 7.45-inch 16:9 screen at up to 120Hz."
   - "The <b>Wide Ace</b> has a fan inside and a big speaker on the back."
@@ -22,7 +22,7 @@ image_url: "https://cdn.shopify.com/s/files/1/0640/9197/9971/files/1_80614626-dc
 image_source: "https://www.doogee.com/blogs/news/ces-2027-is-almost-here-doogee-brings-a-broad-lineup-to-las-vegas-with-new-members-joining-the-wide-family"
 image_credit: "DOOGEE"
 image_alt: "The DOOGEE Wide Ace Pro from the front, side and back"
-image_status: candidate
+image_status: approved
 ---
 
 Almost every phone today is tall and narrow. DOOGEE is going the other way: it's taking seven short, wide Android phones to CES in Las Vegas on January 6, and two of them are made for games.

@@ -4,4 +4,4 @@
 - Knockout dates and venues: MOONTON ticket graphic in release 407.
 - realme 17 Ultra: release 406, including the note that tournament matches use other settings.
 - Left out: match times, Swiss Stage end date and prize split (third-party only). The stage photo and the Manifest group picture show real people and aren't used.
-- Pictures: candidates, waiting for Daniel.
+- Pictures approved by Daniel in chat, 2027-01-01 12:57 ("ok" to a direct question).

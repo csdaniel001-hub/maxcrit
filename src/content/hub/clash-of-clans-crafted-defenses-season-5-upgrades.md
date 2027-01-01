@@ -13,8 +13,8 @@ sources:
   - { title: "Supercell: Crafted Defences Season 5 (December 31, 2026)", url: "https://supercell.com/en/games/clashofclans/blog/game-updates/crafted-defences-season-5/", primary: true }
   - { title: "Supercell: Let's Get Crafty Update (June 2025)", url: "https://supercell.com/en/games/clashofclans/blog/release-notes/welcome-to-lets-get-crafty-update/" }
   - { title: "Supercell: Town Hall 18 update notes (November 2025)", url: "https://supercell.com/en/games/clashofclans/blog/release-notes/town-hall-18-crash-lands-update/" }
-published_at: "2027-01-01T12:08:00Z"
-updated_at: "2027-01-01T12:08:00Z"
+published_at: "2027-01-01T11:50:00Z"
+updated_at: "2027-01-01T11:50:00Z"
 tldr:
   - "Open from <b>Town Hall 12</b>, until May 31 at 08:00 UTC."
   - "Only one defense is active, and you can switch at any time."
@@ -25,7 +25,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/76/99/e5
 image_source: "https://apps.apple.com/us/app/clash-of-clans/id529479190"
 image_credit: "Supercell"
 image_alt: "Two Archer Towers merging into a stronger defense in Clash of Clans"
-image_status: candidate
+image_status: approved
 no_figures: "Supercell's Season 5 post has no pictures of the defenses"
 ---
 

@@ -12,8 +12,8 @@ titles: [clash-of-clans]
 sources:
   - { title: "Supercell: It's Collector Chaos! (January 1, 2027)", url: "https://supercell.com/en/games/clashofclans/blog/news/its-collector-chaos/", primary: true }
   - { title: "Supercell: Clash of Cards Event (August 1, 2026)", url: "https://supercell.com/en/games/clashofclans/blog/news/clash-of-cards-event/" }
-published_at: "2027-01-01T12:06:00Z"
-updated_at: "2027-01-01T12:06:00Z"
+published_at: "2027-01-01T11:52:00Z"
+updated_at: "2027-01-01T11:52:00Z"
 tldr:
   - "Season II runs from January 1 to <b>January 31</b>, with Heroes, Pets and Equipment."
   - "Battle every day: that's where the packs come from."
@@ -24,7 +24,7 @@ image_url: "https://i.ytimg.com/vi/4HcnItgIwkc/maxres3.jpg"
 image_source: "https://www.youtube.com/watch?v=4HcnItgIwkc"
 image_credit: "Supercell"
 image_alt: "The Barbarian holding a Clash of Cards album while a Goblin, an Archer and a Giant look over his shoulder"
-image_status: candidate
+image_status: approved
 no_figures: "Supercell has not published album or pack screens for Season II"
 ---
 

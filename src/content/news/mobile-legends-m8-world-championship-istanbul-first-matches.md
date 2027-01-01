@@ -14,10 +14,10 @@ sources:
   - { title: "MOONTON Games: DREAMMAX lead the Americas onto the world stage", url: "https://en.moonton.com/news/399.html" }
   - { title: "MOONTON Games: Falcon Esports win inaugural MCT SEA (December 14, 2026)", url: "https://en.moonton.com/news/405.html" }
   - { title: "MOONTON Games and realme: first smartphone with official 185 FPS support (December 17, 2026)", url: "https://en.moonton.com/news/406.html" }
-published_at: "2027-01-01T12:02:00Z"
+published_at: "2027-01-01T11:53:00Z"
 figures:
-  - { src: "/assets/img/mobile-legends-m8-world-championship-istanbul-first-matches-fig1.jpg", url: "https://en.moonton.com/upload/image/20261221/f228b4bee91b863abe70d5f17c554c8d.JPEG", source: "https://en.moonton.com/news/407.html", credit: "MOONTON Games", alt: "The official M8 Swiss Stage draw with eight best-of-one opening matches", status: candidate }
-  - { src: "/assets/img/mobile-legends-m8-world-championship-istanbul-first-matches-fig2.jpg", url: "https://en.moonton.com/upload/image/20261221/31fe2d6e737dd157253d3f1594350bfb.jpeg", source: "https://en.moonton.com/news/407.html", credit: "MOONTON Games", alt: "Freya's two M8 Pass skins, Ardent Blaze and Blaze of Dawn", status: candidate }
+  - { src: "/assets/img/mobile-legends-m8-world-championship-istanbul-first-matches-fig1.jpg", url: "https://en.moonton.com/upload/image/20261221/f228b4bee91b863abe70d5f17c554c8d.JPEG", source: "https://en.moonton.com/news/407.html", credit: "MOONTON Games", alt: "The official M8 Swiss Stage draw with eight best-of-one opening matches", status: approved }
+  - { src: "/assets/img/mobile-legends-m8-world-championship-istanbul-first-matches-fig2.jpg", url: "https://en.moonton.com/upload/image/20261221/31fe2d6e737dd157253d3f1594350bfb.jpeg", source: "https://en.moonton.com/news/407.html", credit: "MOONTON Games", alt: "Freya's two M8 Pass skins, Ardent Blaze and Blaze of Dawn", status: approved }
 tldr:
   - "Opening ceremony on January 2 at <b>15:00 UTC</b>, first matches on January 3."
   - "16 teams play for <b>$1 million</b>, in Europe for the first time."
@@ -28,7 +28,7 @@ image_url: "https://en.moonton.com/upload/image/20261221/0075b132e7d4e8fe6d483c2
 image_source: "https://en.moonton.com/news/407.html"
 image_credit: "MOONTON Games"
 image_alt: "Official M8 Opening Ceremony art with Freya, Alpha and the tournament emblem"
-image_status: candidate
+image_status: approved
 ---
 
 The biggest Mobile Legends: Bang Bang tournament of the year starts this weekend, and it has never been played this far from home. The M8 World Championship opens in Istanbul on January 2, the first time the M Series comes to Europe, with 16 teams and a $1 million prize pool.
