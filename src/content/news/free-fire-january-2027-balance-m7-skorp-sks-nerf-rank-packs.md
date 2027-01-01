@@ -9,7 +9,7 @@ platforms: [ios, android]
 titles: [free-fire]
 sources:
   - { title: "Garena: Free Fire Patch Updates (January 1, 2027)", url: "https://ff.garena.com/en/article/1779/", primary: true }
-published_at: "2027-01-01T13:57:00Z"
+published_at: "2027-01-01T14:35:00Z"
 no_figures: "The patch notes have no pictures of the weapon changes"
 tldr:
   - "<b>Weaker:</b> M7, Skorp and SKS."
@@ -21,7 +21,7 @@ image_url: "https://cdn.wildflamestudio.com/common/web_event/official2.ff.garena
 image_source: "https://ff.garena.com/en/article/1779/"
 image_credit: "Garena"
 image_alt: "A Free Fire character surrounded by the new ranked rewards"
-image_status: candidate
+image_status: approved
 ---
 
 Free Fire's anniversary update is live, and behind the free Evo Gun there's a balance patch that changes what you should carry. Garena has weakened three of the most popular guns in the game and given two struggling ones a push.

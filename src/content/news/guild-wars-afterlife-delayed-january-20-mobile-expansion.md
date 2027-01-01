@@ -13,10 +13,10 @@ sources:
   - { title: "Steam: Guild Wars Afterlife", url: "https://store.steampowered.com/app/5149500/" }
   - { title: "ArenaNet: Guild Wars Reforged Is Now Available on Mobile (June 2026)", url: "https://www.guildwars2.com/en/news/guild-wars-reforged-is-now-available-on-mobile/" }
   - { title: "App Store: Guild Wars Reforged", url: "https://apps.apple.com/us/app/guild-wars-reforged/id820613069" }
-published_at: "2027-01-01T13:55:00Z"
+published_at: "2027-01-01T14:36:00Z"
 figures:
-  - { src: "/assets/img/guild-wars-afterlife-delayed-january-20-mobile-expansion-fig1.jpg", url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149500/aa132e9d900afa786b3a9e4fcfc847b3a311dbe5/ss_aa132e9d900afa786b3a9e4fcfc847b3a311dbe5.1920x1080.jpg", source: "https://store.steampowered.com/app/5149500/", credit: "ArenaNet", alt: "Players and lizard-like enemies facing each other in a golden arena in Guild Wars Afterlife", status: candidate }
-  - { src: "/assets/img/guild-wars-afterlife-delayed-january-20-mobile-expansion-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/58/48/e2584851-93ce-09c0-e74d-781725a8e216/enUS-gw1-reforged-mobile-store-page-tagline-2-new-2778x1284.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/us/app/guild-wars-reforged/id820613069", credit: "ArenaNet", alt: "Guild Wars Reforged on a phone, with the skill bar and touch controls around a fight", status: candidate }
+  - { src: "/assets/img/guild-wars-afterlife-delayed-january-20-mobile-expansion-fig1.jpg", url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5149500/aa132e9d900afa786b3a9e4fcfc847b3a311dbe5/ss_aa132e9d900afa786b3a9e4fcfc847b3a311dbe5.1920x1080.jpg", source: "https://store.steampowered.com/app/5149500/", credit: "ArenaNet", alt: "Players and lizard-like enemies facing each other in a golden arena in Guild Wars Afterlife", status: approved }
+  - { src: "/assets/img/guild-wars-afterlife-delayed-january-20-mobile-expansion-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e2/58/48/e2584851-93ce-09c0-e74d-781725a8e216/enUS-gw1-reforged-mobile-store-page-tagline-2-new-2778x1284.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/us/app/guild-wars-reforged/id820613069", credit: "ArenaNet", alt: "Guild Wars Reforged on a phone, with the skill bar and touch controls around a fight", status: approved }
 tldr:
   - "New date: <b>January 20</b>, a week later than planned."
   - "The reason is an age rating, not the game itself."
@@ -27,7 +27,7 @@ image_url: "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5
 image_source: "https://store.steampowered.com/app/5149500/"
 image_credit: "ArenaNet"
 image_alt: "A giant stone golem attacking in a jungle temple in Guild Wars Afterlife"
-image_status: candidate
+image_status: approved
 ---
 
 If you've marked January 13 for the first new Guild Wars expansion in almost 20 years, move it by a week. ArenaNet has delayed Guild Wars Afterlife to January 20, 2027, on iOS, Android and PC.

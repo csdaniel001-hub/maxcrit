@@ -3,4 +3,4 @@
 - Original date, prices, Xotecha, the Unformed, skill drafting, henchmen: ArenaNet announcement, November 3, 2026.
 - Phone version, ads, prices, Mobile ID and Steam: ArenaNet, June 2026; App Store list of purchases (Extra Character Slot $5.99).
 - Most sites still show January 13.
-- Pictures: candidates, waiting for Daniel.
+- Pictures approved by Daniel in chat, 2027-01-01 15:39 ("ok" to a direct question).

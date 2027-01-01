@@ -11,7 +11,7 @@ titles: [blue-archive]
 sources:
   - { title: "NEXON: Blue Archive publisher change, schedule and FAQ (Japanese)", url: "https://cmn-jp.nexon.com/transfer/bluearchive/", primary: true }
   - { title: "Blue Archive Japan: account transfer notice (November 11, 2026, Japanese)", url: "https://bluearchive.jp/news/newsJump/712" }
-published_at: "2027-01-01T13:59:00Z"
+published_at: "2027-01-01T14:34:00Z"
 no_figures: "The notice has only a logo card"
 tldr:
   - "Only the <b>Japanese version</b> is affected."
@@ -23,7 +23,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource116/v4/d1/73/48
 image_source: "https://apps.apple.com/jp/app/id1515877221"
 image_credit: "Yostar / NEXON Games"
 image_alt: "Arona smiling in a classroom on the official Japanese Blue Archive art"
-image_status: candidate
+image_status: approved
 ---
 
 If you play Blue Archive on a Japanese account, you have until January 20 to do one piece of paperwork. That day the Japanese version moves from Yostar to NEXON, and accounts that haven't been registered for the move can't be used anymore.
