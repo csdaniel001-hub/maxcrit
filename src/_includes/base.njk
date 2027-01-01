@@ -12,7 +12,8 @@
 <html lang="{{ site.lang }}">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if page.url == "/404.html" %}<base href="/">
+{% endif %}<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if docTitle %}{{ docTitle }}{% if page.url in brandUrls and site.name not in docTitle %} | {{ site.name }}{% endif %}{% else %}{{ site.name }}: {{ site.tagline }}{% endif %}</title>
 <meta name="description" content="{{ desc }}">
 <meta name="robots" content="{% if noindex %}noindex, follow{% else %}index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1{% endif %}">

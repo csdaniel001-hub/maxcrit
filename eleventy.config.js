@@ -143,6 +143,20 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("iso", (d) => new Date(d).toISOString());
   eleventyConfig.addFilter("pluck", (arr, k) => (arr || []).map((x) => x[k]));
   eleventyConfig.addFilter("fullNews", (arr) => (arr || []).filter((x) => x.data.type !== "short"));
+  // News page: the lead is the slider pick marked "page: true" (or the second pick), so the page doesn't open with the homepage's first picture
+  eleventyConfig.addFilter("newsPageLead", (news, picks) => {
+    const by = new Map((news || []).map((n) => [n.fileSlug, n])), ok = (picks || []).map((p) => ({ ...p, n: by.get(p.story) })).filter((p) => p.n && Date.now() - new Date(p.n.data.published_at) < 4 * 864e5);
+    return ok.find((p) => p.page) || ok[1] || ok[0] || { n: (news || []).find((n) => n.data.type !== "short") };
+  });
+  // One day of the News page: the lead story of the page is left out, a full story stands first. Every day opens with nine stories at most, so the page doesn't show how many we write
+  eleventyConfig.addFilter("dayStories", (items, hero) => {
+    const l = (items || []).filter((n) => !hero || n.url !== hero.url), k = l.findIndex((n) => n.data.type !== "short");
+    if (k > 0) l.unshift(l.splice(k, 1)[0]);
+    return { items: l, lead: l.length < (items || []).length, show: Math.min(9, l.length) };
+  });
+  const newsMonths = (news) => { const m = new Map(); for (const n of news || []) { const d = new Date(n.data.published_at), k = d.toISOString().slice(0, 7); if (!m.has(k)) m.set(k, { key: k, name: d.toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }), items: [] }); m.get(k).items.push(n); } return [...m.values()]; };
+  eleventyConfig.addFilter("newsMonths", newsMonths);
+  eleventyConfig.addFilter("weekGames", (news, n) => { const c = new Map(); for (const x of news || []) { const g = (x.data.titles || [])[0]; if (g && !x.data.roundup && Date.now() - new Date(x.data.published_at) < 7 * 864e5) c.set(g, (c.get(g) || 0) + 1); } return [...c].map(([slug, k]) => ({ slug, n: k })).filter((x) => x.n > 1).sort((a, b) => b.n - a.n).slice(0, n); });
   eleventyConfig.addFilter("notIn", (arr, others) => { const u = new Set((others || []).map((x) => x.url)); return (arr || []).filter((x) => !u.has(x.url)); });
   eleventyConfig.addFilter("notGenre", (arr, g) => (arr || []).filter((n) => !(n.data.genres || []).includes(g)));
   // homepage genre rows: rotate layouts so consecutive genres don't look the same; "duo" puts two genres side by side
@@ -255,11 +269,13 @@ export default function (eleventyConfig) {
     if (s[0] === "genre") return end([nm(d.genreNav, s[1])]);
     if (s[0] === "platform") return end([nm(d.platformNav, s[1])]);
     if (s[0] === "news") return end(["News"]);
+    if (s[0] === "archive") return end(["News", "/news.html"], [new Date(s[1] + "-01T00:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })]);
     if (s[0] === "features") return end(["News", "/news.html"], ["Features"]);
     if (s[0] === "releases") return end(["Release calendar"]);
     return end([nm(d.topicNav, s[0]) || d.title]);
   });
-  eleventyConfig.addFilter("firstSentence", (t) => (String(t || "").match(/^.*?[.!?](?=\s|$)/s) || [t])[0]);
+  // First sentence of a summary; "Mr. Crab" and "5 p.m. local time" don't end one
+  eleventyConfig.addFilter("firstSentence", (t) => { const s = String(t || ""); for (const m of s.matchAll(/[.!?](?=\s+[^a-z\s]|\s*$)/g)) { const r = s.slice(0, m.index + 1); if (r.length > 24 && !/(?:^|\s)(?:Mr|Mrs|Ms|Dr|St|vs|No|Vol)\.$/.test(r)) return r; } return s; });
   // Best picture for a game tile: newest piece about that game alone, not a multi-game roundup
   eleventyConfig.addFilter("gamePic", (arr, g) => { const l = (arr || []).filter((n) => (n.data.titles || []).includes(g) && n.data.image); const solo = l.find((n) => !n.data.roundup && (n.data.titles || []).length <= 2); return (solo || l[0] || {}).data?.image; });
   // Stories about one game: single-game pieces first, multi-game roundups only as a fallback
@@ -444,6 +460,7 @@ export default function (eleventyConfig) {
     for (const x of g.topicNav || []) add(`/${x.slug}`, "Section", x.name, x.desc, every.filter((n) => (n.data.topics || []).includes(x.slug)));
     return out;
   });
+  eleventyConfig.addCollection("newsArchive", (api) => newsMonths(api.getFilteredByGlob("src/content/news/*.md").filter((n) => n.data.image).sort(newest)));
   eleventyConfig.addCollection("buildGameHubs", (api) => {
     const all = api.getFilteredByGlob("src/content/hub/*.md").filter((n) => isBuild(n) && n.data.image);
     const m = new Map();

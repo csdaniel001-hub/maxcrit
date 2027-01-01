@@ -75,6 +75,21 @@ var x0=0;w.addEventListener('touchstart',function(e){x0=e.target.closest('.sn-a'
 function put(){var have={};all('#gzAll>li:not([hidden]) a,.nw a,.td a,.dz a').forEach(function(a){have[a.getAttribute('href').replace(/\.html$/,'').replace(/^\//,'')]=1;});var n=0,f=null;while(L.length&&n<10){var x=L.shift();if(have[x.u])continue;n++;var a=el('a','nr'),p=new Image(308,174),t=el('span','nr-t'),s=el('small');a.href=x.u;p.className='nr-p';p.alt='';p.loading='lazy';p.src=x.i;t.appendChild(el('b','',x.t));t.appendChild(el('span','',x.s));if(x.k){var k=new Image(26,26);k.alt='';k.src='assets/img/icons/'+x.k+'.webp';s.appendChild(k);}if(x.g)s.appendChild(el('em','',x.g));s.appendChild(el('time','',x.d));t.appendChild(s);a.appendChild(p);a.appendChild(t);box.appendChild(a);f=f||a;}if(f)f.focus({preventScroll:true});if(!L.length){b.hidden=true;document.getElementById('dmAll').hidden=false;}}
 b.addEventListener('click',function(){if(L)return put();fetch(b.dataset.src).then(function(r){return r.json();}).then(function(j){L=j;put();}).catch(function(){location.href='news';});});})();
 
+/* News page: day strip, genre row, older days, sidebar that stays in view */
+(function(){var w=one('.dys');if(!w)return;var D=all('.dy',w),T=all('.nh-d a[href^="#d-"]'),B=document.getElementById('dyMore'),F=one('.nf'),L=el('a','dy-m'),shown=D.filter(function(d){return !d.hidden;}).length,f='';
+var now=new Date().toISOString().slice(0,10),y=new Date(Date.now()-864e5).toISOString().slice(0,10);
+D.forEach(function(d){var k=d.dataset.day;if(k===now||k===y)one('h2 span',d).textContent=k===now?'Today':'Yesterday';});
+function paint(){w.classList.toggle('f',!!f);D.forEach(function(d,i){var n=0;all('li',d).forEach(function(l){l.hidden=f?l.dataset.s!==f:l.hasAttribute('data-x');if(!l.hidden)n++;});d.hidden=f?!n:i>=shown;});B.hidden=!!f||shown>=D.length;}
+B.addEventListener('click',function(){var d=D[shown];shown+=2;paint();if(d)one('a',d).focus({preventScroll:true});side();});
+/* the rest of a day opens in place; without this script the link leads to the archive */
+all('.dy-m',w).forEach(function(m){m.addEventListener('click',function(e){var d=m.parentNode,n=null;e.preventDefault();all('li[data-x]:not([data-l])',d).forEach(function(l){l.removeAttribute('data-x');n=n||one('a',l);});m.hidden=true;paint();if(n)n.focus({preventScroll:true});side();});});
+T.forEach(function(a,i){a.addEventListener('click',function(){if(f)one('button',F).click();if(i>=shown){shown=i+1;paint();side();}});});
+if(F){F.hidden=false;all('button',F).forEach(function(b){b.addEventListener('click',function(){all('button',F).forEach(function(x){x.classList.toggle('on',x===b);});f=b.dataset.f;paint();if(f){L.href=b.dataset.u;L.textContent='More in '+b.textContent;L.className='btn mo';w.appendChild(L);}else L.remove();side();});});}
+/* phones and tablets: the sidebar sits under all the news, so the new guides move up between two days */
+var G=document.getElementById('nGuides'),GP=G&&G.nextElementSibling,mq=matchMedia('(max-width:1000px)');function place(){if(!G||!D[1])return;if(mq.matches)D[1].after(G);else if(GP)GP.before(G);}place();mq.addEventListener('change',place);
+var s=one('.ng2 .sb');function side(){if(s)s.style.top=Math.min(20,innerHeight-s.offsetHeight-20)+'px';}side();addEventListener('resize',side);addEventListener('load',side);if(s&&window.ResizeObserver)new ResizeObserver(side).observe(s);
+var q=0;function mark(){q=0;var c=-1;D.forEach(function(d,i){if(!d.hidden&&d.getBoundingClientRect().top<160)c=i;});T.forEach(function(a,i){a.classList.toggle('on',i===(c<0?0:c));});}mark();addEventListener('scroll',function(){if(!q)q=requestAnimationFrame(mark);},{passive:true});
+if(location.hash.indexOf('#d-')===0){var i=D.findIndex(function(d){return '#'+d.id===location.hash;});if(i>=shown){shown=i+1;paint();D[i].scrollIntoView();}}})();
 /* sidebar boxes from side.json and latest.json */
 (function(){var w=one('.sx[data-side]');if(!w||!window.fetch)return;var pre=w.dataset.pre||'',g=w.dataset.game,now=Date.now(),self=(w.dataset.self||'').replace(/\.html$/,'').replace(/^\//,'');
 function box(k){return one('[data-b="'+k+'"]',w);}

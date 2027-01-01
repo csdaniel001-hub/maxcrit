@@ -1,0 +1,16 @@
+---
+layout: base.njk
+pagination: { data: collections.newsArchive, size: 1, alias: mo }
+permalink: "/archive/{{ mo.key }}.html"
+activeNav: news
+bodyClass: lp
+eleventyComputed:
+  title: "Mobile gaming news from {{ mo.name }}"
+  summary: "Mobile gaming news from {{ mo.name }}, sorted by day: game updates, launches, events, codes and balance changes for iOS and Android players."
+---
+{% from "macros.njk" import ad with context %}
+{% set days = mo.items | byDay(site.today) %}
+<header class="ah"><h1>News from <em>{{ mo.name }}</em></h1><nav aria-label="Other months">{% for m in collections.newsArchive %}<a href="{{ ('/archive/' + m.key + '.html') | rel }}"{% if m.key == mo.key %} aria-current="page"{% endif %}>{{ m.name }}</a>{% endfor %}</nav></header>
+<div class="am">{% for d in days %}<section id="d-{{ d.key }}" aria-labelledby="h-{{ d.key }}"><h2 id="h-{{ d.key }}"><b>{{ d.day }}</b> <em>{{ d.weekday }}</em></h2><ol>{% for n in d.items %}{% set g = n.data | storyGame(games) %}<li><a href="{{ n.url | rel }}">{% if g and not games[g].noicon %}<img src="{{ ('/assets/img/icons/' + g + '.webp') | rel }}" alt="" width="44" height="44" loading="lazy">{% else %}<img src="{{ n.data.image | wsrc(240) | rel }}" alt="" width="44" height="44" loading="lazy">{% endif %}<span><b>{{ n.data.title }}</b><small>{% if g %}{{ g | gname(games) }}{% else %}{{ (genreNav | find('slug', (n.data.genres or [''])[0])).name or 'All games' }}{% endif %}</small></span></a></li>{% endfor %}</ol></section>
+{% endfor %}</div>
+{{ ad('ba') }}
