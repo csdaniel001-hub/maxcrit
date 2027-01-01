@@ -2024,3 +2024,26 @@ block-blast-lite:
   appstore: "https://apps.apple.com/us/app/block-blast-lite/id6839875988"
   googleplay: "https://play.google.com/store/apps/details?id=com.blockblast.lite"
   status: "Live"
+neon-abyss-2:
+  name: "Neon Abyss 2"
+  publisher: "Veewo Games"
+  official: "https://www.taptap.cn/app/751308"
+  status: "Live on Android in China, iPhone on January 22, 2027"
+card-werewolf:
+  name: "Card Werewolf: Buzzrow Academy"
+  publisher: "GIGABIT GAME LAB"
+  official: "https://apps.apple.com/us/app/card-werewolf-buzzrow-academy/id6835096166"
+  appstore: "https://apps.apple.com/us/app/card-werewolf-buzzrow-academy/id6835096166"
+  status: "Live"
+sort-perfect:
+  name: "Sort Perfect"
+  publisher: "Moon Active"
+  official: "https://apps.apple.com/us/app/sort-perfect-find-match/id6847040261"
+  appstore: "https://apps.apple.com/us/app/sort-perfect-find-match/id6847040261"
+  status: "Live"
+jelly-merge:
+  name: "Jelly Merge: Squishy Friends"
+  publisher: "Eugen-Andrei Rad"
+  official: "https://apps.apple.com/us/app/jelly-merge-squishy-friends/id6817067911"
+  appstore: "https://apps.apple.com/us/app/jelly-merge-squishy-friends/id6817067911"
+  status: "Live"

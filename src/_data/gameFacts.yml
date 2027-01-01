@@ -2448,3 +2448,52 @@ block-blast-lite:
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/block-blast-lite/id6839875988" }
     - { title: "Google Play listing", url: "https://play.google.com/store/apps/details?id=com.blockblast.lite" }
+neon-abyss-2:
+  about: >-
+    Neon Abyss 2 is a fast 2D action roguelike from Veewo Games. You shoot your way through random rooms with items that stack
+    without a limit, alone or with up to three friends online.
+  rows:
+    - { k: "Developer", v: "Veewo Games" }
+    - { k: "Released", v: "October 8, 2026 on PC, consoles and Android in China" }
+    - { k: "iPhone", v: "January 22, 2027 in China" }
+    - { k: "Price", v: "Free download, ¥24 for the full game in China" }
+    - { k: "Players", v: "1 to 4" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "TapTap page (Chinese)", url: "https://www.taptap.cn/app/751308" }
+card-werewolf:
+  about: >-
+    Card Werewolf: Buzzrow Academy is a Werewolf-style deduction game for one player. You steer the debate by playing cards,
+    in a school story that restarts the same day every time.
+  rows:
+    - { k: "Developer", v: "GIGABIT GAME LAB" }
+    - { k: "Released", v: "December 22, 2026 on iOS" }
+    - { k: "Price", v: "Free with ads, $4.99 to remove them" }
+    - { k: "Size", v: "354 MB on iPhone" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/card-werewolf-buzzrow-academy/id6835096166" }
+sort-perfect:
+  about: >-
+    Sort Perfect is a puzzle game from Moon Active, the studio behind Coin Master. You clear messy scenes by finding the things
+    that belong together.
+  rows:
+    - { k: "Developer", v: "Moon Active" }
+    - { k: "Released", v: "December 24, 2026 on iOS in the US" }
+    - { k: "Price", v: "Free, with in-app purchases" }
+    - { k: "Size", v: "282 MB on iPhone" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/sort-perfect-find-match/id6847040261" }
+jelly-merge:
+  about: >-
+    Jelly Merge: Squishy Friends is a drop and merge puzzle with soft-body physics. It has 79 levels, a free mode and a daily
+    puzzle, and it works offline.
+  rows:
+    - { k: "Developer", v: "Eugen-Andrei Rad" }
+    - { k: "Released", v: "October 2026 on iOS" }
+    - { k: "Price", v: "Free with ads, $2.99 to remove them" }
+    - { k: "Size", v: "143 MB on iPhone" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/jelly-merge-squishy-friends/id6817067911" }
