@@ -2514,3 +2514,51 @@ guild-wars-reforged:
   sources:
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/guild-wars-reforged/id820613069" }
     - { title: "ArenaNet: mobile launch", url: "https://www.guildwars2.com/en/news/guild-wars-reforged-is-now-available-on-mobile/" }
+skyway-kamote:
+  about: >-
+    Skyway Kamote is a free Filipino scooter game. You rode a 125cc scooter onto an expressway where only big bikes are allowed,
+    and you have to squeeze through traffic to the next exit before the police catch you.
+  rows:
+    - { k: "Developer", v: "Kenshin Fetalvero" }
+    - { k: "Released", v: "December 26, 2026 on iOS in the Philippines" }
+    - { k: "Android", v: "Early access on Google Play, by joining the test" }
+    - { k: "Price", v: "Free" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "Official site", url: "https://skywaykamote.com/about" }
+    - { title: "App Store listing", url: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442" }
+warung-life-simulator:
+  about: >-
+    Warung Life Simulator is an Indonesian shop game. You run a small village store as Pak Misran, a father who wants to pay for
+    his son's college.
+  rows:
+    - { k: "Developer", v: "NeoPaw Studio" }
+    - { k: "Released", v: "November 11, 2026 on iOS" }
+    - { k: "Languages", v: "Indonesian and English" }
+    - { k: "Price", v: "Free with optional ads, one purchase removes them" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "NeoPaw Studio", url: "https://neopawstudio.com/" }
+    - { title: "App Store listing", url: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163" }
+overgeared-hero-vng:
+  about: >-
+    Overgeared Hero VNG is the Southeast Asian edition of 5minlab's pixel roguelike. You pack and merge gear in a backpack, and your
+    hero fights on his own with what you packed.
+  rows:
+    - { k: "Developer", v: "5minlab with VNG" }
+    - { k: "Release", v: "January 15, 2027 on the App Store in Singapore, Malaysia, the Philippines, Indonesia and Thailand" }
+    - { k: "Price", v: "Free, with in-app purchases" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/sg/app/overgeared-hero-vng-merge-rpg/id6819165649" }
+quintessential-quintuplets-quintet-memorial:
+  about: >-
+    Quintet Memorial is a new game based on The Quintessential Quintuplets, with an original romantic comedy story about the five
+    Nakano sisters.
+  rows:
+    - { k: "Publisher", v: "enish" }
+    - { k: "Platforms", v: "iOS, Android and PC" }
+    - { k: "Release", v: "Planned for 2027" }
+  checked: "2027-01-01"
+  sources:
+    - { title: "enish announcement (Japanese)", url: "https://www.enish.jp/news/2027/30670" }

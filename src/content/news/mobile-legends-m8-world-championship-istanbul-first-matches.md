@@ -37,7 +37,7 @@ The biggest Mobile Legends: Bang Bang tournament of the year starts this weekend
 
 | Date | What happens |
 |---|---|
-| January 2, 15:00 UTC | Opening ceremony with the Turkish group Manifest (18:00 in Istanbul) |
+| January 2, 15:00 UTC | Opening ceremony with the Turkish group Manifest (18:00 in Istanbul, 23:00 in Singapore, Malaysia and the Philippines) |
 | January 3 | The Swiss Stage begins |
 | January 14 to 19 | Knockout Stage at ESA Espor Arena |
 | January 23 | Grand Final at Ora Arena |

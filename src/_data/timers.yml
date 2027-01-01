@@ -224,3 +224,4 @@
 - { label: "Brown Dust 2: coupon 2027HNYMASTER (10 Draw Tickets)", loot: "10 Draw Tickets", game: brown-dust-2, ends: "2027-01-04T14:59:00Z", url: "/hub/codes/brown-dust-2-codes.html", kind: code }
 - { label: "Guild Wars Afterlife: pre-purchase discount ends", game: guild-wars-reforged, ends: "2027-01-20T17:00:00Z", url: "/news/guild-wars-afterlife-delayed-january-20-mobile-expansion.html", kind: event }
 - { label: "Blue Archive Japan: purchases stop before the move", game: blue-archive, ends: "2027-01-16T19:00:00Z", url: "/news/blue-archive-japan-nexon-account-transfer-january-20.html", note: "Japanese version", kind: event }
+- { label: "Amenochi Hareonna: Hello Mac event ends", game: amenochi-hareonna, ends: "2027-01-11T03:00:00Z", url: "/news/amenochi-hareonna-hello-mac-toy-store-collab-game-freak.html", note: "Japanese version", kind: event }

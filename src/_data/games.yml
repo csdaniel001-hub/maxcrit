@@ -2053,3 +2053,29 @@ jelly-merge:
   official: "https://apps.apple.com/us/app/jelly-merge-squishy-friends/id6817067911"
   appstore: "https://apps.apple.com/us/app/jelly-merge-squishy-friends/id6817067911"
   status: "Live"
+skyway-kamote:
+  name: "Skyway Kamote"
+  publisher: "Kenshin Fetalvero"
+  official: "https://skywaykamote.com/"
+  appstore: "https://apps.apple.com/ph/app/skyway-kamote/id6852109442"
+  status: "Live on the Philippine App Store, early access on Android"
+warung-life-simulator:
+  name: "Warung Life Simulator"
+  publisher: "NeoPaw Studio"
+  official: "https://neopawstudio.com/"
+  appstore: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163"
+  googleplay: "https://play.google.com/store/apps/details?id=com.neopawstudio.warunglife"
+  status: "Live"
+overgeared-hero-vng:
+  name: "Overgeared Hero VNG: Merge RPG"
+  publisher: "VNGGames"
+  official: "https://apps.apple.com/sg/app/overgeared-hero-vng-merge-rpg/id6819165649"
+  appstore: "https://apps.apple.com/sg/app/overgeared-hero-vng-merge-rpg/id6819165649"
+  googleplay: "https://play.google.com/store/apps/details?id=com.vnggames.overgearedherosea"
+  status: "January 15, 2027 in Southeast Asia"
+quintessential-quintuplets-quintet-memorial:
+  name: "The Quintessential Quintuplets: Quintet Memorial"
+  publisher: "enish"
+  official: "https://www.enish.jp/news/2027/30670"
+  noicon: true
+  status: "Announced for 2027 in Japanese"
