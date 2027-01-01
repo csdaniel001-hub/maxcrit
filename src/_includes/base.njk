@@ -111,7 +111,7 @@
 <nav aria-label="About"><h2 >About</h2><a href="{{ '/about.html' | rel }}">About</a><a href="{{ '/contact.html' | rel }}">Contact</a><a href="{{ site.social.facebook }}" target="_blank" rel="noopener me">Facebook</a><a href="{{ '/feed.xml' | rel }}">RSS</a></nav>
 <nav aria-label="Legal"><h2 >Legal</h2><a href="{{ '/privacy.html' | rel }}">Privacy policy</a><a href="{{ '/cookies.html' | rel }}">Cookie policy</a><a href="{{ '/terms.html' | rel }}">Terms of use</a><button type="button" class="kx-cookie-open gz-foot-btn">Cookie settings</button></nav>
 </div>
-<div class="gz-foot-bot"><span>© 2026 {{ site.name | upper }}</span><span>Game names, logos and images belong to their respective owners. {{ site.name }} is independent and not affiliated with any game publisher. <a href="{{ '/contact.html' | rel }}">Contact us about an image</a></span></div>
+<div class="gz-foot-bot"><span>© {{ "" | thisYear }} {{ site.name | upper }}</span><span>Game names, logos and images belong to their respective owners. {{ site.name }} is independent and not affiliated with any game publisher. <a href="{{ '/contact.html' | rel }}">Contact us about an image</a></span></div>
 </footer>
 {% set cs = site.consent %}<div class="kx-consent" id="kxConsent" role="dialog" aria-modal="false" aria-labelledby="kxcT" hidden data-auto="{{ 'y' if (cs.analytics or cs.ads) else '' }}"><div class="kx-cc"><p class="kx-cc-t" id="kxcT">Cookie settings</p>
 {% if cs.analytics or cs.ads %}<p>We would like to use the optional services below. They only run if you agree, and the site works the same either way. Ads have their own privacy choices, explained in the <a href="{{ '/cookies.html' | rel }}">Cookie policy</a>.</p>

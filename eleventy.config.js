@@ -408,6 +408,7 @@ export default function (eleventyConfig) {
     const picked = [...plain].filter((x) => isTop(x) && other(x)).sort((a, b) => new Date(b.data.top) - new Date(a.data.top))[0], lead = picked || plain.find(other);
     return [lead, f || plain.find((x) => x !== lead && game(x) !== game(lead))].filter(Boolean);
   });
+  eleventyConfig.addFilter("thisYear", () => new Date().getUTCFullYear());
   eleventyConfig.addFilter("zoomAt", (z) => String(z).split(" ").slice(1).join(" "));
   eleventyConfig.addFilter("slotName", (x, i) => i === 0 ? (isTop(x) ? "Top news" : "Just in") : x.data.type === "feature" ? "Feature" : "More news");
   eleventyConfig.addFilter("diverseFeatured", (arr, n = 4, pool = 40) => {
