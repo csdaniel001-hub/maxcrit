@@ -131,6 +131,18 @@ export default function (eleventyConfig) {
     return out;
   });
   eleventyConfig.addFilter("exclude", (arr, url) => (arr || []).filter((x) => x.url !== url));
+  // Homepage news slider: the hand-picked stories that are fresh enough, then the newest full stories of other games. The hand-picked top story always leads
+  eleventyConfig.addFilter("newsSlides", (news, picks, hero) => {
+    const by = new Map((news || []).map((n) => [n.fileSlug, n])), out = [], has = (n) => out.some((o) => o.n.url === n.url), game = (n) => (n.data.titles || [])[0] || n.url;
+    for (const p of picks || []) { const n = by.get(p.story); if (n && !has(n) && Date.now() - new Date(n.data.published_at) < 4 * 864e5) out.push({ ...p, n }); }
+    for (const n of news || []) { if (out.length >= 6) break; if (n.data.image && !["short", "feature"].includes(n.data.type) && !has(n) && !out.some((o) => game(o.n) === game(n))) out.push({ n }); }
+    const lead = (hero || [])[0], i = lead ? out.findIndex((o) => o.n.url === lead.url) : -1;
+    if (lead && i !== 0) out.unshift(i > 0 ? out.splice(i, 1)[0] : { n: lead });
+    return out.slice(0, 6);
+  });
+  eleventyConfig.addFilter("iso", (d) => new Date(d).toISOString());
+  eleventyConfig.addFilter("pluck", (arr, k) => (arr || []).map((x) => x[k]));
+  eleventyConfig.addFilter("fullNews", (arr) => (arr || []).filter((x) => x.data.type !== "short"));
   eleventyConfig.addFilter("notIn", (arr, others) => { const u = new Set((others || []).map((x) => x.url)); return (arr || []).filter((x) => !u.has(x.url)); });
   eleventyConfig.addFilter("notGenre", (arr, g) => (arr || []).filter((n) => !(n.data.genres || []).includes(g)));
   // homepage genre rows: rotate layouts so consecutive genres don't look the same; "duo" puts two genres side by side
@@ -170,6 +182,53 @@ export default function (eleventyConfig) {
   const relDay = (r) => new Date(r.date || r.sort).toISOString().slice(0, 10);
   const relOpen = (l) => { const t = new Date(Date.now() - 12 * 36e5).toISOString().slice(0, 10); return (l || []).filter((r) => relDay(r) >= t).sort((a, b) => relDay(a).localeCompare(relDay(b))); };
   eleventyConfig.addFilter("relDated", (l) => relOpen(l).filter((r) => r.date).map((r) => ({ ...r, day: relDay(r) })));
+  // Homepage "Coming up" block. big: the next release marked star (or big); days: the next five other release days, one game each, the one most readers can play;
+  // ring: every day of the current month; later: three games that only have a window
+  // "Ending first" on the homepage: codes, free loot and banners have their own boxes there
+  eleventyConfig.addFilter("skipFirst", (l) => (l || []).slice(1));
+  eleventyConfig.addFilter("concat", (a, b) => [...(a || []), ...(b || [])]);
+  // our own pages about one game, one link per type: the newest page of each
+  eleventyConfig.addFilter("gamePages", (hub, g) => [["codes", "Codes"], ["guides", "Guide"], ["builds", "Build"], ["events", "Events"], ["banners", "Banners"]].map(([t, name]) => { const p = (hub || []).filter((n) => n.data.hub_type === t && (n.data.titles || []).length === 1 && n.data.titles[0] === g).sort((a, b) => new Date(b.data.updated_at || b.data.published_at) - new Date(a.data.updated_at || a.data.published_at))[0]; return p && { name, url: p.url }; }).filter(Boolean).slice(0, 3));
+  // "Don't miss": hand-picked stories up to 14 days old, then older full stories, each game once, never one that is already used above
+  eleventyConfig.addFilter("dontMiss", (news, picks, ...used) => { const u = new Set(used.flat().map((n) => n.url)), out = [], g = new Set(), slug = (n) => n.url.split("/").pop().replace(".html", ""), add = (n, pos) => { const t = (n.data.titles || [])[0]; if (out.length < 7 && !u.has(n.url) && !(t && g.has(t))) { u.add(n.url); if (t) g.add(t); out.push({ n, pos }); } };
+    for (const p of picks || []) { const n = (news || []).find((x) => slug(x) === p.story); if (n && Date.now() - new Date(n.data.published_at) < 14 * 864e5) add(n, p.pos); }
+    for (const n of (news || []).slice(45)) if (n.data.type !== "short" && n.data.title.length < 62) add(n);
+    return out; });
+  eleventyConfig.addFilter("lastCalls", (l) => (l || []).filter((t) => t.kind !== "banner" && t.kind !== "code" && !t.loot && !/\b(codes?|coupons?)\b/i.test(t.label)));
+  // the big guide spot goes to the newest guide whose game is not already a big picture above it
+  eleventyConfig.addFilter("freshGame", (l, ...used) => { const u = new Set(used.flat().flatMap((n) => n.data.titles || [])), g = (n) => (n.data.titles || [])[0], k = (l || []).findIndex((n) => g(n) && !u.has(g(n))); return k > 0 ? [l[k], ...l.filter((_, i) => i !== k)] : l; });
+  eleventyConfig.addFilter("comingUp", (l) => {
+    const now = new Date(), today = now.toISOString().slice(0, 10), open = relOpen(l).map((r) => ({ ...r, day: relDay(r) })), dated = open.filter((r) => r.date && r.day >= today);
+    const big = dated.find((r) => r.star) || dated.find((r) => r.big) || dated[0], by = new Map();
+    for (const r of dated) if (r.day !== (big && big.day)) { if (!by.has(r.day)) by.set(r.day, []); by.get(r.day).push(r); }
+    const Y = now.getUTCFullYear(), mo = now.getUTCMonth(), n = new Date(Date.UTC(Y, mo + 1, 0)).getUTCDate(), lit = new Set((l || []).filter((r) => r.date).map(relDay)), ring = [];
+    // the wheel (viewBox -230 to 230): up to eight launch days as picture segments with a date band, inside them one bar per day of the month (longer = more launches)
+    const at = (rad, deg) => { const a = (deg - 90) * Math.PI / 180; return [+(rad * Math.cos(a)).toFixed(2), +(rad * Math.sin(a)).toFixed(2)]; }, P = (rad, deg) => at(rad, deg).join(" ");
+    const sector = (r, R, a, b) => `M${P(R, a)}A${R} ${R} 0 0 1 ${P(R, b)}L${P(r, b)}A${r} ${r} 0 0 0 ${P(r, a)}Z`, step = 360 / n;
+    const all = [...by.values()].map((g) => ({ ...(g.find((r) => r.big && !r.where) || g.find((r) => !r.where) || g[0]), more: g.length - 1 }));
+    if (big) all.push({ ...big, more: dated.filter((r) => r.day === big.day).length - 1 });
+    const spin = all.sort((a, b) => a.day.localeCompare(b.day)), first8 = spin.slice(0, 8);
+    if (big && !first8.some((r) => r.day === big.day)) first8[7] = spin.find((r) => r.day === big.day);
+    const W = 360 / first8.length;
+    const wheel = first8.map((r, k) => {
+      const a = k * W + 1.3, b = (k + 1) * W - 1.3, m = (a + b) / 2, low = m > 95 && m < 265, pts = []; for (let t = 0; t <= 10; t++) { pts.push(at(218, a + (b - a) * t / 10), at(150, a + (b - a) * t / 10)); }
+      const x0 = Math.min(...pts.map((p) => p[0])), x1 = Math.max(...pts.map((p) => p[0])), y0 = Math.min(...pts.map((p) => p[1])), y1 = Math.max(...pts.map((p) => p[1])), bw = x1 - x0, bh = y1 - y0;
+      const [fx, fy, z] = String(r.seg || r.col || r.pos || "50% 30% 1").split(" ").map((v) => parseFloat(v)), zoom = z || 1, iw = Math.max(bw, bh * 16 / 9) * zoom, ih = iw * 9 / 16, d = new Date(r.day);
+      const same = r.day.slice(0, 7) === today.slice(0, 7), to = same ? (d.getUTCDate() - .5) * step : 359;
+      return { ...r, left: Math.round((Date.parse(r.day) - Date.parse(today)) / 864e5), to: +to.toFixed(2), on: big && r.day === big.day, pic: r.pic, path: sector(151, 218, a, b), band: sector(127, 151, a, b), edge: `M${P(223, a)}A223 223 0 0 1 ${P(223, b)}`, mid: +m.toFixed(2), line: low ? `M${P(143.5, b)}A143.5 143.5 0 0 0 ${P(143.5, a)}` : `M${P(134.5, a)}A134.5 134.5 0 0 1 ${P(134.5, b)}`, push: P(5, m), ix: +(x0 - (iw - bw) * (fx || 50) / 100).toFixed(1), iy: +(y0 - (ih - bh) * (isNaN(fy) ? 30 : fy) / 100).toFixed(1), iw: +iw.toFixed(1), ih: +ih.toFixed(1) };
+    });
+    // the columns: one game per day after the wheel, topped up with games that share a day with one on the wheel
+    const shown = new Set(wheel.map((r) => r.url)), end = wheel.length ? wheel[wheel.length - 1].day : "", rest = dated.filter((r) => !shown.has(r.url)), seen = new Set(), days = [];
+    for (const r of rest) if (r.day > end && !seen.has(r.day)) { seen.add(r.day); days.push(r); }
+    for (const r of rest) if (days.length < 5 && !days.includes(r)) days.push(r);
+    days.splice(5); days.sort((a, b) => a.day.localeCompare(b.day));
+    for (let d = 1; d <= n; d++) { const day = new Date(Date.UTC(Y, mo, d)).toISOString().slice(0, 10), c = (l || []).filter((r) => r.date && relDay(r) === day).length, m = (d - .5) * step; ring.push({ d, c: [c ? "on" : "", day < today ? "was" : day === today ? "now" : "", big && day === big.day ? "top" : ""].join(" ").trim(), x: P(99, m), y: P(99 + [5, 11, 15, 19][Math.min(3, c)], m) }); }
+    const sel = wheel.find((r) => r.on) || wheel[0];
+    // the arm: a wedge as wide as the picked slice, so hub, date band and picture read as one piece; small round corners where it leaves the hub
+    const hw = W / 2 - 1.3, out = (rad, deg) => { const [x, y] = at(rad, deg); return `${x} ${(y - 5).toFixed(2)}`; }, arm = `M${P(83, -hw - 9)}Q${P(86, -hw - .5)} ${out(97, -hw)}L${out(130, -hw)}A130 130 0 0 1 ${out(130, hw)}L${out(97, hw)}Q${P(86, hw + .5)} ${P(83, hw + 9)}Z`;
+    for (const t of ring) t.hid = sel && Math.abs(((t.d - .5) * step - sel.mid + 540) % 360 - 180) < hw + 5;
+    return { big, left: big ? Math.round((Date.parse(big.day) - Date.parse(today)) / 864e5) : 0, days, wheel, ring, arm, sel, now: now.getUTCDate(), month: now.toLocaleDateString("en-US", { timeZone: "UTC", month: "long" }), count: dated.filter((r) => r.day.slice(0, 7) === today.slice(0, 7)).length, all: open.length, later: open.filter((r) => !r.date).slice(0, 3) };
+  });
   // Releases our readers can download themselves: no single-country launches
   eleventyConfig.addFilter("openHere", (l) => (l || []).filter((r) => !r.where));
   eleventyConfig.addFilter("relLater", (l) => relOpen(l).filter((r) => !r.date));

@@ -29,6 +29,7 @@ tldr:
   - "MiSide opens the month on January 6 for <b>$9.99</b>."
   - "Tree of Savior M and Medabots S share January 21."
   - "Five games, ODIN Q among them, start only in certain countries."
+image_zoom: "1.8 50% 6%"
 image: "/assets/img/mobile-games-coming-in-january-2027.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/35/39/6f/35396f4f-1c47-c91a-da2e-46d3b1102297/_U5546_U5e97_U9996_U56fe-iOS-2778x1284px-_U82f1.png/2688x2688bb.jpg"
 image_source: "https://apps.apple.com/us/app/ananta/id6776533126"

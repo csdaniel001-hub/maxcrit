@@ -25,6 +25,7 @@ tldr:
   - "Free to download, <b>¥24</b> for the full game."
   - "Up to four players, and iPhone and Android can play together."
   - "Needs iOS 18 and about 1.7 GB."
+lead: true
 ---
 
 Neon Abyss 2 arrives on the Chinese App Store on January 22. It's been on Android there since October 8, the day it left early access on PC and came to consoles, and the iPhone version costs the same.

@@ -20,6 +20,7 @@ tldr:
 figures:
   - { src: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/08/e2/52/08e25244-d66e-23d3-a11f-48d90fd68900/1_kelola_warung_iphone_6.9_id.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163", credit: "NeoPaw Studio", alt: "A customer's order list between shelves full of groceries in Warung Life Simulator", status: approved }
   - { src: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5d/6d/49/5d6d49f4-8288-7146-5e65-69ef9f72b400/2_toserba_iphone_6.9_id.jpg/2688x2688bb.jpg", source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163", credit: "NeoPaw Studio", alt: "The new department store Toserba Cianjur, added in version 2.0", status: approved }
+image_zoom: "1.24 50% 0%"
 image: "/assets/img/warung-life-simulator-indonesia-number-one-iphone-game.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/47/7b/49/477b4970-8ea2-8b8d-5db4-cce51965f529/6_angkringan_iphone_6.9_id.jpg/2688x2688bb.jpg"
 image_source: "https://apps.apple.com/id/app/warung-life-simulator/id6832916163"

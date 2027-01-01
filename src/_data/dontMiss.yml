@@ -1,0 +1,9 @@
+# "Don't miss" at the bottom of the homepage: seven bigger stories from the last two weeks that are still worth reading today, picked by hand with every news round. The first is the large one.
+# pos: what stays visible in the tall crop. A pick drops out 14 days after the story was published; older full stories fill up to seven. Mix news, hardware, new games and odd stories; short headlines only.
+- { story: arknights-endfield-2-0-the-pallids-end-january-7-warfarin-namtch-rhodes-island, pos: "50% 25%" }
+- { story: wailing-lotus-korean-folktale-action-game-android-free, pos: "40% 40%" }
+- { story: retroid-pocket-flip-3-price-specs-which-model, pos: "50% 50%" }
+- { story: ragnarok-the-new-world-global-2027-korea-closed-beta, pos: "62% 50%" }
+- { story: whispers-from-the-star-shut-down-full-refund-february-23, pos: "70% 30%" }
+- { story: girls-frontline-the-lunasia-covenant-pre-registration-co-op-shooter, pos: "60% 60%" }
+- { story: re-beat-rhythm-game-chart-editor-out-now-ios-android, pos: "30% 20%" }
