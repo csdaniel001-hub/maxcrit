@@ -1,0 +1,20 @@
+---
+layout: base.njk
+permalink: /genres.html
+activeSection: genres
+bodyClass: lp
+title: Mobile game genres
+seo_title: "Mobile Game Genres: RPG, MMORPG, Shooters and More"
+summary: Every mobile game genre explained in a line, with the games we cover, the newest guides and the latest news for iPhone, iPad and Android.
+shareImage: /assets/img/genshin-impact-7-2-hour-of-ruin-mitya-valeriy.jpg
+---
+{% from "macros.njk" import ad with context %}
+{% set all = collections.everything %}{% set rank = games | gameRank(all) | hasIcon(games) %}{% set G = genrePage | genreBoards(genreNav, collections.news, collections.hub, all, rank, games) %}
+{% macro icons(x, n) %}{% for s in x.games | limit(n) %}<a href="{{ ('/games/' + s + '.html') | rel }}"><img src="{{ ('/assets/img/icons/' + s + '.webp') | rel }}" alt="" width="64" height="64" loading="lazy"><span>{{ s | gname(games) }}</span></a>{% endfor %}{% endmacro %}
+{% macro pair(x) %}<div class="gt-l">{% for r in x.read %}<a href="{{ r.n.url | rel }}"><img src="{{ r.n.data.image | wsrc(240) | rel }}" alt="" width="96" height="68" loading="lazy" style="object-position:{{ r.n.data.image_pos or '50% 40%' }}"><span><small>{{ r.label }}</small><b>{{ r.n.data.title }}</b></span></a>{% endfor %}</div>{% endmacro %}
+<header class="gt-h"><h1>Mobile game <em>genres</em></h1><p>Pick a genre to see what it's about, which games we cover, and the newest guides and news.</p></header>
+<nav class="nf" aria-label="Genres">{% for x in G %}<a href="#{{ x.slug }}">{{ x.t or x.name }}</a>{% endfor %}</nav>
+<div class="gt-g">{% for x in G %}<section class="gt{% if x.wide %} gt-w{% endif %}{% if x.wide and not loop.first %} gt-r{% endif %} gt-{{ x.span }}" id="{{ x.slug }}" aria-labelledby="h-{{ x.slug }}"><a class="gt-p" href="{{ ('/genre/' + x.slug + '.html') | rel }}"><span class="gt-a"><img src="{{ x.pic | wsrc(960) | rel }}" srcset="{{ x.pic | thumbset([480, 960, 1280, 1600]) }}" sizes="(max-width: 760px) 90vw, {{ '830px' if x.wide else ('700px' if x.span == 7 else '590px') }}" alt="" width="960" height="540" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy" decoding="async" fetchpriority="low"{% endif %} style="object-position:{{ x.pos }}{% if x.zoom %}{% set z = x.zoom.split(' ') %};scale:{{ z[0] }};transform-origin:{{ z[1] }} {{ z[2] }}{% endif %}"></span><h2 id="h-{{ x.slug }}">{{ x.t or x.name }}</h2></a>
+<div class="gt-i"><p>{{ x.line }}</p><div class="gt-x{% if x.games.length < 5 %} few{% endif %}">{{ icons(x, 6) }}</div>{{ pair(x) }}<a class="dy-m" href="{{ ('/genre/' + x.slug + '.html') | rel }}">More in {{ x.name }}</a></div></section>{% if loop.index == 3 or loop.index == 8 %}{{ ad('ba') }}{% endif %}{% endfor %}</div>
+<nav class="na" aria-label="More ways to find a game"><h2>More <em>ways in</em></h2><div><a href="{{ '/gacha.html' | rel }}"><b>Gacha games</b><span>Banners, codes and pulls</span></a><a href="{{ '/genre/hardware.html' | rel }}"><b>Hardware</b><span>Phones and handhelds</span></a><a href="{{ '/games.html' | rel }}"><b>Games A to Z</b><span>Every game we cover</span></a></div></nav>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","url":"{{ site.url }}/genres.html","name":"Mobile game genres","mainEntity":{"@type":"ItemList","itemListElement":[{% for x in G %}{"@type":"ListItem","position":{{ loop.index }},"name":{{ x.name | jsonify | safe }},"url":"{{ site.url }}/genre/{{ x.slug }}.html"}{% if not loop.last %},{% endif %}{% endfor %}]}}</script>

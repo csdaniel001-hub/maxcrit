@@ -156,6 +156,17 @@ export default function (eleventyConfig) {
   });
   const newsMonths = (news) => { const m = new Map(); for (const n of news || []) { const d = new Date(n.data.published_at), k = d.toISOString().slice(0, 7); if (!m.has(k)) m.set(k, { key: k, name: d.toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" }), items: [] }); m.get(k).items.push(n); } return [...m.values()]; };
   eleventyConfig.addFilter("newsMonths", newsMonths);
+  // Genres page: the boards of genrePage.yml with their games, the newest guide and the newest story (two stories when a genre has no guide). No page stands there twice
+  eleventyConfig.addFilter("genreBoards", (boards, nav, news, hub, all, rank, games) => {
+    const used = new Set(), spans = [7, 5, 5, 7], first = (n) => (n.data.genres || [])[0], byDate = (a, b) => new Date(b.data.published_at) - new Date(a.data.published_at); let k = 0;
+    const main = new Map((rank || []).map((r) => [r.slug, tally(all.filter((n) => (n.data.titles || []).length === 1 && n.data.titles[0] === r.slug).map(first).filter(Boolean))[0]]));
+    return (boards || []).map((b) => {
+      const g = (nav || []).find((x) => x.slug === b.slug) || {}, take = (l) => { const n = l.find((x) => first(x) === b.slug && x.data.image && !used.has(x.url)); if (n) used.add(n.url); return n; };
+      const guide = take(hub.filter((n) => n.data.hub_type === "guides").sort(byDate)) || take(hub.filter((n) => n.data.hub_type === "builds").sort(byDate)), full = news.filter((n) => n.data.type !== "short");
+      const read = [guide && { label: guide.data.hub_type === "builds" ? "Newest build" : "Newest guide", n: guide }, { label: "Latest news", n: take(full) || take(news) }, !guide && { label: "More news", n: take(full) || take(news) }].filter((x) => x && x.n);
+      return { ...b, name: g.name, games: (rank || []).filter((r) => main.get(r.slug) === b.slug && !/[\u3040-\u9fff]/.test((games[r.slug] || {}).name || "")).map((r) => r.slug), read, span: b.wide ? 12 : spans[k++ % 4] };
+    });
+  });
   eleventyConfig.addFilter("weekGames", (news, n) => { const c = new Map(); for (const x of news || []) { const g = (x.data.titles || [])[0]; if (g && !x.data.roundup && Date.now() - new Date(x.data.published_at) < 7 * 864e5) c.set(g, (c.get(g) || 0) + 1); } return [...c].map(([slug, k]) => ({ slug, n: k })).filter((x) => x.n > 1).sort((a, b) => b.n - a.n).slice(0, n); });
   eleventyConfig.addFilter("notIn", (arr, others) => { const u = new Set((others || []).map((x) => x.url)); return (arr || []).filter((x) => !u.has(x.url)); });
   eleventyConfig.addFilter("notGenre", (arr, g) => (arr || []).filter((n) => !(n.data.genres || []).includes(g)));
@@ -266,7 +277,8 @@ export default function (eleventyConfig) {
     if (!s.length || ["index", "404"].includes(s[0])) return [];
     if (s[0] === "games") return s[1] ? end(["Games A–Z", "/games.html"], [gname(s[1], d.games)]) : end(["Games A–Z"]);
     if (s[0] === "hub") return s[2] ? end(hub, [nm(d.hubTypes, s[1]), `/hub/${s[1]}.html`], [gname(s[2], d.games)]) : s[1] ? end(hub, [nm(d.hubTypes, s[1])]) : end(["Player Hub"]);
-    if (s[0] === "genre") return end([nm(d.genreNav, s[1])]);
+    if (s[0] === "genres") return end(["Genres"]);
+    if (s[0] === "genre") return end(["Genres", "/genres.html"], [nm(d.genreNav, s[1])]);
     if (s[0] === "platform") return end([nm(d.platformNav, s[1])]);
     if (s[0] === "news") return end(["News"]);
     if (s[0] === "archive") return end(["News", "/news.html"], [new Date(s[1] + "-01T00:00:00Z").toLocaleDateString("en-US", { month: "long", year: "numeric", timeZone: "UTC" })]);
