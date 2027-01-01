@@ -71,7 +71,7 @@ The bigger change has no announced end date. From December 29 at 10:00 a.m. PST 
 
 | Date | Event |
 |---|---|
-| January 2 | Community Day Classic: Treecko |
+| January 2 | [Community Day Classic: Treecko](/news/pokemon-go-treecko-community-day-classic-january-2.html) |
 | January 5 to 11 | Winter Marathon: Warming Up |
 | January 9 | Super Mega Raid Day |
 | January 16 | Community Day: Charcadet ([guide](/news/pokemon-go-charcadet-community-day-january-16-armarouge-ceruledge.html)) |

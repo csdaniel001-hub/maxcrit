@@ -65,4 +65,6 @@ Supercell gives dates without start times. The season itself changed on January 
 - **Battle a little every day for cards.** Packs come from battles, and duplicates are worth keeping until you've checked what your Clanmates need.
 - **Collect Gold during Clan Rush.** Every 1,000 Gold from attacks, collectors or the Loot Cart also counts as 1,000 Lost Crowns for your Clan.
 
+New to the card album? [How to fill it](/hub/guides/clash-of-clans-clash-of-cards-guide.html) covers packs, swaps and the Trader, and there's a guide to [upgrading the new Crafted Defenses](/hub/guides/clash-of-clans-crafted-defenses-season-5-upgrades.html).
+
 Our [January season story](/news/clash-of-clans-january-2027-season-clash-of-cards-2.html) compares the three new Crafted Defenses, and there's a separate piece on [why two heroes have no new skin](/news/clash-of-clans-hero-skins-not-every-hero-every-month.html).
