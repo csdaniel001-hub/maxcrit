@@ -1,7 +1,7 @@
 ---
-title: 'Genshin Impact codes: HAPPYNEWYEAR and every working code (January 2027)'
+title: "Genshin Impact codes: TSARITSA and every working code (January 2027)"
 seo_title: 'Genshin Impact Codes (January 2027): Full List'
-summary: 'Eight Genshin Impact codes for January 2027. HAPPYNEWYEAR gives 20,000 Mora and food until January 9, and two codes give 60 Primogems each. List and dates.'
+summary: "Seven Genshin Impact codes for January 2027. TSARITSA is the newest with 30 Primogems until January 30, and HAPPYNEWYEAR ends first, on January 9. Full list."
 keyword: Genshin Impact codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - genshin-impact
-updated_at: '2027-01-01T10:01:00Z'
+updated_at: '2027-01-02T16:45:00Z'
 sources:
 - title: "HoYoverse: Event Now Available: Tsaritsa's Call to Arms (December 16, 2026)"
   url: https://genshin.hoyoverse.com/en/news/detail/167688
@@ -31,9 +31,9 @@ sources:
 - title: hoyolab.com
   url: https://www.hoyolab.com/article/47478244?reply=1
 tldr:
-- '<b>HAPPYNEWYEAR</b> works until January 9 at 15:59 UTC.'
-- '<b>TsaritsasCallToArms</b> gives 40 Primogems until January 15 at 15:59 UTC.'
-- 'Two more codes give 60 Primogems each and have no end date.'
+- "<b>TSARITSA</b> is new and gives 30 Primogems until January 30."
+- "<b>HAPPYNEWYEAR</b> ends first, on January 9 at 15:59 UTC."
+- "Three Primogem codes together give 130 Primogems."
 image: "/assets/img/genshin-impact-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/2c/f0/502cf01f-f215-6585-7f97-c6cd4c2e8364/17e71dd9-9364-44cf-873e-bbbece47429f_EN-5.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/genshin-impact/id1517783697"
@@ -42,7 +42,7 @@ image_alt: "Official App Store screenshot of Genshin Impact"
 image_status: "candidate"
 ---
 
-Start with `HAPPYNEWYEAR`, because it ends first, on January 9. HoYoverse released it with the New Year greeting card event, and it gives 20,000 Mora, three Hero's Wit and five dishes. After that, `TsaritsasCallToArms` has 40 Primogems until January 15.
+Start with `HAPPYNEWYEAR`, because it ends first, on January 9. HoYoverse released it with the New Year greeting card event, and it gives 20,000 Mora, three Hero's Wit and five dishes. After that, `TsaritsasCallToArms` has 40 Primogems until January 15, and `TSARITSA`, from December 29, has 30 more until January 30. Those two names look alike, so check which one you've already used.
 
 Some players report that older codes no longer work for them, so some codes on this list may not work for you. Paste them into Redeem Code in the game or on HoYoverse's gift page.
 
@@ -52,16 +52,15 @@ Some players report that older codes no longer work for them, so some codes on t
 | --- | --- | --- |
 | `HAPPYNEWYEAR` | 20,000 Mora; 3 Hero's Wit; Grace of Everwinter and four other dishes | January 9, 2027, 15:59 UTC |
 | `TsaritsasCallToArms` | 40 Primogems; 3 Hero's Wit; 20,000 Mora | January 15, 2027, 15:59 UTC |
-| `BDDXLL2RKD9S` | 60 Primogems; 5 Adventurer's Experience | No end date given |
-| `QYJWFB784MFL` | 60 Primogems; 5 Adventurer's Experience | No end date given |
-| `AmongSnezhnaya` | 20,000 Mora; 3 Hero's Wit; 2 dishes | No end date given |
+| `TSARITSA` | 30 Primogems; 20,000 Mora; 2 Hero's Wit | January 30, 2027 |
+| `BDDXLL2RKD9S` | 60 Primogems; 5 Adventurer's Experience | February 11, 2027 |
 | `ANASTASYA` | 20,000 Mora; 2 Hero's Wit; 2 Mystic Enhancement Ore | No end date given |
-| `GS73XIABBB` | 30,000 Mora; 3 Hero's Wit; 5 Mystic Enhancement Ore | No end date given |
+| `GS73XOQOTQ` | 30,000 Mora; 3 Hero's Wit; 5 Mystic Enhancement Ore | No end date given |
 | `ULBBS93Q1I7R` | 10,000 Mora; 10 Adventurer's Experience; 5 Fine Enhancement Ore; 10 dishes | No end date given |
 
 Prydwen also lists `QIZSPTZEZGVG`, `YSUQJBOHAYII` and `KHTQ9H12ZRJO` as active, for 60 Primogems each. The second tracker doesn't have them, so they're worth one try.
 
-`GS73XOQOTQ` gives the same reward as `GS73XIABBB`, and using one may block the other.
+`QYJWFB784MFL`, `AmongSnezhnaya` and `GS73XIABBB` stopped working between December 30 and January 1. `GS73XOQOTQ` gives the same reward as `GS73XIABBB`, so it may be refused if you already used that one.
 
 ## How to use this list
 

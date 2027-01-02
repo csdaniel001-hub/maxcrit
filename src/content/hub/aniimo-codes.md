@@ -1,7 +1,7 @@
 ---
-title: Aniimo codes for December 2026 and how to redeem them
-seo_title: Aniimo codes (December 2026) and how to redeem
-summary: 'Four Aniimo codes checked on December 28, worth 280 Glimmer in total. They include the Christmas code ANIIMOXMAS with a free Wonder Egg.'
+title: "Aniimo codes for January 2027 and how to redeem them"
+seo_title: "Aniimo codes (January 2027) and how to redeem"
+summary: "Three Aniimo codes checked on January 2, worth 260 Glimmer in total. aniimoseason2 gives 200 of them and runs until January 21. Rewards and how to redeem."
 keyword: aniimo codes
 published_at: '2026-11-25T19:37:00Z'
 genres:
@@ -13,10 +13,10 @@ platforms:
 titles:
 - aniimo
 tldr:
-- '<b>ANIIMOXMAS</b> is the Christmas code, with 50 Glimmer and a Wonder Egg.'
-- 'aniimoseason2 gives 200 Glimmer.'
-- 'All four codes together give 280 Glimmer.'
-updated_at: '2026-12-28T21:23:11Z'
+- "<b>aniimoseason2</b> gives 200 Glimmer and runs until January 21."
+- "ANIIMOXMAS gives 50 Glimmer and a Wonder Egg, if it still works for you."
+- "Aniimo2026 ended on December 31."
+updated_at: '2027-01-02T16:45:00Z'
 sources:
 - title: GameWith Aniimo code guide, updated November 23
   url: https://gamewith.ai/aniimo/en/articles/how-to-redeem-codes
@@ -40,18 +40,17 @@ image_alt: "Official App Store screenshot of Aniimo"
 image_status: "candidate"
 ---
 
-Aniimo has four working codes worth 280 Glimmer, and two of them came out this month. `aniimoseason2` arrived with Season 2 on December 8, and the Christmas code, `ANIIMOXMAS`, followed on December 23.
+Aniimo has three codes to try, worth 260 Glimmer together. Start with `aniimoseason2`, which arrived with Season 2 on December 8 and gives 200 Glimmer until January 21.
 
-We compared the lists on December 28. None of the codes has an announced end date, but a holiday code may not work for long. Copy each one exactly, because capitals matter.
+We compared the lists again on January 2. The Christmas code, `ANIIMOXMAS`, and the older `ANIIMOGIFT` are missing from some of them, so those two may not work anymore. Copy each one exactly, because capitals matter.
 
 ## Active Aniimo codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
+| `aniimoseason2` | 200 Glimmer, 2 Vein Essence, 4 Tumbler | January 21, 2027 |
 | `ANIIMOXMAS` | 50 Glimmer, 1 Wonder Egg (Whisperwake Isles) | No end date given |
-| `aniimoseason2` | 200 Glimmer, 2 Vein Essence, 4 Tumbler | No end date given |
 | `ANIIMOGIFT` | 10 Glimmer, 20,000 Credits, 10 Growth Flower, 5 Aniipod Pro | No end date given |
-| `Aniimo2026` | 20 Glimmer | No end date given |
 
 You may also see `aniimazingfroyo` for 20 Glimmer. LDPlayer lists it as a code for US players only.
 

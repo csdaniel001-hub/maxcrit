@@ -1,7 +1,7 @@
 ---
 title: 'Infinity Nikki codes (January 2027): what still works'
 seo_title: 'Infinity Nikki Codes (January 2027): What Still Works'
-summary: 'The Infinity Nikki birthday codes ended on December 31. Four codes are left, and AWINTERWITHNIKKI is the best of them with 520 Diamonds. Full list and dates.'
+summary: "Two Infinity Nikki codes still work in January 2027. MOMOWISHESNIKKILISTENS gives 200 Diamonds until July 24, and the birthday codes ended on December 31."
 keyword: Infinity Nikki codes
 genres:
 - action
@@ -37,28 +37,26 @@ topics:
 - gacha
 published_at: '2026-11-24T17:30:00Z'
 tldr:
-- '<b>AWINTERWITHNIKKI</b> gives 520 Diamonds.'
-- 'The six birthday codes ended on December 31.'
-- 'MOMOWISHESNIKKILISTENS gives 200 Diamonds and runs until July 24.'
+- "<b>MOMOWISHESNIKKILISTENS</b> gives 200 Diamonds and runs until July 24."
+- "EYESONTHEGOLDENFEAST gives a headwear piece until August 9."
+- "The birthday codes and AWINTERWITHNIKKI ended on December 31."
 image: /assets/img/infinity-nikki-codes.jpg
 image_url: https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bb/af/dc/bbafdc41-06d4-ea22-2d24-24a8e680f43a/0-_U5c0f_U738b_U5b502732x2048.jpg/2600x2600bb.jpg
 image_source: https://apps.apple.com/us/app/infinity-nikki/id6502622570
 image_credit: Infold Games
 image_alt: Official App Store screenshot of Infinity Nikki
 image_status: candidate
-updated_at: '2027-01-01T10:01:00Z'
+updated_at: '2027-01-02T16:45:00Z'
 ---
 
-The six Infinity Nikki birthday codes ended on December 31, which leaves four to try. `AWINTERWITHNIKKI` is the one to start with, because it gives 520 Diamonds and has no published end date.
+Infinity Nikki has two working codes left after the birthday codes ended on December 31. `MOMOWISHESNIKKILISTENS` is the better one, with 200 Diamonds, and both run well into the summer.
 
-We checked the list on January 1. One tracker says `EVERYFRAMEHAPPYNIKKI` ended with the birthday codes and another still shows it as active, so that one may not work for you.
+We checked the list again on January 2. `AWINTERWITHNIKKI` and `EVERYFRAMEHAPPYNIKKI` are now listed as ended too, so they may not work anymore if you try them.
 
 ## Latest Infinity Nikki codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `AWINTERWITHNIKKI` | 520 Diamonds | No end date given |
-| `EVERYFRAMEHAPPYNIKKI` | 126 Diamonds | No end date given |
 | `MOMOWISHESNIKKILISTENS` | 200 Diamonds; 20,000 Bling | Jul 24, 2027 (reported) |
 | `EYESONTHEGOLDENFEAST` | Flavorful Moments headwear | Aug 9, 2027 (reported) |
 
