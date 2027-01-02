@@ -2109,3 +2109,28 @@ qijie-mengtan:
   publisher: "Shiyi / ZLONGAME"
   official: "https://www.qijie.cn/"
   status: "Launches January 8, 2027 in China"
+shangri-la-frontier-the-seven-colossi:
+  name: "Shangri-La Frontier: The Seven Colossi"
+  publisher: "Netmarble"
+  official: "https://shangfro7c.netmarble.com/ja"
+  appstore: "https://apps.apple.com/jp/app/id6757176525"
+  googleplay: "https://play.google.com/store/apps/details?id=com.netmarble.sf7"
+  status: "Pre-registration open in Japan"
+catan-arcade-edition:
+  name: "CATAN Arcade Edition"
+  publisher: "United Soft Media"
+  official: "https://www.catan.com/catan-fans/news/catan-available-apple-arcade-2027"
+  appstore: "https://apps.apple.com/us/app/catan-arcade-edition/id6753164530"
+  status: "Launches January 7, 2027 on Apple Arcade"
+bugsnax:
+  name: "Bugsnax+"
+  publisher: "Young Horses"
+  appstore: "https://apps.apple.com/us/app/bugsnax/id6760045209"
+  status: "Launches January 7, 2027 on Apple Arcade"
+light-wars-ar-paintball:
+  name: "Light Wars AR: Paintball"
+  publisher: "Sunbird Creative Labs"
+  official: "https://lightwarsar.com/"
+  appstore: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004"
+  googleplay: "https://play.google.com/store/apps/details?id=com.lasertag.lightwars.paintball"
+  status: "Live"

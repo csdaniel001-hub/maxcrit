@@ -38,7 +38,7 @@ image_alt: "Ananta's two leads above the global release date, January 15, 2027"
 image_status: approved
 ---
 
-Thirteen new mobile games have a January date, and the month starts properly on the 6th. Some of them open worldwide and some only in Asia, so check the country before you get excited.
+Fifteen new mobile games have a January date, and the month starts properly on the 6th. Some of them open worldwide and some only in Asia, so check the country before you get excited.
 
 ## Out around the world
 
@@ -47,6 +47,8 @@ Thirteen new mobile games have a January date, and the month starts properly on 
 | January 6 | [MiSide](/news/miside-ios-android-january-6-price-horror-game.html) | Horror adventure about a cute virtual girl | $9.99 |
 | January 7 | [Rune Summoners](/news/rune-summoners-january-7-make-your-own-cards-ios-android-steam.html) | Card battler where you make your own cards | Free |
 | January 7 | [Ark Liberation](/news/ark-liberation-ios-android-january-7-price-kemco-rpg.html) | Pixel-art sci-fi RPG from KEMCO | $9.99 |
+| January 7 | [CATAN Arcade Edition](/news/catan-bugsnax-apple-arcade-january-7.html) | The board game in a new version | Apple Arcade |
+| January 7 | [Bugsnax+](/news/catan-bugsnax-apple-arcade-january-7.html) | Island adventure about living snacks | Apple Arcade |
 | January 13 | [Genesis War: Idle RPG](/news/genesis-war-idle-rpg-pre-registration-omega-reward.html) | Idle RPG where you craft your heroes | Free |
 | January 15 | [Ananta](/news/ananta-january-15-2027-mobile-pc-ps5-zhaozhao-no-character-gacha.html) | Open-world city RPG, also on PC and PS5 | Free |
 | January 21 | [Tree of Savior M](/news/tree-of-savior-m-global-pre-registration-rewards.html) | Hack-and-slash MMORPG | Free |
