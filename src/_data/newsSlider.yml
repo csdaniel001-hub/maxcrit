@@ -4,8 +4,8 @@
 # page: true puts this story at the top of the News page, so it opens with another picture than the homepage.
 # A pick drops out four days after the story was published; the newest full stories fill up to six.
 - { story: pokemon-go-treecko-community-day-classic-january-2, pos: "50% 12%", x: 48, face: "49% 56% 2.4" }
+- { story: zenless-zone-zero-kafka-alice-banners-1600-polychrome-january-2027, pic: /assets/img/zenless-zone-zero-kafka-alice-banners-1600-polychrome-january-2027-wide.jpg, pos: "50% 12%", x: 50, face: "42% 30% 2" }
+- { story: dark-street-drift-dunes-number-one-gulf-app-store-day-one, page: true, pos: "55% 70%", x: 36, face: "55% 62% 1.7" }
+- { story: pubg-mobile-4-8-january-14-tactical-packs-helicopter-erangel, pic: /assets/img/pubg-mobile-4-8-january-14-tactical-packs-helicopter-erangel-wide.jpg, pos: "62% 60%", x: 40, face: "40% 58% 2" }
 - { story: clash-of-clans-january-2027-season-clash-of-cards-2, pos: "60% 18%", x: 34, face: "58% 20% 1.5" }
-- { story: dark-street-drift-dunes-number-one-gulf-app-store-day-one, pos: "55% 70%", x: 36, face: "55% 62% 1.7" }
-- { story: free-fire-january-2027-balance-m7-skorp-sks-nerf-rank-packs, page: true, pos: "88% 22%", x: 30, face: "84% 12% 1.9" }
 - { story: mobile-legends-m8-world-championship-istanbul-first-matches, pos: "50% 21%", x: 35, face: "50% 32% 2" }
-- { story: qijie-mengtan-china-mmorpg-january-8-launch, pos: "42% 40%", x: 40, face: "42% 48% 1.6" }

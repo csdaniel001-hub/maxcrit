@@ -1,6 +1,6 @@
 ---
-title: 'Wuthering Waves codes (December 2026): the one that works and what expired'
-seo_title: 'Wuthering Waves codes: December 2026 rewards'
+title: 'Wuthering Waves codes (January 2027): the one that works and what expired'
+seo_title: 'Wuthering Waves codes: January 2027 rewards'
 summary: One Wuthering Waves code works right now, WUTHERINGGIFT, with 50 Astrite and materials. The three 4.0 livestream codes ended on December 13.
 keyword: Wuthering Waves codes
 hub_type: codes
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - wuthering-waves
-updated_at: '2026-12-28T20:47:59Z'
+updated_at: '2027-01-02T09:33:00Z'
 sources:
 - title: 'Wuthering Waves on X: Version 4.0 Preview Special Broadcast redemption codes'
   url: https://x.com/Wuthering_Waves/status/2131374809171087595
@@ -37,11 +37,7 @@ image_credit: "Kuro Games"
 image_alt: "Official App Store screenshot of Wuthering Waves"
 image_status: "candidate"
 ---
-Only one Wuthering Waves code works right now. If you've never used `WUTHERINGGIFT`, redeem it today. The three codes from the Version 4.0 broadcast ended on December 13, and we found no new public code since the update arrived on December 22.
-
-## Free Astrite without a code
-
-Kuro is also giving every player 800 Astrite for 120 million downloads. There's nothing to type in: open your in-game mail before December 31 at 15:59 UTC. You need Union Level 2. More gifts that end this week are in our [New Year rewards list](/hub/guides/free-mobile-game-rewards-new-year-2027.html).
+Only one Wuthering Waves code works right now. If you've never used `WUTHERINGGIFT`, redeem it today. The three codes from the Version 4.0 broadcast ended on December 13, and no new public code has appeared since the update on December 22. We checked again on January 2.
 
 ## Latest Wuthering Waves codes
 

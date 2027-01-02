@@ -4,10 +4,10 @@ seo_title: "Zenless Zone Zero Banners: Version 3.4 Signal Searches"
 summary: "Zenless Zone Zero 3.4 Signal Searches: Sunbringer and Robin with their W-Engines, Robin free by login, and Kafka's crossover channel after January 1."
 keyword: "Zenless Zone Zero banners"
 published_at: 2026-11-26T21:02:00Z
-updated_at: 2026-12-11T23:23:35Z
+updated_at: 2027-01-02T09:33:00Z
 hub_type: banners
 tier: 2
-review_by: 2027-01-01
+review_by: 2027-01-13
 genres: [rpg]
 topics: [gacha]
 platforms: [ios, android, pc]
@@ -15,9 +15,10 @@ titles: [zenless-zone-zero]
 tldr:
   - "<b>Sunbringer</b> is on the Burning Night Into Day Signal Search; Robin is on Radiant Timbre."
   - "Robin is also free from the Special Visitor login event, open until February 24, 2027 (UTC+8)."
-  - "Kafka's channel, Final Act's Nocturne, comes after January 1; Version 3.4 ends on January 13 (UTC+8)."
+  - "<b>Kafka</b> is on Final Act's Nocturne until January 21, and Alice is back until January 12."
 sources:
   - { title: "HoYoverse: Version 3.5 In Our Times Special Program, Intel Report (December 30, 2026)", url: "https://www.hoyolab.com/article/47993116" }
+  - { title: "HoYoverse: V3.4 Limited-Time Channels (Phase II)", url: "https://zenless.hoyoverse.com/en-us/news/168538" }
   - { title: "HoYoverse: V3.4 Limited-Time Channels", url: "https://www.hoyolab.com/article/47607045" }
   - { title: "Zenless Zone Zero: Version 3.4 \"The Finality of the Day\" Update Announcement (December 2, 2026)", url: "https://zenless.hoyoverse.com/en-us/news/167559", primary: true }
   - { title: "Zenless Zone Zero: The Finality of the Day, Version 3.4 Content Preview (Phase I)", url: "https://zenless.hoyoverse.com/en-us/news/167562" }
@@ -41,8 +42,12 @@ Zenless Zone Zero Version 3.4 went live on December 2 with two new limited S-Ran
 | Dragonfire Mirage | Dragonfire Mirage (Armorer W-Engine) |
 | Iridescent Starsong | Iridescent Starsong (Defense W-Engine) |
 | An Outstanding Partner | Sleepwalkerboo (S-Rank Bangboo) |
+| Final Act's Nocturne (since January 1) | Kafka (Electric, Anomaly) |
+| Requiem Araneae (since January 1) | Kafka's W-Engine |
+| Sworn to Noble Courage (since January 1) | Alice (Physical, Anomaly) |
+| Practiced Perfection (since January 1) | Alice's W-Engine |
 
-Sunbringer, Robin and their two W-Engines are available until January 12, 2027 at 14:59 server time. That's 06:59 UTC on Asia servers, 13:59 UTC in Europe and 19:59 UTC in America. Kafka (Electric, Anomaly) follows on her own channel, Final Act's Nocturne, with her W-Engine Requiem Araneae, after January 1.
+Sunbringer, Robin and their two W-Engines are available until January 12, 2027 at 14:59 server time. That's 06:59 UTC on Asia servers, 13:59 UTC in Europe and 19:59 UTC in America. Alice and her W-Engine close at the same time. Kafka and hers stay until January 21, 2027, 14:59 server time, which is a week into Version 3.5.
 
 ## Next: Version 3.5 from January 13
 
@@ -61,6 +66,6 @@ Because Robin is free, Radiant Timbre only matters if you want her Mindscapes, a
 
 ## Planning around Kafka
 
-Version 3.4 runs for 42 days and ends on January 13, 2027, 06:00 (UTC+8). Polychrome from the 3.4 events adds up: the update compensation is 2 x 300 by mail for accounts at Inter-Knot Lv. 4 before December 2, and the Surprises Are on the Way login event from January 1 gives 1,600. The [events tracker](/hub/events/zenless-zone-zero-events.html) lists the rest with their dates.
+Version 3.4 runs for 42 days and ends on January 13, 2027, 06:00 (UTC+8). Polychrome from the 3.4 events adds up: the update compensation is 2 x 300 by mail for accounts at Inter-Knot Lv. 4 before December 2, and the Surprises Are on the Way login event gives 1,600 for seven logins until January 12. The [events tracker](/hub/events/zenless-zone-zero-events.html) lists the rest with their dates.
 
 See our [Version 3.4 news](/news/zenless-zone-zero-3-4-december-2-honkai-star-rail-crossover.html) and the [Agent and W-Engine investment guide](/hub/guides/zenless-zone-zero-agent-w-engine-investment-guide.html).

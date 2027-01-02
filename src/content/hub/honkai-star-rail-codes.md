@@ -1,7 +1,7 @@
 ---
-title: 'Honkai: Star Rail codes (December 2026): active codes, rewards and what expired'
-seo_title: 'Honkai: Star Rail codes: December 2026 rewards'
-summary: 'Eight Honkai: Star Rail codes checked on December 28, worth up to 370 Stellar Jade, including the new 5A5VAMGNBAV3. Rewards and how to redeem.'
+title: 'Honkai: Star Rail codes (January 2027): active codes, rewards and what expired'
+seo_title: 'Honkai: Star Rail codes: January 2027 rewards'
+summary: 'Eight Honkai: Star Rail codes checked on January 2, worth up to 370 Stellar Jade, including the new 5A5VAMGNBAV3. Rewards and how to redeem.'
 keyword: 'Honkai: Star Rail codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,11 +13,11 @@ platforms:
 - pc
 titles:
 - honkai-star-rail
-updated_at: '2026-12-28T20:47:59Z'
+updated_at: '2027-01-02T09:33:00Z'
 sources:
 - title: 'HoYoLAB: A Brief on the Version 4.8 Special Program (official, with the three codes and their expiry)'
   url: https://www.hoyolab.com/article/47758481
-- title: 'TimeSaver: Star Rail codes compared across five lists (December 25)'
+- title: 'TimeSaver: Star Rail codes compared across five lists (January 1)'
   url: https://timesaver.gg/blog/honkai-star-rail-codes
 - title: 'Game8: Honkai: Star Rail redeem codes'
   url: https://game8.co/games/Honkai-Star-Rail/archives/410296
@@ -43,7 +43,7 @@ image_status: "candidate"
 
 Two codes have been added since Version 4.8 launched on December 23. `5A5VAMGNBAV3` gives 50 Stellar Jade, and `STARRAILZZZERO` is a small gift for the Zenless Zone Zero crossover.
 
-The list was compared with code trackers on December 28. None of these codes has a published end date, and HoYoverse can switch them off at any time, so some may not work anymore. Redeem the ones you haven't used now.
+The list was compared with code trackers on January 2, and nothing new has come out since Christmas. None of these codes has a published end date, and HoYoverse can switch them off at any time, so some may not work anymore. Redeem the ones you haven't used now.
 
 ## Active Honkai: Star Rail codes
 
