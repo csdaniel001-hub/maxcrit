@@ -11,8 +11,8 @@ sources:
   - { title: "Brawl Stars on YouTube: First Brawl Talk of 2027", url: "https://www.youtube.com/watch?v=Ith_3fpEqHk", primary: true }
   - { title: "Infinity Area: Brawl Talk recap, January 2027 (French)", url: "https://infinity-area.com/article/brawl-stars-le-recap-du-brawl-talk-de-janvier-2027" }
   - { title: "BrawlQR: Season 58 start date", url: "https://brawlqr.com/pages/hub/brawl-talk.html" }
-published_at: "2027-01-02T16:50:00Z"
-top: "2027-01-02T16:50:00Z"
+published_at: "2027-01-02T16:53:00Z"
+top: "2027-01-02T16:53:00Z"
 no_figures: "The official frames available outside the video show real people; no official pictures of Klay and Tuff yet"
 tldr:
   - "Two Mythic Brawlers: Klay arrives in January and Tuff in February."
@@ -24,7 +24,7 @@ image_url: "https://play-lh.googleusercontent.com/Hzq-rp_7FogcOBeH8iLI0dnUSr4abK
 image_source: "https://play.google.com/store/apps/details?id=com.supercell.brawlstars"
 image_credit: "Supercell"
 image_alt: "Edgar in his normal outfit and two other skins in official Brawl Stars store art"
-image_status: candidate
+image_status: approved
 ---
 
 Brawl Stars turns into a game show this month. The first Brawl Talk of 2027 announced the Starr Games, four weeks of short party rounds for four players, together with two new Mythic Brawlers, an IShowSpeed challenge and a complete rework of the Pro Pass.
