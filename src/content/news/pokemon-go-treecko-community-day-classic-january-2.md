@@ -9,6 +9,7 @@ platforms: [ios, android]
 titles: [pokemon-go]
 sources:
   - { title: "Pokémon GO: January 2027 Community Day Classic: Treecko", url: "https://pokemongo.com/news/communitydayclassic-treecko-jan-2027", primary: true }
+top: "2027-01-02T01:06:00Z"
 published_at: "2027-01-01T11:54:00Z"
 tldr:
   - "January 2, <b>2:00 to 5:00 p.m.</b> your local time."

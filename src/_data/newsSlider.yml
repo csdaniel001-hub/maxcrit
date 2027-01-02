@@ -3,9 +3,9 @@
 # face: crop for the small square, x y zoom. pic: another official picture of the same article.
 # page: true puts this story at the top of the News page, so it opens with another picture than the homepage.
 # A pick drops out four days after the story was published; the newest full stories fill up to six.
+- { story: pokemon-go-treecko-community-day-classic-january-2, pos: "50% 12%", x: 48, face: "49% 56% 2.4" }
 - { story: clash-of-clans-january-2027-season-clash-of-cards-2, pos: "60% 18%", x: 34, face: "58% 20% 1.5" }
 - { story: skyway-kamote-philippines-app-store-number-one-scooter-game, pos: "46% 88%", x: 28, face: "49% 62% 1.9" }
 - { story: free-fire-january-2027-balance-m7-skorp-sks-nerf-rank-packs, page: true, pos: "88% 22%", x: 30, face: "84% 12% 1.9" }
-- { story: blue-archive-japan-nexon-account-transfer-january-20, pos: "66% 16%", x: 33, face: "60% 35% 1.5" }
 - { story: mobile-legends-m8-world-championship-istanbul-first-matches, pos: "50% 21%", x: 35, face: "50% 32% 2" }
 - { story: guild-wars-afterlife-delayed-january-20-mobile-expansion, pic: /assets/img/guild-wars-afterlife-delayed-january-20-mobile-expansion-fig2.jpg, pos: "97% 8%", x: 16, face: "79% 8% 1.9" }

@@ -2079,3 +2079,22 @@ quintessential-quintuplets-quintet-memorial:
   official: "https://www.enish.jp/news/2027/30670"
   noicon: true
   status: "Announced for 2027 in Japanese"
+zangeki-tofu:
+  name: "Zangeki Tofu"
+  publisher: "Kumao"
+  official: "https://zangeki-tofu.kumao.app/"
+  appstore: "https://apps.apple.com/jp/app/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/id6852195348"
+  status: "Live in browsers, app on the Japanese App Store"
+mr-koshary:
+  name: "Mr. Koshary"
+  publisher: "PARALLAX STUDIOS"
+  official: "https://www.amkoshary.com/en"
+  appstore: "https://apps.apple.com/eg/app/id6850189220"
+  googleplay: "https://play.google.com/store/apps/details?id=com.hgames.mrkoshari"
+  status: "Live"
+tidy-room:
+  name: "Tidy Room!"
+  publisher: "Circle Games"
+  official: "https://circle.gs/"
+  appstore: "https://apps.apple.com/us/app/tidy-room/id6831317859"
+  status: "Live"

@@ -2562,3 +2562,42 @@ quintessential-quintuplets-quintet-memorial:
   checked: "2027-01-01"
   sources:
     - { title: "enish announcement (Japanese)", url: "https://www.enish.jp/news/2027/30670" }
+zangeki-tofu:
+  about: >-
+    Zangeki Tofu is a free Japanese action game. You are a block of tofu sliding toward a chef, and you dodge his slashes so that
+    as much of you as possible reaches the end of the cutting board.
+  rows:
+    - { k: "Developer", v: "Kumao (Mitsuaki Goto)" }
+    - { k: "Released", v: "December 27, 2026 on iOS in Japan" }
+    - { k: "Browser", v: "Free at zangeki-tofu.kumao.app" }
+    - { k: "Languages", v: "Japanese, English, Chinese and Korean" }
+    - { k: "Price", v: "Free with ads, one purchase removes them in the app" }
+  checked: "2027-01-02"
+  sources:
+    - { title: "Official browser game", url: "https://zangeki-tofu.kumao.app/" }
+    - { title: "App Store listing", url: "https://apps.apple.com/jp/app/%E6%96%AC%E6%92%83%E8%B1%86%E8%85%90/id6852195348" }
+mr-koshary:
+  about: >-
+    Mr. Koshary is an Egyptian cooking and shop game. You fill bowls of koshary for the customers of a small shop in an alley,
+    chase thieves and spend what you earn on a better kitchen.
+  rows:
+    - { k: "Developer", v: "PARALLAX STUDIOS" }
+    - { k: "Released", v: "December 30, 2026 on iOS" }
+    - { k: "Platforms", v: "iOS and Android" }
+    - { k: "Price", v: "Free with ads" }
+  checked: "2027-01-02"
+  sources:
+    - { title: "Official site", url: "https://www.amkoshary.com/en" }
+    - { title: "App Store listing", url: "https://apps.apple.com/eg/app/id6850189220" }
+tidy-room:
+  about: >-
+    Tidy Room! is a free puzzle game about cleaning up. Every basket asks for certain things, and you find them in a messy room
+    and clear the clutter at your own pace.
+  rows:
+    - { k: "Developer", v: "Circle Games, Istanbul" }
+    - { k: "Released", v: "November 18, 2026 on iOS" }
+    - { k: "Price", v: "Free" }
+  checked: "2027-01-02"
+  sources:
+    - { title: "Circle Games", url: "https://circle.gs/" }
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/tidy-room/id6831317859" }
