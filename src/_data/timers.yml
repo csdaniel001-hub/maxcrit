@@ -232,3 +232,8 @@
 - { label: "Limbus Company: update compensation ends", loot: "300 Lunacy", game: limbus-company, ends: "2027-01-07T01:00:00Z", url: "/news/limbus-company-2027-lunacy-new-year-chapter-10-5-january-7.html", kind: claim }
 - { label: "Limbus Company: New Year gift ends", loot: "2,027 Lunacy", game: limbus-company, ends: "2027-01-21T01:00:00Z", url: "/news/limbus-company-2027-lunacy-new-year-chapter-10-5-january-7.html", kind: claim }
 - { label: "FC Mobile: Team of the Year vote closes", game: fc-mobile, ends: "2027-01-08T17:59:00Z", url: "/hub/guides/fc-mobile-toty-voting-gauntlet-gems.html", kind: event }
+- { label: "Reverse: 1999: three New Year codes", game: reverse-1999, ends: "2027-01-03T10:00:00Z", url: "/hub/codes/reverse-1999-codes.html", kind: code }
+- { label: "Petit Planet: code PTPLCOZYGIFT", loot: "5 Curio Sea Whistles", game: petit-planet, ends: "2027-01-05T15:59:00Z", url: "/hub/codes/petit-planet-codes.html", kind: code }
+- { label: "Chaos Zero Nightmare: code 20NEWYEAR27", loot: "5 Lumina Lens", game: chaos-zero-nightmare, ends: "2027-01-14T14:59:00Z", url: "/hub/codes/chaos-zero-nightmare-codes.html", kind: code }
+- { label: "NIKKE: code REBORNINTOLIGHT", loot: "1 Recruit Voucher", game: nikke, ends: "2027-01-21T14:59:00Z", url: "/hub/codes/nikke-codes.html", kind: code }
+- { label: "Neverness to Everness: code MIRTH", loot: "50 Annulith", game: neverness-to-everness, ends: "2027-01-30T16:00:00Z", url: "/hub/codes/neverness-to-everness-codes.html", kind: code }

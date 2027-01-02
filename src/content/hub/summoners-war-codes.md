@@ -1,7 +1,7 @@
 ---
-title: 'Summoners War codes (January 2027): waiting for the new coupon'
+title: "Summoners War codes (January 2027): the new monthly coupon"
 seo_title: 'Summoners War Codes (January 2027)'
-summary: 'The December Summoners War coupons have reached their end dates, and the January one is not out yet. What the last codes gave and how to redeem the next one.'
+summary: "SW1AQJAN2027 is the January coupon for Summoners War. It gives 100 Energy and a Fire, Wind and Water Scroll. How to redeem it and which codes have ended."
 keyword: summoners war codes
 published_at: '2026-11-26T22:36:00Z'
 hub_type: codes
@@ -15,10 +15,10 @@ platforms:
 titles:
 - summoners-war
 tldr:
-- 'No working coupon is listed on January 1.'
-- 'DEC26REWARDS, DECSW2026Y5P and SMILES27SUMN were listed to end on December 31.'
-- 'A new monthly coupon usually arrives at the start of the month.'
-updated_at: '2027-01-01T10:01:00Z'
+- "<b>SW1AQJAN2027</b> is the January coupon."
+- "It gives 100 Energy and one Fire, Wind and Water Scroll each."
+- "DEC26REWARDS, DECSW2026Y5P and SMILES27SUMN have ended."
+updated_at: '2027-01-02T16:20:00Z'
 sources:
 - title: SWGT game code tracker
   url: https://swgt.io/gamecodes/
@@ -35,7 +35,13 @@ image_alt: "Official Summoners War App Store screenshot"
 image_status: "candidate"
 ---
 
-There's no Summoners War coupon to redeem on January 1. All three December coupons were listed to end on December 31, and the January one isn't out yet. Com2uS usually releases a new monthly coupon in the first days of the month. You can still try the old ones, but they may not work anymore.
+The January coupon for Summoners War is out. `SW1AQJAN2027` gives 100 Energy and three scrolls, and it has no published end date, so redeem it soon. All three December coupons were listed to end on December 31, which means some codes may not work anymore if you try them now.
+
+## Latest Summoners War code
+
+| Code | Reward | Expiry |
+| --- | --- | --- |
+| `SW1AQJAN2027` | 100 Energy, 1 each of Water, Fire and Wind Scrolls | No end date given |
 
 ## Expired codes from December
 

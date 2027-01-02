@@ -1,11 +1,11 @@
 ---
-title: 'Chaos Zero Nightmare codes (January 2027)'
+title: "Chaos Zero Nightmare codes (January 2027): the New Year code"
 seo_title: 'Chaos Zero Nightmare Codes (January 2027)'
-summary: 'ROAD2027MAP ended on December 31, and no new Chaos Zero Nightmare code is out on January 1. Where the next one will appear and how to redeem it on iPhone.'
+summary: "20NEWYEAR27 is the working Chaos Zero Nightmare code. It gives 5 Lumina Lens and 5 Rescue Anchors until January 14. How to redeem it, also on iPhone."
 keyword: Chaos Zero Nightmare codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2027-01-01T10:01:00Z'
+updated_at: '2027-01-02T16:20:00Z'
 genres:
 - cards
 platforms:
@@ -18,14 +18,16 @@ sources:
 - title: 'Chaos Zero Nightmare: 2027 Roadmap Showcase Coupon (GM Notes)'
   url: https://page.onstove.com/chaoszeronightmare/en/list/139239
   primary: true
+- title: 'GachaFeed: Chaos Zero Nightmare codes (January 2)'
+  url: https://gachafeed.moe/czn/codes/
 - title: 'Prydwen: Chaos Zero Nightmare codes'
   url: https://www.prydwen.gg/chaos-zero-nightmare/codes
 - title: 'Pocket Gamer: Chaos Zero Nightmare codes'
   url: https://www.pocketgamer.com/chaos-zero-nightmare/codes/
 tldr:
-- 'No working code is listed on January 1.'
-- 'ROAD2027MAP (1,000 Crystals) ended on December 31.'
-- 'On iPhone and iPad you redeem codes on the official coupon page.'
+- "<b>20NEWYEAR27</b> gives 5 Lumina Lens and 5 Rescue Anchors."
+- "It ends on January 14 at 14:59 UTC."
+- "On iPhone and iPad you redeem codes on the official coupon page."
 image: "/assets/img/chaos-zero-nightmare-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/02/92/b8/0292b865-a921-197e-d2ac-789a2d51d68e/CZ_iOS_2732x2048_EN2.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/chaos-zero-nightmare/id6502326151"
@@ -34,7 +36,13 @@ image_alt: "Official App Store screenshot of Chaos Zero Nightmare"
 image_status: "candidate"
 ---
 
-There's no working Chaos Zero Nightmare code at the moment. The last one, `ROAD2027MAP` for 1,000 Crystals, ended on December 31, and we found no New Year code on January 1.
+Chaos Zero Nightmare has a New Year code. `20NEWYEAR27` came out on January 1 and gives five Lumina Lens and five Rescue Anchors until January 14.
+
+## Latest Chaos Zero Nightmare code
+
+| Code | Reward | Valid until |
+|---|---|---|
+| `20NEWYEAR27` | 5 Lumina Lens, 5 Rescue Anchors | January 14, 14:59 UTC |
 
 ## The last code (expired)
 

@@ -1,7 +1,7 @@
 ---
-title: 'Goddess of Victory: NIKKE codes (January 2027): five active codes'
+title: "Goddess of Victory: NIKKE codes (January 2027): six active codes"
 seo_title: 'NIKKE codes (January 2027): 10 Advanced Recruit Vouchers'
-summary: 'Five NIKKE codes from the New Year livestream give 10 Advanced Recruit Vouchers until January 27. See every reward and how to redeem a CD key.'
+summary: "Six NIKKE codes work in January 2027. Five give 10 Advanced Recruit Vouchers until January 27, and REBORNINTOLIGHT adds a Recruit Voucher until January 21."
 keyword: 'Goddess of Victory: NIKKE codes'
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
@@ -13,7 +13,7 @@ platforms:
 - pc
 titles:
 - nikke
-updated_at: '2026-12-27T16:33:51Z'
+updated_at: '2027-01-02T16:20:00Z'
 sources:
 - title: 'NIKKE on X: New Year Special Livestream rewards'
   url: https://x.com/NIKKE_en/status/2137142034402324489
@@ -29,9 +29,9 @@ sources:
 - title: gachafeed.moe
   url: https://gachafeed.moe/nikke/codes/
 tldr:
-- <b>Five codes</b> are active, all from the December 27 New Year livestream.
-- Together they give 10 Advanced Recruit Vouchers plus upgrade materials.
-- They expire on January 27, 2027, at 14:59 UTC.
+- "<b>REBORNINTOLIGHT</b> is new and ends first, on January 21 at 14:59 UTC."
+- "The five New Year livestream codes give 10 Advanced Recruit Vouchers plus upgrade materials."
+- "Those five expire on January 27, 2027, at 14:59 UTC."
 image: "/assets/img/nikke-codes.jpg"
 image_url: "https://nikke-en.com/pc/ossweb-img/og_image.jpg"
 image_source: "https://nikke-en.com/"
@@ -40,12 +40,15 @@ image_alt: "Official Goddess of Victory: NIKKE key visual"
 image_status: "candidate"
 ---
 
-NIKKE's New Year livestream brought five new CD keys, and each one gives two Advanced Recruit Vouchers. Redeem them before January 27, 2027, at 14:59 UTC. The vouchers work on [Dorothy: Goddess](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html), who arrives on December 31.
+NIKKE's New Year livestream brought five new CD keys, and each one gives two Advanced Recruit Vouchers. Redeem them before January 27, 2027, at 14:59 UTC. The vouchers work on [Dorothy: Goddess](/news/nikke-dorothy-goddess-new-year-2027-codes-115-free-pulls.html), who arrived on December 31.
+
+`REBORNINTOLIGHT` followed on January 1. It gives one normal Recruit Voucher and ends earlier than the others, on January 21 at 14:59 UTC.
 
 ## Latest Goddess of Victory: NIKKE codes
 
 | Code | Rewards |
 |---|---|
+| `REBORNINTOLIGHT` | 1 Recruit Voucher (until January 21) |
 | `DOROTHY2027GIFT` | 2 Advanced Recruit Vouchers, 1 Grow Set: 24H |
 | `MATIS2027GIFT` | 2 Advanced Recruit Vouchers, 2 Skill Manual Boxes |
 | `EDEN2027GIFT` | 2 Advanced Recruit Vouchers, 50 Module High Boosts |

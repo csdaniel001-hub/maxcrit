@@ -1,11 +1,11 @@
 ---
-title: 'Neverness to Everness codes (December 2026): WINTERGIFTNTE works until January 31'
-seo_title: 'Neverness to Everness codes: December 2026 rewards'
-summary: 'Neverness to Everness has a new code. WINTERGIFTNTE gives 30 Annulith, 50,000 Fons and 3 Senior Hunter Guides until January 31, 2027.'
+title: "Neverness to Everness codes (January 2027): MIRTH and WINTERGIFTNTE"
+seo_title: "Neverness to Everness Codes (January 2027)"
+summary: "Two Neverness to Everness codes work in January 2027: MIRTH and WINTERGIFTNTE. Together they give 80 Annulith, 70,000 Fons and 6 Senior Hunter Guides."
 keyword: Neverness to Everness codes
 hub_type: codes
 published_at: '2026-11-24T17:30:00Z'
-updated_at: '2026-12-28T21:10:33Z'
+updated_at: '2027-01-02T16:20:00Z'
 genres:
 - rpg
 platforms:
@@ -24,9 +24,9 @@ sources:
 - title: gachage.win
   url: https://gachage.win/en/nte/codes/
 tldr:
-- '<b>WINTERGIFTNTE</b> is new and works until January 31, 2027.'
-- 'It gives 30 Annulith, 50,000 Fons and 3 Senior Hunter Guides.'
-- 'The three Version 1.6 broadcast codes have ended.'
+- "<b>MIRTH</b> is new and ends on January 30 at 16:00 UTC."
+- "WINTERGIFTNTE runs until January 31 at 15:59 UTC."
+- "Together they give 80 Annulith, 70,000 Fons and 6 Senior Hunter Guides."
 image: "/assets/img/neverness-to-everness-codes.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9f/cc/48/9fcc48a5-13f0-eba0-15d2-3cbd61a02f5d/2208x1242-04.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/nte-neverness-to-everness/id6754593077"
@@ -35,15 +35,16 @@ image_alt: "Official App Store screenshot of NTE: Neverness to Everness"
 image_status: "candidate"
 ---
 
-Neverness to Everness has a working code again. `WINTERGIFTNTE` appeared on December 24, the day after Version 1.6 came out, and it runs until January 31.
+Neverness to Everness starts the year with two working codes. `MIRTH` arrived on December 31 and gives 50 Annulith, and the Christmas code, `WINTERGIFTNTE`, still works until January 31.
 
-We checked it on December 28. China and Global codes aren't interchangeable, so a code from another version may not work for you.
+We checked both on January 2. China and Global codes aren't interchangeable, so a code from another version may not work for you.
 
-## Latest Neverness to Everness code
+## Latest Neverness to Everness codes
 
 | Code | Reward | Expiry |
 | --- | --- | --- |
-| `WINTERGIFTNTE` | 30 Annulith; 50,000 Fons; 3 Senior Hunter Guides | Jan 31, 2027 |
+| `MIRTH` | 50 Annulith; 20,000 Fons; 3 Senior Hunter Guides | Jan 30, 2027, 16:00 UTC |
+| `WINTERGIFTNTE` | 30 Annulith; 50,000 Fons; 3 Senior Hunter Guides | Jan 31, 2027, 15:59 UTC |
 
 ## How to use this list
 
