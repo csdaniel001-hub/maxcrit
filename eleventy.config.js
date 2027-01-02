@@ -85,8 +85,8 @@ export default function (eleventyConfig) {
   // Lists
   // Responsive article images (see lib/build/images.js)
   const wbase = (img) => String(img || "").replace(/^\/assets\/img\//, "/assets/img/w/").replace(/\.[^.]+$/, "");
-  eleventyConfig.addFilter("wsrc", (img, w) => `${wbase(img)}-${WIDTHS.find((x) => x >= (w || 960)) || WIDTHS.at(-1)}.webp`);
-  // homepage thumbnails: extra 240 and 640 px copies, made only for pictures the homepage uses (buildSmall)
+  eleventyConfig.addFilter("wsrc", (img, w) => `${wbase(img)}-${w === 240 && !process.env.MC_PREVIEW ? 240 : WIDTHS.find((x) => x >= (w || 960)) || WIDTHS.at(-1)}.webp`);
+  // thumbnails: extra 240 and 640 px copies, made only for pictures a page asks for (buildSmall)
   eleventyConfig.addFilter("thumbset", function (img, widths) { return widths.map((w) => `${eleventyConfig.getFilter("rel").call(this, wbase(img) + "-" + w + ".webp")} ${w}w`).join(", "); });
   eleventyConfig.addFilter("srcset", function (img) { return WIDTHS.map((w) => `${eleventyConfig.getFilter("rel").call(this, wbase(img) + "-" + w + ".webp")} ${w}w`).join(", "); });
   // In-article images: {% figure 1 %} renders the page's figures[0] (front matter) with caption and credit.
