@@ -231,3 +231,4 @@
 - { label: "Blue Archive: New Year gift ends", loot: "600 Pyroxene", game: blue-archive, ends: "2027-01-08T14:59:00Z", url: "/news/blue-archive-january-5-maintenance-960-pyroxene-new-year-gift.html", kind: claim }
 - { label: "Limbus Company: update compensation ends", loot: "300 Lunacy", game: limbus-company, ends: "2027-01-07T01:00:00Z", url: "/news/limbus-company-2027-lunacy-new-year-chapter-10-5-january-7.html", kind: claim }
 - { label: "Limbus Company: New Year gift ends", loot: "2,027 Lunacy", game: limbus-company, ends: "2027-01-21T01:00:00Z", url: "/news/limbus-company-2027-lunacy-new-year-chapter-10-5-january-7.html", kind: claim }
+- { label: "FC Mobile: Team of the Year vote closes", game: fc-mobile, ends: "2027-01-08T17:59:00Z", url: "/hub/guides/fc-mobile-toty-voting-gauntlet-gems.html", kind: event }
