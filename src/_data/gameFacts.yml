@@ -2677,3 +2677,31 @@ light-wars-ar-paintball:
   sources:
     - { title: "Official site", url: "https://lightwarsar.com/" }
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004" }
+dragon-nest-world:
+  about: >-
+    Dragon Nest World is the phone version of the action MMORPG Dragon Nest. You dodge and string skills together by hand, pick one of
+    four classes and clear short boss dungeons called Nests with a small group.
+  rows:
+    - { k: "Developer", v: "Eyedentity Games" }
+    - { k: "Release", v: "January 21, 2027, in the US and Canada" }
+    - { k: "Price", v: "Free, with in-app purchases and loot boxes" }
+    - { k: "Needs", v: "iOS 15 or later, about 3.3 GB" }
+    - { k: "Text languages", v: "English" }
+  checked: "2027-01-02"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/dragon-nest-world/id6820901127" }
+diceomancer:
+  about: >-
+    DICEOMANCER is a turn-based card game where you build a new deck on every run. Its magical dice let you replace numbers on the
+    screen, from an enemy's health to the damage of your own cards.
+  rows:
+    - { k: "Developer", v: "Ultra Piggy Studio" }
+    - { k: "Publisher", v: "Plug In Digital (phones), Gamirror Games (PC)" }
+    - { k: "Release", v: "January 12, 2027" }
+    - { k: "Price", v: "$6.99 on the US App Store" }
+    - { k: "Needs", v: "iOS 26 or later, about 674 MB" }
+    - { k: "Text languages", v: "English, Chinese, Japanese, Portuguese, Russian, Spanish" }
+  checked: "2027-01-02"
+  sources:
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/diceomancer/id6760643709" }
+    - { title: "Steam announcements", url: "https://steamcommunity.com/app/2501600/announcements/" }

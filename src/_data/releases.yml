@@ -39,3 +39,5 @@
 - { game: ragnarok-the-new-world, when: "2027", sort: 2027-12-31, note: "iOS and Android", where: "Global version", url: /news/ragnarok-the-new-world-global-2027-korea-closed-beta.html, checked: 2026-12-28 }
 - { game: myriasands, when: "2027", sort: 2027-12-31, note: "iOS, Android and PC", url: /news/myriasands-deckbuilding-rpg-ios-android-pc-manuscript-test-recruitment.html, checked: 2026-12-20 }
 - { game: shangri-la-frontier-the-seven-colossi, when: "Early 2027", sort: 2027-03-31, note: "iOS, Android and PC", where: "Japan", url: /news/shangri-la-frontier-game-january-7-stream-new-key-visual.html, checked: 2027-01-02 }
+- { game: diceomancer, date: 2027-01-12, why: "A card game where your dice can change any number on the screen.", note: "iOS and Android, $6.99", url: /news/diceomancer-january-12-price-iphone-android.html, checked: 2027-01-02 }
+- { game: dragon-nest-world, date: 2027-01-21, store: true, why: "The action MMORPG returns with hand-played fights and boss Nests.", note: "iOS and Android, free", where: "US and Canada", url: /news/dragon-nest-world-us-canada-january-21.html, checked: 2027-01-02 }

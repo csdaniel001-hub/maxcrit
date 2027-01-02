@@ -2134,3 +2134,15 @@ light-wars-ar-paintball:
   appstore: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004"
   googleplay: "https://play.google.com/store/apps/details?id=com.lasertag.lightwars.paintball"
   status: "Live"
+dragon-nest-world:
+  name: "Dragon Nest World"
+  publisher: "Eyedentity Games"
+  appstore: "https://apps.apple.com/us/app/dragon-nest-world/id6820901127"
+  googleplay: "https://play.google.com/store/apps/details?id=com.eyedentity.dnw.us"
+  status: "App Store date January 21, 2027 (US and Canada)"
+diceomancer:
+  name: "DICEOMANCER"
+  publisher: "Plug In Digital"
+  appstore: "https://apps.apple.com/us/app/diceomancer/id6760643709"
+  googleplay: "https://play.google.com/store/apps/details?id=com.pid.diceomancer"
+  status: "Release January 12, 2027"
