@@ -19,11 +19,11 @@ tldr:
   - "The IShowSpeed videos start on <b>January 4</b>, and his challenge runs January 8 to 10."
   - "The Pro Pass becomes monthly in February, with 30 tiers instead of 100."
   - "There's a free Pin in the official video description."
-image: "/assets/img/brawl-talk-klay-tuff-starr-games-pro-pass-ishowspeed.jpg"
-image_url: "https://play-lh.googleusercontent.com/Hzq-rp_7FogcOBeH8iLI0dnUSr4abKO0nRX_7AOiYiDUAZVvmvxcDjkRioYE3jLxE4fhrhIwkpWzHp5lK1c85wU=w2560-h1440"
-image_source: "https://play.google.com/store/apps/details?id=com.supercell.brawlstars"
+image: "/assets/img/brawl-talk-january-2027-shelly-colt-poco.jpg"
+image_url: "https://supercell.com/_next/static/media/games_thumbnail_brawlstars.59dcf516.jpg"
+image_source: "https://supercell.com/brawlstars/en/"
 image_credit: "Supercell"
-image_alt: "Edgar in his normal outfit and two other skins in official Brawl Stars store art"
+image_alt: "Shelly, Colt and Poco running from a green explosion under the Brawl Stars logo"
 image_status: approved
 ---
 

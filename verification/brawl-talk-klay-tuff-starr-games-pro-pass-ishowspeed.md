@@ -8,3 +8,4 @@ Sources: the official video's own description (IShowSpeed collab, mini games, Pr
 - January 7 as the season start: BrawlQR, Infinity Area and others.
 - Not used: the recap's picture of Klay and Tuff (looks AI-altered, can't be matched to the video) and frames with the hosts (real people).
 - No gift link was opened or redeemed. Recheck when Supercell posts release notes.
+- Cover changed on January 2, 17:54 Budapest: key art from supercell.com/brawlstars/en/, chosen and linked by Daniel.
