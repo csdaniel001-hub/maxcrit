@@ -19,20 +19,20 @@ sources:
   - { title: "App Store Turkey: Semt Fenomeni", url: "https://apps.apple.com/tr/app/id6851865601" }
   - { title: "App Store Turkey: Mesai: Istanbul Delivery", url: "https://apps.apple.com/tr/app/id6837317440" }
   - { title: "App Store Turkey: Bi Çay?: Çay Ocağı Simülatörü", url: "https://apps.apple.com/tr/app/id6840003543" }
-published_at: "2027-01-02T12:43:00Z"
+published_at: "2027-01-02T11:57:00Z"
 tldr:
   - "<b>12 of the top 50</b> free iPhone games in Turkey on January 2 are about everyday life in Turkey."
   - "<b>The highest:</b> Ekmek Parası, where you deliver water, drive a minibus, collect cardboard and drive a taxi."
   - "<b>In English:</b> Bi Dolmuş, Mesai and Pigeon Online World."
 figures:
-  - { src: "/assets/img/turkey-app-store-tea-minibuses-pigeons-daily-life-games-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/43/fc/a143fc41-58f8-b390-8a61-41f5d3cbc72d/06.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/tr/app/id6837317440", credit: "Ibrahim Ozcan", alt: "The Maiden's Tower and the old city of Istanbul in Mesai", status: candidate }
-  - { src: "/assets/img/turkey-app-store-tea-minibuses-pigeons-daily-life-games-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/41/75/894175b4-c75c-f343-97b5-19b94e375ec0/03_Ana_Kumes_2622x1206.png/2600x2600bb.jpg", source: "https://apps.apple.com/tr/app/id6812384218", credit: "ROKO GAME TEKNOLOJI", alt: "A large pigeon loft in a green yard, with buttons to release and call in the birds", status: candidate }
+  - { src: "/assets/img/turkey-app-store-tea-minibuses-pigeons-daily-life-games-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a1/43/fc/a143fc41-58f8-b390-8a61-41f5d3cbc72d/06.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/tr/app/id6837317440", credit: "Ibrahim Ozcan", alt: "The Maiden's Tower and the old city of Istanbul in Mesai", status: approved }
+  - { src: "/assets/img/turkey-app-store-tea-minibuses-pigeons-daily-life-games-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/41/75/894175b4-c75c-f343-97b5-19b94e375ec0/03_Ana_Kumes_2622x1206.png/2600x2600bb.jpg", source: "https://apps.apple.com/tr/app/id6812384218", credit: "ROKO GAME TEKNOLOJI", alt: "A large pigeon loft in a green yard, with buttons to release and call in the birds", status: approved }
 image: "/assets/img/turkey-app-store-tea-minibuses-pigeons-daily-life-games.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b3/a7/b8/b3a7b876-8b64-3b49-e8b7-b988f878c2a7/01.jpg/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/tr/app/id6837317440"
 image_credit: "Ibrahim Ozcan"
 image_alt: "A man in a flat cap leans on an old turquoise car by the Bosphorus in Mesai: Istanbul Delivery"
-image_status: candidate
+image_status: approved
 ---
 
 If you want to know what a place is like, look at what it plays. In Turkey, 12 of the 50 most downloaded free iPhone games on January 2 are about being a regular person in Turkey. Seven of them came out in the second half of December.

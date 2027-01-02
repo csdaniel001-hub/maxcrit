@@ -14,20 +14,20 @@ sources:
   - { title: "Apple: top free iPhone games in India (January 2, 2027)", url: "https://itunes.apple.com/in/rss/topfreeapplications/limit=100/genre=6014/json" }
   - { title: "Apple: top free iPhone games in Sri Lanka", url: "https://itunes.apple.com/lk/rss/topfreeapplications/limit=100/genre=6014/json" }
   - { title: "Apple: top free iPhone games in the US", url: "https://itunes.apple.com/us/rss/topfreeapplications/limit=100/genre=6014/json" }
-published_at: "2027-01-02T12:42:00Z"
+published_at: "2027-01-02T11:58:00Z"
 tldr:
   - "<b>Number one in Sri Lanka</b> and top five in 11 more countries, India, Saudi Arabia and Turkey among them."
   - "<b>How it works:</b> your camera shows the room, your phone is the marker. Solo or up to six people in the same place."
   - "<b>Adults only:</b> the makers say 18 and up, in a private space."
 figures:
-  - { src: "/assets/img/light-wars-ar-paintball-top-five-12-countries-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/2a/fc/c12afca7-454f-8405-c595-fdbe399fbec8/02_hit.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004", credit: "Sunbird Creative Labs", alt: "Green paint covers the edges of the screen after a hit, with a living room behind it", status: candidate }
-  - { src: "/assets/img/light-wars-ar-paintball-top-five-12-countries-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/84/a8/eb84a87d-a860-3369-b6d0-6bd4c0855be0/06_teams.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004", credit: "Sunbird Creative Labs", alt: "A team lobby with two sides of three places and a room code", status: candidate }
+  - { src: "/assets/img/light-wars-ar-paintball-top-five-12-countries-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c1/2a/fc/c12afca7-454f-8405-c595-fdbe399fbec8/02_hit.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004", credit: "Sunbird Creative Labs", alt: "Green paint covers the edges of the screen after a hit, with a living room behind it", status: approved }
+  - { src: "/assets/img/light-wars-ar-paintball-top-five-12-countries-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/eb/84/a8/eb84a87d-a860-3369-b6d0-6bd4c0855be0/06_teams.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004", credit: "Sunbird Creative Labs", alt: "A team lobby with two sides of three places and a room code", status: approved }
 image: "/assets/img/light-wars-ar-paintball-top-five-12-countries.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/0d/c4/130dc44a-cf58-6de3-20a6-b57227a56f65/01_open_room.png/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/light-wars-ar-paintball/id6850826004"
 image_credit: "Sunbird Creative Labs"
 image_alt: "A blue paintball marker points at a white room with green splats on the walls"
-image_status: candidate
+image_status: approved
 ---
 
 Paintball usually means a muddy field and a bruise the size of a plate. This version needs a phone and a bit of floor. Light Wars AR: Paintball came out on December 24, and on January 2 it's a top five free iPhone game in 12 of the 58 countries we checked.

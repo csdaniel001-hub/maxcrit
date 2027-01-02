@@ -14,21 +14,21 @@ sources:
   - { title: "App Store: Bugsnax+", url: "https://apps.apple.com/us/app/bugsnax/id6760045209" }
   - { title: "App Store: Word Lanes: Relaxing Puzzles+", url: "https://apps.apple.com/us/app/word-lanes-relaxing-puzzles/id6755683591" }
   - { title: "Apple: Apple Arcade", url: "https://www.apple.com/apple-arcade/" }
-published_at: "2027-01-02T12:41:00Z"
+published_at: "2027-01-02T11:59:00Z"
 tldr:
   - "<b>CATAN Arcade Edition:</b> a new version of the board game, alone or online with friends."
   - "<b>Bugsnax+:</b> catch creatures made of food and find out what happened on the island."
   - "<b>Word Lanes+:</b> trivia and word search with more than 20,000 levels."
   - "All three arrive January 7. Apple Arcade is $6.99 a month in the US."
 figures:
-  - { src: "/assets/img/catan-bugsnax-apple-arcade-january-7-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/e5/1e/fce51eaa-9ca4-3690-716d-c18cc68f8b0d/Screenshot_iPad13ProLandscape_00_en_1.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/catan-arcade-edition/id6753164530", credit: "United Soft Media", alt: "The full CATAN island from above with numbered hexes, roads and two dice in the water", status: candidate }
-  - { src: "/assets/img/catan-bugsnax-apple-arcade-january-7-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/da/0d/5bda0d40-ab35-0d02-6ed7-59b8c9df8e72/0x0ss4.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/bugsnax/id6760045209", credit: "Young Horses", alt: "Five furry islanders sit around a campfire at night", status: candidate }
+  - { src: "/assets/img/catan-bugsnax-apple-arcade-january-7-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fc/e5/1e/fce51eaa-9ca4-3690-716d-c18cc68f8b0d/Screenshot_iPad13ProLandscape_00_en_1.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/catan-arcade-edition/id6753164530", credit: "United Soft Media", alt: "The CATAN island from above with numbered hexes, roads and two dice in the water", status: approved }
+  - { src: "/assets/img/catan-bugsnax-apple-arcade-january-7-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/da/0d/5bda0d40-ab35-0d02-6ed7-59b8c9df8e72/0x0ss4.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/bugsnax/id6760045209", credit: "Young Horses", alt: "Five furry islanders sit around a campfire at night", status: approved }
 image: "/assets/img/catan-bugsnax-apple-arcade-january-7.jpg"
 image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/1f/a9/42/1fa94293-b79c-3cd9-61ba-3f89fee45242/Screenshot_iPhone16ProMaxLandscape_00_en_2.png/2600x2600bb.jpg"
 image_source: "https://apps.apple.com/us/app/catan-arcade-edition/id6753164530"
 image_credit: "United Soft Media"
 image_alt: "A ship sails past the CATAN island with its forests, clay pits and red roads"
-image_status: candidate
+image_status: approved
 ---
 
 Nobody wants your sheep, and from Thursday you can hear that on your phone without ads. CATAN Arcade Edition opens Apple Arcade's year on January 7, together with Bugsnax+ and Word Lanes: Relaxing Puzzles+.

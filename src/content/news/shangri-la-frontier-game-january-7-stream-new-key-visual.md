@@ -13,19 +13,19 @@ sources:
   - { title: "Official site: Shangri-La Frontier: The Seven Colossi", url: "https://shangfro7c.netmarble.com/ja" }
   - { title: "App Store Japan: Shangri-La Frontier: The Seven Colossi", url: "https://apps.apple.com/jp/app/id6757176525" }
   - { title: "Anime Corner: new key visual and the delay to 2027", url: "https://animecorner.me/shangri-la-frontier-the-seven-colossi-new-key-visual/" }
-published_at: "2027-01-02T12:40:00Z"
+published_at: "2027-01-02T12:00:00Z"
 tldr:
   - "<b>Live on January 7</b> at 19:00 in Japan (10:00 UTC), about one hour, on YouTube and X."
   - "<b>Who plays:</b> the voices of Sunraku, Oikatzo and Arthur Pencilgon."
   - "<b>Release:</b> early 2027 on iOS, Android and PC. Japan's App Store lists March 31 for now."
 figures:
-  - { src: "/assets/img/shangri-la-frontier-game-january-7-stream-new-key-visual-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/12/4a/34124aed-ab7e-ed1d-452d-0de6621cbe70/3.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/jp/app/id6757176525", credit: "Netmarble", alt: "A ring of fire hits a boss in a battle, with the boss name and health bar on top", status: candidate }
+  - { src: "/assets/img/shangri-la-frontier-game-january-7-stream-new-key-visual-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/34/12/4a/34124aed-ab7e-ed1d-452d-0de6621cbe70/3.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/jp/app/id6757176525", credit: "Netmarble", alt: "A ring of fire hits a boss in a battle, with the boss name and health bar on top", status: approved }
 image: "/assets/img/shangri-la-frontier-game-january-7-stream-new-key-visual.jpg"
 image_url: "https://sgimage.netmarble.com/mobile/game/sf7/brand/v2/img/e070ad1c0e7b.jpg"
 image_source: "https://shangfro7c.netmarble.com/ja"
 image_credit: "Netmarble"
 image_alt: "Sunraku in his bird mask crosses two blades while the rabbit Emul sits on his shoulder"
-image_status: candidate
+image_status: approved
 ---
 
 Sunraku plays terrible games for fun, so somebody had better make his own one good. We get a long look at it on Thursday: Netmarble shows Shangri-La Frontier: The Seven Colossi in a live program on January 7, with the anime's voice actors holding the controls.
