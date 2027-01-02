@@ -2,6 +2,7 @@
 layout: base.njk
 pagination: { data: genreNav, size: 1, alias: g }
 permalink: "/genre/{{ g.slug }}.html"
+bodyClass: lp
 activeSection: genres
 eleventyComputed:
   title: "{{ g.adj or g.name }} mobile games: news, patches and guides"
@@ -11,7 +12,7 @@ eleventyComputed:
   noindex: "{{ '' if (collections.everything | byGenre(g.slug)).length else 'yes' }}"
   shareImage: "{{ (collections.everything | byGenre(g.slug) | featured | first).data.image if (collections.everything | byGenre(g.slug) | featured).length else '' }}"
 ---
-{% from "macros.njk" import listing, pager with context %}
-{% set tabs = "" %}
-{% set li = collections.everything | byGenre(g.slug) %}{% set pg = pager('/genre/' + g.slug, 1, li | pageCount, pre) %}{{ listing(li | firstPage, pre, 'Genre', g.name, g.desc, 'Pages', tabs, g.slug, g.art or '', pg) }}
-{% set gi = genreIntro[g.slug] %}{% if gi %}<section class="pn gx" aria-label="About {{ g.name }} on MaxCrit"><h2>About {{ g.name }} on MaxCrit</h2>{% for p in (gi | trim).split("\n\n") %}<p>{{ p }}</p>{% endfor %}</section>{% endif %}
+{% set li = collections.everything | byGenre(g.slug) %}{% set sItems = li | firstPage %}{% set sCount = li | pageCount %}{% set sN = 1 %}{% set sBase = '/genre/' + g.slug %}{% set sName = g.name %}{% set sbOff = ['covered', 'banners', 'codes'] if g.slug == 'hardware' else (['covered'] if sItems.length > 20 else ['covered', 'news', 'rel', 'banners']) %}
+{% set G = genrePage | find('slug', g.slug) %}{% if G.slug %}{% set sTitle = G.h1 %}{% set sH2 = G.h2 %}{% set sLine = G.line %}{% set sPic = G.hpic or G.pic %}{% set sPos = G.hpos or G.pos %}{% set sZoom = G.zoom if not G.hpic else "" %}{% else %}{% set sTitle = 'Gaming <em>hardware</em>' %}{% set sH2 = 'Phones and handhelds' %}{% set sLine = g.desc %}{% set sArt = g.art or 'neon' %}{% set sPos = '55% 40%' %}{% endif %}
+{% set gi = genreIntro[g.slug] %}{% set sAfter %}{% if gi %}<section class="pw gx" aria-label="About {{ g.name }} on MaxCrit"><h2>About {{ g.name }} <em>on MaxCrit</em></h2>{% for p in (gi | trim).split("\n\n") %}<p>{{ p }}</p>{% endfor %}</section>{% endif %}{% endset %}
+{% include "section.njk" %}

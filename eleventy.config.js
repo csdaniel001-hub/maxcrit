@@ -389,8 +389,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("bannerLine", (arr) => {
     const DAY = 864e5, N = 37.5, now = new Date(), s0 = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() - ((now.getUTCDay() + 6) % 7));
     const f = (d) => `${MONTHS[new Date(d).getUTCMonth()].slice(0, 3)} ${new Date(d).getUTCDate()}`, r = (x) => Math.round(x * 100) / 100;
-    const weeks = [0, 1, 2, 3, 4].map((k) => { const a = s0 + 7 * k * DAY, b = a + 6 * DAY; return { l: r(700 * k / N), w: r(700 / N), t: k < 2 ? ["This week", "Next week"][k] : f(a) + " to " + (new Date(a).getUTCMonth() === new Date(b).getUTCMonth() ? new Date(b).getUTCDate() : f(b)) }; });
-    weeks.push({ l: r(3500 / N), w: r(100 - 3500 / N), t: f(s0 + 35 * DAY).slice(0, 3) });
+    const weeks = [0, 1, 2, 3, 4].map((k) => { const a = s0 + 7 * k * DAY, b = a + 6 * DAY; return { l: r(700 * k / N), w: r(700 / N), s: k < 2 ? ["This week", "Next week"][k] : f(a), t: k < 2 ? ["This week", "Next week"][k] : f(a) + " to " + (new Date(a).getUTCMonth() === new Date(b).getUTCMonth() ? new Date(b).getUTCDate() : f(b)) }; });
+    weeks.push({ l: r(3500 / N), w: r(100 - 3500 / N), s: f(s0 + 35 * DAY).slice(0, 3), t: f(s0 + 35 * DAY).slice(0, 3) });
     const rows = live(arr).filter((x) => x.line && x.pic).map((x) => {
       const open = x.opens && new Date(x.opens) > now, a = open ? r(Math.max(0, (new Date(x.opens) - s0) / DAY / N * 100)) : 0;
       const e = Math.min(35.2, (new Date(x.ends) - s0) / DAY) / N * 100;
@@ -416,6 +416,10 @@ export default function (eleventyConfig) {
   // "Dec 29"
   eleventyConfig.addFilter("monthDay", (d) => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }));
   // Section pages (Guides, Codes, Builds, Events), 2027-01-02
+  // icon strips: games whose name our readers can read
+  eleventyConfig.addFilter("latinNames", (arr, games) => (arr || []).filter((s) => !/[\u3000-\uffff]/.test(gname(s, games))));
+  eleventyConfig.addFilter("newsOnly", (arr) => (arr || []).filter((n) => !n.data.hub_type));
+  eleventyConfig.addFilter("hubOnly", (arr) => (arr || []).filter((n) => n.data.hub_type));
   // Guides: the newest ten, a board for every game with three guides or more, everything about emulators and phones, then the rest
   eleventyConfig.addFilter("guideBook", (arr, fresh) => {
     const k = (n) => { const t = n.data.titles || []; return t.length === 1 ? t[0] : ""; }, l = [...(arr || [])].sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data)));

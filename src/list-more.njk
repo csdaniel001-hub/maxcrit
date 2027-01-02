@@ -2,12 +2,11 @@
 layout: base.njk
 pagination: { data: collections.listMore, size: 1, alias: lp }
 permalink: "{{ lp.base }}/page/{{ lp.n }}.html"
+bodyClass: lp
 eleventyComputed:
   title: "{{ lp.heading }}: page {{ lp.n }} of {{ lp.count }}"
   seo_title: "{{ 'Shooter' if lp.heading == 'Shooters' else lp.heading }}{% if lp.heading == 'Player Hub' %}: codes, builds and guides{% elif lp.kicker == 'Player Hub' %} for mobile games{% elif lp.heading != 'Gacha games' and lp.heading != 'Latest news' %}{{ '' if lp.heading == 'MMORPG' else ' game' }} news and guides{% endif %}, page {{ lp.n }}"
   summary: "{{ lp.desc }}"
   activeSection: "{{ 'hub' if lp.kicker == 'Player Hub' else ('genres' if lp.kicker == 'Genre' else '') }}"
 ---
-{% from "macros.njk" import listing, pager with context %}
-{% set pg = pager(lp.base, lp.n, lp.count, pre) %}
-{{ listing(lp.items, pre, lp.kicker, lp.heading, lp.desc, 'Pages', '', lp.skipGenre, lp.art, pg) }}
+{% set sItems = lp.items %}{% set sCount = lp.count %}{% set sN = lp.n %}{% set sBase = lp.base %}{% set sName = lp.heading %}{% set sTitle = lp.heading %}{% set sbOff = ['news', 'covered', 'rel'] %}{% include "section.njk" %}

@@ -2,6 +2,7 @@
 layout: base.njk
 pagination: { data: topicNav, size: 1, alias: t }
 permalink: "/{{ t.slug }}.html"
+bodyClass: lp
 eleventyComputed:
   title: "{{ t.name }}: news, banners and guides"
   summary: "{{ t.desc }}"
@@ -9,6 +10,6 @@ eleventyComputed:
   noindex: "{{ '' if (collections.everything | byTopic(t.slug)).length else 'yes' }}"
   shareImage: "{{ (collections.everything | byTopic(t.slug) | featured | first).data.image if (collections.everything | byTopic(t.slug) | featured).length else '' }}"
 ---
-{% from "macros.njk" import listing, pager with context %}
-{% set tabs = "" %}
-{% set li = collections.everything | byTopic(t.slug) %}{% set pg = pager('/' + t.slug, 1, li | pageCount, pre) %}{{ listing(li | firstPage, pre, 'Section', t.name, t.desc, 'Pages', tabs, '', '', pg) }}
+{% set li = collections.everything | byTopic(t.slug) %}{% set sItems = li | firstPage %}{% set sCount = li | pageCount %}{% set sN = 1 %}{% set sBase = '/' + t.slug %}{% set sName = t.name %}{% set sTitle = 'Gacha <em>games</em>' %}{% set sH2 = 'Pull now or save' %}{% set sLine = 'Banners, pity rules, free pulls and codes for the gacha games we follow.' %}{% set sArt = 'ice' %}{% set sPos = '60% 44%' %}{% set sbOff = ['banners', 'covered'] %}
+{% set LB = (timers | lootAndBanners).banners %}{% set sTop %}{% if LB.length > 3 %}<section class="pw gb"><header><h2>Live <em>banners</em></h2><a href="{{ '/hub/banners.html' | rel }}">All banners</a></header><ul>{% for b in LB | limit(7) %}{% set f = (b.face or "50% 30% 1").split(" ") %}<li data-gone="{{ b.ends }}"><a href="{{ b.url | rel }}"><span class="vb-p"><span class="vb-a"><img src="{{ b.pic | wsrc(960) | rel }}" srcset="{{ b.pic | thumbset([480, 960, 1280]) }}" sizes="{{ (365 * f[2]) | round }}px" alt="" width="960" height="540" loading="lazy" style="width:100%;height:100%;object-position:{{ f[0] }} {{ f[1] }};scale:{{ f[2] }};transform-origin:{{ f[0] }} {{ f[1] }}"></span>{% if not games[b.game].noicon %}<i><img src="{{ ('/assets/img/icons/' + b.game + '.webp') | rel }}" alt="" width="40" height="40" loading="lazy"></i>{% endif %}</span><b>{{ b.line }}</b><small>until {{ b.ends | shortDate | capitalize }}</small></a></li>{% endfor %}</ul></section>{% endif %}{% endset %}
+{% include "section.njk" %}

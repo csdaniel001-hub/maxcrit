@@ -2,12 +2,12 @@
 layout: base.njk
 pagination: { data: platformNav, size: 1, alias: p }
 permalink: "/platform/{{ p.slug }}.html"
+bodyClass: lp
 eleventyComputed:
   title: "{{ p.name }} game news, patches and guides"
   summary: "{{ p.desc }}"
   noindex: "{{ '' if (collections.everything | byPlatform(p.slug)).length else 'yes' }}"
   shareImage: "{{ (collections.everything | byPlatform(p.slug) | featured | first).data.image if (collections.everything | byPlatform(p.slug) | featured).length else '' }}"
 ---
-{% from "macros.njk" import listing, pager with context %}
-{% set tabs = "" %}
-{% set li = collections.everything | byPlatform(p.slug) %}{% set pg = pager('/platform/' + p.slug, 1, li | pageCount, pre) %}{{ listing(li | firstPage, pre, 'Platform', p.name, p.desc, 'Pages', tabs, '', '', pg) }}
+{% set li = collections.everything | byPlatform(p.slug) %}{% set sItems = li | firstPage %}{% set sCount = li | pageCount %}{% set sN = 1 %}{% set sBase = '/platform/' + p.slug %}{% set sName = p.name %}{% set sTitle = p.name + ' <em>games</em>' %}{% set sH2 = 'What to play on ' + p.name %}{% set sLine = p.desc %}{% set sArt = 'castle' %}{% set sbOff = ['covered'] if sItems.length > 20 else ['covered', 'news', 'rel', 'banners'] %}
+{% include "section.njk" %}

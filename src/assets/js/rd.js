@@ -19,7 +19,7 @@ tick();setInterval(tick,30000);
 all('time[data-rel]').forEach(function(t){var d=(Date.now()-new Date(t.getAttribute('datetime')))/6e4;if(isNaN(d)||d<0)return;if(d<60)t.textContent=Math.max(1,Math.round(d))+' min ago';else if(d<1440)t.textContent=Math.round(d/60)+' h ago';else if(d<2880)t.textContent='Yesterday';});
 /* gacha banner timeline: same maths as the bannerLine filter in eleventy.config.js */
 (function(){var s=one('.tml');if(!s)return;var N=37.5,now=new Date(),s0=Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate()-((now.getUTCDay()+6)%7)),n=0;
-all('.twk span',s).forEach(function(e,k){var a=s0+7*k*DAY,b=a+6*DAY;e.textContent=k===0?'This week':k===1?'Next week':k===5?date(a).slice(0,3):date(a)+' to '+(new Date(a).getUTCMonth()===new Date(b).getUTCMonth()?new Date(b).getUTCDate():date(b));});
+all('.twk span',s).forEach(function(e,k){var a=s0+7*k*DAY,b=a+6*DAY;e.textContent=k===0?'This week':k===1?'Next week':k===5?date(a).slice(0,3):s.closest('.hm')?date(a):date(a)+' to '+(new Date(a).getUTCMonth()===new Date(b).getUTCMonth()?new Date(b).getUTCDate():date(b));});
 all('li[data-end]',s).forEach(function(li){var end=Date.parse(li.dataset.end),op=li.dataset.open?Date.parse(li.dataset.open):0,wait=op>+now,i=one('time i',li);li.hidden=end<=+now;if(li.hidden)return;n++;var a=wait?Math.max(0,(op-s0)/DAY/N*100):0;li.style.setProperty('--a',a.toFixed(2)+'%');li.style.setProperty('--w',Math.max(4,Math.min(35.2,(end-s0)/DAY)/N*100-a).toFixed(2)+'%');one('.br',li).classList.toggle('ft',wait);i.textContent=wait?'opens '+date(op):days(end-now)+' left';});s.hidden=!n;})();
 
 /* copy buttons: codes and page link */
@@ -78,6 +78,7 @@ b.addEventListener('click',function(){if(L)return put();fetch(b.dataset.src).the
 /* News page: day strip, genre row, older days, sidebar that stays in view */
 /* a tall sidebar stays in view with its last box, a short one with its first */
 var sbar=one('.ng2 .sb');function side(){if(sbar)sbar.style.top=Math.min(20,innerHeight-sbar.offsetHeight-20)+'px';}side();addEventListener('resize',side);addEventListener('load',side);if(sbar&&window.ResizeObserver)new ResizeObserver(side).observe(sbar);
+all('[data-gone]').forEach(function(x){if(Date.parse(x.dataset.gone)<=Date.now())x.remove();});
 /* section pages: "Show all" opens a shortened list in place; links into a hidden part open it too */
 all('.xb').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.cut'),f=all('.x2,.x1',c).filter(function(x){return !x.offsetParent&&x.closest('.cut')===c;})[0];c.classList.remove('cut');b.remove();f=f&&one('a,button',f);if(f)f.focus({preventScroll:true});side();});});
 all('.nh-d a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){var t=document.getElementById(a.hash.slice(1)),c=t&&t.parentNode.closest('.cut');if(c&&!t.offsetParent){c.classList.remove('cut');t.scrollIntoView();}});});
