@@ -22,6 +22,8 @@ image_alt: "Willow with her lantern next to a Brawl Stars match in the official 
 image_status: approved
 ---
 
+The show is over, and [here is everything it announced](/news/brawl-talk-klay-tuff-starr-games-pro-pass-ishowspeed.html), with all the dates.
+
 The first Brawl Talk of 2027 starts today, January 2, at 16:00 UTC. It premieres on [the official Brawl Stars YouTube channel](https://www.youtube.com/watch?v=Ith_3fpEqHk), and according to Supercell's own announcement it's a game show this time.
 
 | Where you are | Start |
