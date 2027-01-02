@@ -30,6 +30,9 @@ RewriteRule ^(.+)$ $1.html [L]
 # HTTPS only: browsers remember to use HTTPS for a year (no subdomains, no preload list)
 <IfModule mod_headers.c>
   Header always set Strict-Transport-Security "max-age=31536000"
+  # Browsers take the file type we send and do not guess
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
 </IfModule>
 
 # Compression: Brotli where the server has it, gzip otherwise

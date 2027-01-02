@@ -76,7 +76,7 @@
 <div class="fr">
 <aside class="gz-side" aria-label="Side menu">
 <form class="gz-side-search" action="{{ '/search.html' | rel }}" role="search"><label><span class="gz-sr">Search</span><input type="search" name="q" placeholder="Search news, games and guides"></label></form>
-<nav>
+<nav aria-label="Phone menu">
 <a class="{% if page.url == '/' or page.url == '/index.html' %}on{% endif %}" href="{{ '/index.html' | rel }}">{{ mico('home') }}Home</a>
 <a class="{% if activeNav == 'news' %}on{% endif %}" href="{{ '/news.html' | rel }}">{{ mico('news') }}Latest news</a>
 <a class="{% if activeNav == 'games' %}on{% endif %}" href="{{ '/games.html' | rel }}">{{ mico('games') }}Games A–Z</a>
