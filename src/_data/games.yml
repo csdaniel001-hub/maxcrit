@@ -2098,3 +2098,14 @@ tidy-room:
   official: "https://circle.gs/"
   appstore: "https://apps.apple.com/us/app/tidy-room/id6831317859"
   status: "Live"
+dark-street:
+  name: "Dark Street: Drift & Dunes"
+  publisher: "Khaled Khalifa"
+  official: "https://darkstreet.ae/en"
+  appstore: "https://apps.apple.com/us/app/dark-street-drift-dunes/id6851609924"
+  status: "Live on iOS"
+qijie-mengtan:
+  name: "Qijie Mengtan (七界梦谭)"
+  publisher: "Shiyi / ZLONGAME"
+  official: "https://www.qijie.cn/"
+  status: "Launches January 8, 2027 in China"

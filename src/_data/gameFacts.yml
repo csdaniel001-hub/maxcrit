@@ -2601,3 +2601,28 @@ tidy-room:
   sources:
     - { title: "Circle Games", url: "https://circle.gs/" }
     - { title: "App Store listing", url: "https://apps.apple.com/us/app/tidy-room/id6831317859" }
+dark-street:
+  about: >-
+    Dark Street: Drift & Dunes is a free driving game for iPhone and iPad. You drift in an empty car park, race on a highway and
+    climb desert dunes, alone or in a room with up to eight cars.
+  rows:
+    - { k: "Released", v: "January 1, 2027 on iOS" }
+    - { k: "Needs", v: "iPhone XS or newer, or an iPad, with iOS 16" }
+    - { k: "Languages", v: "English and Arabic" }
+    - { k: "Price", v: "Free, with optional purchases" }
+  checked: "2027-01-02"
+  sources:
+    - { title: "Official site", url: "https://darkstreet.ae/en" }
+    - { title: "App Store listing", url: "https://apps.apple.com/us/app/dark-street-drift-dunes/id6851609924" }
+qijie-mengtan:
+  about: >-
+    Qijie Mengtan (七界梦谭) is a Chinese MMORPG set at the end of the Tang dynasty. You travel on a flying sword, fight in the air and
+    take the shape of the creatures you meet.
+  rows:
+    - { k: "Publisher", v: "Shiyi with ZLONGAME" }
+    - { k: "Release date", v: "January 8, 2027 in China" }
+    - { k: "Platforms", v: "iOS, Android, HarmonyOS and PC" }
+  checked: "2027-01-02"
+  sources:
+    - { title: "Official site", url: "https://www.qijie.cn/" }
+    - { title: "TapTap page", url: "https://www.taptap.cn/app/611414" }
