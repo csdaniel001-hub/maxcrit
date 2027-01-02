@@ -9,5 +9,5 @@ eleventyComputed:
   noindex: "{{ '' if (collections.everything | byPlatform(p.slug)).length else 'yes' }}"
   shareImage: "{{ (collections.everything | byPlatform(p.slug) | featured | first).data.image if (collections.everything | byPlatform(p.slug) | featured).length else '' }}"
 ---
-{% set li = collections.everything | byPlatform(p.slug) %}{% set sItems = li | firstPage %}{% set sCount = li | pageCount %}{% set sN = 1 %}{% set sBase = '/platform/' + p.slug %}{% set sName = p.name %}{% set sTitle = p.name + ' <em>games</em>' %}{% set sH2 = 'What to play on ' + p.name %}{% set sLine = p.desc %}{% set sArt = 'castle' %}{% set sbOff = ['covered'] if sItems.length > 20 else ['covered', 'news', 'rel', 'banners'] %}
+{% set li = collections.everything | byPlatform(p.slug) %}{% set sItems = li | firstPage %}{% set sCount = li | pageCount %}{% set sN = 1 %}{% set sBase = '/platform/' + p.slug %}{% set sName = p.name %}{% set sTitle = p.name + ' <em>games</em>' %}{% set sH2 = 'What to play on ' + p.name %}{% set sLine = p.desc %}{% set sArt = 'castle' %}{% set sbOff = ['news'] if sItems.length > 20 else ['news', 'rel', 'banners'] %}
 {% include "section.njk" %}
