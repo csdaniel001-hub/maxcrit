@@ -63,7 +63,7 @@ image_url: "https://upload-os-bbs.hoyolab.com/upload/2024/04/30/0a211a3053c8cef0
 image_source: "https://www.hoyolab.com/article/27974331"
 image_credit: "HoYoverse"
 image_alt: "Robin in her official Honkai: Star Rail character preview"
-image_status: "candidate"
+image_status: "approved"
 ---
 
 Robin turns a finished round of ally turns into another round of attacks. That one trick is why the original Robin, the Physical Harmony support from Version 2.2, is worth building: her Ultimate pulls the other three forward, every ally attack refills her Energy, and inside Concerto each of those attacks also adds a Physical hit of her own.
