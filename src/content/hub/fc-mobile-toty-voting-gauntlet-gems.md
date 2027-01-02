@@ -3,8 +3,8 @@ title: "FC Mobile Team of the Year: Vote, Then Stock Up on Gems"
 seo_title: "FC Mobile TOTY Voting: How to Vote and Get Ready"
 summary: "FC Mobile's Team of the Year vote closes on January 8. How to vote in the game, what the winners become, and how to earn up to 30,000 Gems before it starts."
 keyword: "FC Mobile TOTY voting"
-published_at: "2027-01-02T14:05:00Z"
-updated_at: "2027-01-02T14:05:00Z"
+published_at: "2027-01-02T15:06:00Z"
+updated_at: "2027-01-02T15:06:00Z"
 hub_type: guides
 tier: 2
 review_by: 2027-01-08
@@ -22,13 +22,13 @@ sources:
   - { title: "EA SPORTS FC Mobile: Gauntlet deep dive", url: "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-gauntlet-deep-dive" }
   - { title: "EA SPORTS FC Mobile: Elite Rank Up Points and Handbook", url: "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-elite-rank-up-point-handbook" }
 figures:
-  - { src: "/assets/img/fc-mobile-toty-voting-gauntlet-gems-fig1.jpg", url: "https://drop-assets.ea.com/images/1mfePtuzlEgtpVdSuj7aus/6a75bc182de76b2444d2289cf0f639c5/1_Gauntlet_MatchTarget_EN_1920_1080.png", source: "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-gauntlet-deep-dive", credit: "Electronic Arts", alt: "A Gauntlet match in FC Mobile with one required objective, two optional ones and two traits", caption: "Green is the objective you must complete, blue ones are optional stars and yellow ones change the rules.", status: candidate }
+  - { src: "/assets/img/fc-mobile-toty-voting-gauntlet-gems-fig1.jpg", url: "https://drop-assets.ea.com/images/1mfePtuzlEgtpVdSuj7aus/6a75bc182de76b2444d2289cf0f639c5/1_Gauntlet_MatchTarget_EN_1920_1080.png", source: "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-gauntlet-deep-dive", credit: "Electronic Arts", alt: "A Gauntlet match in FC Mobile with one required objective, two optional ones and two traits", caption: "Green is the objective you must complete, blue ones are optional stars and yellow ones change the rules.", status: approved }
 image: "/assets/img/fc-mobile-toty-voting-gauntlet-gems.jpg"
 image_url: "https://drop-assets.ea.com/images/2oYVuzlRkB4K93rPr0EEmp/0e62c426dc85cb371e10d78121e76135/FCMobile_Website_Art.jpg"
 image_source: "https://www.ea.com/games/ea-sports-fc/fc-mobile/news/fcm27-toty-voting"
 image_credit: "Electronic Arts"
 image_alt: "Official FC Mobile Team of the Year voting art with a blue TOTY item"
-image_status: candidate
+image_status: approved
 ---
 
 You have until Friday, January 8, to help choose FC Mobile's Team of the Year, and for the first time you can do it without leaving the game. The cards themselves arrive later in January, which leaves a short window to fill your wallet while the Gems are easy to earn.

@@ -3,8 +3,8 @@ title: "Mobile Legends M8: How to Get All Four Free Skins"
 seo_title: "Mobile Legends M8 Free Skins: Alpha, Baxia, Eudora"
 summary: "Four Mobile Legends skins are free during M8. What Alpha, Baxia, Eudora and the Battle Night chest ask for, and the last day you can start each one."
 keyword: "Mobile Legends M8 free skins"
-published_at: "2027-01-02T14:00:00Z"
-updated_at: "2027-01-02T14:00:00Z"
+published_at: "2027-01-02T15:06:00Z"
+updated_at: "2027-01-02T15:06:00Z"
 hub_type: guides
 tier: 2
 review_by: 2027-01-25
@@ -27,7 +27,7 @@ image_url: "https://en.moonton.com/upload/image/20261221/003895dc2d741fdf1e07953
 image_source: "https://en.moonton.com/news/407.html"
 image_credit: "MOONTON Games"
 image_alt: "Official splash art of Alpha in the golden Nazar Sentinel armour"
-image_status: candidate
+image_status: approved
 ---
 
 Mobile Legends is giving away four skins while the M8 World Championship runs in Istanbul, and none of them needs the paid pass. Each one has its own event and its own clock, though, and the first deadline is Monday, January 4.
