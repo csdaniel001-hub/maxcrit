@@ -5,3 +5,4 @@
 - Preview only, and marked as such: January 4 to February 1, A Royal Imposter, King's Gauntlet, False King, level 11 decks, badges.
 - That the clips belong to the False King story is our reading: the text says the dates fit, not that Supercell confirmed it.
 - No frames with people are used.
+- Pictures approved by Daniel in chat, 2027-01-02 19:31 Budapest. Slider: fourth slot, PUBG MOBILE dropped.

@@ -15,9 +15,9 @@ sources:
   - { title: "Clash Royale on YouTube: You are not going anywhere, Marko (January 2)", url: "https://www.youtube.com/watch?v=QIRepD7OZnA" }
   - { title: "Rigged Royale: King's Gauntlet, from the preview version", url: "https://riggedroyale.com/blog/clash-royale-kings-gauntlet" }
   - { title: "Output Lag: Season 91 preview and Evo Sparky", url: "https://outputlag.com/guides/clash-royale-season-91-sparky-evolution/" }
-published_at: "2027-01-02T18:50:00Z"
+published_at: "2027-01-02T18:32:02Z"
 figures:
-  - { src: "/assets/img/clash-royale-red-eye-false-king-season-january-4-evo-sparky-hero-zappies-fig1.jpg", url: "https://i.ytimg.com/vi/vlpsJhrm0E0/maxresdefault.jpg", source: "https://www.youtube.com/watch?v=vlpsJhrm0E0", credit: "Supercell", alt: "A glowing pixel eye in red above the words 001 Awakening on a black screen", status: candidate }
+  - { src: "/assets/img/clash-royale-red-eye-false-king-season-january-4-evo-sparky-hero-zappies-fig1.jpg", url: "https://i.ytimg.com/vi/vlpsJhrm0E0/maxresdefault.jpg", source: "https://www.youtube.com/watch?v=vlpsJhrm0E0", credit: "Supercell", alt: "A glowing pixel eye in red above the words 001 Awakening on a black screen", status: approved }
 tldr:
   - "Three official clips look like security footage and carry the dates <b>January 3, 4 and 5</b>."
   - "Evo Sparky, Hero Zappies and a new mode are confirmed for next season."
@@ -28,7 +28,7 @@ image_url: "https://i.ytimg.com/vi/CNSiuTnb0Aw/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=CNSiuTnb0Aw"
 image_credit: "Supercell"
 image_alt: "The Evo Sparky and Hero Zappies cards on the official TV Royale picture, with red static behind them"
-image_status: candidate
+image_status: approved
 ---
 
 Something is wrong with Clash Royale's YouTube channel, and Supercell is having a lot of fun with it. For the past week it has been posting short clips with titles like "NICE TRY, EMILIA_" and "YOU ARE NOT GOING ANYWHERE, MARKO_", filmed like security footage from a building that somebody else controls.
