@@ -24,7 +24,7 @@ sources:
   - { title: "LINE Games: Genesis War: Idle RPG global launch on January 13", url: "https://gmi.floor.line.games/us/bbsCmn/detail/1797389335872000834" }
   - { title: "Kakao Games: ODIN Q pre-registration press release (Korean)", url: "https://www.kakaogamescorp.com/news/press/detail/2497" }
 published_at: "2027-01-01T11:51:00Z"
-updated_at: "2027-01-02T16:45:00Z"
+updated_at: "2027-01-02T16:16:00Z"
 figures:
   - { src: "/assets/img/mobile-games-coming-in-january-2027-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/46/89/8246892a-31cc-18c5-d25c-7d5751e572a0/_U82f11_2622x1206_.png/2688x2688bb.jpg", source: "https://apps.apple.com/us/app/miside/id6464297796", credit: "AIHASTO", alt: "Mita standing in her living room in the mobile version of MiSide", status: approved }
   - { src: "/assets/img/mobile-games-coming-in-january-2027-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource126/v4/98/1c/f6/981cf615-10ab-a231-50da-f0716e96d914/746109ee-5f01-4426-a903-09b566ebc11f_2208x1242__Ubaa8_Ud5d8.png/2688x2688bb.jpg", source: "https://apps.apple.com/us/app/tree-of-savior-m/id6475395335", credit: "IMC Games", alt: "A party fighting a horned boss in Tree of Savior M", status: approved }

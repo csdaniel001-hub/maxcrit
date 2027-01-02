@@ -12,10 +12,10 @@ sources:
   - { title: "DICEOMANCER on the App Store", url: "https://apps.apple.com/us/app/diceomancer/id6760643709" }
   - { title: "DICEOMANCER on Google Play", url: "https://play.google.com/store/apps/details?id=com.pid.diceomancer" }
   - { title: "DICEOMANCER on Steam (PC price)", url: "https://store.steampowered.com/app/2501600/DICEOMANCER/" }
-published_at: "2027-01-02T16:35:00Z"
+published_at: "2027-01-02T16:16:00Z"
 figures:
-  - { src: "/assets/img/diceomancer-january-12-price-iphone-android-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/5e/ec/bd5eeca7-ef7d-8f16-b5e1-95e5ff292bcd/02_Iphone_New.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/diceomancer/id6760643709", credit: "Plug In Digital", alt: "A green big-eared boss with seven health bars and a note that it throws away half your hand after seven cards", status: candidate }
-  - { src: "/assets/img/diceomancer-january-12-price-iphone-android-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/d2/ff/c4d2ff0a-7c5f-9e9a-a8f4-340e01e0ce16/06_Iphone_New.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/diceomancer/id6760643709", credit: "Plug In Digital", alt: "A white-gloved hand mid-snap above a hand of cards that includes The One Die", status: candidate }
+  - { src: "/assets/img/diceomancer-january-12-price-iphone-android-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bd/5e/ec/bd5eeca7-ef7d-8f16-b5e1-95e5ff292bcd/02_Iphone_New.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/diceomancer/id6760643709", credit: "Plug In Digital", alt: "A green big-eared boss with seven health bars and a note that it throws away half your hand after seven cards", status: approved }
+  - { src: "/assets/img/diceomancer-january-12-price-iphone-android-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c4/d2/ff/c4d2ff0a-7c5f-9e9a-a8f4-340e01e0ce16/06_Iphone_New.png/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/diceomancer/id6760643709", credit: "Plug In Digital", alt: "A white-gloved hand mid-snap above a hand of cards that includes The One Die", status: approved }
 tldr:
   - "Out <b>January 12</b> on iPhone, iPad and Android."
   - "It costs <b>$6.99</b> on the US App Store, against $14.99 on PC."
@@ -25,7 +25,7 @@ image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/15/02/3f
 image_source: "https://apps.apple.com/us/app/diceomancer/id6760643709"
 image_credit: "Plug In Digital"
 image_alt: "A huge blue sword swinging at a goose in a hand-drawn green valley in DICEOMANCER"
-image_status: candidate
+image_status: approved
 ---
 
 In DICEOMANCER you set out to go fishing, and before long you are swinging a giant sword at a goose. The card game has sold more than 250,000 copies on PC, and it comes to iPhone, iPad and Android on January 12.

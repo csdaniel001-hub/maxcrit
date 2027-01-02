@@ -14,9 +14,9 @@ sources:
   - { title: "Hyperkin on YouTube: X5 Alteron", url: "https://www.youtube.com/watch?v=nlxF3q7RaO8" }
   - { title: "Notebookcheck: GameSir Project Tarantula 2", url: "https://www.notebookcheck.net/CES-2027-in-Las-Vegas-Dates-News-and-Product-Launches.1194081.0.html" }
   - { title: "Average Tech Nerds: GameSir Cyclone 3 at CES 2027", url: "https://averagetechnerds.com/gamesir-cyclone-3-ces-2027/" }
-published_at: "2027-01-02T16:40:00Z"
+published_at: "2027-01-02T16:16:00Z"
 figures:
-  - { src: "/assets/img/gamesir-x5-alteron-modular-phone-controller-ces-2027-fig1.jpg", url: "https://mmx.prnewswire.com/media/MS2053858/20261214210346EST_image_1.jpg?id=OA3131058&p=publish", source: "https://www.prnewswire.com/news-releases/gamesir-brings-the-age-of-ultra-to-ces-2027-302967252.html", credit: "GameSir", alt: "GameSir's CES 2027 teaser with five new controllers in the dark, lit from behind in red", status: candidate }
+  - { src: "/assets/img/gamesir-x5-alteron-modular-phone-controller-ces-2027-fig1.jpg", url: "https://mmx.prnewswire.com/media/MS2053858/20261214210346EST_image_1.jpg?id=OA3131058&p=publish", source: "https://www.prnewswire.com/news-releases/gamesir-brings-the-age-of-ultra-to-ces-2027-302967252.html", credit: "GameSir", alt: "GameSir's CES 2027 teaser with five new controllers in the dark, lit from behind in red", status: approved }
 tldr:
   - "The <b>X5 Alteron</b> is on GameSir's list for CES, January 6 to 9."
   - "Its buttons and sticks come out, with GameCube, N64 and fight pad modules."
@@ -26,7 +26,7 @@ image_url: "https://i.ytimg.com/vi/nlxF3q7RaO8/maxresdefault.jpg"
 image_source: "https://www.youtube.com/watch?v=nlxF3q7RaO8"
 image_credit: "GameSir / Hyperkin"
 image_alt: "The X5 Alteron phone controller beside four of its swappable button modules"
-image_status: candidate
+image_status: approved
 ---
 
 The most unusual phone controller of last January's CES is still not on sale, and it gets a second go next week: GameSir has the X5 Alteron on its list for CES 2027, which runs from January 6 to 9 in Las Vegas.

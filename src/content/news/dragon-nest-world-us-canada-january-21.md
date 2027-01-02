@@ -13,10 +13,10 @@ sources:
   - { title: "Inven Global: DragonNest World officially launches (April 2026)", url: "https://www.invenglobal.com/articles/20712/dragonnest-world-chosen-by-waterbomb-goddess-kwon-eun-bi-officially-launches" }
   - { title: "Dragon Nest on X: Dragon Nest Classic pre-registration in North America", url: "https://x.com/DragonNest/status/2096068997653696751" }
   - { title: "Dragon Nest M: Classic on the App Store (Philippines)", url: "https://apps.apple.com/ph/app/id6743824718" }
-published_at: "2027-01-02T16:30:00Z"
+published_at: "2027-01-02T16:16:00Z"
 figures:
-  - { src: "/assets/img/dragon-nest-world-us-canada-january-21-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/21/46/88214605-a993-9c85-e02d-aff01cbb79c8/2.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/dragon-nest-world/id6820901127", credit: "Eyedentity Games", alt: "A level 40 character fighting a minotaur under a purple orb, with the skill buttons around the thumb", status: candidate }
-  - { src: "/assets/img/dragon-nest-world-us-canada-january-21-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/91/3f/4d913f9a-70f5-4775-1824-b8496481a2cd/5.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/dragon-nest-world/id6820901127", credit: "Eyedentity Games", alt: "The character creation screen with the Warrior selected and icons for four classes", status: candidate }
+  - { src: "/assets/img/dragon-nest-world-us-canada-january-21-fig1.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/21/46/88214605-a993-9c85-e02d-aff01cbb79c8/2.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/dragon-nest-world/id6820901127", credit: "Eyedentity Games", alt: "A level 40 character fighting a minotaur under a purple orb, with the skill buttons around the thumb", status: approved }
+  - { src: "/assets/img/dragon-nest-world-us-canada-january-21-fig2.jpg", url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4d/91/3f/4d913f9a-70f5-4775-1824-b8496481a2cd/5.jpg/2600x2600bb.jpg", source: "https://apps.apple.com/us/app/dragon-nest-world/id6820901127", credit: "Eyedentity Games", alt: "The character creation screen with the Warrior selected and icons for four classes", status: approved }
 tldr:
   - "The App Store date is <b>January 21</b>, in the US and Canada only."
   - "It's free with in-app purchases, and it's in English only."
@@ -26,7 +26,7 @@ image_url: "https://play-lh.googleusercontent.com/cF1IJB--DytterIBF4GhdvpE3PTgPX
 image_source: "https://play.google.com/store/apps/details?id=com.eyedentity.dnw.us"
 image_credit: "Eyedentity Games"
 image_alt: "Official Dragon Nest World art with an armored knight and a character standing in front of a town fountain"
-image_status: candidate
+image_status: approved
 ---
 
 One of the best-known action MMORPGs of the 2010s is coming back to North American phones. Eyedentity Games, the studio that made the original Dragon Nest, has Dragon Nest World down for January 21 on the App Store, and the Android version already has its page on Google Play.
