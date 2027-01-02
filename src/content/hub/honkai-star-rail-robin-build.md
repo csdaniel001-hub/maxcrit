@@ -59,10 +59,10 @@ build_spec: 1
 spec_omit:
 - materials
 image: "/assets/img/honkai-star-rail-robin-build.jpg"
-image_url: "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ed/ef/e3/edefe31c-a491-5a3e-cc83-9324005b0488/EN-2622_U00d71206-4-_U706b_U82b1.jpg/2600x2600bb.jpg"
-image_source: "https://apps.apple.com/us/app/honkai-star-rail/id1599719154"
+image_url: "https://upload-os-bbs.hoyolab.com/upload/2024/04/30/0a211a3053c8cef03e7a9514b8e8096e_816049159869516740.jpg"
+image_source: "https://www.hoyolab.com/article/27974331"
 image_credit: "HoYoverse"
-image_alt: "Official Honkai: Star Rail App Store screenshot of a city district"
+image_alt: "Robin in her official Honkai: Star Rail character preview"
 image_status: "candidate"
 ---
 

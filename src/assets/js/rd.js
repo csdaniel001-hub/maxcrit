@@ -76,7 +76,14 @@ function put(){var have={};all('#gzAll>li:not([hidden]) a,.nw a,.td a,.dz a').fo
 b.addEventListener('click',function(){if(L)return put();fetch(b.dataset.src).then(function(r){return r.json();}).then(function(j){L=j;put();}).catch(function(){location.href='news';});});})();
 
 /* News page: day strip, genre row, older days, sidebar that stays in view */
-(function(){var w=one('.dys');if(!w)return;var D=all('.dy',w),T=all('.nh-d a[href^="#d-"]'),B=document.getElementById('dyMore'),F=one('.nf'),L=el('a','dy-m'),shown=D.filter(function(d){return !d.hidden;}).length,f='';
+/* a tall sidebar stays in view with its last box, a short one with its first */
+var sbar=one('.ng2 .sb');function side(){if(sbar)sbar.style.top=Math.min(20,innerHeight-sbar.offsetHeight-20)+'px';}side();addEventListener('resize',side);addEventListener('load',side);if(sbar&&window.ResizeObserver)new ResizeObserver(side).observe(sbar);
+/* section pages: "Show all" opens a shortened list in place; links into a hidden part open it too */
+all('.xb').forEach(function(b){b.addEventListener('click',function(){var c=b.closest('.cut'),f=all('.x2,.x1',c).filter(function(x){return !x.offsetParent&&x.closest('.cut')===c;})[0];c.classList.remove('cut');b.remove();f=f&&one('a,button',f);if(f)f.focus({preventScroll:true});side();});});
+all('.nh-d a[href^="#"]').forEach(function(a){a.addEventListener('click',function(){var t=document.getElementById(a.hash.slice(1)),c=t&&t.parentNode.closest('.cut');if(c&&!t.offsetParent){c.classList.remove('cut');t.scrollIntoView();}});});
+(function(){var w=one('.eb');if(!w)return;function run(){var n=Date.now(),k=new Date().toISOString().slice(0,10),y=new Date(n+DAY).toISOString().slice(0,10);all('[data-end]').forEach(function(x){var ms=Date.parse(x.dataset.end)-n,t='left' in x.dataset?x:one('[data-left]',x);if(ms<=0){if(x.tagName==='LI')x.remove();else x.textContent='ended';return;}if(t){t.textContent='long' in t.dataset?left(ms)+' left':ms<DAY?left(ms).replace(/ .*/,''):days(ms);t.classList.toggle('hot',ms<DAY);}});
+all('[data-day]',w).forEach(function(d){if(!one('li',d)){d.remove();var a=one('.nh-d a[href="#'+d.id+'"]');if(a)a.remove();return;}if(d.dataset.day===k||d.dataset.day===y)one('h2 span',d).textContent=d.dataset.day===k?'Today':'Tomorrow';});}run();setInterval(run,60000);})();
+(function(){var w=one('#dyMore')&&one('.dys');if(!w)return;var D=all('.dy',w),T=all('.nh-d a[href^="#d-"]'),B=document.getElementById('dyMore'),F=one('.nf'),L=el('a','dy-m'),shown=D.filter(function(d){return !d.hidden;}).length,f='';
 var now=new Date().toISOString().slice(0,10),y=new Date(Date.now()-864e5).toISOString().slice(0,10);
 D.forEach(function(d){var k=d.dataset.day;if(k===now||k===y)one('h2 span',d).textContent=k===now?'Today':'Yesterday';});
 function paint(){w.classList.toggle('f',!!f);D.forEach(function(d,i){var n=0;all('li',d).forEach(function(l){l.hidden=f?l.dataset.s!==f:l.hasAttribute('data-x');if(!l.hidden)n++;});d.hidden=f?!n:i>=shown;});B.hidden=!!f||shown>=D.length;}
@@ -87,7 +94,6 @@ T.forEach(function(a,i){a.addEventListener('click',function(){if(f)one('button',
 if(F){F.hidden=false;all('button',F).forEach(function(b){b.addEventListener('click',function(){all('button',F).forEach(function(x){x.classList.toggle('on',x===b);});f=b.dataset.f;paint();if(f){L.href=b.dataset.u;L.textContent='More in '+b.textContent;L.className='btn mo';w.appendChild(L);}else L.remove();side();});});}
 /* phones and tablets: the sidebar sits under all the news, so the new guides move up between two days */
 var G=document.getElementById('nGuides'),GP=G&&G.nextElementSibling,mq=matchMedia('(max-width:1000px)');function place(){if(!G||!D[1])return;if(mq.matches)D[1].after(G);else if(GP)GP.before(G);}place();mq.addEventListener('change',place);
-var s=one('.ng2 .sb');function side(){if(s)s.style.top=Math.min(20,innerHeight-s.offsetHeight-20)+'px';}side();addEventListener('resize',side);addEventListener('load',side);if(s&&window.ResizeObserver)new ResizeObserver(side).observe(s);
 var q=0;function mark(){q=0;var c=-1;D.forEach(function(d,i){if(!d.hidden&&d.getBoundingClientRect().top<160)c=i;});T.forEach(function(a,i){a.classList.toggle('on',i===(c<0?0:c));});}mark();addEventListener('scroll',function(){if(!q)q=requestAnimationFrame(mark);},{passive:true});
 if(location.hash.indexOf('#d-')===0){var i=D.findIndex(function(d){return '#'+d.id===location.hash;});if(i>=shown){shown=i+1;paint();D[i].scrollIntoView();}}})();
 /* sidebar boxes from side.json and latest.json */

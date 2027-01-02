@@ -415,6 +415,34 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("newGuides", (arr, n) => { const c = {}; return [...(arr || [])].sort((x, y) => new Date(y.data.published_at) - new Date(x.data.published_at)).filter((x) => { const t = (x.data.titles || [])[0] || x.url; c[t] = (c[t] || 0) + 1; return c[t] < 3; }).reduce((o, x, i, l) => { if (i) return o; const q = [...l], k = (y) => (y.data.titles || [])[0] || y.url; while (q.length) { const last = o.slice(-2).map(k), j = q.findIndex((y) => !last.includes(k(y))); o.push(q.splice(j < 0 ? 0 : j, 1)[0]); } return o; }, []).slice(0, n); });
   // "Dec 29"
   eleventyConfig.addFilter("monthDay", (d) => new Date(d).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" }));
+  // Section pages (Guides, Codes, Builds, Events), 2027-01-02
+  // Guides: the newest ten, a board for every game with three guides or more, everything about emulators and phones, then the rest
+  eleventyConfig.addFilter("guideBook", (arr, fresh) => {
+    const k = (n) => { const t = n.data.titles || []; return t.length === 1 ? t[0] : ""; }, l = [...(arr || [])].sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data)));
+    const setup = l.filter((n) => /emulator|bluestacks|mumu|gameloop|virtualization|-on-pc|google-play-games|apple-silicon|fps-drops|overheat|bypass-charging|multi-instance/.test(n.url));
+    const used = new Set(setup.map((n) => n.url)), m = new Map();
+    for (const n of l) if (k(n) && !used.has(n.url)) m.set(k(n), [...(m.get(k(n)) || []), n]);
+    const games = [...m.entries()].filter(([, v]) => v.length > 2).map(([slug, items]) => ({ slug, items })).sort((a, b) => b.items.length - a.items.length || new Date(shown(b.items[0].data)) - new Date(shown(a.items[0].data)));
+    for (const g of games) for (const n of g.items) used.add(n.url);
+    for (const n of fresh || []) used.add(n.url);
+    return { games, setup, rest: l.filter((n) => !used.has(n.url)).sort((a, b) => !k(b) - !k(a) || a.data.title.localeCompare(b.data.title)) };
+  });
+  // Codes that end within two weeks, one per game, first to end first
+  eleventyConfig.addFilter("codesSoon", (book, n) => { const t = Date.now(); return book.games.flatMap((b) => { const c = b.codes.find((x) => x.until && new Date(x.until) - (x.ends ? 0 : 432e5) > t); return c && new Date(c.until) - t < 14 * 864e5 ? [{ ...c, game: b.game }] : []; }).sort((a, b) => (a.until < b.until ? -1 : 1)).slice(0, n); });
+  // Deadlines: one group per day for the next seven days (UTC), then the rest
+  eleventyConfig.addFilter("eventDays", (arr) => {
+    const W = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], now = new Date(), days = [], l = live(arr), first = new Set();
+    const list = l.filter((t) => { const key = t.game + t.ends; return !first.has(key) && first.add(key); });
+    for (let i = 0; i < 7; i++) { const d = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + i)), key = d.toISOString().slice(0, 10); days.push({ key, weekday: i === 0 ? "Today" : i === 1 ? "Tomorrow" : W[d.getUTCDay()], short: W[d.getUTCDay()].slice(0, 3), day: d.getUTCDate(), date: MONTHS[d.getUTCMonth()].slice(0, 3) + " " + d.getUTCDate(), items: list.filter((t) => new Date(t.ends).toISOString().slice(0, 10) === key) }); }
+    return { days, later: list.filter((t) => new Date(t.ends).toISOString().slice(0, 10) > days[6].key) };
+  });
+  // Events page lead: the first free reward that still runs for most of a day and has a page of its own
+  eleventyConfig.addFilter("eventLead", (arr) => { const l = live(arr).filter((t) => Date.parse(t.ends) - Date.now() > 20 * 36e5); return l.find((t) => t.loot && !/code|coupon/i.test(t.label) && t.url.startsWith("/news/")) || l[0]; });
+  // Character picture on a 3:4 tile, from buildArt.yml: size and place of the cover inside the tile, never with a gap at an edge
+  eleventyConfig.addFilter("artBox", (a) => {
+    const [x, y, h] = String((a && a.f) || "50 50 100").split(" ").map((v) => v / 100), w = ((a && a.ar) || 16 / 9) * (4 / 3) / h, H = 1 / h, c = (v, lo) => Math.min(0, Math.max(lo, v)), r = (v) => Math.round(v * 1000) / 10;
+    return { css: `width:${r(w)}%;height:${r(H)}%;left:${r(c(0.5 - x * w, 1 - w))}%;top:${r(c(0.5 - y * H, 1 - H))}%`, k: w };
+  });
   eleventyConfig.addFilter("byUpdated", (arr) => [...(arr || [])].sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
   // Lead slider: the newest five items that have a real image
   eleventyConfig.addFilter("featured", (arr) => (arr || []).filter((x) => x.data.image).slice(0, 5));
@@ -466,7 +494,7 @@ export default function (eleventyConfig) {
       for (let n = 2; n <= count; n++) out.push({ base, kicker, heading, desc, skipGenre, art, n, count, items: items.slice((n - 1) * PER_PAGE, n * PER_PAGE) });
     };
     add("/hub", "Player Hub", "Player Hub", "Patch trackers and guides that stay current, so you can check what is true in the game right now. Each page shows when it was last checked.", hub);
-    for (const h of g.hubTypes || []) if (h.slug !== "builds") add(`/hub/${h.slug}`, "Player Hub", h.name, h.desc, hub.filter((n) => n.data.hub_type === h.slug).sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
+    for (const h of g.hubTypes || []) if (!["builds", "guides", "codes", "events"].includes(h.slug)) add(`/hub/${h.slug}`, "Player Hub", h.name, h.desc, hub.filter((n) => n.data.hub_type === h.slug).sort((x, y) => new Date(shown(y.data)) - new Date(shown(x.data))));
     for (const x of g.genreNav || []) add(`/genre/${x.slug}`, "Genre", x.name, x.desc, every.filter((n) => (n.data.genres || []).includes(x.slug)), x.slug, x.art || "");
     for (const x of g.platformNav || []) add(`/platform/${x.slug}`, "Platform", x.name, x.desc, every.filter((n) => (n.data.platforms || []).includes(x.slug)));
     for (const x of g.topicNav || []) add(`/${x.slug}`, "Section", x.name, x.desc, every.filter((n) => (n.data.topics || []).includes(x.slug)));

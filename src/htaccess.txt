@@ -19,6 +19,9 @@ RewriteRule ^ /%1 [R=301,L,NE]
 RewriteCond %{THE_REQUEST} \s/+([^?\s]+?)\.html[\s?] [NC]
 RewriteRule ^ /%1 [R=301,L,NE]
 
+# Guides, codes and events each fit on one page now (2027-01-02)
+RewriteRule ^hub/(guides|codes|events)/page/[0-9]+$ /hub/$1 [R=301,L]
+
 # Trailing slash on a page address: /hub/ -> /hub
 RewriteCond %{DOCUMENT_ROOT}/$1.html -f
 RewriteRule ^(.+)/$ /$1 [R=301,L]

@@ -1,0 +1,29 @@
+# Character pictures on /hub/builds. f: "x y h", the middle of the crop and its height, in percent of the article's cover.
+# img: another official picture we already use (path), when the cover doesn't show the character.
+arknights-endfield-kay-build: { f: "28 42 80" }
+genshin-impact-chasca-build: { f: "26 40 80" }
+genshin-impact-kinich-build: { f: "62 38 76" }
+genshin-impact-linnea-build: { f: "78 45 80" }
+genshin-impact-mualani-build: { f: "63 42 84" }
+genshin-impact-varesa-build: { f: "77 52 88" }
+genshin-impact-xilonen-build: { f: "50 30 52", img: "/assets/img/genshin/s/xilonen.webp", ar: 1 }
+genshin-impact-zibai-build: { f: "54 30 60" }
+honkai-star-rail-acheron-build: { f: "75 42 84" }
+honkai-star-rail-aeon-aha-build: { f: "27 45 84" }
+honkai-star-rail-astra-yao-build: { f: "25 42 84" }
+honkai-star-rail-ellen-build: { f: "19 40 76" }
+honkai-star-rail-imbibitor-lunae-build: { f: "56 42 66" }
+honkai-star-rail-jing-yuan-build: { f: "51 52 62" }
+honkai-star-rail-robin-build: { f: "72 42 84" }
+honkai-star-rail-silver-wolf-lv999-build: { f: "46 40 80", ar: 1.5625 }
+honkai-star-rail-sunday-build: { f: "70 48 90" }
+honkai-star-rail-yao-guang-build: { f: "77 42 84" }
+raid-shadow-legends-valeria-build: { f: "60 42 76" }
+wuthering-waves-brant-build: { f: "57 42 84" }
+wuthering-waves-camellya-build: { f: "46 42 84" }
+wuthering-waves-lily-build: { f: "47 44 88" }
+wuthering-waves-phoebe-build: { f: "51 44 88" }
+wuthering-waves-the-shorekeeper-build: { f: "50 44 88" }
+zenless-zone-zero-astra-yao-build: { f: "36 44 72" }
+zenless-zone-zero-miyabi-build: { f: "32 42 74" }
+zenless-zone-zero-zhao-build: { f: "23 36 48" }
